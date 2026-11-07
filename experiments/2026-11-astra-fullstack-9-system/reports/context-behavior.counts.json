@@ -1,0 +1,65 @@
+{
+  "gpt6luna-none-asr-gemini35": {
+    "used_correctly": 401,
+    "missed_required_context": 18,
+    "ignored_irrelevant_context": 218,
+    "misused_context": 10,
+    "unclear": 1
+  },
+  "gemma26b-asr-qwen06": {
+    "used_correctly": 355,
+    "missed_required_context": 32,
+    "ignored_irrelevant_context": 216,
+    "misused_context": 41,
+    "unclear": 4
+  },
+  "gemma26b-asr-qwen17": {
+    "used_correctly": 394,
+    "missed_required_context": 25,
+    "ignored_irrelevant_context": 208,
+    "misused_context": 18,
+    "unclear": 3
+  },
+  "gemma26b-asr-gemini35": {
+    "used_correctly": 380,
+    "missed_required_context": 29,
+    "ignored_irrelevant_context": 221,
+    "misused_context": 18,
+    "unclear": 0
+  },
+  "gemma-asr-soniox-pure-stt-v5": {
+    "used_correctly": 389,
+    "missed_required_context": 20,
+    "ignored_irrelevant_context": 214,
+    "misused_context": 24,
+    "unclear": 1
+  },
+  "luna-asr-soniox-pure-stt-v5": {
+    "used_correctly": 407,
+    "missed_required_context": 14,
+    "ignored_irrelevant_context": 203,
+    "misused_context": 23,
+    "unclear": 1
+  },
+  "gemma26b-asr-funmlt-q8-current": {
+    "used_correctly": 384,
+    "missed_required_context": 31,
+    "ignored_irrelevant_context": 211,
+    "misused_context": 22,
+    "unclear": 0
+  },
+  "index35b-asr-funmlt-q8-current": {
+    "used_correctly": 355,
+    "missed_required_context": 41,
+    "ignored_irrelevant_context": 212,
+    "misused_context": 40,
+    "unclear": 0
+  },
+  "index35b-asr-gemini35": {
+    "used_correctly": 359,
+    "missed_required_context": 40,
+    "ignored_irrelevant_context": 216,
+    "misused_context": 32,
+    "unclear": 1
+  }
+}

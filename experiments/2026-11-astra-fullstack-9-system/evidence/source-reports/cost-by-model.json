@@ -1,0 +1,18 @@
+{
+  "openai/gpt-6-luna-effort-none": {
+    "totalCostUsd": 0,
+    "unknownCostRecordCount": 1296
+  },
+  "google/gemma-4-26b-a4b-it": {
+    "totalCostUsd": 0,
+    "unknownCostRecordCount": 3240
+  },
+  "Index-Translate-35B-A3B": {
+    "totalCostUsd": 0,
+    "unknownCostRecordCount": 0
+  },
+  "gpt-6-astra-effort-high": {
+    "totalCostUsd": 0,
+    "unknownCostRecordCount": 5832
+  }
+}

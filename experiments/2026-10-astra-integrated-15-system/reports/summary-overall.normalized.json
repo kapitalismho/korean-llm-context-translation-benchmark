@@ -1,0 +1,77 @@
+[
+  {
+    "participant_id": "gemma4-e4b-qat-q4",
+    "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+    "normalized_macro_mean_penalty": 0.2958079088417637
+  },
+  {
+    "participant_id": "milmmt-4b-native",
+    "participant_display_name": "MiLMMT 46-4B X0 (native)",
+    "normalized_macro_mean_penalty": 0.49071107443923534
+  },
+  {
+    "participant_id": "gemma-4-26b-openrouter",
+    "participant_display_name": "Gemma 4 26B via OpenRouter",
+    "normalized_macro_mean_penalty": 0.07122632428069052
+  },
+  {
+    "participant_id": "google-cloud-translate-basic",
+    "participant_display_name": "Google Cloud Translation Basic",
+    "normalized_macro_mean_penalty": 0.5781367509272434
+  },
+  {
+    "participant_id": "deepl-api",
+    "participant_display_name": "DeepL API",
+    "normalized_macro_mean_penalty": 0.6851772629417759
+  },
+  {
+    "participant_id": "papago-web",
+    "participant_display_name": "Papago Web",
+    "normalized_macro_mean_penalty": 0.4748202720931818
+  },
+  {
+    "participant_id": "deepseek-v4-flash-0731-openrouter",
+    "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+    "normalized_macro_mean_penalty": 0.0779747418605841
+  },
+  {
+    "participant_id": "gemini35-live-translate-two-voice",
+    "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+    "normalized_macro_mean_penalty": 0.6005369216154683
+  },
+  {
+    "participant_id": "hymt2-7b-q4xl",
+    "participant_display_name": "Hy-MT2 7B",
+    "normalized_macro_mean_penalty": 0.31649152874221453
+  },
+  {
+    "participant_id": "gpt6-luna-openrouter",
+    "participant_display_name": "GPT-6 Luna (OpenRouter)",
+    "normalized_macro_mean_penalty": 0
+  },
+  {
+    "participant_id": "qwen38-live-translate-two-voice",
+    "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+    "normalized_macro_mean_penalty": 0.28481825076799255
+  },
+  {
+    "participant_id": "soniox-translate-two-voice",
+    "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+    "normalized_macro_mean_penalty": 0.8047325512030225
+  },
+  {
+    "participant_id": "deepseek-v4.1-flash-openrouter",
+    "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+    "normalized_macro_mean_penalty": 0.04118186906481495
+  },
+  {
+    "participant_id": "claude-haiku-5.5-openrouter",
+    "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+    "normalized_macro_mean_penalty": 0.16436329630755458
+  },
+  {
+    "participant_id": "index-translate-35b-a3b-free-api-production",
+    "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+    "normalized_macro_mean_penalty": 0.1472562827885431
+  }
+]

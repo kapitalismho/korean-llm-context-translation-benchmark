@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "runIds": [
+    "fullstack-9arm-astra-high-20261008-001",
+    "fullstack-9arm-current-20261107-001"
+  ],
+  "scope": "All six historical cascades retain the same saved translations, Astra judgments and captured metrics. Extraction lineage preserves the original source identity; this is not rejudging or an independent replication.",
+  "ignoredFields": [
+    "stable_key",
+    "run_id",
+    "source_run_id",
+    "source_stable_key",
+    "extraction_lineage"
+  ],
+  "artifacts": [
+    {
+      "artifact": "translations.jsonl",
+      "equivalentRows": 3888
+    },
+    {
+      "artifact": "judge-normalized.jsonl",
+      "equivalentRows": 3888
+    },
+    {
+      "artifact": "judge-raw.jsonl",
+      "equivalentRows": 3888
+    },
+    {
+      "artifact": "translation-metrics.jsonl",
+      "equivalentRows": 3888
+    },
+    {
+      "artifact": "judge-metrics.jsonl",
+      "equivalentRows": 3888
+    }
+  ],
+  "oldJudgeAuditSkippedAtUserRequest": true,
+  "oldScoresReusedWithoutRejudging": 3888,
+  "newProviderCalls": 0
+}

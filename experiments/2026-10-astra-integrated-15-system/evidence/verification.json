@@ -1,0 +1,35 @@
+{
+  "runId": "unified-15arm-astra-high-20261017-001",
+  "verifiedAtUtc": "2026-10-17T01:53:19.987Z",
+  "sourceFilesUnchanged": 70,
+  "participants": 15,
+  "addedParticipantIds": [
+    "index-translate-35b-a3b-free-api-production"
+  ],
+  "translations": 9703,
+  "judges": 9703,
+  "expectedCells": 9720,
+  "historicalTranslationFailures": 22,
+  "unresolvedTranslationFailures": 17,
+  "commonCells": 631,
+  "benchmarkValid": false,
+  "temperature": 0,
+  "full648MeanPenalty": 1.103395061728395,
+  "common631MeanPenalty": 1.0903328050713155,
+  "commonCellRank": 5,
+  "translationMetrics": 9055,
+  "addedTranslationMetrics": 648,
+  "addedLatency": {
+    "count": 648,
+    "meanMs": 298,
+    "p50Ms": 282,
+    "p90Ms": 388,
+    "p95Ms": 429,
+    "minMs": 185,
+    "maxMs": 1528,
+    "totalOutputTokens": 16518,
+    "outputTokensPerSecond": 85.62
+  },
+  "retainedAudioCleanCells": 867,
+  "newApiCalls": 0
+}

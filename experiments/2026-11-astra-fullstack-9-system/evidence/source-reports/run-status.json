@@ -1,0 +1,131 @@
+{
+  "benchmarkValid": true,
+  "totalExpected": 5832,
+  "totalNormalized": 5832,
+  "unjudgedTranslationCount": 0,
+  "unjudgedParticipantIds": [],
+  "commonCellParticipantIds": [
+    "gpt6luna-none-asr-gemini35",
+    "gemma26b-asr-qwen06",
+    "gemma26b-asr-qwen17",
+    "gemma26b-asr-gemini35",
+    "gemma-asr-soniox-pure-stt-v5",
+    "luna-asr-soniox-pure-stt-v5",
+    "gemma26b-asr-funmlt-q8-current",
+    "index35b-asr-funmlt-q8-current",
+    "index35b-asr-gemini35"
+  ],
+  "translationFailureHistoricalCount": 0,
+  "translationFailureUnresolvedCount": 0,
+  "commonCellCount": 648,
+  "judgeFailureRatesByParticipantLanguage": {
+    "gpt6luna-none-asr-gemini35::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6luna-none-asr-gemini35::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6luna-none-asr-gemini35::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen06::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen06::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen06::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen17::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen17::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-qwen17::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-gemini35::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-gemini35::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-gemini35::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-asr-soniox-pure-stt-v5::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-asr-soniox-pure-stt-v5::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-asr-soniox-pure-stt-v5::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "luna-asr-soniox-pure-stt-v5::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "luna-asr-soniox-pure-stt-v5::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "luna-asr-soniox-pure-stt-v5::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-funmlt-q8-current::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-funmlt-q8-current::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma26b-asr-funmlt-q8-current::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-funmlt-q8-current::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-funmlt-q8-current::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-funmlt-q8-current::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-gemini35::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-gemini35::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index35b-asr-gemini35::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    }
+  }
+}

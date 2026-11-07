@@ -1,4 +1,6 @@
-# Main Experiment 3 — Context Effect
+# Historical Experiment 3 — Context Effect
+
+This August Gemini-judge result has **not** been rejudged with Astra. Its paired effect remains historical evidence; do not compare its absolute penalties with the [October Astra leaderboard](../../2026-10-astra-integrated-15-system/).
 
 Paired A/B comparison on one fixed model: Gemma 4 E4B QAT Q4 (`gemma-4-E4B-it-qat-UD-Q4_K_XL`, local llama.cpp). A receives only the current sentence; B receives the translation policy and full conversation history. The original 2026-08 ablation artifacts are reused unchanged.
 

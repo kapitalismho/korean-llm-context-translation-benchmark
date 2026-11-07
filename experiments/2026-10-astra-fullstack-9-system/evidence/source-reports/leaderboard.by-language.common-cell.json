@@ -1,0 +1,170 @@
+{
+  "en": [
+    {
+      "participant_id": "gpt6luna-none-asr-gemini35",
+      "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+      "mean_penalty": 0.6056338028169014,
+      "samples": 213
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen06",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+      "mean_penalty": 1.9624413145539905,
+      "samples": 213
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen17",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+      "mean_penalty": 1.1455399061032865,
+      "samples": 213
+    },
+    {
+      "participant_id": "gemma26b-asr-gemini35",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+      "mean_penalty": 0.7981220657276995,
+      "samples": 213
+    },
+    {
+      "participant_id": "gemma-asr-soniox-pure-stt-v5",
+      "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+      "mean_penalty": 1.0751173708920188,
+      "samples": 213
+    },
+    {
+      "participant_id": "luna-asr-soniox-pure-stt-v5",
+      "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+      "mean_penalty": 0.676056338028169,
+      "samples": 213
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 4.370892018779343,
+      "samples": 213
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.8215962441314555,
+      "samples": 213
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.976525821596244,
+      "samples": 213
+    }
+  ],
+  "ja": [
+    {
+      "participant_id": "gpt6luna-none-asr-gemini35",
+      "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+      "mean_penalty": 0.5355450236966824,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen06",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+      "mean_penalty": 2.4218009478672986,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen17",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+      "mean_penalty": 1.3364928909952607,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-gemini35",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+      "mean_penalty": 1.1374407582938388,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma-asr-soniox-pure-stt-v5",
+      "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+      "mean_penalty": 1.4502369668246446,
+      "samples": 211
+    },
+    {
+      "participant_id": "luna-asr-soniox-pure-stt-v5",
+      "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+      "mean_penalty": 0.8293838862559242,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 2.8341232227488153,
+      "samples": 211
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.95260663507109,
+      "samples": 211
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.04739336492891,
+      "samples": 211
+    }
+  ],
+  "zh-Hans": [
+    {
+      "participant_id": "gpt6luna-none-asr-gemini35",
+      "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+      "mean_penalty": 0.6824644549763034,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen06",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+      "mean_penalty": 2.4170616113744074,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-qwen17",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+      "mean_penalty": 1.4786729857819905,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma26b-asr-gemini35",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+      "mean_penalty": 1.3175355450236967,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma-asr-soniox-pure-stt-v5",
+      "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+      "mean_penalty": 1.4265402843601895,
+      "samples": 211
+    },
+    {
+      "participant_id": "luna-asr-soniox-pure-stt-v5",
+      "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+      "mean_penalty": 0.8815165876777251,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 3.3649289099526065,
+      "samples": 211
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.8009478672985781,
+      "samples": 211
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.966824644549763,
+      "samples": 211
+    }
+  ]
+}

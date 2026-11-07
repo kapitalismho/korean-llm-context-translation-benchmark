@@ -1,0 +1,143 @@
+{
+  "en": {
+    "gpt6luna-none-asr-gemini35": {
+      "critical": 0,
+      "major": 18,
+      "minor": 44
+    },
+    "gemma26b-asr-qwen06": {
+      "critical": 0,
+      "major": 68,
+      "minor": 88
+    },
+    "gemma26b-asr-qwen17": {
+      "critical": 0,
+      "major": 35,
+      "minor": 70
+    },
+    "gemma26b-asr-gemini35": {
+      "critical": 0,
+      "major": 23,
+      "minor": 62
+    },
+    "gemma-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 33,
+      "minor": 65
+    },
+    "luna-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 19,
+      "minor": 49
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 147,
+      "minor": 197
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 57,
+      "minor": 116
+    },
+    "soniox-translate-two-voice": {
+      "critical": 1,
+      "major": 172,
+      "minor": 188
+    }
+  },
+  "ja": {
+    "gpt6luna-none-asr-gemini35": {
+      "critical": 0,
+      "major": 17,
+      "minor": 36
+    },
+    "gemma26b-asr-qwen06": {
+      "critical": 0,
+      "major": 86,
+      "minor": 92
+    },
+    "gemma26b-asr-qwen17": {
+      "critical": 0,
+      "major": 44,
+      "minor": 62
+    },
+    "gemma26b-asr-gemini35": {
+      "critical": 0,
+      "major": 38,
+      "minor": 56
+    },
+    "gemma-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 45,
+      "minor": 83
+    },
+    "luna-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 26,
+      "minor": 52
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 85,
+      "minor": 173
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 58,
+      "minor": 139
+    },
+    "soniox-translate-two-voice": {
+      "critical": 1,
+      "major": 141,
+      "minor": 136
+    }
+  },
+  "zh-Hans": {
+    "gpt6luna-none-asr-gemini35": {
+      "critical": 0,
+      "major": 22,
+      "minor": 46
+    },
+    "gemma26b-asr-qwen06": {
+      "critical": 0,
+      "major": 82,
+      "minor": 111
+    },
+    "gemma26b-asr-qwen17": {
+      "critical": 0,
+      "major": 49,
+      "minor": 74
+    },
+    "gemma26b-asr-gemini35": {
+      "critical": 0,
+      "major": 42,
+      "minor": 75
+    },
+    "gemma-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 43,
+      "minor": 94
+    },
+    "luna-asr-soniox-pure-stt-v5": {
+      "critical": 0,
+      "major": 29,
+      "minor": 45
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 103,
+      "minor": 203
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 53,
+      "minor": 118
+    },
+    "soniox-translate-two-voice": {
+      "critical": 0,
+      "major": 183,
+      "minor": 160
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "runId": "asr-funmlt-current-20261107-001",
+  "startedAt": "2026-11-07T04:44:45.998Z",
+  "finishedAt": "2026-11-07T05:02:52.221Z",
+  "selectedModels": [
+    "fun-asr-mlt-nano"
+  ],
+  "selectedSourceSamples": 216,
+  "expectedSelectedTurns": 648,
+  "successfulSelectedTurns": 648,
+  "failedSelectedTurns": 0,
+  "missingSelectedTurns": 0,
+  "totalSuccessfulTurns": 648,
+  "expectedTotalTurns": 648,
+  "failureAttempts": 0,
+  "supersededFailureAttempts": 0,
+  "collectorExitCode": 0,
+  "runtimeFingerprint": "1300703beb49fd5463c6c9bce209ff47bec5540ce5a8592387a8267acca84719"
+}

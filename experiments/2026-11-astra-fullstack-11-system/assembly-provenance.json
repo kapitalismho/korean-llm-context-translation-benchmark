@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "runId": "fullstack-11arm-publication-20261107",
+  "mode": "offline-bundled-evidence-composition",
+  "publicationOwnedIdentity": true,
+  "upstreamCollectionRun": false,
+  "independentReplication": false,
+  "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "judge": {
+    "backend": "codex-oauth",
+    "model": "gpt-6-astra-effort-high",
+    "reasoningEffort": "high",
+    "promptSetId": "gemba-mqm-context-v2-compact"
+  },
+  "selection": {
+    "participantIds": [
+      "gpt6luna-none-asr-gemini35",
+      "gemma26b-asr-qwen17",
+      "gemma26b-asr-gemini35",
+      "gemma-asr-soniox-pure-stt-v5",
+      "luna-asr-soniox-pure-stt-v5",
+      "gemma26b-asr-funmlt-q8-current",
+      "index35b-asr-funmlt-q8-current",
+      "index35b-asr-gemini35",
+      "gemini35-live-translate-two-voice",
+      "qwen38-live-translate-two-voice",
+      "soniox-translate-two-voice"
+    ],
+    "excludedParticipantIds": [
+      "gemma26b-asr-qwen06"
+    ],
+    "cascades": "Eight complete November cascades, excluding the Qwen3-ASR 0.6B cascade.",
+    "directSpeech": "All saved October direct-speech cells, equivalent to Experiment 1 evidence; no CER or recognition filter.",
+    "primaryComparison": "Identical source-language cells with status-ok judgments for all eleven systems.",
+    "availableComparison": "Every saved status-ok judgment for each selected participant, retaining unequal direct-speech coverage."
+  },
+  "expectedCells": 7128,
+  "assessedCells": 7115,
+  "commonCells": 635,
+  "cascadeAssessedCells": 5184,
+  "directSpeechAssessedCells": 1931,
+  "unresolvedTranslationFailures": 13,
+  "translationFailuresByParticipant": {
+    "gemini35-live-translate-two-voice": 8,
+    "soniox-translate-two-voice": 5
+  },
+  "judgeFailures": 0,
+  "unjudgedSuccessfulTranslations": 0,
+  "benchmarkValid": false,
+  "newProviderCalls": 0,
+  "newTranslationCalls": 0,
+  "newJudgeCalls": 0,
+  "newAsrCalls": 0,
+  "newApiSpendUsd": 0,
+  "sourceRuns": [
+    {
+      "runId": "fullstack-9arm-current-20261107-001",
+      "directory": "experiments/2026-11-astra-fullstack-9-system",
+      "role": "eight-selected-cascades",
+      "selectedParticipantIds": [
+        "gpt6luna-none-asr-gemini35",
+        "gemma26b-asr-qwen17",
+        "gemma26b-asr-gemini35",
+        "gemma-asr-soniox-pure-stt-v5",
+        "luna-asr-soniox-pure-stt-v5",
+        "gemma26b-asr-funmlt-q8-current",
+        "index35b-asr-funmlt-q8-current",
+        "index35b-asr-gemini35"
+      ],
+      "expectedCells": 5184,
+      "assessedCells": 5184,
+      "selectedArtifactRows": {
+        "translations.jsonl": 5184,
+        "judge-normalized.jsonl": 5184,
+        "judge-raw.jsonl": 5184,
+        "translation-failures.jsonl": 0,
+        "judge-failures.jsonl": 0,
+        "translation-metrics.jsonl": 5184,
+        "judge-metrics.jsonl": 5184
+      },
+      "files": [
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/judge-failures.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/judge-failures.jsonl",
+          "upstreamSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/judge-metrics.jsonl",
+          "sha256": "e561ed7e1226ae0e19591aef4d63953ab2c41e01b30da89b722d611a2056330c",
+          "bytes": 5133389,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/judge-metrics.jsonl",
+          "upstreamSha256": "e561ed7e1226ae0e19591aef4d63953ab2c41e01b30da89b722d611a2056330c",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/judge-normalized.jsonl",
+          "sha256": "e5f4281f9c45e5831db1fc29a22c425d5dc00d32a73b336a61fe6f4aa7e7c4f7",
+          "bytes": 8365849,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/judge-normalized.jsonl",
+          "upstreamSha256": "e5f4281f9c45e5831db1fc29a22c425d5dc00d32a73b336a61fe6f4aa7e7c4f7",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/judge-raw.jsonl",
+          "sha256": "72f145a3c6596ba85b544bde422a9f65339e09c07536707e670131a5c679065e",
+          "bytes": 5563790,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/judge-raw.jsonl",
+          "upstreamSha256": "72f145a3c6596ba85b544bde422a9f65339e09c07536707e670131a5c679065e",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/translation-failures.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/translation-failures.jsonl",
+          "upstreamSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/translation-metrics.jsonl",
+          "sha256": "b291ce062a66147df1e0d798ff5d21a683d3799df97e1943bfdabe7831d3e8f6",
+          "bytes": 6874820,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/translation-metrics.jsonl",
+          "upstreamSha256": "b291ce062a66147df1e0d798ff5d21a683d3799df97e1943bfdabe7831d3e8f6",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/evidence/translations.jsonl",
+          "sha256": "1e5e6da29b1526ffae091053ad0321b7de68d0fece3afd273b0c14378dd0bc3f",
+          "bytes": 9910240,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/translations.jsonl",
+          "upstreamSha256": "1e5e6da29b1526ffae091053ad0321b7de68d0fece3afd273b0c14378dd0bc3f",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/import-provenance.json",
+          "sha256": "5d4522f9c9217dacd23b4133a3e108684c16d42e61ba8c229c7418d543ab2669",
+          "bytes": 21968
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+          "sha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+          "bytes": 1170,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+          "upstreamSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+          "sha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+          "bytes": 702,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+          "upstreamSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+          "sha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+          "bytes": 1391,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+          "upstreamSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+          "sha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+          "bytes": 1726,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+          "upstreamSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+          "sha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+          "bytes": 1340,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+          "upstreamSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/prompts/puripuly-translation-latest.md",
+          "sha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+          "bytes": 2779,
+          "upstreamPath": "data/prompts/puripuly-translation-latest.md",
+          "upstreamSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/inputs/runtime.json",
+          "sha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+          "bytes": 189052,
+          "upstreamPath": "data/datasets/gemba-mqm-context-v1/runtime.json",
+          "upstreamSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-11-astra-fullstack-9-system/manifest.json",
+          "sha256": "f1bc2f3aaadf5b3c14a619c0793d09305f24a1875a7f691aba5f4ba8feefc309",
+          "bytes": 3055,
+          "upstreamPath": "output/fullstack-9arm-current-20261107-001/manifest.json",
+          "upstreamSha256": "f1bc2f3aaadf5b3c14a619c0793d09305f24a1875a7f691aba5f4ba8feefc309",
+          "importTransformation": "byte-identical"
+        }
+      ]
+    },
+    {
+      "runId": "fullstack-9arm-astra-high-20261008-001",
+      "directory": "experiments/2026-10-astra-fullstack-9-system",
+      "role": "three-unfiltered-direct-speech-systems",
+      "selectedParticipantIds": [
+        "gemini35-live-translate-two-voice",
+        "qwen38-live-translate-two-voice",
+        "soniox-translate-two-voice"
+      ],
+      "expectedCells": 1944,
+      "assessedCells": 1931,
+      "selectedArtifactRows": {
+        "translations.jsonl": 1931,
+        "judge-normalized.jsonl": 1931,
+        "judge-raw.jsonl": 1931,
+        "translation-failures.jsonl": 13,
+        "judge-failures.jsonl": 0,
+        "translation-metrics.jsonl": 1931,
+        "judge-metrics.jsonl": 1931
+      },
+      "files": [
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/judge-failures.jsonl",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/judge-failures.jsonl",
+          "upstreamSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/judge-metrics.jsonl",
+          "sha256": "99647ffe5587ead284f5ae9d2829449139fa99a001da98ceb053bbab3b7ddf25",
+          "bytes": 2801351,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/judge-metrics.jsonl",
+          "upstreamSha256": "99647ffe5587ead284f5ae9d2829449139fa99a001da98ceb053bbab3b7ddf25",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/judge-normalized.jsonl",
+          "sha256": "333c5ab9b00b191b0012ffe86b7bdc9c302069e4fa1b2e240a594bf9d5edafd0",
+          "bytes": 6163446,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/judge-normalized.jsonl",
+          "upstreamSha256": "333c5ab9b00b191b0012ffe86b7bdc9c302069e4fa1b2e240a594bf9d5edafd0",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/judge-raw.jsonl",
+          "sha256": "d48fd1547cf8fa7a06610111eaf4fddc945d279bb175a227835b005396dedca2",
+          "bytes": 3332825,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/judge-raw.jsonl",
+          "upstreamSha256": "d48fd1547cf8fa7a06610111eaf4fddc945d279bb175a227835b005396dedca2",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/translation-failures.jsonl",
+          "sha256": "0f9bc27dd2f1ba2843df63a0be9fe21a7a36bab0baf596724f6c9ed7bfb81e41",
+          "bytes": 35667,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/translation-failures.jsonl",
+          "upstreamSha256": "0f9bc27dd2f1ba2843df63a0be9fe21a7a36bab0baf596724f6c9ed7bfb81e41",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/translation-metrics.jsonl",
+          "sha256": "fd0f1ef3af1a0d3bc94dbfa811c47e0cd1e51594b199e8fe8dbba3a1a6296963",
+          "bytes": 4497065,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/translation-metrics.jsonl",
+          "upstreamSha256": "fd0f1ef3af1a0d3bc94dbfa811c47e0cd1e51594b199e8fe8dbba3a1a6296963",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/evidence/translations.jsonl",
+          "sha256": "2ed11a7b94d7e3956b7d1a271ca24afc5824516949eada0fa3b9cd620c30b92d",
+          "bytes": 7668056,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/translations.jsonl",
+          "upstreamSha256": "2ed11a7b94d7e3956b7d1a271ca24afc5824516949eada0fa3b9cd620c30b92d",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/import-provenance.json",
+          "sha256": "e557e478d651f64560309f4b5352a796d9b95f3f1ca39d97d59e3078882ca221",
+          "bytes": 19998
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+          "sha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+          "bytes": 1170,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+          "upstreamSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+          "sha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+          "bytes": 702,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+          "upstreamSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+          "sha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+          "bytes": 1391,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+          "upstreamSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+          "sha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+          "bytes": 1726,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+          "upstreamSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+          "sha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+          "bytes": 1340,
+          "upstreamPath": "data/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+          "upstreamSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/prompts/gemini-live-translate-no-prompt.md",
+          "sha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+          "bytes": 207,
+          "upstreamPath": "data/prompts/gemini-live-translate-no-prompt.md",
+          "upstreamSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/prompts/puripuly-translation-latest.md",
+          "sha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+          "bytes": 2779,
+          "upstreamPath": "data/prompts/puripuly-translation-latest.md",
+          "upstreamSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/inputs/runtime.json",
+          "sha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+          "bytes": 189052,
+          "upstreamPath": "data/datasets/gemba-mqm-context-v1/runtime.json",
+          "upstreamSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+          "importTransformation": "byte-identical"
+        },
+        {
+          "path": "experiments/2026-10-astra-fullstack-9-system/manifest.json",
+          "sha256": "96a76ca96f23e928de89a748c7819ca2f8d9171b4ccd0e61fe7eb815cb5bd47f",
+          "bytes": 15166,
+          "upstreamPath": "output/fullstack-9arm-astra-high-20261008-001/manifest.json",
+          "upstreamSha256": "34d4021ce4ae91a8ab92ba6e97fd6478182e732c15fcb284baff70243faeb27e",
+          "importTransformation": "sanitized-json"
+        }
+      ]
+    }
+  ],
+  "lineagePolicy": "Publication stable_key and run_id are rebased consistently in every canonical artifact. source_run_id/source_stable_key identify the immediate bundled source; extraction_lineage preserves its original identity, parsed-row JSON SHA-256 and all prior source/preparation/extraction lineage. Source artifact SHA-256 pins bundled bytes; upstream hashes retain imported historical claims.",
+  "limitations": [
+    "This is a publication-owned composition, not an upstream collection run, new inference, rejudging or independent replication.",
+    "No source-reports are synthesized: all reports and charts are recomputed from the selected bundled observations.",
+    "Source snapshots and original imported artifacts remain unchanged. Historical lineage hashes do not imply every upstream run is bundled.",
+    "Captured request latency is reused, not fresh integrated ASR-to-translation latency or a controlled speed comparison."
+  ],
+  "generatedArtifacts": [
+    {
+      "path": "assets/leaderboard.svg",
+      "sha256": "44deb7b7c405968ebf383a8773c64e9b07be150957f15eb8cac4d4e139efb671",
+      "bytes": 5794
+    },
+    {
+      "path": "evidence/cell-manifest.jsonl",
+      "sha256": "cce661b2d4e27b0e5a34968df7bdc79f30becdefee23a4786f6d9b148a1b3b70",
+      "bytes": 28349896
+    },
+    {
+      "path": "evidence/judge-failures.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "evidence/judge-metrics.jsonl",
+      "sha256": "eef99a68fe9f7b39b25e588ab3fa87dd8ae1e44cb65800b3f6810ebb84348ff4",
+      "bytes": 14040631
+    },
+    {
+      "path": "evidence/judge-normalized.jsonl",
+      "sha256": "e20b52de54813b7860ffdfdc8ea7f756669e29b6be73fd28ade0218dff1276fc",
+      "bytes": 18388133
+    },
+    {
+      "path": "evidence/judge-raw.jsonl",
+      "sha256": "559a75f325ee2d2826a6f2082968aedfd916d875bc9218e611b51a03e1b3b15b",
+      "bytes": 14612625
+    },
+    {
+      "path": "evidence/translation-failures.jsonl",
+      "sha256": "ede043302b8117bf092871fa583b6e10252e975ae201353aa0abdec7a4132d6d",
+      "bytes": 53557
+    },
+    {
+      "path": "evidence/translation-metrics.jsonl",
+      "sha256": "969a11fec1334e56291aad80f27df56ae608c6e26a8a4a64157d2c6176883d6e",
+      "bytes": 16378903
+    },
+    {
+      "path": "evidence/translations.jsonl",
+      "sha256": "f48d2c7f37ce75fdeb5ad324f8eea9e629373560d42a584698cb9aa0f8b2840a",
+      "bytes": 20847970
+    },
+    {
+      "path": "inputs/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+      "sha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+      "bytes": 1170
+    },
+    {
+      "path": "inputs/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+      "sha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+      "bytes": 702
+    },
+    {
+      "path": "inputs/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+      "sha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+      "bytes": 1391
+    },
+    {
+      "path": "inputs/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+      "sha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+      "bytes": 1726
+    },
+    {
+      "path": "inputs/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+      "sha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+      "bytes": 1340
+    },
+    {
+      "path": "inputs/prompts/gemini-live-translate-no-prompt.md",
+      "sha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+      "bytes": 207
+    },
+    {
+      "path": "inputs/prompts/puripuly-translation-latest.md",
+      "sha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "bytes": 2779
+    },
+    {
+      "path": "inputs/runtime.json",
+      "sha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "bytes": 189052
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "94de0fe6a5c78c79f81a2919dec1f94b53904608de348a9c65efbb0b2a0ad496",
+      "bytes": 15782
+    },
+    {
+      "path": "reports/common-cell-keys.json",
+      "sha256": "16cb9b49442a04230a8c8e93c0dba4eafe86512757bacaa5116747eb6433d59f",
+      "bytes": 34724
+    },
+    {
+      "path": "reports/context-behavior.counts.json",
+      "sha256": "81a245129216d9be661e17d709afa631a6ae612a4f8662595db45d45068580bc",
+      "bytes": 2035
+    },
+    {
+      "path": "reports/context-behavior.rates.json",
+      "sha256": "bfd4f28f0715f825be25c38d14e83550617b926020e7821616ab47bf0ab47f1d",
+      "bytes": 1566
+    },
+    {
+      "path": "reports/leaderboard.available.svg",
+      "sha256": "a1845ab493fcad3eb8329236002814f5baedc132d4cb87b9016756d86309c2c6",
+      "bytes": 5766
+    },
+    {
+      "path": "reports/leaderboard.by-context-expectation.common-cell.json",
+      "sha256": "04274745d3d1ae6578da04712e7d09fe33169ee465f43c62ae5ad3c947a8354a",
+      "bytes": 4833
+    },
+    {
+      "path": "reports/leaderboard.by-context-expectation.json",
+      "sha256": "1b3577d4b8edb6bd47c82f275a681f1a0d6d2a8c35776ec02910f0ee5d0702d7",
+      "bytes": 5430
+    },
+    {
+      "path": "reports/leaderboard.by-context-turn-count-and-speaker-mode.json",
+      "sha256": "b49bf33a1c6d92f57a9b59c89f25d753ac0e81653cf8caaf68f3f83a1246dd29",
+      "bytes": 16338
+    },
+    {
+      "path": "reports/leaderboard.by-context-turn-count.json",
+      "sha256": "a735b737ef52ea96a5ee69c28845732552a1c198835c6f4939f1c3280429e432",
+      "bytes": 8170
+    },
+    {
+      "path": "reports/leaderboard.by-language.common-cell.json",
+      "sha256": "d4c5205a29062405471c4849c5f1c1b6c1c3aae69d4e47ef79f6ca0b2be66d9d",
+      "bytes": 7279
+    },
+    {
+      "path": "reports/leaderboard.by-language.json",
+      "sha256": "114d8e77885d93685c45bba0da71e5225b14340da374abe456e7e1f3a64d852b",
+      "bytes": 23701
+    },
+    {
+      "path": "reports/leaderboard.by-primary-phenomenon.json",
+      "sha256": "c6ac529e684702ba3cafe820ce09722364e6af54a58c9f2bfdfec5bf08103765",
+      "bytes": 27197
+    },
+    {
+      "path": "reports/leaderboard.by-speaker-mode.json",
+      "sha256": "c3196baf9d2df0c78a46f6e7d02abaa512888a842bd5536275ecd3063258d870",
+      "bytes": 5442
+    },
+    {
+      "path": "reports/metric-capture-summary.json",
+      "sha256": "66646c50cfa42407f9dabe3a09391c194825eb7ffa9043ef793f4aa400122099",
+      "bytes": 4649
+    },
+    {
+      "path": "reports/ranking-summary.json",
+      "sha256": "f32d924252bf42759c91ff035d16e4e70142bbcdbad5d9b0f7989083d4f1ab98",
+      "bytes": 6151
+    },
+    {
+      "path": "reports/run-status.json",
+      "sha256": "2cb47ab34057c8c21bd8872d88abcf0be2d7ba5d75014af3b7308a1664082722",
+      "bytes": 659
+    },
+    {
+      "path": "reports/summary-overall.normalized.json",
+      "sha256": "296f25f1e8a1919eaaa500406acbaf97eced436d12b6cf3310891762da43fca8",
+      "bytes": 2223
+    },
+    {
+      "path": "reports/summary-overall.penalty.common-cell.json",
+      "sha256": "f88405ffa8f091f2eb05390de4e9abadf6cead87c3760b4bafce431d8c668210",
+      "bytes": 2281
+    },
+    {
+      "path": "reports/summary-overall.penalty.json",
+      "sha256": "7af7e4348d27da6aa25a7f6751ece31102909627fc5a5513fe619a2b4315c571",
+      "bytes": 2052
+    },
+    {
+      "path": "reports/translation-failures.unresolved.json",
+      "sha256": "0e6f3395bc7fb920b596b4e91f2f464cdd51861fd8954903ffdbdcc82d09d041",
+      "bytes": 57083
+    }
+  ]
+}

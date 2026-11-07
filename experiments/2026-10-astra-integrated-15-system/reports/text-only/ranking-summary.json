@@ -1,0 +1,90 @@
+{
+  "scope": "12 text systems only; mixed participant prompt conditions remain",
+  "commonCellCount": 644,
+  "ranking": [
+    {
+      "rank": 1,
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.1956521739130435,
+      "samples": 644
+    },
+    {
+      "rank": 2,
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.453416149068323,
+      "samples": 644
+    },
+    {
+      "rank": 3,
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.6273291925465838,
+      "samples": 644
+    },
+    {
+      "rank": 4,
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.7282608695652174,
+      "samples": 644
+    },
+    {
+      "rank": 5,
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.0885093167701863,
+      "samples": 644
+    },
+    {
+      "rank": 6,
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 1.1211180124223603,
+      "samples": 644
+    },
+    {
+      "rank": 7,
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 1.9254658385093169,
+      "samples": 644
+    },
+    {
+      "rank": 8,
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 1.9767080745341614,
+      "samples": 644
+    },
+    {
+      "rank": 9,
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 2.8245341614906834,
+      "samples": 644
+    },
+    {
+      "rank": 10,
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.040372670807453,
+      "samples": 644
+    },
+    {
+      "rank": 11,
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.9736024844720497,
+      "samples": 644
+    },
+    {
+      "rank": 12,
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 4.503105590062112,
+      "samples": 644
+    }
+  ]
+}

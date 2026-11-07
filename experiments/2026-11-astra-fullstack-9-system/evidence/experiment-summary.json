@@ -1,0 +1,594 @@
+{
+  "runId": "fullstack-9arm-current-20261107-001",
+  "createdAt": "2026-11-07T05:50:10.110Z",
+  "benchmarkValid": true,
+  "participants": 9,
+  "expectedCells": 5832,
+  "assessedCells": 5832,
+  "commonCells": 648,
+  "unresolvedTranslationFailures": 0,
+  "newApiCallsDuringAssembly": 0,
+  "ranking": [
+    {
+      "rank": 1,
+      "participant_id": "gpt6luna-none-asr-gemini35",
+      "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+      "mean_penalty": 0.6342592592592593,
+      "samples": 648
+    },
+    {
+      "rank": 2,
+      "participant_id": "luna-asr-soniox-pure-stt-v5",
+      "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+      "mean_penalty": 0.7962962962962963,
+      "samples": 648
+    },
+    {
+      "rank": 3,
+      "participant_id": "gemma26b-asr-gemini35",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+      "mean_penalty": 1.0925925925925926,
+      "samples": 648
+    },
+    {
+      "rank": 4,
+      "participant_id": "gemma26b-asr-qwen17",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+      "mean_penalty": 1.3055555555555556,
+      "samples": 648
+    },
+    {
+      "rank": 5,
+      "participant_id": "gemma-asr-soniox-pure-stt-v5",
+      "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+      "mean_penalty": 1.3070987654320987,
+      "samples": 648
+    },
+    {
+      "rank": 6,
+      "participant_id": "gemma26b-asr-funmlt-q8-current",
+      "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+      "mean_penalty": 1.4907407407407407,
+      "samples": 648
+    },
+    {
+      "rank": 7,
+      "participant_id": "index35b-asr-gemini35",
+      "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+      "mean_penalty": 1.5787037037037037,
+      "samples": 648
+    },
+    {
+      "rank": 8,
+      "participant_id": "index35b-asr-funmlt-q8-current",
+      "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+      "mean_penalty": 2.1419753086419755,
+      "samples": 648
+    },
+    {
+      "rank": 9,
+      "participant_id": "gemma26b-asr-qwen06",
+      "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+      "mean_penalty": 2.2700617283950617,
+      "samples": 648
+    }
+  ],
+  "asrRecognition": {
+    "model": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+    "successfulTurns": 648,
+    "currentMeanCer": 0.061650879092758626,
+    "overallMeanCer": 0.05786299854771627,
+    "decodeLatency": {
+      "measurementBoundary": "per-turn native decode request only; excludes model activation, not measured integrated ASR-to-MT latency",
+      "overall": {
+        "count": 648,
+        "meanMs": 1664,
+        "p50Ms": 1524,
+        "p90Ms": 2622,
+        "p95Ms": 3048,
+        "minMs": 354.536,
+        "maxMs": 13170.599
+      },
+      "current": {
+        "count": 216,
+        "meanMs": 1429,
+        "p50Ms": 1234,
+        "p90Ms": 2467,
+        "p95Ms": 2949,
+        "minMs": 354.536,
+        "maxMs": 4320.802
+      },
+      "context": {
+        "count": 432,
+        "meanMs": 1781,
+        "p50Ms": 1631,
+        "p90Ms": 2683,
+        "p95Ms": 3069,
+        "minMs": 547.291,
+        "maxMs": 13170.599
+      }
+    }
+  },
+  "newRunId": "fullstack-3arm-current-20261107-001",
+  "mergedRunId": "fullstack-9arm-current-20261107-001",
+  "asrRunId": "asr-funmlt-current-20261107-001",
+  "judge": {
+    "backend": "codex-oauth",
+    "model": "gpt-6-astra-effort-high",
+    "reasoningEffort": "high",
+    "promptSetId": "gemba-mqm-context-v2-compact",
+    "assetsSha256": "1a558a309e9f4ac01c5e07ea890e1c9c0b99752c5b087043d066ef0cbaca77a1"
+  },
+  "oldJudgeAuditSkippedAtUserRequest": true,
+  "oldScoresReusedWithoutRejudging": 3888,
+  "newCloudAsrCalls": 0,
+  "newTranslationCount": 1944,
+  "newSuccessfulJudgmentCount": 1944,
+  "newTranslationFailures": 0,
+  "newJudgeFailures": 0,
+  "judgeUsage": {
+    "records": 1944,
+    "inputTokens": 2011117,
+    "outputTokens": 144260,
+    "reasoningTokens": 93880,
+    "knownEstimatedCostUsd": 0,
+    "unknownCostRecords": 1944
+  },
+  "newCandidates": [
+    {
+      "participantId": "gemma26b-asr-funmlt-q8-current",
+      "displayName": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it",
+      "expectedCells": 648,
+      "successfulTranslations": 648,
+      "successfulJudgments": 648,
+      "meanMqmPenalty": 1.4907407407407407,
+      "rankAmongNine": 6,
+      "byLanguage": {
+        "en": {
+          "participant_id": "gemma26b-asr-funmlt-q8-current",
+          "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 1.4166666666666667,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "ja": {
+          "participant_id": "gemma26b-asr-funmlt-q8-current",
+          "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 1.5138888888888888,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "zh-Hans": {
+          "participant_id": "gemma26b-asr-funmlt-q8-current",
+          "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 1.5416666666666667,
+          "samples": 216,
+          "failed_samples": 0
+        }
+      },
+      "mtLatency": {
+        "percentileMethod": "r7-linear-interpolation",
+        "overall": {
+          "count": 648,
+          "meanMs": 691,
+          "p50Ms": 627,
+          "p90Ms": 901,
+          "p95Ms": 1010,
+          "minMs": 350,
+          "maxMs": 4567,
+          "totalOutputTokens": 17528,
+          "outputTokensPerSecond": 39.17
+        },
+        "byTargetLanguage": {
+          "en": {
+            "count": 216,
+            "meanMs": 687,
+            "p50Ms": 637,
+            "p90Ms": 897,
+            "p95Ms": 974,
+            "minMs": 350,
+            "maxMs": 1603,
+            "totalOutputTokens": 5961,
+            "outputTokensPerSecond": 40.18
+          },
+          "ja": {
+            "count": 216,
+            "meanMs": 701,
+            "p50Ms": 640,
+            "p90Ms": 935,
+            "p95Ms": 1018,
+            "minMs": 378,
+            "maxMs": 1596,
+            "totalOutputTokens": 6113,
+            "outputTokensPerSecond": 40.38
+          },
+          "zh-Hans": {
+            "count": 216,
+            "meanMs": 684,
+            "p50Ms": 614,
+            "p90Ms": 858,
+            "p95Ms": 997,
+            "minMs": 356,
+            "maxMs": 4567,
+            "totalOutputTokens": 5454,
+            "outputTokensPerSecond": 36.93
+          }
+        },
+        "byContextTurnCount": {
+          "1": {
+            "count": 216,
+            "meanMs": 596,
+            "p50Ms": 576,
+            "p90Ms": 674,
+            "p95Ms": 756,
+            "minMs": 350,
+            "maxMs": 1596,
+            "totalOutputTokens": 3526,
+            "outputTokensPerSecond": 27.41
+          },
+          "2": {
+            "count": 216,
+            "meanMs": 649,
+            "p50Ms": 618,
+            "p90Ms": 770,
+            "p95Ms": 826,
+            "minMs": 498,
+            "maxMs": 1265,
+            "totalOutputTokens": 5128,
+            "outputTokensPerSecond": 36.61
+          },
+          "3": {
+            "count": 216,
+            "meanMs": 827,
+            "p50Ms": 795,
+            "p90Ms": 1043,
+            "p95Ms": 1122,
+            "minMs": 528,
+            "maxMs": 4567,
+            "totalOutputTokens": 8874,
+            "outputTokensPerSecond": 49.65
+          }
+        },
+        "bySpeakerMode": {
+          "dyadic": {
+            "count": 324,
+            "meanMs": 650,
+            "p50Ms": 594,
+            "p90Ms": 808,
+            "p95Ms": 857,
+            "minMs": 350,
+            "maxMs": 4567,
+            "totalOutputTokens": 7375,
+            "outputTokensPerSecond": 35.04
+          },
+          "single": {
+            "count": 324,
+            "meanMs": 732,
+            "p50Ms": 670,
+            "p90Ms": 989,
+            "p95Ms": 1093,
+            "minMs": 437,
+            "maxMs": 1603,
+            "totalOutputTokens": 10153,
+            "outputTokensPerSecond": 42.84
+          }
+        }
+      },
+      "translationUsage": {
+        "records": 648,
+        "inputTokens": 578663,
+        "outputTokens": 17528,
+        "reasoningTokens": 0,
+        "knownEstimatedCostUsd": 0,
+        "unknownCostRecords": 648
+      }
+    },
+    {
+      "participantId": "index35b-asr-funmlt-q8-current",
+      "displayName": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B",
+      "expectedCells": 648,
+      "successfulTranslations": 648,
+      "successfulJudgments": 648,
+      "meanMqmPenalty": 2.1419753086419755,
+      "rankAmongNine": 8,
+      "byLanguage": {
+        "en": {
+          "participant_id": "index35b-asr-funmlt-q8-current",
+          "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 2.1666666666666665,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "ja": {
+          "participant_id": "index35b-asr-funmlt-q8-current",
+          "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 2.1666666666666665,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "zh-Hans": {
+          "participant_id": "index35b-asr-funmlt-q8-current",
+          "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+          "mean_penalty": 2.0925925925925926,
+          "samples": 216,
+          "failed_samples": 0
+        }
+      },
+      "mtLatency": {
+        "percentileMethod": "r7-linear-interpolation",
+        "overall": {
+          "count": 648,
+          "meanMs": 1064,
+          "p50Ms": 946,
+          "p90Ms": 1599,
+          "p95Ms": 1863,
+          "minMs": 353,
+          "maxMs": 8762,
+          "totalOutputTokens": 17122,
+          "outputTokensPerSecond": 24.83
+        },
+        "byTargetLanguage": {
+          "en": {
+            "count": 216,
+            "meanMs": 1095,
+            "p50Ms": 983,
+            "p90Ms": 1568,
+            "p95Ms": 1779,
+            "minMs": 399,
+            "maxMs": 8398,
+            "totalOutputTokens": 6244,
+            "outputTokensPerSecond": 26.41
+          },
+          "ja": {
+            "count": 216,
+            "meanMs": 1151,
+            "p50Ms": 986,
+            "p90Ms": 1709,
+            "p95Ms": 2105,
+            "minMs": 433,
+            "maxMs": 8762,
+            "totalOutputTokens": 6104,
+            "outputTokensPerSecond": 24.55
+          },
+          "zh-Hans": {
+            "count": 216,
+            "meanMs": 946,
+            "p50Ms": 863,
+            "p90Ms": 1421,
+            "p95Ms": 1623,
+            "minMs": 353,
+            "maxMs": 4096,
+            "totalOutputTokens": 4774,
+            "outputTokensPerSecond": 23.36
+          }
+        },
+        "byContextTurnCount": {
+          "1": {
+            "count": 216,
+            "meanMs": 792,
+            "p50Ms": 747,
+            "p90Ms": 1088,
+            "p95Ms": 1282,
+            "minMs": 353,
+            "maxMs": 1710,
+            "totalOutputTokens": 3387,
+            "outputTokensPerSecond": 19.8
+          },
+          "2": {
+            "count": 216,
+            "meanMs": 923,
+            "p50Ms": 881,
+            "p90Ms": 1237,
+            "p95Ms": 1449,
+            "minMs": 501,
+            "maxMs": 2551,
+            "totalOutputTokens": 4982,
+            "outputTokensPerSecond": 24.98
+          },
+          "3": {
+            "count": 216,
+            "meanMs": 1477,
+            "p50Ms": 1289,
+            "p90Ms": 2093,
+            "p95Ms": 2466,
+            "minMs": 653,
+            "maxMs": 8762,
+            "totalOutputTokens": 8753,
+            "outputTokensPerSecond": 27.44
+          }
+        },
+        "bySpeakerMode": {
+          "dyadic": {
+            "count": 324,
+            "meanMs": 935,
+            "p50Ms": 879,
+            "p90Ms": 1398,
+            "p95Ms": 1625,
+            "minMs": 353,
+            "maxMs": 2423,
+            "totalOutputTokens": 6860,
+            "outputTokensPerSecond": 22.64
+          },
+          "single": {
+            "count": 324,
+            "meanMs": 1193,
+            "p50Ms": 998,
+            "p90Ms": 1709,
+            "p95Ms": 2166,
+            "minMs": 483,
+            "maxMs": 8762,
+            "totalOutputTokens": 10262,
+            "outputTokensPerSecond": 26.55
+          }
+        }
+      },
+      "translationUsage": {
+        "records": 648,
+        "inputTokens": 570780,
+        "outputTokens": 17122,
+        "reasoningTokens": 0,
+        "knownEstimatedCostUsd": 0,
+        "unknownCostRecords": 0
+      }
+    },
+    {
+      "participantId": "index35b-asr-gemini35",
+      "displayName": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B",
+      "expectedCells": 648,
+      "successfulTranslations": 648,
+      "successfulJudgments": 648,
+      "meanMqmPenalty": 1.5787037037037037,
+      "rankAmongNine": 7,
+      "byLanguage": {
+        "en": {
+          "participant_id": "index35b-asr-gemini35",
+          "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+          "mean_penalty": 1.6759259259259258,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "ja": {
+          "participant_id": "index35b-asr-gemini35",
+          "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+          "mean_penalty": 1.5277777777777777,
+          "samples": 216,
+          "failed_samples": 0
+        },
+        "zh-Hans": {
+          "participant_id": "index35b-asr-gemini35",
+          "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+          "mean_penalty": 1.5324074074074074,
+          "samples": 216,
+          "failed_samples": 0
+        }
+      },
+      "mtLatency": {
+        "percentileMethod": "r7-linear-interpolation",
+        "overall": {
+          "count": 648,
+          "meanMs": 1054,
+          "p50Ms": 933,
+          "p90Ms": 1572,
+          "p95Ms": 2035,
+          "minMs": 369,
+          "maxMs": 4816,
+          "totalOutputTokens": 16709,
+          "outputTokensPerSecond": 24.46
+        },
+        "byTargetLanguage": {
+          "en": {
+            "count": 216,
+            "meanMs": 1101,
+            "p50Ms": 1010,
+            "p90Ms": 1667,
+            "p95Ms": 2182,
+            "minMs": 369,
+            "maxMs": 2859,
+            "totalOutputTokens": 5929,
+            "outputTokensPerSecond": 24.94
+          },
+          "ja": {
+            "count": 216,
+            "meanMs": 1124,
+            "p50Ms": 958,
+            "p90Ms": 1841,
+            "p95Ms": 2296,
+            "minMs": 435,
+            "maxMs": 4816,
+            "totalOutputTokens": 6062,
+            "outputTokensPerSecond": 24.97
+          },
+          "zh-Hans": {
+            "count": 216,
+            "meanMs": 937,
+            "p50Ms": 875,
+            "p90Ms": 1346,
+            "p95Ms": 1681,
+            "minMs": 409,
+            "maxMs": 3023,
+            "totalOutputTokens": 4718,
+            "outputTokensPerSecond": 23.3
+          }
+        },
+        "byContextTurnCount": {
+          "1": {
+            "count": 216,
+            "meanMs": 798,
+            "p50Ms": 730,
+            "p90Ms": 1155,
+            "p95Ms": 1325,
+            "minMs": 369,
+            "maxMs": 2417,
+            "totalOutputTokens": 3407,
+            "outputTokensPerSecond": 19.76
+          },
+          "2": {
+            "count": 216,
+            "meanMs": 939,
+            "p50Ms": 868,
+            "p90Ms": 1323,
+            "p95Ms": 1462,
+            "minMs": 482,
+            "maxMs": 2431,
+            "totalOutputTokens": 5000,
+            "outputTokensPerSecond": 24.66
+          },
+          "3": {
+            "count": 216,
+            "meanMs": 1425,
+            "p50Ms": 1267,
+            "p90Ms": 2199,
+            "p95Ms": 2514,
+            "minMs": 597,
+            "maxMs": 4816,
+            "totalOutputTokens": 8302,
+            "outputTokensPerSecond": 26.97
+          }
+        },
+        "bySpeakerMode": {
+          "dyadic": {
+            "count": 324,
+            "meanMs": 920,
+            "p50Ms": 865,
+            "p90Ms": 1389,
+            "p95Ms": 1497,
+            "minMs": 369,
+            "maxMs": 2253,
+            "totalOutputTokens": 6850,
+            "outputTokensPerSecond": 22.98
+          },
+          "single": {
+            "count": 324,
+            "meanMs": 1188,
+            "p50Ms": 1019,
+            "p90Ms": 1977,
+            "p95Ms": 2341,
+            "minMs": 448,
+            "maxMs": 4816,
+            "totalOutputTokens": 9859,
+            "outputTokensPerSecond": 25.61
+          }
+        }
+      },
+      "translationUsage": {
+        "records": 648,
+        "inputTokens": 570756,
+        "outputTokens": 16709,
+        "reasoningTokens": 0,
+        "knownEstimatedCostUsd": 0,
+        "unknownCostRecords": 0
+      }
+    }
+  ],
+  "measurementLimits": [
+    "ASR decode and MT request latency are separate measurements, not a measured integrated pipeline latency.",
+    "Single-pass model/prompt-condition results; no statistical significance claim.",
+    "Captured estimated costs are not a billing statement; Astra USD conversion remains unknown."
+  ]
+}

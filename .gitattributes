@@ -1,0 +1,4 @@
+# Byte identity is part of the evidence contract: this file's SHA256 is pinned in
+# evidence/index-production/provenance.json (requestsSha256). Disable EOL
+# normalization so commit/checkout preserve the recorded bytes.
+experiments/2026-10-astra-integrated-15-system/evidence/index-production/requests.jsonl -text

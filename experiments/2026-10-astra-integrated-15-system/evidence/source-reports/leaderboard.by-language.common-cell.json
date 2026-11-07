@@ -1,0 +1,278 @@
+{
+  "en": [
+    {
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 1.3601895734597156,
+      "samples": 211
+    },
+    {
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 2.3033175355450237,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.47393364928909953,
+      "samples": 211
+    },
+    {
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 1.5118483412322274,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.843601895734597,
+      "samples": 211
+    },
+    {
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 3.009478672985782,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.6161137440758294,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 4.279620853080568,
+      "samples": 211
+    },
+    {
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 2.156398104265403,
+      "samples": 211
+    },
+    {
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.1990521327014218,
+      "samples": 211
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.7962085308056872,
+      "samples": 211
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.9052132701421804,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.4549763033175355,
+      "samples": 211
+    },
+    {
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.976303317535545,
+      "samples": 211
+    },
+    {
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 0.8672985781990521,
+      "samples": 211
+    }
+  ],
+  "ja": [
+    {
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 2.156398104265403,
+      "samples": 211
+    },
+    {
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.061611374407583,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.6587677725118484,
+      "samples": 211
+    },
+    {
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 9.5260663507109,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.175355450236967,
+      "samples": 211
+    },
+    {
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 2.3412322274881516,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 1.066350710900474,
+      "samples": 211
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 2.8341232227488153,
+      "samples": 211
+    },
+    {
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 1.8909952606635072,
+      "samples": 211
+    },
+    {
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.14691943127962084,
+      "samples": 211
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.95260663507109,
+      "samples": 211
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.04739336492891,
+      "samples": 211
+    },
+    {
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.5260663507109005,
+      "samples": 211
+    },
+    {
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.976303317535545,
+      "samples": 211
+    },
+    {
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.2985781990521328,
+      "samples": 211
+    }
+  ],
+  "zh-Hans": [
+    {
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 2.2679425837320575,
+      "samples": 209
+    },
+    {
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.665071770334928,
+      "samples": 209
+    },
+    {
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.784688995215311,
+      "samples": 209
+    },
+    {
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 2.373205741626794,
+      "samples": 209
+    },
+    {
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 4.803827751196172,
+      "samples": 209
+    },
+    {
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 3.0047846889952154,
+      "samples": 209
+    },
+    {
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.49760765550239233,
+      "samples": 209
+    },
+    {
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 3.277511961722488,
+      "samples": 209
+    },
+    {
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 1.8803827751196172,
+      "samples": 209
+    },
+    {
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.22009569377990432,
+      "samples": 209
+    },
+    {
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.7894736842105263,
+      "samples": 209
+    },
+    {
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.899521531100478,
+      "samples": 209
+    },
+    {
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.37320574162679426,
+      "samples": 209
+    },
+    {
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 1.4162679425837321,
+      "samples": 209
+    },
+    {
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.105263157894737,
+      "samples": 209
+    }
+  ]
+}

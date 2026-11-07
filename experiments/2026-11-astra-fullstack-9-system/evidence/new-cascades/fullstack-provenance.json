@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "runId": "fullstack-3arm-current-20261107-001",
+  "historicalComparisonRunId": "fullstack-6arm-astra-high-20261008-001",
+  "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+  "benchmarkConfigSha256": "3e3c0659f9e32c2ea353d2506680d6e059d726bf977c8489e02c1cca3f5e21f1",
+  "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "promptSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+  "targetLanguages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "sampleCount": 216,
+  "participants": [
+    {
+      "participantId": "gemma26b-asr-funmlt-q8-current",
+      "displayName": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "index35b-asr-funmlt-q8-current",
+      "displayName": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B"
+    },
+    {
+      "participantId": "index35b-asr-gemini35",
+      "displayName": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B"
+    }
+  ],
+  "candidates": [
+    {
+      "participantId": "gemma26b-asr-funmlt-q8-current",
+      "source": "local"
+    },
+    {
+      "participantId": "index35b-asr-funmlt-q8-current",
+      "source": "local"
+    },
+    {
+      "participantId": "index35b-asr-gemini35",
+      "source": "gemini"
+    }
+  ],
+  "sources": {
+    "local": {
+      "runId": "asr-funmlt-current-20261107-001",
+      "directory": "output/asr-funmlt-current-20261107-001",
+      "participantId": "fun-asr-mlt-nano",
+      "model": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+      "manifestSha256": "3f716868ff06dd8a8ad2af8fbf2e0be96ad9a1d9efd4804c0371099d7662fa83",
+      "translationInputsSha256": "9e76857cebcde54d357b711001c7503f609a25b5af8f3569583b09ce4512a275",
+      "transcriptsSha256": "0c0c35e272a6549432f65953a42b9f628546f83aea5dadd49b90b68d214bf0fc",
+      "failuresSha256": null,
+      "selectedTranscriptsSha256": "3839827edb2f9c07c304c07a16448b08d28c2912d7aab745fce45e7752bbb457",
+      "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "audioManifestSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "collectorSha256": "0150bcd6a5105be7bff10addb2bf66c8d15db62cd82a8aff3774d77d797b4d30",
+      "asrRuntimeFingerprint": "1300703beb49fd5463c6c9bce209ff47bec5540ce5a8592387a8267acca84719",
+      "asrRuntime": {
+        "credentials": {
+          "DEEPGRAM_API_KEY": true,
+          "GEMINI_API_KEY": true
+        },
+        "fingerprint": "1300703beb49fd5463c6c9bce209ff47bec5540ce5a8592387a8267acca84719",
+        "models": [
+          {
+            "backend": "puripuly-local-cpp-transcribe.cpp-cpu",
+            "details": {
+              "cpuAutoLanguage": "ko",
+              "modelAsset": {
+                "engine": "transcribe.cpp-cpu",
+                "files": [
+                  {
+                    "expectedSha256": "419d350b220d5a1d398740ec1511c8ea751517f2157043a73a399b76b60f21e4",
+                    "path": "external/Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+                    "relativePath": "Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+                    "sizeBytes": 891271392
+                  }
+                ],
+                "installDirname": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+                "installedManifest": {
+                  "path": "external/installed-manifest.json",
+                  "sha256": "d920f6d14af89f2ad945a04b80aa7ae2805f6b1fa6262d6e7c32e1571bc1950f",
+                  "sizeBytes": 296
+                },
+                "modelDirectory": "external/fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+                "modelId": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+                "modelRoot": "external/models",
+                "sources": {
+                  "huggingface": {
+                    "download_url_template": "https://huggingface.co/handy-computer/fun-asr-mlt-nano-2512-gguf/resolve/08f28dadd984030331802b2f9fbd9ecac97bf834/{path}",
+                    "name": "huggingface",
+                    "repo_id": "handy-computer/fun-asr-mlt-nano-2512-gguf",
+                    "revision": "08f28dadd984030331802b2f9fbd9ecac97bf834"
+                  }
+                },
+                "upstreamRepo": "handy-computer/fun-asr-mlt-nano-2512-gguf"
+              },
+              "puripulyModelId": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+              "readiness": {
+                "deviceDiscovery": "not-performed-by-inspect",
+                "error": null,
+                "installedManifest": {
+                  "engine": "transcribe.cpp-cpu",
+                  "install_dirname": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+                  "manifest_version": 1,
+                  "model_id": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+                  "selected_revision": "08f28dadd984030331802b2f9fbd9ecac97bf834",
+                  "selected_source": "huggingface"
+                },
+                "liveActivation": "not-performed-by-inspect",
+                "missingPackages": [],
+                "state": "ready",
+                "workerReady": true
+              },
+              "runtimeConfig": {
+                "channel": "self",
+                "deviceId": "cpu",
+                "freshAudioPerAsset": true,
+                "languageHint": "ko",
+                "modelPath": "external/Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+                "numThreads": 2,
+                "quantization": "Q8_0",
+                "sampleRateHz": 16000
+              },
+              "worker": {
+                "buildId": "da3ad834a7f144dd981a4c75f99d4b13",
+                "contractVersion": 3,
+                "cpuSelection": "upstream-cpuid",
+                "files": [
+                  {
+                    "expectedSha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                    "path": "production-app/build/asr_worker/PuriPulyHeartASRWorker.exe",
+                    "sha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                    "sizeBytes": 1141248
+                  },
+                  {
+                    "expectedSha256": "82e6e319d6735c213fee873a0e7e28e3f2fac38ebc314092df7ed732e1bbbc87",
+                    "path": "production-app/build/asr_worker/ggml-base.dll",
+                    "sha256": "82e6e319d6735c213fee873a0e7e28e3f2fac38ebc314092df7ed732e1bbbc87",
+                    "sizeBytes": 675328
+                  },
+                  {
+                    "expectedSha256": "e6b68b4b9d6da3a2c2aea8c9bc8d16ef52608f21016a57944bc76fb192ceb3e3",
+                    "path": "production-app/build/asr_worker/ggml-cpu-alderlake.dll",
+                    "sha256": "e6b68b4b9d6da3a2c2aea8c9bc8d16ef52608f21016a57944bc76fb192ceb3e3",
+                    "sizeBytes": 1103360
+                  },
+                  {
+                    "expectedSha256": "bb566940184cfc3443408bf386f9c9b1bc5087fa6f833f393861a7c235662e49",
+                    "path": "production-app/build/asr_worker/ggml-cpu-cannonlake.dll",
+                    "sha256": "bb566940184cfc3443408bf386f9c9b1bc5087fa6f833f393861a7c235662e49",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "e2f8a9f9e1deee14048874b7456f1ab49ff96d6cfc6506ad416170f821c32f9a",
+                    "path": "production-app/build/asr_worker/ggml-cpu-cascadelake.dll",
+                    "sha256": "e2f8a9f9e1deee14048874b7456f1ab49ff96d6cfc6506ad416170f821c32f9a",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "947787963ba98eaaf28ba8cfa11b3e754a8a2901e3b0e5c6b45a0265aaf4fc74",
+                    "path": "production-app/build/asr_worker/ggml-cpu-haswell.dll",
+                    "sha256": "947787963ba98eaaf28ba8cfa11b3e754a8a2901e3b0e5c6b45a0265aaf4fc74",
+                    "sizeBytes": 1104896
+                  },
+                  {
+                    "expectedSha256": "b77a819d281bc89fa7fb00cbad1ab2c634f21daa01729cbf93943a1362ffa4bf",
+                    "path": "production-app/build/asr_worker/ggml-cpu-icelake.dll",
+                    "sha256": "b77a819d281bc89fa7fb00cbad1ab2c634f21daa01729cbf93943a1362ffa4bf",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "bf91785aa7908799f47f8c4b94bcbad1dfa5dd0a060ef6a6492f6e7022f977c4",
+                    "path": "production-app/build/asr_worker/ggml-cpu-sandybridge.dll",
+                    "sha256": "bf91785aa7908799f47f8c4b94bcbad1dfa5dd0a060ef6a6492f6e7022f977c4",
+                    "sizeBytes": 1076224
+                  },
+                  {
+                    "expectedSha256": "855bf21ce8b9bc8a3a88cced47062cefa3399720443187270baeb54fa040f8c4",
+                    "path": "production-app/build/asr_worker/ggml-cpu-skylakex.dll",
+                    "sha256": "855bf21ce8b9bc8a3a88cced47062cefa3399720443187270baeb54fa040f8c4",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "60ae5407f266cc77bd67a22a466244f857afe2608fca3d05e711a91fd606440b",
+                    "path": "production-app/build/asr_worker/ggml-cpu-sse42.dll",
+                    "sha256": "60ae5407f266cc77bd67a22a466244f857afe2608fca3d05e711a91fd606440b",
+                    "sizeBytes": 842240
+                  },
+                  {
+                    "expectedSha256": "00f02dc94022dda8c9ba4296a1b070cc4c46ee49abb91d45db74f8e3b3626f8d",
+                    "path": "production-app/build/asr_worker/ggml-cpu-x64.dll",
+                    "sha256": "00f02dc94022dda8c9ba4296a1b070cc4c46ee49abb91d45db74f8e3b3626f8d",
+                    "sizeBytes": 842752
+                  },
+                  {
+                    "expectedSha256": "c8b4a747ab792e69149eccb179104486bd19ba9e8e89ff13f526a95e7a8aa9c1",
+                    "path": "production-app/build/asr_worker/ggml.dll",
+                    "sha256": "c8b4a747ab792e69149eccb179104486bd19ba9e8e89ff13f526a95e7a8aa9c1",
+                    "sizeBytes": 61952
+                  },
+                  {
+                    "expectedSha256": "a0ffb59f75d6291c770c268f8ef880555a90dded161bd88628419c60ee45bc8d",
+                    "path": "production-app/build/asr_worker/transcribe.dll",
+                    "sha256": "a0ffb59f75d6291c770c268f8ef880555a90dded161bd88628419c60ee45bc8d",
+                    "sizeBytes": 2052608
+                  }
+                ],
+                "manifest": {
+                  "path": "production-app/build/asr_worker/asr-worker-runtime.json",
+                  "sha256": "86314b019fbe0991055a91aff4a2aad67017b16275b3ad58c923192a3602ddb9",
+                  "sizeBytes": 2181
+                },
+                "path": "production-app/build/asr_worker/PuriPulyHeartASRWorker.exe",
+                "readiness": {
+                  "errors": [],
+                  "liveActivation": "not-performed-by-inspect",
+                  "state": "ready"
+                },
+                "sha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                "sizeBytes": 1141248
+              }
+            },
+            "model": "fun-asr-mlt-nano-2512-q8-0-transcribe-cpu",
+            "participantId": "fun-asr-mlt-nano",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-shared-gpu-runtime-transcribe.cpp-vulkan",
+            "details": {
+              "cpuAutoLanguage": null,
+              "modelAsset": {
+                "engine": "transcribe.cpp-vulkan",
+                "files": [
+                  {
+                    "expectedSha256": "c75a961b7134a6c952d89797865cb0d0376876185aee04ef6d12c31c2952e4e1",
+                    "path": "external/Qwen3-ASR-1.7B-Q6_K.gguf",
+                    "relativePath": "Qwen3-ASR-1.7B-Q6_K.gguf",
+                    "sizeBytes": 1692554208
+                  }
+                ],
+                "installDirname": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "installedManifest": {
+                  "path": "external/installed-manifest.json",
+                  "sha256": "af013bca7b2c767d3c4e58ceb89a30ece912d14a16748f2fcbbb1379e0c4bdb6",
+                  "sizeBytes": 291
+                },
+                "modelDirectory": "external/qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "modelId": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "modelRoot": "external/models",
+                "sources": {
+                  "hf_mirror": {
+                    "download_url_template": "https://hf-mirror.net/handy-computer/Qwen3-ASR-1.7B-gguf/resolve/92282af1610a2db19d66f2bef1e260f5deca782d/{path}",
+                    "name": "hf_mirror",
+                    "repo_id": "handy-computer/Qwen3-ASR-1.7B-gguf",
+                    "revision": "92282af1610a2db19d66f2bef1e260f5deca782d"
+                  },
+                  "huggingface": {
+                    "download_url_template": "https://huggingface.co/handy-computer/Qwen3-ASR-1.7B-gguf/resolve/92282af1610a2db19d66f2bef1e260f5deca782d/{path}",
+                    "name": "huggingface",
+                    "repo_id": "handy-computer/Qwen3-ASR-1.7B-gguf",
+                    "revision": "92282af1610a2db19d66f2bef1e260f5deca782d"
+                  }
+                },
+                "upstreamRepo": "Qwen/Qwen3-ASR-1.7B@7278e1e70fe206f11671096ffdd38061171dd6e5"
+              },
+              "puripulyModelId": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+              "readiness": {
+                "deviceDiscovery": "not-performed-by-inspect",
+                "error": null,
+                "installedManifest": {
+                  "engine": "transcribe.cpp-vulkan",
+                  "install_dirname": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                  "manifest_version": 1,
+                  "model_id": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                  "selected_revision": "92282af1610a2db19d66f2bef1e260f5deca782d",
+                  "selected_source": "huggingface"
+                },
+                "liveActivation": "not-performed-by-inspect",
+                "missingPackages": [],
+                "state": "ready",
+                "workerReady": true
+              },
+              "runtimeConfig": {
+                "channel": "self",
+                "deviceId": "auto",
+                "freshAudioPerAsset": true,
+                "languageHint": "ko",
+                "modelPath": "external/Qwen3-ASR-1.7B-Q6_K.gguf",
+                "numThreads": null,
+                "quantization": "Q6_K",
+                "sampleRateHz": 16000
+              },
+              "worker": {
+                "buildId": "da3ad834a7f144dd981a4c75f99d4b13",
+                "contractVersion": 3,
+                "cpuSelection": "upstream-cpuid",
+                "files": [
+                  {
+                    "expectedSha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                    "path": "production-app/build/asr_worker/PuriPulyHeartASRWorker.exe",
+                    "sha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                    "sizeBytes": 1141248
+                  },
+                  {
+                    "expectedSha256": "82e6e319d6735c213fee873a0e7e28e3f2fac38ebc314092df7ed732e1bbbc87",
+                    "path": "production-app/build/asr_worker/ggml-base.dll",
+                    "sha256": "82e6e319d6735c213fee873a0e7e28e3f2fac38ebc314092df7ed732e1bbbc87",
+                    "sizeBytes": 675328
+                  },
+                  {
+                    "expectedSha256": "e6b68b4b9d6da3a2c2aea8c9bc8d16ef52608f21016a57944bc76fb192ceb3e3",
+                    "path": "production-app/build/asr_worker/ggml-cpu-alderlake.dll",
+                    "sha256": "e6b68b4b9d6da3a2c2aea8c9bc8d16ef52608f21016a57944bc76fb192ceb3e3",
+                    "sizeBytes": 1103360
+                  },
+                  {
+                    "expectedSha256": "bb566940184cfc3443408bf386f9c9b1bc5087fa6f833f393861a7c235662e49",
+                    "path": "production-app/build/asr_worker/ggml-cpu-cannonlake.dll",
+                    "sha256": "bb566940184cfc3443408bf386f9c9b1bc5087fa6f833f393861a7c235662e49",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "e2f8a9f9e1deee14048874b7456f1ab49ff96d6cfc6506ad416170f821c32f9a",
+                    "path": "production-app/build/asr_worker/ggml-cpu-cascadelake.dll",
+                    "sha256": "e2f8a9f9e1deee14048874b7456f1ab49ff96d6cfc6506ad416170f821c32f9a",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "947787963ba98eaaf28ba8cfa11b3e754a8a2901e3b0e5c6b45a0265aaf4fc74",
+                    "path": "production-app/build/asr_worker/ggml-cpu-haswell.dll",
+                    "sha256": "947787963ba98eaaf28ba8cfa11b3e754a8a2901e3b0e5c6b45a0265aaf4fc74",
+                    "sizeBytes": 1104896
+                  },
+                  {
+                    "expectedSha256": "b77a819d281bc89fa7fb00cbad1ab2c634f21daa01729cbf93943a1362ffa4bf",
+                    "path": "production-app/build/asr_worker/ggml-cpu-icelake.dll",
+                    "sha256": "b77a819d281bc89fa7fb00cbad1ab2c634f21daa01729cbf93943a1362ffa4bf",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "bf91785aa7908799f47f8c4b94bcbad1dfa5dd0a060ef6a6492f6e7022f977c4",
+                    "path": "production-app/build/asr_worker/ggml-cpu-sandybridge.dll",
+                    "sha256": "bf91785aa7908799f47f8c4b94bcbad1dfa5dd0a060ef6a6492f6e7022f977c4",
+                    "sizeBytes": 1076224
+                  },
+                  {
+                    "expectedSha256": "855bf21ce8b9bc8a3a88cced47062cefa3399720443187270baeb54fa040f8c4",
+                    "path": "production-app/build/asr_worker/ggml-cpu-skylakex.dll",
+                    "sha256": "855bf21ce8b9bc8a3a88cced47062cefa3399720443187270baeb54fa040f8c4",
+                    "sizeBytes": 1206272
+                  },
+                  {
+                    "expectedSha256": "60ae5407f266cc77bd67a22a466244f857afe2608fca3d05e711a91fd606440b",
+                    "path": "production-app/build/asr_worker/ggml-cpu-sse42.dll",
+                    "sha256": "60ae5407f266cc77bd67a22a466244f857afe2608fca3d05e711a91fd606440b",
+                    "sizeBytes": 842240
+                  },
+                  {
+                    "expectedSha256": "00f02dc94022dda8c9ba4296a1b070cc4c46ee49abb91d45db74f8e3b3626f8d",
+                    "path": "production-app/build/asr_worker/ggml-cpu-x64.dll",
+                    "sha256": "00f02dc94022dda8c9ba4296a1b070cc4c46ee49abb91d45db74f8e3b3626f8d",
+                    "sizeBytes": 842752
+                  },
+                  {
+                    "expectedSha256": "15a0f7225185bafa2511c5a1912267328e1b17848aea63c35f02b08dcfaa0f0e",
+                    "path": "production-app/build/asr_worker/ggml-vulkan.dll",
+                    "sha256": "15a0f7225185bafa2511c5a1912267328e1b17848aea63c35f02b08dcfaa0f0e",
+                    "sizeBytes": 43653120
+                  },
+                  {
+                    "expectedSha256": "c8b4a747ab792e69149eccb179104486bd19ba9e8e89ff13f526a95e7a8aa9c1",
+                    "path": "production-app/build/asr_worker/ggml.dll",
+                    "sha256": "c8b4a747ab792e69149eccb179104486bd19ba9e8e89ff13f526a95e7a8aa9c1",
+                    "sizeBytes": 61952
+                  },
+                  {
+                    "expectedSha256": "a0ffb59f75d6291c770c268f8ef880555a90dded161bd88628419c60ee45bc8d",
+                    "path": "production-app/build/asr_worker/transcribe.dll",
+                    "sha256": "a0ffb59f75d6291c770c268f8ef880555a90dded161bd88628419c60ee45bc8d",
+                    "sizeBytes": 2052608
+                  }
+                ],
+                "manifest": {
+                  "path": "production-app/build/asr_worker/asr-worker-runtime.json",
+                  "sha256": "86314b019fbe0991055a91aff4a2aad67017b16275b3ad58c923192a3602ddb9",
+                  "sizeBytes": 2181
+                },
+                "path": "production-app/build/asr_worker/PuriPulyHeartASRWorker.exe",
+                "readiness": {
+                  "errors": [],
+                  "liveActivation": "not-performed-by-inspect",
+                  "state": "ready"
+                },
+                "sha256": "52ae3f80050d54bf3a9d73bc220ce44495f178f93c8c395813a141cc1451492e",
+                "sizeBytes": 1141248
+              }
+            },
+            "model": "Qwen3-ASR-1.7B-Q6_K",
+            "participantId": "qwen3-asr-1.7b",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-deepgram-live-stt",
+            "details": {
+              "providerModelRevision": "provider-managed; no immutable revision pinned",
+              "readiness": {
+                "credentialPresent": true,
+                "missingPackages": [],
+                "providerValidation": "not-performed-by-inspect",
+                "state": "ready"
+              },
+              "runtimeConfig": {
+                "applicationDefaultFinalizeDrainTimeoutSeconds": 1.5,
+                "channels": 1,
+                "chunkMilliseconds": 100,
+                "encoding": "linear16",
+                "endpointing": false,
+                "finalizeAcknowledgementRequired": true,
+                "finalizeDrainTimeoutDeviationSeconds": 28.5,
+                "finalizeDrainTimeoutSeconds": 30,
+                "freshSessionPerAsset": true,
+                "interimResults": false,
+                "keyterms": [],
+                "language": "ko",
+                "punctuate": true,
+                "sampleRateHz": 16000,
+                "vadEvents": false
+              }
+            },
+            "model": "nova-3",
+            "participantId": "deepgram-asr",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-gemini-transcribe-live-stt",
+            "details": {
+              "providerModelRevision": "provider-managed; no immutable revision pinned",
+              "readiness": {
+                "credentialPresent": true,
+                "missingPackages": [],
+                "providerValidation": "not-performed-by-inspect",
+                "state": "ready"
+              },
+              "runtimeConfig": {
+                "applicationDefaultDrainTimeoutSeconds": 2,
+                "automaticActivityDetection": false,
+                "channels": 1,
+                "chunkMilliseconds": 100,
+                "customVocabulary": [],
+                "drainTimeoutDeviationSeconds": 28,
+                "freshSessionPerAsset": true,
+                "independentRecognitionUnits": true,
+                "inputAudioTranscriptionMode": "VERBATIM",
+                "languageCodes": [
+                  "ko-KR"
+                ],
+                "mimeType": "audio/pcm;rate=16000",
+                "providerFinalUnitsRequired": true,
+                "responseModalities": [
+                  "TEXT"
+                ],
+                "sampleRateHz": 16000,
+                "sourceEofDrainTimeoutSeconds": 30,
+                "unfinishedUnitsRejected": true
+              }
+            },
+            "model": "gemini-3.5-transcribe-live",
+            "participantId": "gemini35-transcribe",
+            "ready": true
+          }
+        ],
+        "packages": {
+          "deepgram-sdk": "7.8.1",
+          "google-genai": "2.34.0",
+          "httpx": "0.28.1",
+          "huggingface-hub": "2.3.0",
+          "numpy": "2.5.1"
+        },
+        "puripuly": {
+          "root": "external/puripuly_heart",
+          "sourceFiles": [
+            {
+              "path": "src/puripuly_heart/app/adapters/asr_worker_process.py",
+              "sha256": "b91a80af6381deafe2a181c6df5e05bd8e4663505ed65a14513c75c4dfa5e76f"
+            },
+            {
+              "path": "src/puripuly_heart/core/asr_worker.py",
+              "sha256": "554f7da39f33ae6dd27d044e1d3352d079600104198f8460a8496e23127462a8"
+            },
+            {
+              "path": "src/puripuly_heart/app/ports/asr_worker.py",
+              "sha256": "85e018d3d1b1baba3418170e33616b9fe9f54743adc75d11cf106b71e910166b"
+            },
+            {
+              "path": "src/puripuly_heart/runtime_layout.py",
+              "sha256": "05ff005fbfeb0d49cf43c0b416a58ae824f05ad0afdf32eb571f9d6ac1556bff"
+            },
+            {
+              "path": "src/puripuly_heart/core/audio/format.py",
+              "sha256": "4eca0a5c1617cd46e3f56d90b90ab10e2686440896680ee4865d0f027af02ca7"
+            },
+            {
+              "path": "src/puripuly_heart/core/audio/ownership.py",
+              "sha256": "6c369936e3bca597b5b066ab546475ff0d27bda3d32ad8d6616c6269a35ed083"
+            },
+            {
+              "path": "src/puripuly_heart/core/language.py",
+              "sha256": "5daf3f8bea52d31422f657d34da2f52723e7ed6f93e6d8c34f93a891fbe92e74"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_gpu_assets.py",
+              "sha256": "5f203b1d0ac58b1ca3953cfc62aa5bec43b54ece3f847537e6da83f6e6b0a8c3"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_stt_assets.py",
+              "sha256": "638b5ed1dda9d1a32650eaa49493b530c77e2536a9323b1fc374fa0c3256ebe4"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_stt_catalog.py",
+              "sha256": "664510034a9a87c92e0bac35599c39909f28eb06403d114a6add5017e950fda2"
+            },
+            {
+              "path": "src/puripuly_heart/core/owned_thread.py",
+              "sha256": "c2569d27271c4223dd99483ddbbf8a2d05d8b797290ecda0b063b887b2e46a92"
+            },
+            {
+              "path": "src/puripuly_heart/config/paths.py",
+              "sha256": "22053f112b66c0ffddad9616c6f93ca2be6e51ee492bcb6fe0078704d19c97a6"
+            },
+            {
+              "path": "src/puripuly_heart/core/runtime/gpu_asr.py",
+              "sha256": "81e44958098e0de485ab92986c23c2a7a049ced064adf079d57511c120435690"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/backend.py",
+              "sha256": "2c39131bee75ed96515b043b9b1f5f2aa12e08b028af67957fce1e9e1f73eb88"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/scoped_event_buffer.py",
+              "sha256": "80b4f30c6f1246367e1dfa87a38d159919339d1110366c62425627be47e1f95a"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/session_projection.py",
+              "sha256": "84f5850ee757f7d19eb065016342638af6c3cfb041a9f55c6d8a34515f9aaf05"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/stream_input.py",
+              "sha256": "b9f809f54f49da5f3c4028c33756d1a674f84c8cba739f9e75ad2b0bc7e860a9"
+            },
+            {
+              "path": "src/puripuly_heart/domain/recognition.py",
+              "sha256": "c0778752bfb3667d1e4c210616b038069efbb5443224cd00de6c5a07985a2962"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/deepgram.py",
+              "sha256": "ccc5697e7205c913e8f1fca146820bcb925b35d8eb6bbe8adc9bbe660df6c10a"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/gemini_transcribe.py",
+              "sha256": "c82062cf0bc3c82ec917bb1c4695038865549a247d8e50537d8789cd3edf94ad"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_cpu.py",
+              "sha256": "1b427bfa20869d69cb18a49be3f2ce8d0bc3c7af7006b4aa39988b4a0ec62cff"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_cpp.py",
+              "sha256": "47bcd37976901d686ebac7f4005e3e0a3becc00f72a6e6c008d108a41708087b"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_session.py",
+              "sha256": "bfed945171ff88e42e86df4b79b9d9e856988828221e3b0e6654da3cea8740b3"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_decode.py",
+              "sha256": "bb5af0807c6b9a98d41b545b90870c49824d6292cceed3f6ddd6fef243b3916f"
+            },
+            {
+              "path": "src/puripuly_heart/data/models/fun-asr-mlt-nano-2512-q8-0-transcribe-cpu.manifest.json",
+              "sha256": "583c27bf665ba3f4fcf9477398f709c2fe6de7f7fff49d20f02906d6132b249b"
+            },
+            {
+              "path": "src/puripuly_heart/data/models/qwen3-asr-1.7b-q6-k-transcribe-vulkan.manifest.json",
+              "sha256": "903eba81a2a562d2b538dfac143dfd39b6fab0104de18e6195132a1192198774"
+            }
+          ]
+        },
+        "python": {
+          "executable": "production-app/.venv/Scripts/python.exe",
+          "implementation": "CPython",
+          "version": "3.14.10"
+        },
+        "schemaVersion": 1
+      }
+    },
+    "gemini": {
+      "runId": "asr-fourway-frozen-20260927-001",
+      "directory": "output/asr-fourway-frozen-20260927-001",
+      "participantId": "gemini35-transcribe",
+      "model": "gemini-3.5-transcribe-live",
+      "manifestSha256": "435aa04ef96c4d90822b4da6926795f57de9192bebadf6fd45bf6e7d2c748a4d",
+      "translationInputsSha256": "46bd6a003de2a6d6c86a4b30382c6512378945c8e6d9c456147746a0308cfadf",
+      "transcriptsSha256": "da7b27d5c56794bbf6275863b47d90b1599e7821d17895b8fad60c8711d3b6ff",
+      "failuresSha256": "1f1d9e78f566494403ca24b031a4cf82be12d5a4d89e1bff8cfe62fa512abf26",
+      "selectedTranscriptsSha256": "a9c1abc63bca9767583725c2bd718d65f59f3d9180a3db13bf703ad2f2632be9",
+      "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "audioManifestSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "collectorSha256": "27e9f91c3c86ddb9d2831dcfdcc0690ff5442268ad9b4f50ea6afb69b96117d5",
+      "asrRuntimeFingerprint": "84ffebe27815714f3b8938a5ef0a0cef7b20bcb4438c7fb8a4bc475c116abf26",
+      "asrRuntime": {
+        "credentials": {
+          "DEEPGRAM_API_KEY": true,
+          "GEMINI_API_KEY": true
+        },
+        "fingerprint": "84ffebe27815714f3b8938a5ef0a0cef7b20bcb4438c7fb8a4bc475c116abf26",
+        "models": [
+          {
+            "backend": "sherpa-onnx-offline-qwen3-asr",
+            "details": {
+              "modelAsset": {
+                "engine": "sherpa-onnx",
+                "files": [
+                  {
+                    "expectedSha256": "d22dc4423e0940e49884e903d2ea2f7e5567c14fc1aed97e4e26d6b8f208ef9e",
+                    "path": "external/conv_frontend.onnx",
+                    "relativePath": "conv_frontend.onnx",
+                    "sizeBytes": 44148281
+                  },
+                  {
+                    "expectedSha256": "61e5f8249f9e7c82d5e01e1938c79fb3f5b3135f91664928033029e42451bd18",
+                    "path": "external/decoder.int8.onnx",
+                    "relativePath": "decoder.int8.onnx",
+                    "sizeBytes": 756563239
+                  },
+                  {
+                    "expectedSha256": "60748d3e6744a57c9c91e1b17424a6c2990567e8adceb0783940c03ed98fa9d9",
+                    "path": "external/encoder.int8.onnx",
+                    "relativePath": "encoder.int8.onnx",
+                    "sizeBytes": 182491662
+                  },
+                  {
+                    "expectedSha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+                    "path": "external/merges.txt",
+                    "relativePath": "tokenizer/merges.txt",
+                    "sizeBytes": 1671853
+                  },
+                  {
+                    "expectedSha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c",
+                    "path": "external/tokenizer_config.json",
+                    "relativePath": "tokenizer/tokenizer_config.json",
+                    "sizeBytes": 12487
+                  },
+                  {
+                    "expectedSha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+                    "path": "external/vocab.json",
+                    "relativePath": "tokenizer/vocab.json",
+                    "sizeBytes": 2776833
+                  }
+                ],
+                "installDirname": "qwen3-asr-0.6b-int8-sherpa",
+                "modelDirectory": "external/qwen3-asr-0.6b-int8-sherpa",
+                "modelId": "qwen3-asr-0.6b-int8-sherpa",
+                "modelRoot": "external/models",
+                "sources": {
+                  "huggingface": {
+                    "download_url_template": "https://huggingface.co/csukuangfj2/sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25/resolve/2cc50d1abfe4d4f2df8d71f536d108bb40f943d2/{path}",
+                    "name": "huggingface",
+                    "repo_id": "csukuangfj2/sherpa-onnx-qwen3-asr-0.6B-int8-2026-03-25",
+                    "revision": "2cc50d1abfe4d4f2df8d71f536d108bb40f943d2"
+                  },
+                  "modelscope": {
+                    "download_url_template": "https://www.modelscope.cn/api/v1/models/zengshuishui/Qwen3-ASR-onnx/repo?Revision=c69fb1666ccb59a82c09840c511a6c894e6a2482&FilePath={path}",
+                    "name": "modelscope",
+                    "repo_id": "zengshuishui/Qwen3-ASR-onnx",
+                    "revision": "c69fb1666ccb59a82c09840c511a6c894e6a2482"
+                  }
+                },
+                "upstreamRepo": "zengshuishui/Qwen3-ASR-onnx"
+              },
+              "readiness": {
+                "error": null,
+                "installedManifest": {
+                  "engine": "sherpa-onnx",
+                  "install_dirname": "qwen3-asr-0.6b-int8-sherpa",
+                  "manifest_version": 1,
+                  "model_id": "qwen3-asr-0.6b-int8-sherpa",
+                  "selected_revision": "2cc50d1abfe4d4f2df8d71f536d108bb40f943d2",
+                  "selected_source": "huggingface"
+                },
+                "missingPackages": [],
+                "state": "ready"
+              },
+              "runtimeConfig": {
+                "featureDimension": 128,
+                "hotwords": [],
+                "languageHint": "ko",
+                "maxNewTokens": 128,
+                "maxTotalLength": 512,
+                "numThreads": 2,
+                "sampleRateHz": 16000,
+                "seed": 42,
+                "temperature": 0.000001,
+                "topP": 0.8
+              }
+            },
+            "model": "Qwen3-ASR-0.6B-INT8",
+            "participantId": "qwen3-asr-0.6b",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-shared-gpu-runtime-transcribe.cpp-vulkan",
+            "details": {
+              "deviceDiscovery": "not-performed-by-inspect",
+              "modelAsset": {
+                "engine": "transcribe.cpp-vulkan",
+                "files": [
+                  {
+                    "expectedSha256": "c75a961b7134a6c952d89797865cb0d0376876185aee04ef6d12c31c2952e4e1",
+                    "path": "source-repository/output/asr-models/qwen3-asr-1.7b-q6-k-transcribe-vulkan/Qwen3-ASR-1.7B-Q6_K.gguf",
+                    "relativePath": "Qwen3-ASR-1.7B-Q6_K.gguf",
+                    "sizeBytes": 1692554208
+                  }
+                ],
+                "installDirname": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "modelDirectory": "source-repository/output/asr-models/qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "modelId": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                "modelRoot": "source-repository/output/asr-models",
+                "sources": {
+                  "huggingface": {
+                    "download_url_template": "https://huggingface.co/handy-computer/Qwen3-ASR-1.7B-gguf/resolve/92282af1610a2db19d66f2bef1e260f5deca782d/{path}",
+                    "name": "huggingface",
+                    "repo_id": "handy-computer/Qwen3-ASR-1.7B-gguf",
+                    "revision": "92282af1610a2db19d66f2bef1e260f5deca782d"
+                  }
+                },
+                "upstreamRepo": "Qwen/Qwen3-ASR-1.7B@7278e1e70fe206f11671096ffdd38061171dd6e5"
+              },
+              "readiness": {
+                "error": null,
+                "installedManifest": {
+                  "engine": "transcribe.cpp-vulkan",
+                  "install_dirname": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                  "manifest_version": 1,
+                  "model_id": "qwen3-asr-1.7b-q6-k-transcribe-vulkan",
+                  "selected_revision": "92282af1610a2db19d66f2bef1e260f5deca782d",
+                  "selected_source": "huggingface"
+                },
+                "missingPackages": [],
+                "state": "ready",
+                "workerPresent": true
+              },
+              "runtimeConfig": {
+                "deviceId": "auto",
+                "languageHint": "ko",
+                "modelLoadWarmupSeconds": 1,
+                "modelPath": "source-repository/output/asr-models/qwen3-asr-1.7b-q6-k-transcribe-vulkan/Qwen3-ASR-1.7B-Q6_K.gguf",
+                "sampleRateHz": 16000,
+                "timestamps": false
+              },
+              "worker": {
+                "path": "production-app/build/gpu_worker/PuriPulyHeartGpuWorker.exe",
+                "sha256": "5ee4541f289e7aebb76808d3375dd45059518307aa67dee6d91d51cb28cc990d",
+                "sizeBytes": 77884416
+              }
+            },
+            "model": "Qwen3-ASR-1.7B-Q6_K",
+            "participantId": "qwen3-asr-1.7b",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-deepgram-live-stt",
+            "details": {
+              "providerModelRevision": "provider-managed; no immutable revision pinned",
+              "readiness": {
+                "credentialPresent": true,
+                "missingPackages": [],
+                "state": "ready"
+              },
+              "runtimeConfig": {
+                "applicationDefaultFinalizeDrainTimeoutSeconds": 1.5,
+                "channels": 1,
+                "chunkMilliseconds": 100,
+                "encoding": "linear16",
+                "endpointing": false,
+                "finalizeAcknowledgementRequired": true,
+                "finalizeDrainTimeoutDeviationSeconds": 28.5,
+                "finalizeDrainTimeoutSeconds": 30,
+                "freshSessionPerAsset": true,
+                "interimResults": false,
+                "keyterms": [],
+                "language": "ko",
+                "punctuate": true,
+                "sampleRateHz": 16000,
+                "vadEvents": false
+              }
+            },
+            "model": "nova-3",
+            "participantId": "deepgram-asr",
+            "ready": true
+          },
+          {
+            "backend": "puripuly-gemini-transcribe-live-stt",
+            "details": {
+              "providerModelRevision": "provider-managed; no immutable revision pinned",
+              "readiness": {
+                "credentialPresent": true,
+                "missingPackages": [],
+                "state": "ready"
+              },
+              "runtimeConfig": {
+                "applicationDefaultFinalizeTimeoutSeconds": 2,
+                "automaticActivityDetection": false,
+                "channels": 1,
+                "chunkMilliseconds": 100,
+                "customVocabulary": [],
+                "finalizeTimeoutDeviationSeconds": 28,
+                "finalizeTimeoutSeconds": 30,
+                "freshSessionPerAsset": true,
+                "inputAudioTranscriptionMode": "VERBATIM",
+                "languageCodes": [
+                  "ko-KR"
+                ],
+                "mimeType": "audio/pcm;rate=16000",
+                "responseModalities": [
+                  "TEXT"
+                ],
+                "sampleRateHz": 16000
+              }
+            },
+            "model": "gemini-3.5-transcribe-live",
+            "participantId": "gemini35-transcribe",
+            "ready": true
+          }
+        ],
+        "packages": {
+          "deepgram-sdk": "5.3.4",
+          "google-genai": "2.21.0",
+          "httpx": "0.28.1",
+          "huggingface-hub": "1.26.0",
+          "numpy": "2.5.1",
+          "onnxruntime": "1.28.0",
+          "sherpa-onnx": "1.13.4",
+          "sherpa-onnx-core": "1.13.4"
+        },
+        "puripuly": {
+          "root": "external/puripuly_heart",
+          "sourceFiles": [
+            {
+              "path": "src/puripuly_heart/app/adapters/gpu_worker_process.py",
+              "sha256": "ccfa9525b4d40519ef59b375f500d43967dfbe926260dcec0e8c073408a760fb"
+            },
+            {
+              "path": "src/puripuly_heart/core/audio/format.py",
+              "sha256": "4eca0a5c1617cd46e3f56d90b90ab10e2686440896680ee4865d0f027af02ca7"
+            },
+            {
+              "path": "src/puripuly_heart/core/audio/ownership.py",
+              "sha256": "cf6d9abc9133306e9be88004c5ec747df88ba1a0def8ed93817b700f87292a4e"
+            },
+            {
+              "path": "src/puripuly_heart/core/language.py",
+              "sha256": "acdd6988d8b943ce7da089987da33b27c0f8aa3581b28ba3bfd5a5eecd585b28"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_gpu_assets.py",
+              "sha256": "5f203b1d0ac58b1ca3953cfc62aa5bec43b54ece3f847537e6da83f6e6b0a8c3"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_stt_assets.py",
+              "sha256": "2ccea236fcd74b6ea2e198531cc5a73b4d3f8a0f7e6193d60768b8a174debaf3"
+            },
+            {
+              "path": "src/puripuly_heart/core/owned_thread.py",
+              "sha256": "c2569d27271c4223dd99483ddbbf8a2d05d8b797290ecda0b063b887b2e46a92"
+            },
+            {
+              "path": "src/puripuly_heart/core/local_asr/local_qwen_runtime.py",
+              "sha256": "8efda0f64ad245a98e2dec9d1e2a5f40a67e1621d21e8d0fddf04a561380b1e3"
+            },
+            {
+              "path": "src/puripuly_heart/config/paths.py",
+              "sha256": "22053f112b66c0ffddad9616c6f93ca2be6e51ee492bcb6fe0078704d19c97a6"
+            },
+            {
+              "path": "src/puripuly_heart/core/runtime/gpu_asr.py",
+              "sha256": "4536a0062ff3e8ddd3e5eb5413a81c00d7e3becc556c14ad060f85fa42099648"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/backend.py",
+              "sha256": "5f94e6acd9cb48ae867a4e56975e3ba8e7cf0ba1965f1d99947b472181115eaf"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/scoped_event_buffer.py",
+              "sha256": "0bf39499c30003aa4ab16893ebcb644cc759bb35378e98da185090a148f6bc6d"
+            },
+            {
+              "path": "src/puripuly_heart/core/stt/session_projection.py",
+              "sha256": "1608980771a18d0558a38e74f04e384a8a01b26d9cf395f8d0a2388d6b84b5b6"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/deepgram.py",
+              "sha256": "bacbf25e8df2317cd26ca353ee0fa703c803bf9a8271ac820de029524f2bf819"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/gemini_transcribe.py",
+              "sha256": "5e7bf475320eebab6e39a4d1e8f98b7abe62db8295e04037967ff2d7938087b8"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_cpu.py",
+              "sha256": "a8d8cd8a554fedb1c1f0e26b02d89da5f99930f53ffcd3f77f8c8a7807a50350"
+            },
+            {
+              "path": "src/puripuly_heart/providers/stt/local_qwen_sherpa.py",
+              "sha256": "924627ff687598471b1273989bd91fbab4801480da4fb05509e49e4733a5bcca"
+            }
+          ]
+        },
+        "python": {
+          "executable": "production-app/.venv/Scripts/python.exe",
+          "implementation": "CPython",
+          "version": "3.14.7"
+        },
+        "schemaVersion": 1
+      },
+      "reusePolicy": "saved-snapshot-no-rerecognition"
+    }
+  },
+  "judge": {
+    "backend": "codex-oauth",
+    "model": "gpt-6-astra-effort-high",
+    "reasoningEffort": "high",
+    "promptSetId": "gemba-mqm-context-v2-compact",
+    "assetsSha256": "1a558a309e9f4ac01c5e07ea890e1c9c0b99752c5b087043d066ef0cbaca77a1"
+  },
+  "implementation": {
+    "entrySha256": "b0a351e4c5dcaf9ab11fb82a731227c2baa93bbb0073de908f2a6fbdb411b790"
+  },
+  "policy": {
+    "rendering": "asr-current-plus-all-ordered-context-v1",
+    "emptyTranscripts": "preserve-exactly-no-reference-fallback",
+    "judgeReference": "canonical-runtime-dataset-unchanged",
+    "latency": "MT-only; saved ASR latency remains in source transcripts"
+  }
+}

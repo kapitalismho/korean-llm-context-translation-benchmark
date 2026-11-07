@@ -1,4 +1,6 @@
-# Main Experiment 1 — 15-System Integrated Comparison
+# Historical Experiment — September 2026 15-System Comparison
+
+Superseded as the current benchmark by the [October Astra 15-system publication](../2026-10-astra-integrated-15-system/). The scores, participants, judge, and 612-cell intersection below describe the preserved Gemini-judge collection, not the current Astra result.
 
 ## Setup
 

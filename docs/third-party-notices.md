@@ -12,9 +12,11 @@ Vendored GEMBA material is not licensed under this repository's MIT code license
 
 The public release includes a GEMBA license notice at `vendor/gemba/LICENSE.md`. The upstream license URL is <https://github.com/MicrosoftTranslator/GEMBA/blob/main/LICENSE.md>; the vendored material retains the upstream CC BY-SA 4.0 notice.
 
+The October Astra publications preserve the adapted `gemba-mqm-context-v2-compact` system/user/few-shot prompt assets with their upstream GEMBA commit reference. Compact JSON output changes the annotation contract, not the upstream attribution.
+
 ## Provider APIs
 
-The runner can call third-party model APIs including Gemini, Qwen/DashScope, OpenRouter, DeepSeek, DeepL, Google Cloud Translation Basic, and Vertex AI. Users are responsible for complying with each provider's terms when running the benchmark.
+The historical runner and source collection harness use third-party services including Gemini, Qwen/DashScope, OpenRouter, DeepSeek, DeepL, Google Cloud Translation Basic, Vertex AI, Soniox, Papago, the official Index-Translate API, and Codex Sign in with ChatGPT for Astra judging. Users are responsible for complying with each service's terms. Saved-result import and report rebuilding do not call these services; ChatGPT/Codex access is not a guaranteed free API quota.
 
 ## Dataset, Reports, and Code
 

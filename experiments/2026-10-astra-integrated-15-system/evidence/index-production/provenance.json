@@ -1,0 +1,149 @@
+{
+  "runId": "index-translate-35b-production-prepare-20261017-001",
+  "sourcePrompt": "production-app/prompts/translation_prompt.md",
+  "sourcePromptSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+  "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "requestsSha256": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+  "requestCount": 648,
+  "byteIdenticalProductionRenderCount": 648,
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "assets": [
+    {
+      "source": "production-app/prompts/translation_prompt.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\translation_prompt.md",
+      "sha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad"
+    },
+    {
+      "source": "production-app/prompts/translation_prompt_luna.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\translation_prompt_luna.md",
+      "sha256": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c"
+    },
+    {
+      "source": "production-app/prompts/prompt-rules/target-language/chinese.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\chinese.md",
+      "sha256": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd"
+    },
+    {
+      "source": "production-app/prompts/prompt-rules/target-language/english.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\english.md",
+      "sha256": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b"
+    },
+    {
+      "source": "production-app/prompts/prompt-rules/target-language/japanese.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\japanese.md",
+      "sha256": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186"
+    },
+    {
+      "source": "production-app/prompts/prompt-rules/target-language/korean.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\korean.md",
+      "sha256": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-english.md",
+      "sha256": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-japanese.md",
+      "sha256": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-korean.md",
+      "sha256": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-chinese-simplified.md",
+      "sha256": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/english-to-japanese.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-japanese.md",
+      "sha256": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/english-to-korean.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-korean.md",
+      "sha256": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/fallback.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\fallback.md",
+      "sha256": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-chinese-simplified.md",
+      "sha256": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-english.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-english.md",
+      "sha256": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-korean.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-korean.md",
+      "sha256": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-chinese-simplified.md",
+      "sha256": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/korean-to-english.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-english.md",
+      "sha256": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570"
+    },
+    {
+      "source": "production-app/prompts/prompt-examples/language-pair/korean-to-japanese.md",
+      "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-japanese.md",
+      "sha256": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f"
+    }
+  ],
+  "productionModules": [
+    {
+      "path": "production-app/src/puripuly_heart/config/prompts.py",
+      "sha256": "8f74b1f1aa08799d3ff7efb771a20692a0bf46868b1c10340b1cd2fd45a5be40"
+    },
+    {
+      "path": "production-app/src/puripuly_heart/core/language.py",
+      "sha256": "acdd6988d8b943ce7da089987da33b27c0f8aa3581b28ba3bfd5a5eecd585b28"
+    },
+    {
+      "path": "production-app/src/puripuly_heart/core/orchestrator/channel_runtime.py",
+      "sha256": "d59be878cc499c5d670730f54834cf4fa46f947d792c3c2fc8dcb2959febaf94"
+    },
+    {
+      "path": "production-app/src/puripuly_heart/core/orchestrator/context.py",
+      "sha256": "9c94281829b18deaa608110606cb73247befa32cfd361f1dca49f6bff4aa274c"
+    },
+    {
+      "path": "production-app/src/puripuly_heart/providers/llm/messages.py",
+      "sha256": "4ea9cd96b3bd9d5376971c193aa7ed0306c513d154caacd7d9b6d3c445123e8f"
+    }
+  ],
+  "conditions": {
+    "sourceLanguage": "Korean",
+    "sourceSpecified": true,
+    "inputChannels": [
+      "self"
+    ],
+    "context": "Frozen benchmark history, 1-3 chronological turns, formatted by production ContextResolver; other maps to peer.",
+    "scene": "Unknown: canonical benchmark has no VRChat participant-count observation; omit scene exactly as production does for unavailable metadata. Do not invent People: 2.",
+    "scope": "Production prompt rendering, language rules/examples, channel labels, and user-message formatting; not live ASR, timed history selection, or VRChat scene capture.",
+    "model": "Index-Translate-35B-A3B",
+    "endpoint": "https://index-translate.bilibili.com/v1/chat/completions",
+    "temperature": 0,
+    "maxTokens": 1024,
+    "thinkingEnabled": false,
+    "translationConcurrency": 1
+  },
+  "billing": {
+    "apiCalls": 0,
+    "judgeCalls": 0
+  }
+}

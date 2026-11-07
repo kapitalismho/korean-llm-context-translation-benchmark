@@ -1,0 +1,627 @@
+{
+  "en": {
+    "leaderboard": [
+      {
+        "participant_id": "gpt6luna-none-asr-gemini35",
+        "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+        "mean_penalty": 0.6203703703703703,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen06",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+        "mean_penalty": 1.9814814814814814,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen17",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+        "mean_penalty": 1.1342592592592593,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-gemini35",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+        "mean_penalty": 0.8194444444444444,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma-asr-soniox-pure-stt-v5",
+        "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+        "mean_penalty": 1.0648148148148149,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "luna-asr-soniox-pure-stt-v5",
+        "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+        "mean_penalty": 0.6666666666666666,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemini35-live-translate-two-voice",
+        "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+        "mean_penalty": 4.355140186915888,
+        "samples": 214,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "qwen38-live-translate-two-voice",
+        "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+        "mean_penalty": 1.8564814814814814,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "soniox-translate-two-voice",
+        "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+        "mean_penalty": 4.9906976744186045,
+        "samples": 215,
+        "failed_samples": 0
+      }
+    ],
+    "severityBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "critical": 0,
+        "major": 18,
+        "minor": 44
+      },
+      "gemma26b-asr-qwen06": {
+        "critical": 0,
+        "major": 68,
+        "minor": 88
+      },
+      "gemma26b-asr-qwen17": {
+        "critical": 0,
+        "major": 35,
+        "minor": 70
+      },
+      "gemma26b-asr-gemini35": {
+        "critical": 0,
+        "major": 23,
+        "minor": 62
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 33,
+        "minor": 65
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 19,
+        "minor": 49
+      },
+      "gemini35-live-translate-two-voice": {
+        "critical": 0,
+        "major": 147,
+        "minor": 197
+      },
+      "qwen38-live-translate-two-voice": {
+        "critical": 0,
+        "major": 57,
+        "minor": 116
+      },
+      "soniox-translate-two-voice": {
+        "critical": 1,
+        "major": 172,
+        "minor": 188
+      }
+    },
+    "errorClassBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "accuracy/mistranslation": 32,
+        "accuracy/addition": 6,
+        "accuracy/omission": 22,
+        "terminology/inappropriate for context": 1,
+        "fluency/spelling": 1
+      },
+      "gemma26b-asr-qwen06": {
+        "accuracy/omission": 38,
+        "accuracy/mistranslation": 89,
+        "accuracy/addition": 13,
+        "fluency/register": 3,
+        "style/awkward": 6,
+        "terminology/inappropriate for context": 4,
+        "fluency/spelling": 1,
+        "fluency/grammar": 2
+      },
+      "gemma26b-asr-qwen17": {
+        "accuracy/mistranslation": 57,
+        "accuracy/omission": 27,
+        "accuracy/addition": 7,
+        "style/awkward": 5,
+        "fluency/grammar": 2,
+        "accuracy/untranslated text": 1,
+        "fluency/register": 3,
+        "terminology/inappropriate for context": 1,
+        "fluency/punctuation": 2
+      },
+      "gemma26b-asr-gemini35": {
+        "accuracy/omission": 25,
+        "accuracy/mistranslation": 39,
+        "accuracy/addition": 6,
+        "style/awkward": 11,
+        "accuracy/untranslated text": 1,
+        "fluency/grammar": 1,
+        "fluency/register": 2
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "accuracy/omission": 31,
+        "accuracy/mistranslation": 42,
+        "accuracy/addition": 17,
+        "fluency/register": 2,
+        "style/awkward": 5,
+        "accuracy/untranslated text": 1
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "accuracy/mistranslation": 28,
+        "accuracy/addition": 11,
+        "fluency/punctuation": 1,
+        "accuracy/omission": 22,
+        "fluency/register": 2,
+        "terminology/inappropriate for context": 1,
+        "fluency/grammar": 1,
+        "fluency/spelling": 1,
+        "style/awkward": 1
+      },
+      "gemini35-live-translate-two-voice": {
+        "accuracy/mistranslation": 185,
+        "accuracy/omission": 65,
+        "accuracy/addition": 38,
+        "style/awkward": 27,
+        "fluency/register": 4,
+        "fluency/punctuation": 8,
+        "fluency/grammar": 16,
+        "terminology/inappropriate for context": 1
+      },
+      "qwen38-live-translate-two-voice": {
+        "accuracy/omission": 32,
+        "accuracy/mistranslation": 89,
+        "fluency/punctuation": 7,
+        "accuracy/addition": 19,
+        "style/awkward": 21,
+        "fluency/grammar": 4,
+        "fluency/register": 1
+      },
+      "soniox-translate-two-voice": {
+        "accuracy/mistranslation": 233,
+        "style/awkward": 57,
+        "accuracy/addition": 19,
+        "accuracy/omission": 26,
+        "fluency/grammar": 8,
+        "fluency/punctuation": 11,
+        "terminology/inappropriate for context": 4,
+        "fluency/register": 1,
+        "fluency/spelling": 2
+      }
+    },
+    "failures": []
+  },
+  "ja": {
+    "leaderboard": [
+      {
+        "participant_id": "gpt6luna-none-asr-gemini35",
+        "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+        "mean_penalty": 0.5601851851851852,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen06",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+        "mean_penalty": 2.4166666666666665,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen17",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+        "mean_penalty": 1.3055555555555556,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-gemini35",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+        "mean_penalty": 1.1388888888888888,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma-asr-soniox-pure-stt-v5",
+        "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+        "mean_penalty": 1.4259259259259258,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "luna-asr-soniox-pure-stt-v5",
+        "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+        "mean_penalty": 0.8425925925925926,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemini35-live-translate-two-voice",
+        "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+        "mean_penalty": 2.807511737089202,
+        "samples": 213,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "qwen38-live-translate-two-voice",
+        "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+        "mean_penalty": 1.9861111111111112,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "soniox-translate-two-voice",
+        "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+        "mean_penalty": 4.046728971962617,
+        "samples": 214,
+        "failed_samples": 0
+      }
+    ],
+    "severityBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "critical": 0,
+        "major": 17,
+        "minor": 36
+      },
+      "gemma26b-asr-qwen06": {
+        "critical": 0,
+        "major": 86,
+        "minor": 92
+      },
+      "gemma26b-asr-qwen17": {
+        "critical": 0,
+        "major": 44,
+        "minor": 62
+      },
+      "gemma26b-asr-gemini35": {
+        "critical": 0,
+        "major": 38,
+        "minor": 56
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 45,
+        "minor": 83
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 26,
+        "minor": 52
+      },
+      "gemini35-live-translate-two-voice": {
+        "critical": 0,
+        "major": 85,
+        "minor": 173
+      },
+      "qwen38-live-translate-two-voice": {
+        "critical": 0,
+        "major": 58,
+        "minor": 139
+      },
+      "soniox-translate-two-voice": {
+        "critical": 1,
+        "major": 141,
+        "minor": 136
+      }
+    },
+    "errorClassBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "accuracy/mistranslation": 35,
+        "accuracy/addition": 6,
+        "accuracy/omission": 7,
+        "style/awkward": 2,
+        "fluency/grammar": 2,
+        "terminology/inappropriate for context": 1
+      },
+      "gemma26b-asr-qwen06": {
+        "accuracy/mistranslation": 107,
+        "accuracy/omission": 36,
+        "accuracy/addition": 15,
+        "accuracy/untranslated text": 5,
+        "fluency/grammar": 1,
+        "style/awkward": 12,
+        "fluency/punctuation": 1,
+        "fluency/register": 1
+      },
+      "gemma26b-asr-qwen17": {
+        "accuracy/mistranslation": 63,
+        "accuracy/addition": 9,
+        "accuracy/untranslated text": 4,
+        "style/awkward": 8,
+        "fluency/grammar": 4,
+        "fluency/punctuation": 1,
+        "terminology/inappropriate for context": 1,
+        "accuracy/omission": 15,
+        "fluency/spelling": 1
+      },
+      "gemma26b-asr-gemini35": {
+        "accuracy/mistranslation": 57,
+        "accuracy/addition": 4,
+        "accuracy/omission": 13,
+        "accuracy/untranslated text": 6,
+        "style/awkward": 7,
+        "fluency/grammar": 5,
+        "fluency/register": 1,
+        "fluency/spelling": 1
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "accuracy/addition": 13,
+        "accuracy/mistranslation": 68,
+        "accuracy/untranslated text": 4,
+        "fluency/register": 1,
+        "fluency/spelling": 2,
+        "style/awkward": 11,
+        "accuracy/omission": 24,
+        "fluency/grammar": 3,
+        "terminology/inappropriate for context": 2
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "accuracy/addition": 19,
+        "fluency/punctuation": 1,
+        "accuracy/mistranslation": 40,
+        "fluency/register": 3,
+        "accuracy/omission": 9,
+        "style/awkward": 3,
+        "terminology/inappropriate for context": 1,
+        "fluency/grammar": 2
+      },
+      "gemini35-live-translate-two-voice": {
+        "accuracy/addition": 48,
+        "accuracy/omission": 33,
+        "accuracy/mistranslation": 112,
+        "style/awkward": 32,
+        "fluency/grammar": 23,
+        "terminology/inappropriate for context": 5,
+        "fluency/register": 1,
+        "fluency/spelling": 3,
+        "fluency/punctuation": 1
+      },
+      "qwen38-live-translate-two-voice": {
+        "accuracy/omission": 15,
+        "accuracy/mistranslation": 101,
+        "accuracy/addition": 21,
+        "fluency/register": 17,
+        "fluency/grammar": 10,
+        "style/awkward": 21,
+        "terminology/inappropriate for context": 3,
+        "fluency/punctuation": 6,
+        "fluency/spelling": 3
+      },
+      "soniox-translate-two-voice": {
+        "accuracy/mistranslation": 189,
+        "terminology/inappropriate for context": 13,
+        "fluency/register": 3,
+        "accuracy/addition": 15,
+        "style/awkward": 26,
+        "fluency/grammar": 20,
+        "accuracy/omission": 6,
+        "fluency/spelling": 4,
+        "accuracy/untranslated text": 1,
+        "fluency/punctuation": 1
+      }
+    },
+    "failures": []
+  },
+  "zh-Hans": {
+    "leaderboard": [
+      {
+        "participant_id": "gpt6luna-none-asr-gemini35",
+        "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+        "mean_penalty": 0.7222222222222222,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen06",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+        "mean_penalty": 2.412037037037037,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-qwen17",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+        "mean_penalty": 1.4768518518518519,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma26b-asr-gemini35",
+        "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+        "mean_penalty": 1.3194444444444444,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemma-asr-soniox-pure-stt-v5",
+        "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+        "mean_penalty": 1.4305555555555556,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "luna-asr-soniox-pure-stt-v5",
+        "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+        "mean_penalty": 0.8796296296296297,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "gemini35-live-translate-two-voice",
+        "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+        "mean_penalty": 3.3708920187793425,
+        "samples": 213,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "qwen38-live-translate-two-voice",
+        "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+        "mean_penalty": 1.7731481481481481,
+        "samples": 216,
+        "failed_samples": 0
+      },
+      {
+        "participant_id": "soniox-translate-two-voice",
+        "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+        "mean_penalty": 5.0233644859813085,
+        "samples": 214,
+        "failed_samples": 0
+      }
+    ],
+    "severityBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "critical": 0,
+        "major": 22,
+        "minor": 46
+      },
+      "gemma26b-asr-qwen06": {
+        "critical": 0,
+        "major": 82,
+        "minor": 111
+      },
+      "gemma26b-asr-qwen17": {
+        "critical": 0,
+        "major": 49,
+        "minor": 74
+      },
+      "gemma26b-asr-gemini35": {
+        "critical": 0,
+        "major": 42,
+        "minor": 75
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 43,
+        "minor": 94
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "critical": 0,
+        "major": 29,
+        "minor": 45
+      },
+      "gemini35-live-translate-two-voice": {
+        "critical": 0,
+        "major": 103,
+        "minor": 203
+      },
+      "qwen38-live-translate-two-voice": {
+        "critical": 0,
+        "major": 53,
+        "minor": 118
+      },
+      "soniox-translate-two-voice": {
+        "critical": 0,
+        "major": 183,
+        "minor": 160
+      }
+    },
+    "errorClassBreakdown": {
+      "gpt6luna-none-asr-gemini35": {
+        "accuracy/mistranslation": 41,
+        "accuracy/addition": 5,
+        "fluency/punctuation": 1,
+        "fluency/grammar": 2,
+        "accuracy/omission": 16,
+        "style/awkward": 3
+      },
+      "gemma26b-asr-qwen06": {
+        "fluency/grammar": 7,
+        "accuracy/omission": 38,
+        "accuracy/mistranslation": 106,
+        "accuracy/addition": 24,
+        "style/awkward": 11,
+        "accuracy/untranslated text": 3,
+        "terminology/inappropriate for context": 1,
+        "fluency/register": 1,
+        "fluency/punctuation": 1,
+        "fluency/spelling": 1
+      },
+      "gemma26b-asr-qwen17": {
+        "accuracy/mistranslation": 65,
+        "accuracy/addition": 8,
+        "accuracy/omission": 28,
+        "style/awkward": 13,
+        "fluency/register": 2,
+        "terminology/inappropriate for context": 2,
+        "fluency/grammar": 2,
+        "accuracy/untranslated text": 1,
+        "fluency/punctuation": 1,
+        "fluency/spelling": 1
+      },
+      "gemma26b-asr-gemini35": {
+        "accuracy/omission": 22,
+        "accuracy/mistranslation": 66,
+        "accuracy/addition": 10,
+        "terminology/inappropriate for context": 1,
+        "style/awkward": 9,
+        "fluency/register": 2,
+        "fluency/punctuation": 1,
+        "fluency/grammar": 4,
+        "accuracy/untranslated text": 1,
+        "fluency/spelling": 1
+      },
+      "gemma-asr-soniox-pure-stt-v5": {
+        "accuracy/addition": 21,
+        "accuracy/mistranslation": 68,
+        "accuracy/omission": 21,
+        "style/awkward": 12,
+        "fluency/register": 3,
+        "fluency/punctuation": 3,
+        "terminology/inappropriate for context": 1,
+        "fluency/grammar": 7,
+        "fluency/spelling": 1
+      },
+      "luna-asr-soniox-pure-stt-v5": {
+        "accuracy/addition": 10,
+        "fluency/punctuation": 2,
+        "accuracy/mistranslation": 47,
+        "accuracy/omission": 11,
+        "style/awkward": 4
+      },
+      "gemini35-live-translate-two-voice": {
+        "accuracy/omission": 50,
+        "accuracy/addition": 44,
+        "accuracy/mistranslation": 129,
+        "fluency/grammar": 27,
+        "fluency/register": 3,
+        "style/awkward": 43,
+        "fluency/punctuation": 8,
+        "terminology/inappropriate for context": 2
+      },
+      "qwen38-live-translate-two-voice": {
+        "fluency/punctuation": 5,
+        "accuracy/mistranslation": 83,
+        "accuracy/omission": 32,
+        "accuracy/addition": 27,
+        "fluency/inconsistency": 1,
+        "style/awkward": 11,
+        "terminology/inappropriate for context": 3,
+        "fluency/grammar": 8,
+        "fluency/register": 1
+      },
+      "soniox-translate-two-voice": {
+        "fluency/grammar": 17,
+        "accuracy/mistranslation": 227,
+        "style/awkward": 43,
+        "accuracy/addition": 21,
+        "fluency/punctuation": 6,
+        "accuracy/omission": 15,
+        "terminology/inappropriate for context": 7,
+        "accuracy/untranslated text": 5,
+        "fluency/spelling": 2
+      }
+    },
+    "failures": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "runId": "fullstack-9arm-astra-high-20261008-001",
+  "startedAtUtc": "2026-10-07T23:58:37.6911839Z",
+  "completedAtUtc": "2026-10-08T00:43:36.5565291Z",
+  "benchmarkStartedAtUtc": "2026-10-07T23:58:37.6911839Z",
+  "benchmarkCompletedAtUtc": "2026-10-08T00:43:34.4276554Z",
+  "benchmarkExitCode": 0,
+  "benchmarkLaunchError": null,
+  "reportStartedAtUtc": "2026-10-08T00:43:34.4276554Z",
+  "reportCompletedAtUtc": "2026-10-08T00:43:36.5565291Z",
+  "reportExitCode": 0,
+  "reportLaunchError": null,
+  "log": "source-repository/output/fullstack-9arm-astra-high-20261008-001/console.log"
+}

@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "runId": "fullstack-9arm-current-20261107-001",
+  "mode": "offline-saved-artifact-publication",
+  "files": [
+    {
+      "source": "output/asr-funmlt-current-20261107-001/asr-ready-provenance.json",
+      "local": "evidence/asr/asr-ready-provenance.json",
+      "sourceSha256": "b30e2c5ee5ec716cf8f36953b35fb18f3f0865273df1f4bbd417e03c544afc60",
+      "localSha256": "e1176f0893ec6c14bd13ea3ceb77713cb51dffd12e8e124b4d1181a4e34ca1cc",
+      "sourceBytes": 25998,
+      "localBytes": 23523,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/asr-funmlt-current-20261107-001/collection-status.json",
+      "local": "evidence/asr/collection-status.json",
+      "sourceSha256": "f8c1aec4db421ae2766ae733090484f84785295e54b8f7c84c9e9fda67ec27b8",
+      "localSha256": "f8c1aec4db421ae2766ae733090484f84785295e54b8f7c84c9e9fda67ec27b8",
+      "sourceBytes": 577,
+      "localBytes": 577,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/asr-funmlt-current-20261107-001/experiment-summary.json",
+      "local": "evidence/asr/experiment-summary.json",
+      "sourceSha256": "60099ab8dcdccca5092eba447717a3c33c258d43b37fcf8c76a36e42602e08b6",
+      "localSha256": "4c88a62006aef955465eae94799ee473ed9595a71a3352145bfb23fd92e8d598",
+      "sourceBytes": 11786,
+      "localBytes": 10865,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/assembly-provenance.json",
+      "local": "evidence/assembly-provenance.json",
+      "sourceSha256": "1970c334a7967cf630736bc3aa7bd0b845b9dcbf1bf3e21f07068f41bc25d664",
+      "localSha256": "1970c334a7967cf630736bc3aa7bd0b845b9dcbf1bf3e21f07068f41bc25d664",
+      "sourceBytes": 3236,
+      "localBytes": 3236,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/experiment-summary.json",
+      "local": "evidence/experiment-summary.json",
+      "sourceSha256": "c04cd9ca54e8e5f22457907136250b0f589db5bc5ba4619c236d99dd26ae02b6",
+      "localSha256": "c04cd9ca54e8e5f22457907136250b0f589db5bc5ba4619c236d99dd26ae02b6",
+      "sourceBytes": 17735,
+      "localBytes": 17735,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/judge-failures.jsonl",
+      "local": "evidence/judge-failures.jsonl",
+      "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "localSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceBytes": 0,
+      "localBytes": 0,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/judge-metrics.jsonl",
+      "local": "evidence/judge-metrics.jsonl",
+      "sourceSha256": "e561ed7e1226ae0e19591aef4d63953ab2c41e01b30da89b722d611a2056330c",
+      "localSha256": "e561ed7e1226ae0e19591aef4d63953ab2c41e01b30da89b722d611a2056330c",
+      "sourceBytes": 5133389,
+      "localBytes": 5133389,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/judge-normalized.jsonl",
+      "local": "evidence/judge-normalized.jsonl",
+      "sourceSha256": "e5f4281f9c45e5831db1fc29a22c425d5dc00d32a73b336a61fe6f4aa7e7c4f7",
+      "localSha256": "e5f4281f9c45e5831db1fc29a22c425d5dc00d32a73b336a61fe6f4aa7e7c4f7",
+      "sourceBytes": 8365849,
+      "localBytes": 8365849,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/judge-raw.jsonl",
+      "local": "evidence/judge-raw.jsonl",
+      "sourceSha256": "72f145a3c6596ba85b544bde422a9f65339e09c07536707e670131a5c679065e",
+      "localSha256": "72f145a3c6596ba85b544bde422a9f65339e09c07536707e670131a5c679065e",
+      "sourceBytes": 5563790,
+      "localBytes": 5563790,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-3arm-current-20261107-001/fullstack-provenance.json",
+      "local": "evidence/new-cascades/fullstack-provenance.json",
+      "sourceSha256": "e07d2f2b93cecb9bd010d25cb8fb79b85155332197fc588defc17f57c6091d51",
+      "localSha256": "4c223d57275cc96717c3aa194b3dce7a7ca0afad009240d436515432758bf5ca",
+      "sourceBytes": 47846,
+      "localBytes": 45088,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/fullstack-3arm-current-20261107-001/manifest.json",
+      "local": "evidence/new-cascades/manifest.json",
+      "sourceSha256": "aff996040e39bf0d90afd0cebb365e41764f885e34aa923a0f52fd2266ea7b8c",
+      "localSha256": "b75a5ddff711b10d8469af52dfe73080b3b0f2da31cc2e5b767266ddcfcf8a2a",
+      "sourceBytes": 1725,
+      "localBytes": 1676,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/context-behavior.counts.json",
+      "local": "evidence/source-reports/context-behavior.counts.json",
+      "sourceSha256": "858d35f9257e1a49f112717bcf3307509d5391a5a133db566b679fda89d21754",
+      "localSha256": "858d35f9257e1a49f112717bcf3307509d5391a5a133db566b679fda89d21754",
+      "sourceBytes": 1646,
+      "localBytes": 1646,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/context-behavior.rates.json",
+      "local": "evidence/source-reports/context-behavior.rates.json",
+      "sourceSha256": "659f10cf852f152c0566fc7a87716fa8acb95a5b235a7384a34327b41bc5c02a",
+      "localSha256": "659f10cf852f152c0566fc7a87716fa8acb95a5b235a7384a34327b41bc5c02a",
+      "sourceBytes": 1260,
+      "localBytes": 1260,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/cost-by-model.json",
+      "local": "evidence/source-reports/cost-by-model.json",
+      "sourceSha256": "e10412a80d03dc1fcf2d821406ce7e3c8cfdd8e67f8c820f9f0f3ce66c7e2695",
+      "localSha256": "e10412a80d03dc1fcf2d821406ce7e3c8cfdd8e67f8c820f9f0f3ce66c7e2695",
+      "sourceBytes": 384,
+      "localBytes": 384,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/cost-summary.json",
+      "local": "evidence/source-reports/cost-summary.json",
+      "sourceSha256": "f693731b52599aee7af591a089cdfaa89b49d3e66f94593876565361f479d67e",
+      "localSha256": "f693731b52599aee7af591a089cdfaa89b49d3e66f94593876565361f479d67e",
+      "sourceBytes": 707,
+      "localBytes": 707,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/error-class-breakdown.by-language.json",
+      "local": "evidence/source-reports/error-class-breakdown.by-language.json",
+      "sourceSha256": "b063f79136a82d98199f713d4fa5b8636faef753987d10c2bee88f543b0818da",
+      "localSha256": "b063f79136a82d98199f713d4fa5b8636faef753987d10c2bee88f543b0818da",
+      "sourceBytes": 8356,
+      "localBytes": 8356,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/failed-samples.by-language.json",
+      "local": "evidence/source-reports/failed-samples.by-language.json",
+      "sourceSha256": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "localSha256": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "sourceBytes": 44,
+      "localBytes": 44,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/latency-by-participant.json",
+      "local": "evidence/source-reports/latency-by-participant.json",
+      "sourceSha256": "5683edd628a8a523d95117c3527ae3fe63637c346de37708ad8fbb0f12af8137",
+      "localSha256": "5683edd628a8a523d95117c3527ae3fe63637c346de37708ad8fbb0f12af8137",
+      "sourceBytes": 22316,
+      "localBytes": 22316,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-context-expectation.common-cell.json",
+      "local": "evidence/source-reports/leaderboard.by-context-expectation.common-cell.json",
+      "sourceSha256": "f4bf15fd492589a2eff49b87cbb0051fcf08db28d00f7fd2355403317d906007",
+      "localSha256": "f4bf15fd492589a2eff49b87cbb0051fcf08db28d00f7fd2355403317d906007",
+      "sourceBytes": 3928,
+      "localBytes": 3928,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-context-expectation.json",
+      "local": "evidence/source-reports/leaderboard.by-context-expectation.json",
+      "sourceSha256": "9bcaa66c1be796b941d8edbe3ea57debb96f91fd74055924fee8cce51bfd7803",
+      "localSha256": "9bcaa66c1be796b941d8edbe3ea57debb96f91fd74055924fee8cce51bfd7803",
+      "sourceBytes": 4414,
+      "localBytes": 4414,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json",
+      "local": "evidence/source-reports/leaderboard.by-context-turn-count-and-speaker-mode.json",
+      "sourceSha256": "31fba3a145de38753d52c987a70332c41de6c7934baf6a9b867e13b5a40e49cb",
+      "localSha256": "31fba3a145de38753d52c987a70332c41de6c7934baf6a9b867e13b5a40e49cb",
+      "sourceBytes": 13288,
+      "localBytes": 13288,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-context-turn-count.json",
+      "local": "evidence/source-reports/leaderboard.by-context-turn-count.json",
+      "sourceSha256": "307707f4322ef0197b54656f6c6ed33f366da0fe429a4c32fd83db3da7ca4485",
+      "localSha256": "307707f4322ef0197b54656f6c6ed33f366da0fe429a4c32fd83db3da7ca4485",
+      "sourceBytes": 6616,
+      "localBytes": 6616,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-language.common-cell.json",
+      "local": "evidence/source-reports/leaderboard.by-language.common-cell.json",
+      "sourceSha256": "01e60c77d3fd1c1743e86bef8b5a8d1a8ac4e6fa2c94ef3212a6985afb776e87",
+      "localSha256": "01e60c77d3fd1c1743e86bef8b5a8d1a8ac4e6fa2c94ef3212a6985afb776e87",
+      "sourceBytes": 5908,
+      "localBytes": 5908,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-language.json",
+      "local": "evidence/source-reports/leaderboard.by-language.json",
+      "sourceSha256": "46da339dd0f5ded912464e3c1627f9f2be1e02d737edb54144f45d9ebada93e1",
+      "localSha256": "46da339dd0f5ded912464e3c1627f9f2be1e02d737edb54144f45d9ebada93e1",
+      "sourceBytes": 19173,
+      "localBytes": 19173,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-primary-phenomenon.json",
+      "local": "evidence/source-reports/leaderboard.by-primary-phenomenon.json",
+      "sourceSha256": "316989cd5bf24d1a7f921a4ef50a114a00a626653e961f41db3ff09aaacc3fa7",
+      "localSha256": "316989cd5bf24d1a7f921a4ef50a114a00a626653e961f41db3ff09aaacc3fa7",
+      "sourceBytes": 22146,
+      "localBytes": 22146,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/leaderboard.by-speaker-mode.json",
+      "local": "evidence/source-reports/leaderboard.by-speaker-mode.json",
+      "sourceSha256": "954bff176415c30e68aa9ab920f94900ad0931b011170c618b170d10d0d86979",
+      "localSha256": "954bff176415c30e68aa9ab920f94900ad0931b011170c618b170d10d0d86979",
+      "sourceBytes": 4414,
+      "localBytes": 4414,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/run-status.json",
+      "local": "evidence/source-reports/run-status.json",
+      "sourceSha256": "134437efbd81368b98b2f1cca0f1886858c3ca8277b00ade6c51f7ccd733a7a7",
+      "localSha256": "134437efbd81368b98b2f1cca0f1886858c3ca8277b00ade6c51f7ccd733a7a7",
+      "sourceBytes": 2855,
+      "localBytes": 2855,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/severity-breakdown.by-language.json",
+      "local": "evidence/source-reports/severity-breakdown.by-language.json",
+      "sourceSha256": "5315a8f15d89bf1ea57ab015097f562a5e67c32134e955563b9329577869a0e1",
+      "localSha256": "5315a8f15d89bf1ea57ab015097f562a5e67c32134e955563b9329577869a0e1",
+      "sourceBytes": 2739,
+      "localBytes": 2739,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/summary-overall.normalized.json",
+      "local": "evidence/source-reports/summary-overall.normalized.json",
+      "sourceSha256": "65838f91c4fee6afd12d11624ac569b66f60fe519f8fd63c9607e84a750a12ba",
+      "localSha256": "65838f91c4fee6afd12d11624ac569b66f60fe519f8fd63c9607e84a750a12ba",
+      "sourceBytes": 1807,
+      "localBytes": 1807,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/summary-overall.penalty.common-cell.json",
+      "local": "evidence/source-reports/summary-overall.penalty.common-cell.json",
+      "sourceSha256": "7e1bc481cf9338ef7b04af2703292cdde2ac4978aa365929778db3a01fed286d",
+      "localSha256": "7e1bc481cf9338ef7b04af2703292cdde2ac4978aa365929778db3a01fed286d",
+      "sourceBytes": 1848,
+      "localBytes": 1848,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/reports/summary-overall.penalty.json",
+      "local": "evidence/source-reports/summary-overall.penalty.json",
+      "sourceSha256": "87763bf1091022e3fdf203ed90265881bfc33d7dedae9ab796dfab31adc7bed8",
+      "localSha256": "87763bf1091022e3fdf203ed90265881bfc33d7dedae9ab796dfab31adc7bed8",
+      "sourceBytes": 1668,
+      "localBytes": 1668,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/translation-failures.jsonl",
+      "local": "evidence/translation-failures.jsonl",
+      "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "localSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceBytes": 0,
+      "localBytes": 0,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/translation-metrics.jsonl",
+      "local": "evidence/translation-metrics.jsonl",
+      "sourceSha256": "b291ce062a66147df1e0d798ff5d21a683d3799df97e1943bfdabe7831d3e8f6",
+      "localSha256": "b291ce062a66147df1e0d798ff5d21a683d3799df97e1943bfdabe7831d3e8f6",
+      "sourceBytes": 6874820,
+      "localBytes": 6874820,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/translations.jsonl",
+      "local": "evidence/translations.jsonl",
+      "sourceSha256": "1e5e6da29b1526ffae091053ad0321b7de68d0fece3afd273b0c14378dd0bc3f",
+      "localSha256": "1e5e6da29b1526ffae091053ad0321b7de68d0fece3afd273b0c14378dd0bc3f",
+      "sourceBytes": 9910240,
+      "localBytes": 9910240,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/asr-fourway-frozen-20260927-001/manifest.json",
+      "local": "inputs/asr/gemini/manifest.json",
+      "sourceSha256": "435aa04ef96c4d90822b4da6926795f57de9192bebadf6fd45bf6e7d2c748a4d",
+      "localSha256": "95a1d0797e00b201827dabbe70aceed424f3bb9babf265601916c9344c19b631",
+      "sourceBytes": 417080,
+      "localBytes": 416107,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/asr-fourway-frozen-20260927-001/translation-inputs.jsonl",
+      "local": "inputs/asr/gemini/translation-inputs.jsonl",
+      "sourceSha256": "46bd6a003de2a6d6c86a4b30382c6512378945c8e6d9c456147746a0308cfadf",
+      "localSha256": "46bd6a003de2a6d6c86a4b30382c6512378945c8e6d9c456147746a0308cfadf",
+      "sourceBytes": 1494543,
+      "localBytes": 1494543,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/asr-funmlt-current-20261107-001/manifest.json",
+      "local": "inputs/asr/local/manifest.json",
+      "sourceSha256": "3f716868ff06dd8a8ad2af8fbf2e0be96ad9a1d9efd4804c0371099d7662fa83",
+      "localSha256": "22264dc4a06e6d249e1e41fdfcab8ad5dcdf2162b28af461391c67f641266264",
+      "sourceBytes": 430138,
+      "localBytes": 428065,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/asr-funmlt-current-20261107-001/translation-inputs.jsonl",
+      "local": "inputs/asr/local/translation-inputs.jsonl",
+      "sourceSha256": "9e76857cebcde54d357b711001c7503f609a25b5af8f3569583b09ce4512a275",
+      "localSha256": "9e76857cebcde54d357b711001c7503f609a25b5af8f3569583b09ce4512a275",
+      "sourceBytes": 379459,
+      "localBytes": 379459,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+      "sourceSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+      "localSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+      "sourceBytes": 1170,
+      "localBytes": 1170,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+      "sourceSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+      "localSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+      "sourceBytes": 702,
+      "localBytes": 702,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+      "sourceSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+      "localSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+      "sourceBytes": 1391,
+      "localBytes": 1391,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+      "sourceSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+      "localSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+      "sourceBytes": 1726,
+      "localBytes": 1726,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+      "sourceSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+      "localSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+      "sourceBytes": 1340,
+      "localBytes": 1340,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/prompts/puripuly-translation-latest.md",
+      "local": "inputs/prompts/puripuly-translation-latest.md",
+      "sourceSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "localSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "sourceBytes": 2779,
+      "localBytes": 2779,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/datasets/gemba-mqm-context-v1/runtime.json",
+      "local": "inputs/runtime.json",
+      "sourceSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "localSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "sourceBytes": 189052,
+      "localBytes": 189052,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/fullstack-9arm-current-20261107-001/manifest.json",
+      "local": "manifest.json",
+      "sourceSha256": "f1bc2f3aaadf5b3c14a619c0793d09305f24a1875a7f691aba5f4ba8feefc309",
+      "localSha256": "f1bc2f3aaadf5b3c14a619c0793d09305f24a1875a7f691aba5f4ba8feefc309",
+      "sourceBytes": 3055,
+      "localBytes": 3055,
+      "transformation": "byte-identical"
+    }
+  ],
+  "exclusions": [
+    "Provider raw payloads and translation-provider-details.jsonl",
+    "Console logs, launch scripts, OAuth/credentials, local server URLs and project/region identifiers",
+    "Source harness and model/ASR/TTS binaries or audio waveforms"
+  ],
+  "limitations": [
+    "Exact source bytes are retained except explicitly mapped sanitized JSON/JSONL. Original source hashes for transformed files cannot be independently reconstructed without the private source; local hashes remain verifiable.",
+    "Source input-fingerprint/lineage hashes are historical claims, not a claim that every upstream run is bundled.",
+    "Rebuild recomputes saved MQM summaries/intersections, not translation, model judgment, ASR inference, or fresh end-to-end latency.",
+    "Six historical cascades retain 3888 saved Astra scores without rejudging; the old judge audit was skipped at the user request. Only the three added arms have 1944 new translations/judgments.",
+    "Saved Fun Q8_0 and Gemini transcript inputs and runtime/model provenance are bundled; raw ASR/provider payloads, binaries and audio are excluded. Gemini recognition is a reused September snapshot, not a new cloud ASR run.",
+    "ASR decode and MT-request latency are separate source measurements, not measured integrated ASR-to-MT latency. Source summary MT percentiles use R7 interpolation; rebuilt metric-capture percentiles use nearest-rank."
+  ]
+}

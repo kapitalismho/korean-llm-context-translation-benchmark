@@ -1,0 +1,233 @@
+{
+  "en": {
+    "gemma4-e4b-qat-q4": {
+      "critical": 0,
+      "major": 38,
+      "minor": 116
+    },
+    "milmmt-4b-native": {
+      "critical": 0,
+      "major": 78,
+      "minor": 111
+    },
+    "gemma-4-26b-openrouter": {
+      "critical": 0,
+      "major": 11,
+      "minor": 48
+    },
+    "google-cloud-translate-basic": {
+      "critical": 0,
+      "major": 51,
+      "minor": 74
+    },
+    "deepl-api": {
+      "critical": 0,
+      "major": 137,
+      "minor": 143
+    },
+    "papago-web": {
+      "critical": 0,
+      "major": 108,
+      "minor": 128
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "critical": 0,
+      "major": 14,
+      "minor": 65
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 147,
+      "minor": 197
+    },
+    "hymt2-7b-q4xl": {
+      "critical": 0,
+      "major": 70,
+      "minor": 131
+    },
+    "gpt6-luna-openrouter": {
+      "critical": 0,
+      "major": 4,
+      "minor": 28
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 57,
+      "minor": 116
+    },
+    "soniox-translate-two-voice": {
+      "critical": 1,
+      "major": 172,
+      "minor": 188
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "critical": 0,
+      "major": 9,
+      "minor": 62
+    },
+    "claude-haiku-5.5-openrouter": {
+      "critical": 0,
+      "major": 27,
+      "minor": 74
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "critical": 0,
+      "major": 23,
+      "minor": 74
+    }
+  },
+  "ja": {
+    "gemma4-e4b-qat-q4": {
+      "critical": 1,
+      "major": 65,
+      "minor": 116
+    },
+    "milmmt-4b-native": {
+      "critical": 1,
+      "major": 100,
+      "minor": 145
+    },
+    "gemma-4-26b-openrouter": {
+      "critical": 0,
+      "major": 17,
+      "minor": 54
+    },
+    "google-cloud-translate-basic": {
+      "critical": 2,
+      "major": 350,
+      "minor": 258
+    },
+    "deepl-api": {
+      "critical": 0,
+      "major": 109,
+      "minor": 143
+    },
+    "papago-web": {
+      "critical": 0,
+      "major": 80,
+      "minor": 117
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "critical": 0,
+      "major": 33,
+      "minor": 68
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 85,
+      "minor": 173
+    },
+    "hymt2-7b-q4xl": {
+      "critical": 0,
+      "major": 62,
+      "minor": 103
+    },
+    "gpt6-luna-openrouter": {
+      "critical": 0,
+      "major": 4,
+      "minor": 17
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 58,
+      "minor": 139
+    },
+    "soniox-translate-two-voice": {
+      "critical": 1,
+      "major": 141,
+      "minor": 136
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "critical": 0,
+      "major": 13,
+      "minor": 47
+    },
+    "claude-haiku-5.5-openrouter": {
+      "critical": 0,
+      "major": 28,
+      "minor": 67
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "critical": 0,
+      "major": 43,
+      "minor": 65
+    }
+  },
+  "zh-Hans": {
+    "gemma4-e4b-qat-q4": {
+      "critical": 0,
+      "major": 73,
+      "minor": 128
+    },
+    "milmmt-4b-native": {
+      "critical": 0,
+      "major": 128,
+      "minor": 156
+    },
+    "gemma-4-26b-openrouter": {
+      "critical": 0,
+      "major": 22,
+      "minor": 59
+    },
+    "google-cloud-translate-basic": {
+      "critical": 0,
+      "major": 81,
+      "minor": 126
+    },
+    "deepl-api": {
+      "critical": 0,
+      "major": 173,
+      "minor": 178
+    },
+    "papago-web": {
+      "critical": 0,
+      "major": 106,
+      "minor": 128
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "critical": 0,
+      "major": 9,
+      "minor": 65
+    },
+    "gemini35-live-translate-two-voice": {
+      "critical": 0,
+      "major": 103,
+      "minor": 203
+    },
+    "hymt2-7b-q4xl": {
+      "critical": 0,
+      "major": 61,
+      "minor": 104
+    },
+    "gpt6-luna-openrouter": {
+      "critical": 0,
+      "major": 5,
+      "minor": 31
+    },
+    "qwen38-live-translate-two-voice": {
+      "critical": 0,
+      "major": 53,
+      "minor": 118
+    },
+    "soniox-translate-two-voice": {
+      "critical": 0,
+      "major": 183,
+      "minor": 160
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "critical": 0,
+      "major": 9,
+      "minor": 41
+    },
+    "claude-haiku-5.5-openrouter": {
+      "critical": 1,
+      "major": 41,
+      "minor": 86
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "critical": 0,
+      "major": 37,
+      "minor": 61
+    }
+  }
+}

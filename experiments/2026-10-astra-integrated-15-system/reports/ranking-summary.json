@@ -1,0 +1,367 @@
+{
+  "runId": "unified-15arm-astra-high-20261017-001",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgeBackend": "codex-oauth",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "benchmarkValid": false,
+  "totalExpected": 9720,
+  "sourceStatusTotalExpected": 9720,
+  "assessedCells": 9703,
+  "commonCellCount": 631,
+  "commonCellCountsByLanguage": {
+    "en": 211,
+    "ja": 211,
+    "zh-Hans": 209
+  },
+  "mixedParticipantPromptCondition": true,
+  "primaryIsMatchedComparison": false,
+  "primarySelection": {
+    "text": "12 text systems retain their unfiltered 631 all-system common source-language cells each.",
+    "speech": "Each of the 3 speech systems uses its own full-grid cells with available recognition, unrounded current-utterance CER <= 0.05, successful translation and status-ok MQM judgment.",
+    "comparison": "Mixed denominators and sample composition; not an all-15-system matched comparison. No context-CER requirement or shared clean intersection.",
+    "cerMethod": "Unicode-codepoint Levenshtein / trimmed reference codepoint length; trim only, no other normalization.",
+    "fullGridSpeechCells": 1944,
+    "selectedSpeechCells": 867,
+    "selectedObservations": 8439,
+    "selectedCellsReport": "reports/primary-selected-cells.jsonl",
+    "unfilteredAudit": "commonCellRanking and availableCellRanking retain the unfiltered historical summaries."
+  },
+  "primaryRanking": [
+    {
+      "rank": 1,
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.18858954041204437,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 2,
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.45166402535657685,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 3,
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.6386687797147385,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 4,
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.7274167987321711,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 5,
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.0903328050713155,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 6,
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 1.12202852614897,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 7,
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.167832167832168,
+      "samples": 286,
+      "condition": "own-current-cer-le5-successful"
+    },
+    {
+      "rank": 8,
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 1.9270998415213947,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 9,
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 1.9762282091917591,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 10,
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 2.784469096671949,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 11,
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 2.96875,
+      "samples": 224,
+      "condition": "own-current-cer-le5-successful"
+    },
+    {
+      "rank": 12,
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.007923930269414,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 13,
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 3.5014005602240896,
+      "samples": 357,
+      "condition": "own-current-cer-le5-successful"
+    },
+    {
+      "rank": 14,
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.9381933438985737,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    },
+    {
+      "rank": 15,
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 4.4770206022187,
+      "samples": 631,
+      "condition": "unfiltered-all-system-common-631"
+    }
+  ],
+  "commonCellRanking": [
+    {
+      "rank": 1,
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.18858954041204437,
+      "samples": 631
+    },
+    {
+      "rank": 2,
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.45166402535657685,
+      "samples": 631
+    },
+    {
+      "rank": 3,
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.6386687797147385,
+      "samples": 631
+    },
+    {
+      "rank": 4,
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.7274167987321711,
+      "samples": 631
+    },
+    {
+      "rank": 5,
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.0903328050713155,
+      "samples": 631
+    },
+    {
+      "rank": 6,
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 1.12202852614897,
+      "samples": 631
+    },
+    {
+      "rank": 7,
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.8462757527733755,
+      "samples": 631
+    },
+    {
+      "rank": 8,
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 1.9270998415213947,
+      "samples": 631
+    },
+    {
+      "rank": 9,
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 1.9762282091917591,
+      "samples": 631
+    },
+    {
+      "rank": 10,
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 2.784469096671949,
+      "samples": 631
+    },
+    {
+      "rank": 11,
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.007923930269414,
+      "samples": 631
+    },
+    {
+      "rank": 12,
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 3.464342313787639,
+      "samples": 631
+    },
+    {
+      "rank": 13,
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.9381933438985737,
+      "samples": 631
+    },
+    {
+      "rank": 14,
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 4.4770206022187,
+      "samples": 631
+    },
+    {
+      "rank": 15,
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.616481774960381,
+      "samples": 631
+    }
+  ],
+  "availableCellRanking": [
+    {
+      "rank": 1,
+      "participant_id": "gpt6-luna-openrouter",
+      "participant_display_name": "GPT-6 Luna (OpenRouter)",
+      "mean_penalty": 0.2175925925925926,
+      "samples": 648
+    },
+    {
+      "rank": 2,
+      "participant_id": "deepseek-v4.1-flash-openrouter",
+      "participant_display_name": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "mean_penalty": 0.470679012345679,
+      "samples": 648
+    },
+    {
+      "rank": 3,
+      "participant_id": "gemma-4-26b-openrouter",
+      "participant_display_name": "Gemma 4 26B via OpenRouter",
+      "mean_penalty": 0.6342592592592593,
+      "samples": 648
+    },
+    {
+      "rank": 4,
+      "participant_id": "deepseek-v4-flash-0731-openrouter",
+      "participant_display_name": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "mean_penalty": 0.7376543209876543,
+      "samples": 648
+    },
+    {
+      "rank": 5,
+      "participant_id": "index-translate-35b-a3b-free-api-production",
+      "participant_display_name": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "mean_penalty": 1.103395061728395,
+      "samples": 648
+    },
+    {
+      "rank": 6,
+      "participant_id": "claude-haiku-5.5-openrouter",
+      "participant_display_name": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "mean_penalty": 1.1296296296296295,
+      "samples": 648
+    },
+    {
+      "rank": 7,
+      "participant_id": "qwen38-live-translate-two-voice",
+      "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "mean_penalty": 1.8719135802469136,
+      "samples": 648
+    },
+    {
+      "rank": 8,
+      "participant_id": "gemma4-e4b-qat-q4",
+      "participant_display_name": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "mean_penalty": 1.9521604938271604,
+      "samples": 648
+    },
+    {
+      "rank": 9,
+      "participant_id": "hymt2-7b-q4xl",
+      "participant_display_name": "Hy-MT2 7B",
+      "mean_penalty": 2.0108024691358026,
+      "samples": 648
+    },
+    {
+      "rank": 10,
+      "participant_id": "papago-web",
+      "participant_display_name": "Papago Web",
+      "mean_penalty": 2.8441358024691357,
+      "samples": 648
+    },
+    {
+      "rank": 11,
+      "participant_id": "milmmt-4b-native",
+      "participant_display_name": "MiLMMT 46-4B X0 (native)",
+      "mean_penalty": 3.0354938271604937,
+      "samples": 648
+    },
+    {
+      "rank": 12,
+      "participant_id": "gemini35-live-translate-two-voice",
+      "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "mean_penalty": 3.5125,
+      "samples": 640
+    },
+    {
+      "rank": 13,
+      "participant_id": "deepl-api",
+      "participant_display_name": "DeepL API",
+      "mean_penalty": 3.9736024844720497,
+      "samples": 644
+    },
+    {
+      "rank": 14,
+      "participant_id": "google-cloud-translate-basic",
+      "participant_display_name": "Google Cloud Translation Basic",
+      "mean_penalty": 4.503086419753086,
+      "samples": 648
+    },
+    {
+      "rank": 15,
+      "participant_id": "soniox-translate-two-voice",
+      "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "mean_penalty": 4.687402799377916,
+      "samples": 643
+    }
+  ],
+  "noProviderCalls": true
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "participant_id": "gpt6luna-none-asr-gemini35",
+    "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+    "mean_penalty": 0.6078740157480315,
+    "samples": 635
+  },
+  {
+    "participant_id": "gemma26b-asr-qwen17",
+    "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+    "mean_penalty": 1.3196850393700787,
+    "samples": 635
+  },
+  {
+    "participant_id": "gemma26b-asr-gemini35",
+    "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+    "mean_penalty": 1.0834645669291338,
+    "samples": 635
+  },
+  {
+    "participant_id": "gemma-asr-soniox-pure-stt-v5",
+    "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+    "mean_penalty": 1.316535433070866,
+    "samples": 635
+  },
+  {
+    "participant_id": "luna-asr-soniox-pure-stt-v5",
+    "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+    "mean_penalty": 0.7952755905511811,
+    "samples": 635
+  },
+  {
+    "participant_id": "gemma26b-asr-funmlt-q8-current",
+    "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+    "mean_penalty": 1.494488188976378,
+    "samples": 635
+  },
+  {
+    "participant_id": "index35b-asr-funmlt-q8-current",
+    "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+    "mean_penalty": 2.1543307086614174,
+    "samples": 635
+  },
+  {
+    "participant_id": "index35b-asr-gemini35",
+    "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+    "mean_penalty": 1.5669291338582678,
+    "samples": 635
+  },
+  {
+    "participant_id": "gemini35-live-translate-two-voice",
+    "participant_display_name": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+    "mean_penalty": 3.525984251968504,
+    "samples": 635
+  },
+  {
+    "participant_id": "qwen38-live-translate-two-voice",
+    "participant_display_name": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+    "mean_penalty": 1.858267716535433,
+    "samples": 635
+  },
+  {
+    "participant_id": "soniox-translate-two-voice",
+    "participant_display_name": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+    "mean_penalty": 4.6645669291338585,
+    "samples": 635
+  }
+]

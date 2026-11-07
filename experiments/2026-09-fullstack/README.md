@@ -1,4 +1,6 @@
-# Main Experiment 2 — Full-Stack Translation
+# Historical Experiment — September 2026 Nine-Pipeline Full-Stack Comparison
+
+Superseded as the current full-stack benchmark by the [October Astra nine-system publication](../2026-10-astra-fullstack-9-system/). This historical nine-system comparison retains its Gemini judgments and 618-cell intersection, distinct from the current Astra comparison's 635 shared cells.
 
 Saved speech-input → translated-text quality for **six ASR + LLM cascades and three direct speech translators**. The direct speech observations are the same ones used in [Main Experiment 1](../2026-09-integrated-15-system/README.md), not additional runs.
 

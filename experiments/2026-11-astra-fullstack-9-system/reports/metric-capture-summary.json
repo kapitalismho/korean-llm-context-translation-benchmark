@@ -1,0 +1,134 @@
+{
+  "scope": "Historical captured per-request translation/judge latency only; not fresh end-to-end/ASR/TTS latency or a controlled speed comparison. Missing metric rows remain missing.",
+  "quantiles": "nearest-rank",
+  "translation": {
+    "gpt6luna-none-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1594.6064814814815,
+      "p50LatencyMs": 1439,
+      "p95LatencyMs": 2450
+    },
+    "gemma26b-asr-qwen06": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 787.9675925925926,
+      "p50LatencyMs": 750,
+      "p95LatencyMs": 1215
+    },
+    "gemma26b-asr-qwen17": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 785.6064814814815,
+      "p50LatencyMs": 742,
+      "p95LatencyMs": 1246
+    },
+    "gemma26b-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 799.4274691358024,
+      "p50LatencyMs": 754,
+      "p95LatencyMs": 1291
+    },
+    "gemma-asr-soniox-pure-stt-v5": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1143.9783950617284,
+      "p50LatencyMs": 1000,
+      "p95LatencyMs": 2076
+    },
+    "luna-asr-soniox-pure-stt-v5": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1510.9475308641975,
+      "p50LatencyMs": 1434,
+      "p95LatencyMs": 2078
+    },
+    "gemma26b-asr-funmlt-q8-current": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 690.5277777777778,
+      "p50LatencyMs": 627,
+      "p95LatencyMs": 1013
+    },
+    "index35b-asr-funmlt-q8-current": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1063.9506172839506,
+      "p50LatencyMs": 944,
+      "p95LatencyMs": 1865
+    },
+    "index35b-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1054.0478395061727,
+      "p50LatencyMs": 932,
+      "p95LatencyMs": 2040
+    }
+  },
+  "judge": {
+    "gpt6luna-none-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4112.695987654321,
+      "p50LatencyMs": 3377,
+      "p95LatencyMs": 7918
+    },
+    "gemma26b-asr-qwen06": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4370.018518518518,
+      "p50LatencyMs": 4073,
+      "p95LatencyMs": 8023
+    },
+    "gemma26b-asr-qwen17": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4430.865740740741,
+      "p50LatencyMs": 3749,
+      "p95LatencyMs": 7948
+    },
+    "gemma26b-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4479.483024691358,
+      "p50LatencyMs": 3626,
+      "p95LatencyMs": 7993
+    },
+    "gemma-asr-soniox-pure-stt-v5": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 3968.0231481481483,
+      "p50LatencyMs": 3578,
+      "p95LatencyMs": 7500
+    },
+    "luna-asr-soniox-pure-stt-v5": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 3562.2376543209875,
+      "p50LatencyMs": 3168,
+      "p95LatencyMs": 6777
+    },
+    "gemma26b-asr-funmlt-q8-current": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4019.2746913580245,
+      "p50LatencyMs": 3694,
+      "p95LatencyMs": 7532
+    },
+    "index35b-asr-funmlt-q8-current": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4125.1373456790125,
+      "p50LatencyMs": 3731,
+      "p95LatencyMs": 7690
+    },
+    "index35b-asr-gemini35": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4026.162037037037,
+      "p50LatencyMs": 3672,
+      "p95LatencyMs": 7612
+    }
+  }
+}

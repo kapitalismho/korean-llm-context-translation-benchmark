@@ -1,0 +1,218 @@
+{
+  "scope": "Historical captured per-request translation/judge latency only; not fresh end-to-end/ASR/TTS latency or a controlled speed comparison. Missing metric rows remain missing.",
+  "quantiles": "nearest-rank",
+  "translation": {
+    "gemma4-e4b-qat-q4": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 407.06635802469134,
+      "p50LatencyMs": 363,
+      "p95LatencyMs": 738
+    },
+    "milmmt-4b-native": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 566.5046296296297,
+      "p50LatencyMs": 505,
+      "p95LatencyMs": 1083
+    },
+    "gemma-4-26b-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 726.0478395061729,
+      "p50LatencyMs": 613,
+      "p95LatencyMs": 1135
+    },
+    "google-cloud-translate-basic": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 198.25154320987653,
+      "p50LatencyMs": 187,
+      "p95LatencyMs": 297
+    },
+    "deepl-api": {
+      "capturedRows": 644,
+      "measuredLatencies": 644,
+      "meanLatencyMs": 429.7919254658385,
+      "p50LatencyMs": 375,
+      "p95LatencyMs": 736
+    },
+    "papago-web": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 348.93163580246994,
+      "p50LatencyMs": 330.2,
+      "p95LatencyMs": 565
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 921.6728395061729,
+      "p50LatencyMs": 833,
+      "p95LatencyMs": 1539
+    },
+    "gemini35-live-translate-two-voice": {
+      "capturedRows": 640,
+      "measuredLatencies": 640,
+      "meanLatencyMs": 37684.00625,
+      "p50LatencyMs": 33044,
+      "p95LatencyMs": 75817
+    },
+    "hymt2-7b-q4xl": {
+      "capturedRows": 0,
+      "measuredLatencies": 0,
+      "meanLatencyMs": null,
+      "p50LatencyMs": null,
+      "p95LatencyMs": null
+    },
+    "gpt6-luna-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1260.2654320987654,
+      "p50LatencyMs": 1189,
+      "p95LatencyMs": 1802
+    },
+    "qwen38-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 32915.60648148148,
+      "p50LatencyMs": 28418,
+      "p95LatencyMs": 68117
+    },
+    "soniox-translate-two-voice": {
+      "capturedRows": 643,
+      "measuredLatencies": 643,
+      "meanLatencyMs": 33995.7698289269,
+      "p50LatencyMs": 29291,
+      "p95LatencyMs": 69404
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 481.77314814814815,
+      "p50LatencyMs": 446,
+      "p95LatencyMs": 699
+    },
+    "claude-haiku-5.5-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1376.5262345679012,
+      "p50LatencyMs": 1328,
+      "p95LatencyMs": 1780
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 297.712962962963,
+      "p50LatencyMs": 281,
+      "p95LatencyMs": 429
+    }
+  },
+  "judge": {
+    "gemma4-e4b-qat-q4": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6067.770061728395,
+      "p50LatencyMs": 5427,
+      "p95LatencyMs": 11812
+    },
+    "milmmt-4b-native": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5903.182098765432,
+      "p50LatencyMs": 5232,
+      "p95LatencyMs": 10644
+    },
+    "gemma-4-26b-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4539.276234567901,
+      "p50LatencyMs": 3941,
+      "p95LatencyMs": 9471
+    },
+    "google-cloud-translate-basic": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6113.222222222223,
+      "p50LatencyMs": 5731,
+      "p95LatencyMs": 10644
+    },
+    "deepl-api": {
+      "capturedRows": 644,
+      "measuredLatencies": 644,
+      "meanLatencyMs": 6112.01397515528,
+      "p50LatencyMs": 5641,
+      "p95LatencyMs": 10142
+    },
+    "papago-web": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6216.067901234568,
+      "p50LatencyMs": 5681,
+      "p95LatencyMs": 10654
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4628.83950617284,
+      "p50LatencyMs": 4100,
+      "p95LatencyMs": 9859
+    },
+    "gemini35-live-translate-two-voice": {
+      "capturedRows": 640,
+      "measuredLatencies": 640,
+      "meanLatencyMs": 6264.3640625,
+      "p50LatencyMs": 5957,
+      "p95LatencyMs": 11143
+    },
+    "hymt2-7b-q4xl": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5422.657407407408,
+      "p50LatencyMs": 4778,
+      "p95LatencyMs": 9854
+    },
+    "gpt6-luna-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4035.4598765432097,
+      "p50LatencyMs": 3463,
+      "p95LatencyMs": 8306
+    },
+    "qwen38-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5297.429012345679,
+      "p50LatencyMs": 4850,
+      "p95LatencyMs": 9462
+    },
+    "soniox-translate-two-voice": {
+      "capturedRows": 643,
+      "measuredLatencies": 643,
+      "meanLatencyMs": 6168.203732503888,
+      "p50LatencyMs": 5636,
+      "p95LatencyMs": 10614
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4213.049382716049,
+      "p50LatencyMs": 3624,
+      "p95LatencyMs": 7953
+    },
+    "claude-haiku-5.5-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4766.243827160494,
+      "p50LatencyMs": 4108,
+      "p95LatencyMs": 8916
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 3697.746913580247,
+      "p50LatencyMs": 3278,
+      "p95LatencyMs": 6902
+    }
+  }
+}

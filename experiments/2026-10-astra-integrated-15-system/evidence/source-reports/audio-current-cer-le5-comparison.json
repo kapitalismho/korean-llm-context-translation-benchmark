@@ -1,0 +1,1337 @@
+{
+  "runId": "unified-15arm-astra-high-20261017-001",
+  "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+  "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "judge": {
+    "backend": "codex-oauth",
+    "modelId": "gpt-6-astra-effort-high"
+  },
+  "method": {
+    "currentCer": "Unicode codepoint Levenshtein / trimmed reference codepoint length; trim-only; inclusive <= 0.05",
+    "transcript": "Gemini input_transcription_events accumulated per turn with accumulateTranscript; finalized single-turn events also supported",
+    "score": "status-ok MQM summary.total_penalty; conditional clean-current subset, not an ASR-free translation score",
+    "paired": "Both audio and comparator status-ok on exactly the same current-clean cells, per comparator",
+    "reference": "local runtime.json currentSource; offline CER only; never submitted as translation input",
+    "threshold": 0.05,
+    "inclusive": true,
+    "crossModelComparison": "Three-way intersection on sourceId and target language; all three native current CER<=0.05 and status-ok Astra score",
+    "coverageDenominator": "648 expected source-language sessions per audio model; translation failures retained as failures and excluded from CER-clean selection",
+    "notAsrFree": "Current CER <=5% permits residual errors and does not constrain prior-context recognition; filtered subsets also change sample difficulty.",
+    "textComparators": "Each text participant paired with the first native audio model on the three-native-model current-clean intersection; both saved scores status-ok, with a per-comparator denominator.",
+    "allParticipantsCommonCleanRanking": "All 15 participants on exactly the same subset of three-native-model current-clean cells with saved status-ok translation/judge coverage for every participant; ascending mean MQM penalty. Text models receive no CER or recognition measurement."
+  },
+  "perModel": [
+    {
+      "participantId": "gemini35-live-translate-two-voice",
+      "expected": 648,
+      "translated": 640,
+      "recognitionAvailable": 640,
+      "retained": 224,
+      "retainedFractionOfExpected": 0.345679012345679,
+      "fullObservedPenalty": 3.5125,
+      "filteredPenalty": 2.96875,
+      "meanCurrentCerAvailable": 0.11211112453299987,
+      "contextAlsoLe5": {
+        "expectedCells": 91,
+        "translatedCells": 91,
+        "failedTranslationCells": 0,
+        "missingTranslationCells": 0,
+        "judgedOkCells": 91,
+        "failedJudgeCells": 0,
+        "missingJudgeCells": 0,
+        "meanPenalty": 3.4505494505494507
+      },
+      "language": {
+        "en": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 214,
+            "failedTranslationCells": 2,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 214,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 4.355140186915888
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 79,
+            "translatedCells": 79,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 79,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 4.379746835443038
+          }
+        },
+        "ja": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 213,
+            "failedTranslationCells": 3,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 213,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 2.807511737089202
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 67,
+            "translatedCells": 67,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 67,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.492537313432836
+          }
+        },
+        "zh-Hans": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 213,
+            "failedTranslationCells": 3,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 213,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 3.3708920187793425
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 78,
+            "translatedCells": 78,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 78,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 2.8076923076923075
+          }
+        }
+      }
+    },
+    {
+      "participantId": "qwen38-live-translate-two-voice",
+      "expected": 648,
+      "translated": 648,
+      "recognitionAvailable": 648,
+      "retained": 286,
+      "retainedFractionOfExpected": 0.44135802469135804,
+      "fullObservedPenalty": 1.8719135802469136,
+      "filteredPenalty": 1.167832167832168,
+      "meanCurrentCerAvailable": 0.08944419092139894,
+      "contextAlsoLe5": {
+        "expectedCells": 125,
+        "translatedCells": 125,
+        "failedTranslationCells": 0,
+        "missingTranslationCells": 0,
+        "judgedOkCells": 125,
+        "failedJudgeCells": 0,
+        "missingJudgeCells": 0,
+        "meanPenalty": 0.872
+      },
+      "language": {
+        "en": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 216,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 216,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.8564814814814814
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 95,
+            "translatedCells": 95,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 95,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.3263157894736841
+          }
+        },
+        "ja": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 216,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 216,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.9861111111111112
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 93,
+            "translatedCells": 93,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 93,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.4623655913978495
+          }
+        },
+        "zh-Hans": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 216,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 216,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 1.7731481481481481
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 98,
+            "translatedCells": 98,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 98,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 0.7346938775510204
+          }
+        }
+      }
+    },
+    {
+      "participantId": "soniox-translate-two-voice",
+      "expected": 648,
+      "translated": 643,
+      "recognitionAvailable": 643,
+      "retained": 357,
+      "retainedFractionOfExpected": 0.5509259259259259,
+      "fullObservedPenalty": 4.687402799377916,
+      "filteredPenalty": 3.5014005602240896,
+      "meanCurrentCerAvailable": 0.07083414446484848,
+      "contextAlsoLe5": {
+        "expectedCells": 232,
+        "translatedCells": 232,
+        "failedTranslationCells": 0,
+        "missingTranslationCells": 0,
+        "judgedOkCells": 232,
+        "failedJudgeCells": 0,
+        "missingJudgeCells": 0,
+        "meanPenalty": 3.7413793103448274
+      },
+      "language": {
+        "en": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 215,
+            "failedTranslationCells": 1,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 215,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 4.9906976744186045
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 116,
+            "translatedCells": 116,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 116,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 3.4827586206896552
+          }
+        },
+        "ja": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 214,
+            "failedTranslationCells": 2,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 214,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 4.046728971962617
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 123,
+            "translatedCells": 123,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 123,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 3.016260162601626
+          }
+        },
+        "zh-Hans": {
+          "e2e": {
+            "expectedCells": 216,
+            "translatedCells": 214,
+            "failedTranslationCells": 2,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 214,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 5.0233644859813085
+          },
+          "currentCleanLe5Inclusive": {
+            "expectedCells": 118,
+            "translatedCells": 118,
+            "failedTranslationCells": 0,
+            "missingTranslationCells": 0,
+            "judgedOkCells": 118,
+            "failedJudgeCells": 0,
+            "missingJudgeCells": 0,
+            "meanPenalty": 4.02542372881356
+          }
+        }
+      }
+    }
+  ],
+  "threeModelJointClean": {
+    "cells": 105,
+    "byLanguage": {
+      "en": 37,
+      "ja": 29,
+      "zh-Hans": 39
+    },
+    "models": [
+      {
+        "participantId": "gemini35-live-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 2.914285714285714,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 4.4324324324324325
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.4137931034482758
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 2.58974358974359
+          }
+        }
+      },
+      {
+        "participantId": "qwen38-live-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 1.0952380952380953,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.2162162162162162
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.1379310344827587
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.9487179487179487
+          }
+        }
+      },
+      {
+        "participantId": "soniox-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 3.2285714285714286,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 3.1621621621621623
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 2.4827586206896552
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 3.8461538461538463
+          }
+        }
+      }
+    ]
+  },
+  "pairwiseJointClean": [
+    {
+      "cells": 135,
+      "byLanguage": {
+        "en": 46,
+        "ja": 40,
+        "zh-Hans": 49
+      },
+      "models": [
+        {
+          "participantId": "gemini35-live-translate-two-voice",
+          "samples": 135,
+          "meanPenalty": 2.977777777777778,
+          "byLanguage": {
+            "en": {
+              "cells": 46,
+              "meanPenalty": 4.695652173913044
+            },
+            "ja": {
+              "cells": 40,
+              "meanPenalty": 1.475
+            },
+            "zh-Hans": {
+              "cells": 49,
+              "meanPenalty": 2.5918367346938775
+            }
+          }
+        },
+        {
+          "participantId": "qwen38-live-translate-two-voice",
+          "samples": 135,
+          "meanPenalty": 1.0592592592592593,
+          "byLanguage": {
+            "en": {
+              "cells": 46,
+              "meanPenalty": 1.2826086956521738
+            },
+            "ja": {
+              "cells": 40,
+              "meanPenalty": 0.925
+            },
+            "zh-Hans": {
+              "cells": 49,
+              "meanPenalty": 0.9591836734693877
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cells": 158,
+      "byLanguage": {
+        "en": 54,
+        "ja": 47,
+        "zh-Hans": 57
+      },
+      "models": [
+        {
+          "participantId": "gemini35-live-translate-two-voice",
+          "samples": 158,
+          "meanPenalty": 2.9430379746835444,
+          "byLanguage": {
+            "en": {
+              "cells": 54,
+              "meanPenalty": 4.388888888888889
+            },
+            "ja": {
+              "cells": 47,
+              "meanPenalty": 1.5106382978723405
+            },
+            "zh-Hans": {
+              "cells": 57,
+              "meanPenalty": 2.754385964912281
+            }
+          }
+        },
+        {
+          "participantId": "soniox-translate-two-voice",
+          "samples": 158,
+          "meanPenalty": 3.6202531645569622,
+          "byLanguage": {
+            "en": {
+              "cells": 54,
+              "meanPenalty": 3.5925925925925926
+            },
+            "ja": {
+              "cells": 47,
+              "meanPenalty": 2.6808510638297873
+            },
+            "zh-Hans": {
+              "cells": 57,
+              "meanPenalty": 4.421052631578948
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cells": 219,
+      "byLanguage": {
+        "en": 73,
+        "ja": 72,
+        "zh-Hans": 74
+      },
+      "models": [
+        {
+          "participantId": "qwen38-live-translate-two-voice",
+          "samples": 219,
+          "meanPenalty": 1.0456621004566211,
+          "byLanguage": {
+            "en": {
+              "cells": 73,
+              "meanPenalty": 1.0410958904109588
+            },
+            "ja": {
+              "cells": 72,
+              "meanPenalty": 1.3611111111111112
+            },
+            "zh-Hans": {
+              "cells": 74,
+              "meanPenalty": 0.7432432432432432
+            }
+          }
+        },
+        {
+          "participantId": "soniox-translate-two-voice",
+          "samples": 219,
+          "meanPenalty": 3.26027397260274,
+          "byLanguage": {
+            "en": {
+              "cells": 73,
+              "meanPenalty": 3.315068493150685
+            },
+            "ja": {
+              "cells": 72,
+              "meanPenalty": 2.861111111111111
+            },
+            "zh-Hans": {
+              "cells": 74,
+              "meanPenalty": 3.5945945945945947
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "fullJudgedThreeModelCommon": {
+    "cells": 635,
+    "byLanguage": {
+      "en": 213,
+      "ja": 211,
+      "zh-Hans": 211
+    },
+    "models": [
+      {
+        "participantId": "gemini35-live-translate-two-voice",
+        "samples": 635,
+        "meanPenalty": 3.525984251968504,
+        "byLanguage": {
+          "en": {
+            "cells": 213,
+            "meanPenalty": 4.370892018779343
+          },
+          "ja": {
+            "cells": 211,
+            "meanPenalty": 2.8341232227488153
+          },
+          "zh-Hans": {
+            "cells": 211,
+            "meanPenalty": 3.3649289099526065
+          }
+        }
+      },
+      {
+        "participantId": "qwen38-live-translate-two-voice",
+        "samples": 635,
+        "meanPenalty": 1.858267716535433,
+        "byLanguage": {
+          "en": {
+            "cells": 213,
+            "meanPenalty": 1.8215962441314555
+          },
+          "ja": {
+            "cells": 211,
+            "meanPenalty": 1.95260663507109
+          },
+          "zh-Hans": {
+            "cells": 211,
+            "meanPenalty": 1.8009478672985781
+          }
+        }
+      },
+      {
+        "participantId": "soniox-translate-two-voice",
+        "samples": 635,
+        "meanPenalty": 4.6645669291338585,
+        "byLanguage": {
+          "en": {
+            "cells": 213,
+            "meanPenalty": 4.976525821596244
+          },
+          "ja": {
+            "cells": 211,
+            "meanPenalty": 4.04739336492891
+          },
+          "zh-Hans": {
+            "cells": 211,
+            "meanPenalty": 4.966824644549763
+          }
+        }
+      }
+    ]
+  },
+  "audioHashComparability": {
+    "comparedCells": 635,
+    "currentHashKnownAll": 635,
+    "currentHashSameAll": 635,
+    "allTurnHashesKnownAll": 635,
+    "allTurnHashesSameAll": 635
+  },
+  "supplementalCurrentAndContextJointClean": {
+    "cells": 24,
+    "byLanguage": {
+      "en": 11,
+      "ja": 6,
+      "zh-Hans": 7
+    },
+    "models": [
+      {
+        "participantId": "gemini35-live-translate-two-voice",
+        "samples": 24,
+        "meanPenalty": 3.125,
+        "byLanguage": {
+          "en": {
+            "cells": 11,
+            "meanPenalty": 3.5454545454545454
+          },
+          "ja": {
+            "cells": 6,
+            "meanPenalty": 2.8333333333333335
+          },
+          "zh-Hans": {
+            "cells": 7,
+            "meanPenalty": 2.7142857142857144
+          }
+        }
+      },
+      {
+        "participantId": "qwen38-live-translate-two-voice",
+        "samples": 24,
+        "meanPenalty": 0.16666666666666666,
+        "byLanguage": {
+          "en": {
+            "cells": 11,
+            "meanPenalty": 0.18181818181818182
+          },
+          "ja": {
+            "cells": 6,
+            "meanPenalty": 0
+          },
+          "zh-Hans": {
+            "cells": 7,
+            "meanPenalty": 0.2857142857142857
+          }
+        }
+      },
+      {
+        "participantId": "soniox-translate-two-voice",
+        "samples": 24,
+        "meanPenalty": 3.2083333333333335,
+        "byLanguage": {
+          "en": {
+            "cells": 11,
+            "meanPenalty": 2.1818181818181817
+          },
+          "ja": {
+            "cells": 6,
+            "meanPenalty": 2.6666666666666665
+          },
+          "zh-Hans": {
+            "cells": 7,
+            "meanPenalty": 5.285714285714286
+          }
+        }
+      }
+    ]
+  },
+  "threeModelJointCleanCellKeys": [
+    "ctx1-single-use-referent_resolution-003::en",
+    "ctx1-single-use-referent_resolution-003::ja",
+    "ctx1-single-use-referent_resolution-003::zh-Hans",
+    "ctx1-single-use-ellipsis_completion-002::ja",
+    "ctx1-single-use-ellipsis_completion-002::zh-Hans",
+    "ctx1-single-use-sense_disambiguation-003::en",
+    "ctx1-single-use-sense_disambiguation-003::ja",
+    "ctx1-single-use-sense_disambiguation-003::zh-Hans",
+    "ctx1-single-use-pragmatic_intent_resolution-002::en",
+    "ctx1-single-use-register_carryover-002::en",
+    "ctx1-single-use-register_carryover-002::ja",
+    "ctx1-single-use-register_carryover-002::zh-Hans",
+    "ctx1-single-use-register_carryover-004::ja",
+    "ctx1-single-use-register_carryover-004::zh-Hans",
+    "ctx1-single-use-temporal_or_causal_linkage-001::en",
+    "ctx1-single-use-temporal_or_causal_linkage-001::ja",
+    "ctx1-single-use-temporal_or_causal_linkage-001::zh-Hans",
+    "ctx1-single-use-temporal_or_causal_linkage-002::en",
+    "ctx1-single-ignore-topic_shift_independence-001::en",
+    "ctx1-single-ignore-topic_shift_independence-001::ja",
+    "ctx1-single-ignore-false_lead_trap-001::en",
+    "ctx1-single-ignore-false_lead_trap-001::ja",
+    "ctx1-single-ignore-false_lead_trap-001::zh-Hans",
+    "ctx1-single-ignore-metadata_nonliteral_resistance-001::zh-Hans",
+    "ctx1-dyadic-use-referent_resolution-001::en",
+    "ctx1-dyadic-use-referent_resolution-001::ja",
+    "ctx1-dyadic-use-referent_resolution-001::zh-Hans",
+    "ctx1-dyadic-use-sense_disambiguation-004::en",
+    "ctx1-dyadic-use-sense_disambiguation-004::ja",
+    "ctx1-dyadic-use-sense_disambiguation-004::zh-Hans",
+    "ctx1-dyadic-use-register_carryover-004::en",
+    "ctx1-dyadic-use-register_carryover-004::ja",
+    "ctx1-dyadic-use-register_carryover-004::zh-Hans",
+    "ctx1-dyadic-use-temporal_or_causal_linkage-001::en",
+    "ctx1-dyadic-use-temporal_or_causal_linkage-001::ja",
+    "ctx1-dyadic-use-temporal_or_causal_linkage-001::zh-Hans",
+    "ctx1-dyadic-use-temporal_or_causal_linkage-002::en",
+    "ctx1-dyadic-ignore-topic_shift_independence-002::zh-Hans",
+    "ctx1-dyadic-ignore-stale_context_resistance-003::en",
+    "ctx1-dyadic-ignore-stale_context_resistance-003::ja",
+    "ctx1-dyadic-ignore-stale_context_resistance-003::zh-Hans",
+    "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003::en",
+    "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+    "ctx2-single-use-referent_resolution-004::en",
+    "ctx2-single-use-referent_resolution-004::zh-Hans",
+    "ctx2-single-use-sense_disambiguation-004::en",
+    "ctx2-single-use-sense_disambiguation-004::ja",
+    "ctx2-single-use-pragmatic_intent_resolution-004::ja",
+    "ctx2-single-use-register_carryover-002::en",
+    "ctx2-single-use-register_carryover-003::zh-Hans",
+    "ctx2-single-use-register_carryover-004::ja",
+    "ctx2-single-use-register_carryover-004::zh-Hans",
+    "ctx2-single-use-temporal_or_causal_linkage-001::en",
+    "ctx2-single-use-temporal_or_causal_linkage-001::ja",
+    "ctx2-single-use-temporal_or_causal_linkage-001::zh-Hans",
+    "ctx2-single-use-temporal_or_causal_linkage-003::en",
+    "ctx2-single-use-temporal_or_causal_linkage-004::zh-Hans",
+    "ctx2-single-ignore-topic_shift_independence-002::en",
+    "ctx2-single-ignore-topic_shift_independence-003::ja",
+    "ctx2-single-ignore-topic_shift_independence-003::zh-Hans",
+    "ctx2-single-ignore-false_lead_trap-001::en",
+    "ctx2-single-ignore-false_lead_trap-001::ja",
+    "ctx2-single-ignore-stale_context_resistance-002::en",
+    "ctx2-single-ignore-stale_context_resistance-002::zh-Hans",
+    "ctx2-single-ignore-metadata_nonliteral_resistance-003::en",
+    "ctx2-single-ignore-metadata_nonliteral_resistance-003::ja",
+    "ctx2-single-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+    "ctx2-dyadic-use-sense_disambiguation-001::en",
+    "ctx2-dyadic-use-sense_disambiguation-001::ja",
+    "ctx2-dyadic-use-sense_disambiguation-001::zh-Hans",
+    "ctx2-dyadic-use-sense_disambiguation-004::en",
+    "ctx2-dyadic-use-sense_disambiguation-004::ja",
+    "ctx2-dyadic-use-sense_disambiguation-004::zh-Hans",
+    "ctx2-dyadic-use-pragmatic_intent_resolution-004::en",
+    "ctx2-dyadic-use-pragmatic_intent_resolution-004::ja",
+    "ctx2-dyadic-use-pragmatic_intent_resolution-004::zh-Hans",
+    "ctx2-dyadic-ignore-topic_shift_independence-003::zh-Hans",
+    "ctx2-dyadic-ignore-false_lead_trap-001::en",
+    "ctx2-dyadic-ignore-false_lead_trap-001::ja",
+    "ctx2-dyadic-ignore-false_lead_trap-001::zh-Hans",
+    "ctx2-dyadic-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+    "ctx3-single-use-referent_resolution-002::zh-Hans",
+    "ctx3-single-use-referent_resolution-004::ja",
+    "ctx3-single-use-register_carryover-001::en",
+    "ctx3-single-use-register_carryover-001::zh-Hans",
+    "ctx3-single-use-temporal_or_causal_linkage-002::en",
+    "ctx3-single-use-temporal_or_causal_linkage-002::zh-Hans",
+    "ctx3-single-use-temporal_or_causal_linkage-004::en",
+    "ctx3-single-use-temporal_or_causal_linkage-004::ja",
+    "ctx3-single-use-temporal_or_causal_linkage-004::zh-Hans",
+    "ctx3-single-ignore-false_lead_trap-002::en",
+    "ctx3-single-ignore-false_lead_trap-002::ja",
+    "ctx3-single-ignore-false_lead_trap-002::zh-Hans",
+    "ctx3-single-ignore-false_lead_trap-003::en",
+    "ctx3-dyadic-use-ellipsis_completion-003::en",
+    "ctx3-dyadic-use-ellipsis_completion-003::zh-Hans",
+    "ctx3-dyadic-use-sense_disambiguation-004::ja",
+    "ctx3-dyadic-use-sense_disambiguation-004::zh-Hans",
+    "ctx3-dyadic-use-pragmatic_intent_resolution-004::en",
+    "ctx3-dyadic-use-pragmatic_intent_resolution-004::zh-Hans",
+    "ctx3-dyadic-use-register_carryover-001::zh-Hans",
+    "ctx3-dyadic-ignore-false_lead_trap-001::en",
+    "ctx3-dyadic-ignore-false_lead_trap-001::ja",
+    "ctx3-dyadic-ignore-false_lead_trap-001::zh-Hans",
+    "ctx3-dyadic-ignore-stale_context_resistance-001::en"
+  ],
+  "verification": {
+    "nativeCurrentCerRecomputedCells": 1931,
+    "selectedCellRows": 867,
+    "uniqueSelectedCellRows": 867,
+    "threeModelJointCells": 105,
+    "jointModelScoreRows": 315,
+    "allSelectedScoresMatchSavedAstra": true,
+    "newApiCalls": 0
+  },
+  "textComparatorsOnThreeModelJointClean": [
+    {
+      "participantId": "gemma4-e4b-qat-q4",
+      "displayName": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 1.4095238095238096
+      }
+    },
+    {
+      "participantId": "milmmt-4b-native",
+      "displayName": "MiLMMT 46-4B X0 (native)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 2.6476190476190475
+      }
+    },
+    {
+      "participantId": "gemma-4-26b-openrouter",
+      "displayName": "Gemma 4 26B via OpenRouter",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 0.4857142857142857
+      }
+    },
+    {
+      "participantId": "google-cloud-translate-basic",
+      "displayName": "Google Cloud Translation Basic",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 3.123809523809524
+      }
+    },
+    {
+      "participantId": "deepl-api",
+      "displayName": "DeepL API",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 3.6095238095238096
+      }
+    },
+    {
+      "participantId": "papago-web",
+      "displayName": "Papago Web",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 2.1714285714285713
+      }
+    },
+    {
+      "participantId": "deepseek-v4-flash-0731-openrouter",
+      "displayName": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 0.5238095238095238
+      }
+    },
+    {
+      "participantId": "hymt2-7b-q4xl",
+      "displayName": "Hy-MT2 7B",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 1.5238095238095237
+      }
+    },
+    {
+      "participantId": "gpt6-luna-openrouter",
+      "displayName": "GPT-6 Luna (OpenRouter)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 0.13333333333333333
+      }
+    },
+    {
+      "participantId": "deepseek-v4.1-flash-openrouter",
+      "displayName": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 0.3904761904761905
+      }
+    },
+    {
+      "participantId": "claude-haiku-5.5-openrouter",
+      "displayName": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 1.0857142857142856
+      }
+    },
+    {
+      "participantId": "index-translate-35b-a3b-free-api-production",
+      "displayName": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "pairedCells": 105,
+      "audio": {
+        "count": 105,
+        "meanPenalty": 2.914285714285714
+      },
+      "comparator": {
+        "count": 105,
+        "meanPenalty": 0.6857142857142857
+      }
+    }
+  ],
+  "allParticipantsCommonCleanRanking": {
+    "cells": 105,
+    "byLanguage": {
+      "en": 37,
+      "ja": 29,
+      "zh-Hans": 39
+    },
+    "models": [
+      {
+        "participantId": "gpt6-luna-openrouter",
+        "samples": 105,
+        "meanPenalty": 0.13333333333333333,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 0.1891891891891892
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 0.06896551724137931
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.1282051282051282
+          }
+        },
+        "displayName": "GPT-6 Luna (OpenRouter)"
+      },
+      {
+        "participantId": "deepseek-v4.1-flash-openrouter",
+        "samples": 105,
+        "meanPenalty": 0.3904761904761905,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 0.5945945945945946
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 0.27586206896551724
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.28205128205128205
+          }
+        },
+        "displayName": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)"
+      },
+      {
+        "participantId": "gemma-4-26b-openrouter",
+        "samples": 105,
+        "meanPenalty": 0.4857142857142857,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 0.6216216216216216
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 0.3448275862068966
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.46153846153846156
+          }
+        },
+        "displayName": "Gemma 4 26B via OpenRouter"
+      },
+      {
+        "participantId": "deepseek-v4-flash-0731-openrouter",
+        "samples": 105,
+        "meanPenalty": 0.5238095238095238,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 0.6216216216216216
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 0.8620689655172413
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.1794871794871795
+          }
+        },
+        "displayName": "DeepSeek V4 Flash (0731) via OpenRouter"
+      },
+      {
+        "participantId": "index-translate-35b-a3b-free-api-production",
+        "samples": 105,
+        "meanPenalty": 0.6857142857142857,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 0.5675675675675675
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.103448275862069
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.48717948717948717
+          }
+        },
+        "displayName": "Index-Translate 35B official API (current PuriPuly production prompt)"
+      },
+      {
+        "participantId": "claude-haiku-5.5-openrouter",
+        "samples": 105,
+        "meanPenalty": 1.0857142857142856,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.6216216216216217
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 0.9655172413793104
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.6666666666666666
+          }
+        },
+        "displayName": "Claude Haiku 5.5 (OpenRouter, thinking disabled)"
+      },
+      {
+        "participantId": "qwen38-live-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 1.0952380952380953,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.2162162162162162
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.1379310344827587
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 0.9487179487179487
+          }
+        },
+        "displayName": "Qwen 3.8 LiveTranslate (two-voice audio history)"
+      },
+      {
+        "participantId": "gemma4-e4b-qat-q4",
+        "samples": 105,
+        "meanPenalty": 1.4095238095238096,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.2162162162162162
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.1379310344827587
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 1.794871794871795
+          }
+        },
+        "displayName": "Gemma 4 E4B QAT Q4 (llama.cpp)"
+      },
+      {
+        "participantId": "hymt2-7b-q4xl",
+        "samples": 105,
+        "meanPenalty": 1.5238095238095237,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.7837837837837838
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.0689655172413792
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 1.6153846153846154
+          }
+        },
+        "displayName": "Hy-MT2 7B"
+      },
+      {
+        "participantId": "papago-web",
+        "samples": 105,
+        "meanPenalty": 2.1714285714285713,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 2.27027027027027
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.1379310344827587
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 2.8461538461538463
+          }
+        },
+        "displayName": "Papago Web"
+      },
+      {
+        "participantId": "milmmt-4b-native",
+        "samples": 105,
+        "meanPenalty": 2.6476190476190475,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1.6486486486486487
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 2.2413793103448274
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 3.8974358974358974
+          }
+        },
+        "displayName": "MiLMMT 46-4B X0 (native)"
+      },
+      {
+        "participantId": "gemini35-live-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 2.914285714285714,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 4.4324324324324325
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 1.4137931034482758
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 2.58974358974359
+          }
+        },
+        "displayName": "Gemini 3.5 Live Translate (Audio-native Two Voice)"
+      },
+      {
+        "participantId": "google-cloud-translate-basic",
+        "samples": 105,
+        "meanPenalty": 3.123809523809524,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 1
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 7.655172413793103
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 1.7692307692307692
+          }
+        },
+        "displayName": "Google Cloud Translation Basic"
+      },
+      {
+        "participantId": "soniox-translate-two-voice",
+        "samples": 105,
+        "meanPenalty": 3.2285714285714286,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 3.1621621621621623
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 2.4827586206896552
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 3.8461538461538463
+          }
+        },
+        "displayName": "Soniox STT-RT v5 one-way translation (two-voice audio history)"
+      },
+      {
+        "participantId": "deepl-api",
+        "samples": 105,
+        "meanPenalty": 3.6095238095238096,
+        "byLanguage": {
+          "en": {
+            "cells": 37,
+            "meanPenalty": 3.972972972972973
+          },
+          "ja": {
+            "cells": 29,
+            "meanPenalty": 2.206896551724138
+          },
+          "zh-Hans": {
+            "cells": 39,
+            "meanPenalty": 4.3076923076923075
+          }
+        },
+        "displayName": "DeepL API"
+      }
+    ],
+    "cellKeys": [
+      "ctx1-single-use-referent_resolution-003::en",
+      "ctx1-single-use-referent_resolution-003::ja",
+      "ctx1-single-use-referent_resolution-003::zh-Hans",
+      "ctx1-single-use-ellipsis_completion-002::ja",
+      "ctx1-single-use-ellipsis_completion-002::zh-Hans",
+      "ctx1-single-use-sense_disambiguation-003::en",
+      "ctx1-single-use-sense_disambiguation-003::ja",
+      "ctx1-single-use-sense_disambiguation-003::zh-Hans",
+      "ctx1-single-use-pragmatic_intent_resolution-002::en",
+      "ctx1-single-use-register_carryover-002::en",
+      "ctx1-single-use-register_carryover-002::ja",
+      "ctx1-single-use-register_carryover-002::zh-Hans",
+      "ctx1-single-use-register_carryover-004::ja",
+      "ctx1-single-use-register_carryover-004::zh-Hans",
+      "ctx1-single-use-temporal_or_causal_linkage-001::en",
+      "ctx1-single-use-temporal_or_causal_linkage-001::ja",
+      "ctx1-single-use-temporal_or_causal_linkage-001::zh-Hans",
+      "ctx1-single-use-temporal_or_causal_linkage-002::en",
+      "ctx1-single-ignore-topic_shift_independence-001::en",
+      "ctx1-single-ignore-topic_shift_independence-001::ja",
+      "ctx1-single-ignore-false_lead_trap-001::en",
+      "ctx1-single-ignore-false_lead_trap-001::ja",
+      "ctx1-single-ignore-false_lead_trap-001::zh-Hans",
+      "ctx1-single-ignore-metadata_nonliteral_resistance-001::zh-Hans",
+      "ctx1-dyadic-use-referent_resolution-001::en",
+      "ctx1-dyadic-use-referent_resolution-001::ja",
+      "ctx1-dyadic-use-referent_resolution-001::zh-Hans",
+      "ctx1-dyadic-use-sense_disambiguation-004::en",
+      "ctx1-dyadic-use-sense_disambiguation-004::ja",
+      "ctx1-dyadic-use-sense_disambiguation-004::zh-Hans",
+      "ctx1-dyadic-use-register_carryover-004::en",
+      "ctx1-dyadic-use-register_carryover-004::ja",
+      "ctx1-dyadic-use-register_carryover-004::zh-Hans",
+      "ctx1-dyadic-use-temporal_or_causal_linkage-001::en",
+      "ctx1-dyadic-use-temporal_or_causal_linkage-001::ja",
+      "ctx1-dyadic-use-temporal_or_causal_linkage-001::zh-Hans",
+      "ctx1-dyadic-use-temporal_or_causal_linkage-002::en",
+      "ctx1-dyadic-ignore-topic_shift_independence-002::zh-Hans",
+      "ctx1-dyadic-ignore-stale_context_resistance-003::en",
+      "ctx1-dyadic-ignore-stale_context_resistance-003::ja",
+      "ctx1-dyadic-ignore-stale_context_resistance-003::zh-Hans",
+      "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003::en",
+      "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+      "ctx2-single-use-referent_resolution-004::en",
+      "ctx2-single-use-referent_resolution-004::zh-Hans",
+      "ctx2-single-use-sense_disambiguation-004::en",
+      "ctx2-single-use-sense_disambiguation-004::ja",
+      "ctx2-single-use-pragmatic_intent_resolution-004::ja",
+      "ctx2-single-use-register_carryover-002::en",
+      "ctx2-single-use-register_carryover-003::zh-Hans",
+      "ctx2-single-use-register_carryover-004::ja",
+      "ctx2-single-use-register_carryover-004::zh-Hans",
+      "ctx2-single-use-temporal_or_causal_linkage-001::en",
+      "ctx2-single-use-temporal_or_causal_linkage-001::ja",
+      "ctx2-single-use-temporal_or_causal_linkage-001::zh-Hans",
+      "ctx2-single-use-temporal_or_causal_linkage-003::en",
+      "ctx2-single-use-temporal_or_causal_linkage-004::zh-Hans",
+      "ctx2-single-ignore-topic_shift_independence-002::en",
+      "ctx2-single-ignore-topic_shift_independence-003::ja",
+      "ctx2-single-ignore-topic_shift_independence-003::zh-Hans",
+      "ctx2-single-ignore-false_lead_trap-001::en",
+      "ctx2-single-ignore-false_lead_trap-001::ja",
+      "ctx2-single-ignore-stale_context_resistance-002::en",
+      "ctx2-single-ignore-stale_context_resistance-002::zh-Hans",
+      "ctx2-single-ignore-metadata_nonliteral_resistance-003::en",
+      "ctx2-single-ignore-metadata_nonliteral_resistance-003::ja",
+      "ctx2-single-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+      "ctx2-dyadic-use-sense_disambiguation-001::en",
+      "ctx2-dyadic-use-sense_disambiguation-001::ja",
+      "ctx2-dyadic-use-sense_disambiguation-001::zh-Hans",
+      "ctx2-dyadic-use-sense_disambiguation-004::en",
+      "ctx2-dyadic-use-sense_disambiguation-004::ja",
+      "ctx2-dyadic-use-sense_disambiguation-004::zh-Hans",
+      "ctx2-dyadic-use-pragmatic_intent_resolution-004::en",
+      "ctx2-dyadic-use-pragmatic_intent_resolution-004::ja",
+      "ctx2-dyadic-use-pragmatic_intent_resolution-004::zh-Hans",
+      "ctx2-dyadic-ignore-topic_shift_independence-003::zh-Hans",
+      "ctx2-dyadic-ignore-false_lead_trap-001::en",
+      "ctx2-dyadic-ignore-false_lead_trap-001::ja",
+      "ctx2-dyadic-ignore-false_lead_trap-001::zh-Hans",
+      "ctx2-dyadic-ignore-metadata_nonliteral_resistance-003::zh-Hans",
+      "ctx3-single-use-referent_resolution-002::zh-Hans",
+      "ctx3-single-use-referent_resolution-004::ja",
+      "ctx3-single-use-register_carryover-001::en",
+      "ctx3-single-use-register_carryover-001::zh-Hans",
+      "ctx3-single-use-temporal_or_causal_linkage-002::en",
+      "ctx3-single-use-temporal_or_causal_linkage-002::zh-Hans",
+      "ctx3-single-use-temporal_or_causal_linkage-004::en",
+      "ctx3-single-use-temporal_or_causal_linkage-004::ja",
+      "ctx3-single-use-temporal_or_causal_linkage-004::zh-Hans",
+      "ctx3-single-ignore-false_lead_trap-002::en",
+      "ctx3-single-ignore-false_lead_trap-002::ja",
+      "ctx3-single-ignore-false_lead_trap-002::zh-Hans",
+      "ctx3-single-ignore-false_lead_trap-003::en",
+      "ctx3-dyadic-use-ellipsis_completion-003::en",
+      "ctx3-dyadic-use-ellipsis_completion-003::zh-Hans",
+      "ctx3-dyadic-use-sense_disambiguation-004::ja",
+      "ctx3-dyadic-use-sense_disambiguation-004::zh-Hans",
+      "ctx3-dyadic-use-pragmatic_intent_resolution-004::en",
+      "ctx3-dyadic-use-pragmatic_intent_resolution-004::zh-Hans",
+      "ctx3-dyadic-use-register_carryover-001::zh-Hans",
+      "ctx3-dyadic-ignore-false_lead_trap-001::en",
+      "ctx3-dyadic-ignore-false_lead_trap-001::ja",
+      "ctx3-dyadic-ignore-false_lead_trap-001::zh-Hans",
+      "ctx3-dyadic-ignore-stale_context_resistance-001::en"
+    ]
+  }
+}

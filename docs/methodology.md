@@ -1,77 +1,131 @@
 # Methodology
 
-This benchmark evaluates Korean source-side multi-turn context translation. Each sample contains one current Korean utterance and one to three prior context turns. Participant systems translate only the current utterance while receiving either the full context prompt or a context-blind prompt, depending on the participant configuration.
+This benchmark evaluates Korean source-side multi-turn context translation, not general translation quality. Each of 216 items contains one current utterance and 1–3 prior conversation turns. Systems translate only the current utterance into English, Japanese, and Simplified Chinese: 648 expected source/target-language cells per system.
 
-## Benchmark Scope
+## Scope and Dataset Revisions
 
-The benchmark focuses on context-sensitive translation phenomena that are common in Korean conversation:
+The dataset stresses omitted referents, ellipsis, sense disambiguation, register, pragmatic intent, addressivity, and temporal/causal links, as well as context that should be ignored (topic shifts, false leads, stale context, and misleading metadata). It is intentionally structured rather than randomly sampled conversational traffic.
 
-- omitted subjects and objects that require referent recovery,
-- ellipsis completion,
-- register and politeness carryover,
-- pragmatic intent resolution,
-- addressivity and speaker relationship cues,
-- false leads and stale context that should be ignored.
+The October integrated experiment, October and November speech-input source snapshots, and current November 11-system publication use the exact source runtime pinned as `inputs/runtime.json` in each experiment:
 
-The benchmark does not claim to measure general translation quality across domains. It is designed for Korean conversational context handling.
+- Astra source SHA256: `765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879`.
+- Historical root runtime SHA256: `9ab9e98752155a83cda100fc121f1b952474c82c1a20607887d9eb774855d110` at `data/datasets/gemba-mqm-context-v1/runtime.json`.
 
-## Primary Metric
+The 216 IDs and Korean source text agree. The source runtime removes all 648 `relativeTimeLabel` fields from context/current turns, including 43 non-null labels in the historical runtime; after removing those fields, the parsed items agree. These are distinct metadata revisions, not formatting-only variants. Keep the historical runtime unchanged and use the experiment-pinned revision for Astra evidence and offline reconstruction. See [Dataset](dataset.md).
 
-The primary score is raw mean penalty from the GEMBA-MQM-based evaluation. Lower is better.
+## Primary Metric and Judge
 
-Severity weights are:
+The primary metric is mean raw MQM penalty over successful judgments, lower being better. Each cell's penalty is the sum of error severities: **minor 1, major 5, critical 25**. Failed or missing translations/judgments are never assigned zero penalty.
 
-- minor: 1
-- major: 5
-- critical: 25
+Both canonical experiments use the saved configuration:
 
-For a participant, `mean_penalty` is the mean total penalty over valid judged cells.
+| Setting | Astra value |
+| --- | --- |
+| Judge model/effort identity | `gpt-6-astra-effort-high` |
+| Backend | `codex-oauth`, Sign in with ChatGPT |
+| Reasoning effort / response verbosity | `high` / `low` |
+| Judge prompt version and set | `gemba-mqm-context-v2-compact` |
+| Reference boundary | Canonical Korean current utterance and context, not ASR text substituted as truth |
 
-## Main Experiments
+The compact context-v2 output records context behavior and MQM error tuples without rationale; severity weights remain 1/5/25. Each experiment pins the prompt set under `inputs/judge-prompts/gemba-mqm-context-v2-compact/`. A prompt/backend/model/effort change is a different evaluation condition, not an interchangeable score source. [Evaluation contract](evaluation.md).
 
-All three use `gemba-mqm-context-v1`: 216 Korean items × English, Japanese, and Simplified Chinese = 648 expected cells per system or condition.
+These are saved Astra judgments and translations assembled offline. November Experiment 2 selects eight cascades from the November nine-cascade source snapshot and three all-in-one/direct systems from the October speech-input source snapshot. Publication import/rebuild does not recollect translations, rerun judges, or make carried observations independent new measurements.
 
-| Experiment | Question | Design | Results |
-| --- | --- | --- | --- |
-| 1 — Integrated comparison | Which translation systems perform best? | 12 text-input systems + 3 direct speech translators | [15-system comparison](../experiments/2026-09-integrated-15-system/) |
-| 2 — Full-stack translation | Which speech-input pipeline produces the best translation? | 6 ASR→LLM pipelines + the same 3 direct speech translators | [9-pipeline comparison](../experiments/2026-09-fullstack/) |
-| 3 — Context effect | How much do history and policy help the same model? | Gemma 4 E4B QAT Q4: sentence-only vs. policy + full history | [642 paired cells](../experiments/2026-08-gemini35-live-10p-highjudge/ablation/) |
+## Experiment 1 — Integrated 15-System Comparison
 
-### Inputs and Comparisons
+[Publication](../experiments/2026-10-astra-integrated-15-system/) · Source run `unified-15arm-astra-high-20261017-001`.
 
-- Experiment 1 labels text and speech inputs; its 12-system text-only view excludes recognition effects.
-- Experiment 2 includes ASR errors in the final translation score. Judges compare against canonical Korean text and context, not the recognized transcript. Gemini Transcribe and Gemini Live Translate are distinct systems.
-- Soniox→LLM uses pure-STT transcripts. Direct speech results are shared between Experiments 1 and 2, not independent repetitions.
-- Experiment 3 changes both policy and history. It measures their combined effect, with `use` and `ignore` slices reported separately.
+**Question:** How do deployed translation systems score on the saved Korean conversational task, retaining text means while conditioning the three speech systems on each system's own low-current-CER cells? The headline is a mixed-condition summary, not an all-15 matched comparison.
 
-### Reporting
+| Input | Included systems |
+| --- | --- |
+| Text — 12 | GPT-6 Luna; DeepSeek V4.1 Flash (thinking disabled); Gemma 4 26B A4B; DeepSeek V4 Flash 0731; Index-Translate 35B-A3B official API, production prompt; Claude Haiku 5.5 (thinking disabled); Gemma 4 E4B QAT Q4; Hy-MT2 7B Q4_K_XL; Papago Web; MiLMMT 46-4B X0 native; DeepL API; Google Cloud Translation Basic |
+| Direct speech — 3 | Qwen 3.8 Live Translate; Gemini 3.5 Live Translate; Soniox STT-RT v5 Translate |
 
-- All-valid means retain each system's coverage; failed or missing judgments are excluded, never scored as zero.
-- Common-cell rankings use the intersection of successful source-item/target-language keys within each comparison. Experiment 2 has 618 common cells; this is distinct from Experiment 1's intersection.
-- Context effects use the 642 cells successfully judged in both conditions, with paired improvement, regression, and tie counts.
-- Reports include language, context expectation, and context-length slices where available.
+The integrated run appends the saved Index-Translate 35B production arm to the preserved 14-system Astra snapshot. Gemma 4 31B, Gemma 4 12B, and E4B FP16 are historical only; E4B QAT Q4 remains included. Index-Translate 2B/9B are not part of this comparison.
 
-### Timing
+### Deployment-Specific Inputs and Prompts
 
-Text translation times span request to full response. For ASR→LLM, ASR and translation were collected separately; their sum is not measured integrated end-to-end latency. Direct speech session times include realtime-paced context/current audio. These timing boundaries are reported separately.
+This is a **system/deployment comparison, not a controlled same-prompt model comparison**:
 
-## Historical Experiments
+- Existing text participants retain the historical `puripuly-translation-latest.md` snapshot and participant overrides; MiLMMT X0 retains its native completion prompt. A filename containing “latest” does not imply synchronization with the current application prompt. Conventional MT services retain their provider-specific input/context handling, rather than becoming chat models using that policy.
+- Index-Translate 35B-A3B uses the **official hosted API**, temperature 0, and the frozen current PuriPuly production prompt with its language rules/examples. Its recorded input uses quoted `[self]`/`[peer]` history, Korean source language, current channel `self`, and unknown/omitted scene metadata. It is not a local GGUF run, and its prompt is not the other systems' historical policy snapshot.
+- Direct speech systems consume ordered prior-turn and current Korean audio from the saved two-voice TTS pipeline. The judged output is the current turn's translated text. They do not receive canonical Korean text or translation references as translation input. Native audio-history handling and provider controls differ from text-chat prompts; a manifest fallback prompt label is not proof that the text policy was sent to a realtime speech API. Gemini Live's “no-prompt” file is a provenance marker, not a textual prompt sent to the session.
 
-The earlier publications use the same dataset (fingerprint `9ab9e98752155a83cda100fc121f1b952474c82c1a20607887d9eb774855d110`). Their original configurations are preserved below.
+The per-participant [prompt/modality provenance](../experiments/2026-10-astra-integrated-15-system/evidence/source-reports/participant-prompt-modality-provenance.json), saved manifests/provider details, and Index production evidence retain these distinctions. Speech scores include recognition effects; the [text-only view](../experiments/2026-10-astra-integrated-15-system/reports/text-only/) excludes the three speech systems and independently yields **644 common cells across the 12 text systems**, not the 631-cell all-modality intersection.
 
-| | 2026-04 (archived) | 2026-08 issue-1 (archived) | 2026-08 high judge |
-| --- | --- | --- | --- |
-| Run ID | `gemba-mqm-context-v1-gemini-context-v2-expanded-nodeepl-api-20260429-011514` | `issue1-milmmt-e4b-papago-deepseek-0731-integrated-20260815-01` | `unified-12arm-highjudge-20260822` |
-| Translation prompt | `gemini-context-v2.md` | `puripuly-translation-latest.md` (MiLMMT arms use their own) | Live: no prompt (audio only, provenance marker file); Hy-MT2 7B and Gemma 4 12B QAT Q4 fresh; other rows carried over |
-| Judge model | `gemini-3.1-pro-preview` | `google/gemini-3.7-flash:batch` | `google/gemini-3.7-flash:batch`, reasoning effort high |
-| Judge backend | Vertex AI | OpenRouter Batch API | OpenRouter Batch API |
-| Judge prompt format | JSON structured output | Upstream GEMBA-MQM text annotation | Upstream GEMBA-MQM text annotation |
-| Participants | Gemini/Gemma/Qwen/DeepSeek + DeepL + Google | Gemma 31B/26B, DeepSeek 0731, local E4B ×3, MiLMMT ×2, Papago, DeepL, Google | Gemini 3.5 Live Translate (audio-native two voice), Gemma 31B/26B/12B QAT Q4, DeepSeek 0731, local E4B ×2, Hy-MT2 7B, MiLMMT X0, Papago, DeepL, Google (10 carried arms reused) |
-| Extra arms | no-context baselines | quantization and prompt-regime arms | TTS two-voice audio pipeline, ASR CER analysis |
-| Reports | CSV under `experiments/2026-04-…/reports/` | JSON under `experiments/2026-08-…-archived/reports/` | JSON + JSONL raw data under `experiments/2026-08-gemini35-live-10p-highjudge/` |
+### Coverage and Primary Ranking
 
-Because the prompt, judge, and judge prompt format differ, scores from different experiments are not directly comparable. Compare systems only within one experiment.
+- Expected: **9,720** cells; translated and successfully judged: **9,703**.
+- Historical unresolved translation failures: **17** — DeepL 4, Gemini Live 8, Soniox 5.
+- Judge failures and unjudged successful translations: **0**.
+- `benchmarkValid: false` because those historical translation gaps remain.
+- Primary text rows: the **unchanged 631-cell means** for all 12 text systems, using the successful source-ID/target-language intersection originally shared by all 15 participants.
+- Primary speech rows: each system's **own translated, successfully judged cells with available current recognition and current CER ≤ 0.05**, selected independently from its full 648-cell grid, not from the 631-cell intersection. Qwen 3.8 Live Translate: **1.167832167832168 / 286 cells**; Gemini 3.5 Live Translate: **2.96875 / 224**; Soniox STT-RT v5 Translate: **3.5014005602240896 / 357**.
+- The headline therefore uses **mixed denominators and sample compositions**: 8,439 participant-cell observations (12 × 631 + 867 selected speech cells), not a single shared cell set. Sorting these means does not establish a controlled text-versus-speech or matched three-speech comparison. No text row is recomputed on a shared-clean intersection.
+- [Primary means](../experiments/2026-10-astra-integrated-15-system/reports/summary-overall.penalty.primary.json) expose each row's `participant_id`, `participant_display_name`, `mean_penalty`, `samples`, and `condition`; [`ranking-summary.json`](../experiments/2026-10-astra-integrated-15-system/reports/ranking-summary.json) distinguishes `primaryRanking` with `primaryIsMatchedComparison: false` and explicit `primarySelection` descriptions from the retained unfiltered `commonCellRanking`. [Selected-cell evidence](../experiments/2026-10-astra-integrated-15-system/reports/primary-selected-cells.jsonl) records the contributing observations; the [primary language summary](../experiments/2026-10-astra-integrated-15-system/reports/leaderboard.by-language.primary.json) slices those same selections with row-specific denominators.
+- The all-15 **631-cell common-success ranking**, its language slices, and available-result means remain **unfiltered diagnostic/audit views**, not the current headline. Available-result coverage is 644 DeepL, 640 Gemini Live, 643 Soniox, and 648 for every other system. The independently recomputed text-only intersection remains **644 cells**, not the headline text denominator.
 
-The 2026-08 issue-1 run was a fork-and-merge continuation: 5,828 translations were reused from an earlier run of the same benchmark config, 1,296 were imported (Papago, DeepSeek 0731), and only missing cells were judged fresh. See `experiments/2026-08-…-archived/fork-prepared.json`.
+Neither CER selection nor common-cell analysis repairs failed translations or makes the saved 648-cell design complete. Failed/missing cells are excluded, never assigned zero penalty; coverage and `benchmarkValid: false` remain unchanged. The CER filter permits residual current errors and leaves prior-context CER unconstrained, so the selected speech means are not ASR-free translation scores.
 
-The 2026-08 high-judge lineage forks from the live-two-voice run (`gemini35-live-two-voice-20260817`): all 6,468 carried translations (10 participants, including the 640 Gemini 3.5 Live Translate cells) were reused and judged with the high-effort judge in `gemini35-live-10p-highjudge-20260820`. The unified collect `unified-12arm-highjudge-20260822` re-publishes those 10 arms byte-identically (same 5 batch jobs) and adds two fresh arms — Hy-MT2 7B and Gemma 4 12B QAT Q4 — translated and judged in their own high-judge sessions. The Live participant streams locally TTS-synthesized two-voice audio (`Qwen3-TTS-12Hz-0.6B-CustomVoice`, voices `sohee`/`uncle_fu`) into `gemini-3.5-live-translate-preview`; its streaming transcription is recorded in `translation-provider-details.jsonl` and analyzed in `reports/ASR-CER-analysis-high.md`. See `experiments/2026-08-gemini35-live-10p-highjudge/README.md`.
+## Experiment 2 — 11 Speech-Input Systems
+
+[Publication](../experiments/2026-11-astra-fullstack-11-system/) · Publication-owned ID `fullstack-11arm-publication-20261107`, not an upstream collection run.
+
+**Question:** How do eight saved ASR→LLM cascade deployments and three all-in-one/direct speech systems score on the same unfiltered Korean conversational translation cells?
+
+| Input / system | Downstream translation | Saved lineage |
+| --- | --- | --- |
+| Gemini 3.5 Transcribe | GPT-6 Luna, translation effort `none` | Historical cascade |
+| Gemini 3.5 Transcribe | Gemma 4 26B A4B | Historical cascade |
+| Soniox pure STT | GPT-6 Luna, translation effort `none` | Historical cascade |
+| Soniox pure STT | Gemma 4 26B A4B | Historical cascade |
+| Qwen3-ASR 1.7B | Gemma 4 26B A4B | Historical cascade |
+| Current Fun-ASR-MLT-Nano Q8_0 | Gemma 4 26B A4B | November addition |
+| Current Fun-ASR-MLT-Nano Q8_0 | Index Translator 35B | November addition |
+| Saved Gemini 3.5 Transcribe snapshot | Index Translator 35B | November addition |
+| Qwen 3.8 Live Translate | All-in-one/direct translated text | October direct source |
+| Gemini 3.5 Live Translate | All-in-one/direct translated text | October direct source |
+| Soniox STT-RT v5 Translate | All-in-one/direct translated text | October direct source |
+
+**Qwen3-ASR 0.6B → Gemma (`gemma26b-asr-qwen06`) is excluded from current Experiment 2**, not deleted from the imported source evidence. Cascades receive recognized current/context text; direct systems consume ordered saved two-voice Korean audio history and the current turn. Both are judged against canonical Korean current/context references, so penalties include recognition effects. Gemini Transcribe is distinct from Gemini Live Translate; Soniox pure STT is distinct from Soniox direct translation. Output TTS is outside scope. These are single-pass deployment/prompt-condition observations, not a controlled same-prompt model comparison or statistical-significance claim.
+
+The generated [publication manifest](../experiments/2026-11-astra-fullstack-11-system/manifest.json) and root [assembly provenance](../experiments/2026-11-astra-fullstack-11-system/assembly-provenance.json) describe the selection, not a new source collection. The original source reports remain in their imported directories:
+
+- [November nine-cascade source](../experiments/2026-11-astra-fullstack-9-system/), run `fullstack-9arm-current-20261107-001`: retain eight cascades for **5,184** successful translations/judgments. The historical six-cascade source had **3,888** reused judgments; the selected five contribute **3,240**. The three November additions from `fullstack-3arm-current-20261107-001` contribute **1,944** (648 each for `gemma26b-asr-funmlt-q8-current`, `index35b-asr-funmlt-q8-current`, and `index35b-asr-gemini35`). The original [source summary](../experiments/2026-11-astra-fullstack-9-system/evidence/experiment-summary.json) and [source assembly provenance](../experiments/2026-11-astra-fullstack-9-system/evidence/assembly-provenance.json) retain the six-reused/three-new accounting and `oldJudgeAuditSkippedAtUserRequest: true`.
+- [October speech-input source](../experiments/2026-10-astra-fullstack-9-system/), run `fullstack-9arm-astra-high-20261008-001`: select `gemini35-live-translate-two-voice`, `qwen38-live-translate-two-voice`, and `soniox-translate-two-voice`, contributing **1,931** successful direct translations/judgments. These observations are shared with Experiment 1, not independent replications.
+- Combined coverage: **7,115 / 7,128** expected participant cells (11 × 648), **635 common successful source-ID/target-language keys**, and **13 unresolved translations** (Gemini Live 8, Soniox direct 5). Judge failures and unjudged successful translations are **zero**; `benchmarkValid: false`.
+- The primary comparison averages penalties on the common **635** keys across all eleven, with **no CER filter**. Separate all-valid means use each participant's available coverage: 648 for every cascade and Qwen direct, 640 Gemini direct, 643 Soniox direct. Experiment 1's own-current-CER-conditioned speech scores and unchanged text scores remain separate.
+- Import/assembly makes **zero new translation, ASR, TTS, or judge calls** and performs **no rejudging**. Shared Astra judge/runtime fingerprints do not imply identical participant translation prompts.
+
+The November source run remains **nine arms**, **648 matched cells**, **5,832 / 5,832** successful judgments, and `benchmarkValid: true`; it is a retained source snapshot, not canonical current Experiment 2 and not relabeled eleven. The historical October source remains six cascades + three direct systems, **635 matched cells**, **5,819 / 5,832** successful judgments, and `benchmarkValid: false`. Its legacy `run-status.json.totalExpected: 5819` counts available translations; `preparation.json.expectedCells: 5832` records that source's full design. All three original imported experiment directories and their source artifacts are preserved.
+
+## CER Diagnostics
+
+CER is Unicode-codepoint Levenshtein distance divided by the trimmed canonical reference length, using **trim-only normalization** and an **inclusive current-utterance threshold CER ≤ 0.05**. Do not round CER before selection or otherwise normalize punctuation, case, spacing, or Unicode. Missing recognition is unavailable, not clean. The canonical reference is used offline to measure CER, never supplied as recognized input to repair a translation.
+
+- Experiment 1 now uses each speech system's own qualifying, successfully judged cells for its primary speech row, as requested. These replace only the three prior unfiltered speech headline means; the 12 text means and source observations stay unchanged. Different sample composition prevents treating the resulting headline as a matched comparison.
+- Shared-clean comparisons intersect qualifying source/target-language keys and successful coverage across the explicitly named participants. Experiment 1's three-speech/all-15 shared-clean diagnostics do not replace the headline with a small common-clean set. Historical October nine-system/pairwise intersections belong only to that saved six-cascade/three-direct roster.
+- Current-clean selection does **not** require clean prior-context recognition. Current-and-context filtering is an additional diagnostic with another denominator. Residual current errors and unconstrained context errors remain in Experiment 1's selected speech scores.
+- The [historical October nine-system diagnostic](../experiments/2026-10-astra-fullstack-9-system/evidence/source-reports/fullstack-current-cer-le5-comparison.json) has **50** shared successfully judged current-clean cells, or **5** when both current and concatenated prior-context CER must be ≤ 5%. These do not describe current Experiment 2 and are not recomputed or inferred for its eleven-system roster. The [November source summary](../experiments/2026-11-astra-fullstack-9-system/evidence/experiment-summary.json) reports **648 successful Fun-ASR turns** (216 current, 432 context), current mean CER **0.061650879092758626**, and overall mean CER **0.05786299854771627**; this recognition snapshot is not an all-eleven clean-cell intersection.
+- The threshold changes the sample difficulty mix and does not isolate the causal effect of recognition errors. Conditional scores are **not ASR-free translation scores** and do not add systems to either roster.
+
+[Diagnostic reports and observed values](results.md#speech-recognition-diagnostics).
+
+## Latency and Cost
+
+Text-request timing spans request to full response and includes transport, queueing, and generation. Index-Translate's carried request metrics are measured observations from its translation run, not latency inferred from a judge-only run or a provider claim. Non-streaming request time is not time to first token or decode-only speed; output tokens per request wall-clock second is end-to-end throughput.
+
+Direct speech session timing in Experiment 1 and the October direct observations reused by current Experiment 2 includes realtime-paced prior-context/current audio transmission and session/finalization waits. It is not directly comparable to a text request. The integrated source contains timing rows for 9,055 of 9,703 translated cells; missing timings are not imputed.
+
+The original [November cascade source summary](../experiments/2026-11-astra-fullstack-9-system/evidence/experiment-summary.json) measures Fun-ASR **per-turn native decode only**, excluding model activation, separately from MT requests. Its 648 decode measurements (216 current, 432 context) and each November addition's 648 MT requests retain distinct counts/boundaries. MT percentiles use `r7-linear-interpolation`. Adding ASR and MT durations is **not measured integrated ASR→MT end-to-end latency**. [Observed stage timings](results.md#latency-and-historical-usage).
+
+Captured token/cost/latency records are not fresh spend from offline assembly, and captured estimated costs are not billing statements. An unknown Astra dollar conversion remains unknown, not zero. Zero new model calls during import does not mean original collection or rejudgment was free. [Reproducibility boundaries](reproducibility.md).
+
+## Historical Context Effect and Earlier Publications
+
+The [August paired context study](../experiments/2026-08-gemini35-live-10p-highjudge/ablation/) uses Gemma 4 E4B QAT Q4 and high-effort `google/gemini-3.7-flash:batch` via OpenRouter Batch, not Astra. Its 642 valid pairs compare sentence-only `neutral-context.md` with production policy + full history. Report matched changes and improved/worsened/tied counts; this changes both policy and history, not history alone, and does not establish an ablation effect for every current participant.
+
+[Historical October speech-input](../experiments/2026-10-astra-fullstack-9-system/), [September integrated](../experiments/2026-09-integrated-15-system/), [September nine-stack](../experiments/2026-09-fullstack/), [August high-judge](../experiments/2026-08-gemini35-live-10p-highjudge/), [August issue-1](../experiments/2026-08-issue1-milmmt-e4b-papago-deepseek-0731-archived/), and [April context-v2](../experiments/2026-04-gemini-context-v2-archived/) snapshots retain their original settings and artifacts. Different judges, prompt formats, deployments, metadata revisions, and cell sets preclude treating cross-publication absolute penalties as interchangeable. Reused translations or judgments are not independent replications.
+
+The historical September nine-stack ranking uses **618 matched cells under its original Gemini judge**. Both the historical October Astra speech-input snapshot and current November 11-system Experiment 2 use **635**, while the retained November nine-cascade source uses **648**; equal cell counts alone do not establish equal rosters or selection conditions.

@@ -1,0 +1,42 @@
+{
+  "byPhase": {
+    "translation": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 5819
+    },
+    "judge": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 5819
+    }
+  },
+  "byModel": {
+    "openai/gpt-6-luna-effort-none": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 1296
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 2592
+    },
+    "gemini-3.5-live-translate-preview": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 640
+    },
+    "qwen3.8-livetranslate-flash-realtime": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "stt-rt-v5": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 643
+    },
+    "gpt-6-astra-effort-high": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 5819
+    }
+  },
+  "overall": {
+    "totalCostUsd": 0,
+    "unknownCostRecordCount": 11638
+  }
+}

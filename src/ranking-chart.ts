@@ -361,6 +361,7 @@ export interface RenderColumnLeaderboardChartOptions {
   title?: string;
   subtitle?: string;
   judgeLabel: string;
+  annotations?: Readonly<Record<string, string>>;
 }
 
 const COLUMN_TITLE = 'Mean error penalty per sentence';
@@ -378,18 +379,30 @@ const COLUMN_CATEGORY_FILLS: Record<ColumnChartCategory, string> = {
 const COLUMN_SHORT_LABELS: Record<string, string> = {
   'gpt6-luna-openrouter': 'GPT-6 Luna',
   'gemma4-31b': 'Gemma 4 31B',
-  'gemma-4-26b-openrouter': 'Gemma 4 26B A4B',
+  'gemma-4-26b-openrouter': 'Gemma 4 26B A4B IT',
   'deepseek-v4-flash-0731-openrouter': 'DeepSeek V4 Flash 0731',
+  'deepseek-v4.1-flash-openrouter': 'DeepSeek V4.1 Flash',
+  'claude-haiku-5.5-openrouter': 'Claude Haiku 5.5',
+  'index-translate-35b-a3b-free-api-production': 'Index-Translate-35B-A3B (production prompt)',
+  'gpt6luna-none-asr-gemini35': 'Luna + Gemini 3.5 ASR',
+  'gemma26b-asr-qwen06': 'Gemma 26B + Qwen 0.6B ASR',
+  'gemma26b-asr-qwen17': 'Gemma 26B + Qwen 1.7B ASR',
+  'gemma26b-asr-gemini35': 'Gemma 26B + Gemini 3.5 ASR',
+  'gemma-asr-soniox-pure-stt-v5': 'Gemma 26B + Soniox ASR',
+  'luna-asr-soniox-pure-stt-v5': 'Luna + Soniox ASR',
+  'gemma26b-asr-funmlt-q8-current': 'Gemma 26B + Fun-ASR Q8_0',
+  'index35b-asr-funmlt-q8-current': 'Index 35B + Fun-ASR Q8_0',
+  'index35b-asr-gemini35': 'Index 35B + Gemini 3.5 ASR',
   'gemma4-12b-qat-q4xl': 'Gemma 4 12B QAT Q4',
   'gemma4-e4b-fp16': 'Gemma 4 E4B fp16',
-  'gemma4-e4b-qat-q4': 'Gemma 4 E4B QAT Q4',
+  'gemma4-e4b-qat-q4': 'Gemma 4 E4B IT QAT (UD-Q4_K_XL)',
   'gemma4-e4b-qat-q2': 'Gemma 4 E4B QAT Q2',
-  'hymt2-7b-q4xl': 'Hy-MT2 7B',
+  'hymt2-7b-q4xl': 'Hy-MT2-7B (UD-Q4_K_XL)',
   'gemini35-live-cer-le5-subset': 'Gemini 3.5 Live Translate, CER ≤ 5% subset',
-  'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate',
-  'qwen38-live-translate-two-voice': 'Qwen 3.8 Live Translate',
-  'soniox-translate-two-voice': 'Soniox Translate',
-  'milmmt-4b-native': 'MiLMMT 46-4B',
+  'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate Preview (speech)',
+  'qwen38-live-translate-two-voice': 'Qwen 3.8 LiveTranslate Flash Realtime (speech)',
+  'soniox-translate-two-voice': 'Soniox STT-RT v5 (speech translation)',
+  'milmmt-4b-native': 'MiLMMT-46-4B v1.0 (X0 native)',
   'milmmt-4b-puripuly-policy': 'MiLMMT X2',
   'papago-web': 'Papago Web',
   'deepl-api': 'DeepL API',
@@ -433,7 +446,7 @@ export function renderColumnLeaderboardChartSvg(options: RenderColumnLeaderboard
   const barCount = rows.length;
   const bandWidth = plotWidth / barCount;
   const barWidth = bandWidth * 0.62;
-  const labelRoom = 170;
+  const labelRoom = options.annotations ? 330 : 220;
   const yAxisMax = Math.ceil(Math.max(...rows.map((row) => row.mean_penalty ?? 0), 1) / 2) * 2;
   const plotBottom = 430;
   const plotHeight = plotBottom - plotTop;
@@ -456,7 +469,9 @@ export function renderColumnLeaderboardChartSvg(options: RenderColumnLeaderboard
     const fill = COLUMN_CATEGORY_FILLS[classifyColumnChartCategory(row.participant_id)];
     const bandCenter = plotLeft + (index * bandWidth) + (bandWidth / 2);
     const barTop = yScale(penalty);
-    const label = COLUMN_SHORT_LABELS[row.participant_id] ?? row.participant_display_name;
+    const baseLabel = COLUMN_SHORT_LABELS[row.participant_id] ?? row.participant_display_name;
+    const annotation = options.annotations?.[row.participant_id];
+    const label = annotation ? `${baseLabel} · ${annotation}` : baseLabel;
 
     return [
       `<g data-participant-id="${escapeXml(row.participant_id)}">`,

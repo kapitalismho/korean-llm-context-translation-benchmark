@@ -1,0 +1,85 @@
+{
+  "manifestVersion": 3,
+  "runId": "fullstack-9arm-current-20261107-001",
+  "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+  "datasetVersion": "runtime.json",
+  "datasetKind": "context",
+  "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "promptVersion": "puripuly-translation-latest.md",
+  "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+  "judgePromptVersion": "gemba-mqm-context-v2-compact",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "targetLanguages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "targetLanguageLabels": {
+    "en": "English",
+    "ja": "Japanese",
+    "zh-Hans": "Chinese Simplified"
+  },
+  "limitApplied": 216,
+  "participants": [
+    {
+      "participantId": "gpt6luna-none-asr-gemini35",
+      "displayName": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+      "provider": "openrouter",
+      "providerModelId": "openai/gpt-6-luna-effort-none"
+    },
+    {
+      "participantId": "gemma26b-asr-qwen06",
+      "displayName": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "gemma26b-asr-qwen17",
+      "displayName": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "gemma26b-asr-gemini35",
+      "displayName": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "gemma-asr-soniox-pure-stt-v5",
+      "displayName": "Gemma 4 26B / Soniox pure STT",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "luna-asr-soniox-pure-stt-v5",
+      "displayName": "GPT-6 Luna none / Soniox pure STT",
+      "provider": "openrouter",
+      "providerModelId": "openai/gpt-6-luna-effort-none"
+    },
+    {
+      "participantId": "gemma26b-asr-funmlt-q8-current",
+      "displayName": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "index35b-asr-funmlt-q8-current",
+      "displayName": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B"
+    },
+    {
+      "participantId": "index35b-asr-gemini35",
+      "displayName": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B"
+    }
+  ],
+  "translationConcurrencyPerModel": 1,
+  "resume": false,
+  "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4",
+  "openRouterBatchJobIds": []
+}

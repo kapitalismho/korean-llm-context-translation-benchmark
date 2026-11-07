@@ -1,9 +1,11 @@
-# Experiment: Unified 12-arm collect on the frozen dataset, high-effort judge (2026-08)
+# Historical Experiment: Unified 12-arm collect, high-effort Gemini judge (2026-08)
+
+The current publication is the [October Astra integrated comparison](../2026-10-astra-integrated-15-system/). This directory preserves the August roster, Gemini judgments, and historical scores.
 
 - **Run ID:** `unified-12arm-highjudge-20260822`
 - **Run date:** 2026-08-22
 - **Benchmark config:** `data/benchmarks/gemba-mqm-context-v1-milmmt-e4b.json` (12-participant cell grid)
-- **Dataset:** `gemba-mqm-context-v1` (216 items × 3 target languages; repo freeze fingerprint `9ab9e987…5110`. The run manifest records `765b89dc…`, the collector's `runtime.json` serialization without the optional `relativeTimeLabel` fields — sample content is byte-identical, see the manifest's `datasetFingerprintNote`)
+- **Dataset:** `gemba-mqm-context-v1` (216 items × 3 target languages; public runtime fingerprint `9ab9e987…5110`). The run manifest records `765b89dc…`, the collector's runtime revision without `relativeTimeLabel` fields. Sample IDs and source texts are identical, but time metadata is not; see [dataset revisions](../../docs/dataset.md#published-runtime-revisions).
 - **Translation prompt:** `data/prompts/puripuly-translation-latest.md` (revision `4a358267…`) for the LLM arms; `data/prompts/milmmt-x0-native.md` for MiLMMT X0; Live participant uses `data/prompts/gemini-live-translate-no-prompt.md` (provenance marker only — nothing is sent to the Live session); Hy-MT2 7B uses its llama.cpp sampling preset (`llamaCppSampling: hymt2`)
 - **Judge:** GEMBA-MQM-context prompt set, `google/gemini-3.7-flash:batch` via the OpenRouter Batch API with `reasoning effort = high`
 - **Provenance:** unified 12-arm collect — all 6,468 cells of the 10 carried arms (translations *and* high-effort judgments) are byte-identical to `gemini35-live-10p-highjudge-20260820` (translations descend from `gemini35-live-two-voice-20260817`; the 5 batch jobs in the manifest are that run's inherited judge jobs). The 2 new arms were translated and judged fresh in their own high-judge sessions (`hymt2-7b-q4xl-highjudge-20260822`, `gemma4-12b-qat-q4xl-highjudge-20260822`). Per-row lineage is in `source_run_id` / `run_id` fields of `translations.jsonl` / `judge-normalized.jsonl`.

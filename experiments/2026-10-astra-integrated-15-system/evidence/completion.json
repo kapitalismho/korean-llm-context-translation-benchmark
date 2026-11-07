@@ -1,0 +1,12 @@
+{
+  "runId": "unified-15arm-astra-high-20261017-001",
+  "startedAtUtc": "2026-10-17T01:53:06.0922435Z",
+  "completedAtUtc": "2026-10-17T01:53:20.0201372Z",
+  "stage": "complete",
+  "exitCode": 0,
+  "coreExitCode": 0,
+  "audioExitCode": 0,
+  "verifyExitCode": 0,
+  "newApiCalls": 0,
+  "log": "source-repository/output/unified-15arm-astra-high-20261017-001/console.log"
+}

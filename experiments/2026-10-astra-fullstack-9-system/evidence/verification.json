@@ -1,0 +1,50 @@
+{
+  "runId": "fullstack-9arm-astra-high-20261008-001",
+  "recordedAt": "2026-10-07T23:48:23.341Z",
+  "scriptTypecheck": {
+    "exitCode": 0,
+    "mode": "strict NodeNext noEmit; preparation, reporter and temporary CLI smoke"
+  },
+  "actualCliSmoke": {
+    "transport": "local Responses SSE; external networking prohibited; no real credentials",
+    "participants": 9,
+    "existingTranslations": 26,
+    "explicitHistoricalTranslationFailures": 1,
+    "reusedSpeechScoresPreserved": 8,
+    "newCascadeRequests": 18,
+    "translationCalls": 0,
+    "judgeModel": "gpt-6-astra",
+    "reasoningEffort": "high",
+    "textVerbosity": "low",
+    "canonicalCurrentAndContextReferences": true,
+    "derivedMQMPenaltyAndUsageVerified": true,
+    "temporaryScriptRemoved": true
+  },
+  "realPreparedArtifacts": {
+    "expectedCells": 5832,
+    "translations": 5819,
+    "unresolvedHistoricalFailures": 13,
+    "reusedSpeechScores": 1931,
+    "pendingCascadeScores": 3888,
+    "originalPayloadAndSourceHashesValidated": true
+  },
+  "reporter": {
+    "preflightPassed": true,
+    "partialReportSerializationExercised": true,
+    "exportedCurrentCERLe5Cells": 3165,
+    "allExportedCurrentCERIndependentlyRecomputed": true,
+    "pendingCascadeMeansNull": true,
+    "reusedNativeAggregatesMatched": true,
+    "newJudgeUsageBeforeExecution": 0,
+    "commonTranslatedCells": 635,
+    "allNineCurrentAndContextAudioHashesMatched": 635,
+    "allNineCurrentCERLe5Cells": 50,
+    "allNineCurrentAndContextCERLe5Cells": 5
+  },
+  "powershell": {
+    "launcherSyntaxPassed": true,
+    "visibleOpenerSyntaxPassed": true,
+    "missingApprovalSwitchBlockedActualLauncherBeforeCalls": true
+  },
+  "liveRunNotYetStarted": true
+}

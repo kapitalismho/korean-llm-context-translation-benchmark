@@ -55,6 +55,7 @@ const SCRIPT_ALLOWLIST = [
   'scripts/freeze-context-dataset.ts',
   'scripts/generate-context-authoring-scaffold.ts',
   'scripts/generate-ranking-chart.ts',
+  'scripts/saved-experiments.ts',
   'scripts/validate-context-authoring.ts',
   'scripts/export-public-reports.ts',
   'scripts/build-public-release.ts',

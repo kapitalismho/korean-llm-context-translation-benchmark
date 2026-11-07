@@ -1,0 +1,740 @@
+{
+  "runId": "fullstack-9arm-astra-high-20261008-001",
+  "preparedAtUtc": "2026-10-07T23:41:24.878Z",
+  "preparation": "offline composite; existing translations and same-identity Astra direct-speech judgments only",
+  "participantIds": [
+    "gpt6luna-none-asr-gemini35",
+    "gemma26b-asr-qwen06",
+    "gemma26b-asr-qwen17",
+    "gemma26b-asr-gemini35",
+    "gemma-asr-soniox-pure-stt-v5",
+    "luna-asr-soniox-pure-stt-v5",
+    "gemini35-live-translate-two-voice",
+    "qwen38-live-translate-two-voice",
+    "soniox-translate-two-voice"
+  ],
+  "datasetSources": 216,
+  "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+  "benchmarkConfigSha256": "3e3c0659f9e32c2ea353d2506680d6e059d726bf977c8489e02c1cca3f5e21f1",
+  "targetLanguages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "expectedCells": 5832,
+  "existingTranslationCells": 5819,
+  "existingTranslationFailures": 13,
+  "reusedJudgeCells": 1931,
+  "pendingJudgeCells": 3888,
+  "plannedJudgeCells": 3888,
+  "newTranslationCalls": 0,
+  "historicalCascadeJudgeScoresReused": 0,
+  "reusedDirectSpeechJudgeScores": 1931,
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgePromptVersion": "gemba-mqm-context-v2-compact",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeReasoningEffort": "high",
+  "judgeVerbosity": "low",
+  "judgeConcurrency": 6,
+  "estimatedJudgeCostUsd": null,
+  "costExplanation": "ChatGPT/Codex plan allowance or credits; no reliable USD conversion. 3888 new judge cells; retry attempts can increase actual requests.",
+  "standardResumeCommand": "npm.cmd run bench:cli -- --benchmark-config data/benchmarks/gemba-mqm-context-v1-milmmt-e4b.json --resume --run-id fullstack-9arm-astra-high-20261008-001 --judge-backend codex-oauth --judge-model gpt-6-astra --judge-reasoning-effort high --translation-concurrency-per-model 1 --judge-concurrency 6",
+  "sources": [
+    {
+      "runId": "asr-gpt6luna-gemini35-20260928-001",
+      "participantIds": [
+        "gpt6luna-none-asr-gemini35"
+      ],
+      "reuseJudges": false,
+      "manifestSha256": "64c886efbd276fa0326a3b65c5c71c6e6a9a3e0433e7b266bbff67efa3dcda42",
+      "manifestSnapshot": {
+        "manifestVersion": 3,
+        "runId": "asr-gpt6luna-gemini35-20260928-001",
+        "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+        "datasetVersion": "runtime.json",
+        "datasetKind": "context",
+        "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+        "promptVersion": "puripuly-translation-latest.md",
+        "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+        "judgePromptVersion": "gemba-mqm-context-v1",
+        "judgePromptSetId": "gemba-mqm-context-v1",
+        "judgeBackend": "openrouter-batch",
+        "judgeModelId": "google/gemini-3.7-flash:batch",
+        "targetLanguages": [
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "targetLanguageLabels": {
+          "en": "English",
+          "ja": "Japanese",
+          "zh-Hans": "Chinese Simplified"
+        },
+        "limitApplied": 216,
+        "participants": [
+          {
+            "participantId": "gpt6luna-none-asr-gemini35",
+            "displayName": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+            "provider": "openrouter",
+            "providerModelId": "openai/gpt-6-luna-effort-none"
+          }
+        ],
+        "translationConcurrencyPerModel": 6,
+        "resume": false,
+        "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4",
+        "openRouterBatchJobIds": [
+          "batch-1790628147-corzMiCYcIKO5SbwJKSr"
+        ],
+        "openRouterBatchApiBaseUrl": "https://openrouter.ai/api",
+        "openRouterBatchModelId": "google/gemini-3.7-flash:batch"
+      },
+      "artifactSha256": {
+        "manifest.json": "64c886efbd276fa0326a3b65c5c71c6e6a9a3e0433e7b266bbff67efa3dcda42",
+        "translations.jsonl": "4089d754b81a3ef0efc4279c6d4ba76d3d3f5f375f4ed6409729b80a007cd905",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-provider-details.jsonl": "f9e5ed7ca1764e7fb61b89e546b709e09dee35ebb945d0ff8844b2dc77202ac2",
+        "translation-metrics.jsonl": "729e423368cb5326caec6388febe69304be58e623da6080c8a8921dcfb24df5a"
+      },
+      "selectedTranslationCells": 648,
+      "selectedUnresolvedTranslationFailures": 0,
+      "selectedReusedJudgeCells": 0
+    },
+    {
+      "runId": "asr-gemma26b-threeway-20260927-001",
+      "participantIds": [
+        "gemma26b-asr-qwen06",
+        "gemma26b-asr-qwen17",
+        "gemma26b-asr-gemini35"
+      ],
+      "reuseJudges": false,
+      "manifestSha256": "c4e60aff29088de4884144f35217ed7cf8f607818d808a20e26738eef6046890",
+      "manifestSnapshot": {
+        "manifestVersion": 3,
+        "runId": "asr-gemma26b-threeway-20260927-001",
+        "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+        "datasetVersion": "runtime.json",
+        "datasetKind": "context",
+        "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+        "promptVersion": "puripuly-translation-latest.md",
+        "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+        "judgePromptVersion": "gemba-mqm-context-v1",
+        "judgePromptSetId": "gemba-mqm-context-v1",
+        "judgeBackend": "openrouter-batch",
+        "judgeModelId": "google/gemini-3.7-flash:batch",
+        "targetLanguages": [
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "targetLanguageLabels": {
+          "en": "English",
+          "ja": "Japanese",
+          "zh-Hans": "Chinese Simplified"
+        },
+        "limitApplied": 216,
+        "participants": [
+          {
+            "participantId": "gemma26b-asr-qwen06",
+            "displayName": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+            "provider": "openrouter",
+            "providerModelId": "google/gemma-4-26b-a4b-it"
+          },
+          {
+            "participantId": "gemma26b-asr-qwen17",
+            "displayName": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+            "provider": "openrouter",
+            "providerModelId": "google/gemma-4-26b-a4b-it"
+          },
+          {
+            "participantId": "gemma26b-asr-gemini35",
+            "displayName": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+            "provider": "openrouter",
+            "providerModelId": "google/gemma-4-26b-a4b-it"
+          }
+        ],
+        "translationConcurrencyPerModel": 6,
+        "resume": false,
+        "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4",
+        "openRouterBatchJobIds": [
+          "batch-1790516553-N1Mb2XUJlcWKrtQByVRO",
+          "batch-1790520644-F4nPcNKngFnK9jlAAn8C"
+        ],
+        "openRouterBatchApiBaseUrl": "https://openrouter.ai/api",
+        "openRouterBatchModelId": "google/gemini-3.7-flash:batch"
+      },
+      "artifactSha256": {
+        "manifest.json": "c4e60aff29088de4884144f35217ed7cf8f607818d808a20e26738eef6046890",
+        "translations.jsonl": "6673e4509bd32239a5ced108d86d9905e735b98a0678025698562fc0ab749d97",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-provider-details.jsonl": "7d7ffd4a198494555b1c34c60ef63b9a814e87927b3cba8197b7257196db0a4b",
+        "translation-metrics.jsonl": "42fbe172d09ca96191df561f140516e6cddce4c6854c6d929e6a4957383ffc26"
+      },
+      "selectedTranslationCells": 1944,
+      "selectedUnresolvedTranslationFailures": 0,
+      "selectedReusedJudgeCells": 0
+    },
+    {
+      "runId": "asr-soniox-pure-medium-20260929-001",
+      "participantIds": [
+        "gemma-asr-soniox-pure-stt-v5",
+        "luna-asr-soniox-pure-stt-v5"
+      ],
+      "reuseJudges": false,
+      "manifestSha256": "b1663ce2b89eeba7051655b30f7cd3eeab5c45d283f87b47fc414453d1e0f4a2",
+      "manifestSnapshot": {
+        "manifestVersion": 3,
+        "runId": "asr-soniox-pure-medium-20260929-001",
+        "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+        "datasetVersion": "runtime.json",
+        "datasetKind": "context",
+        "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+        "promptVersion": "puripuly-translation-latest.md",
+        "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+        "judgePromptVersion": "gemba-mqm-context-v1",
+        "judgePromptSetId": "gemba-mqm-context-v1",
+        "judgeBackend": "openrouter-batch",
+        "judgeModelId": "google/gemini-3.7-flash:batch",
+        "targetLanguages": [
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "targetLanguageLabels": {
+          "en": "English",
+          "ja": "Japanese",
+          "zh-Hans": "Chinese Simplified"
+        },
+        "limitApplied": 216,
+        "participants": [
+          {
+            "participantId": "gemma-asr-soniox-pure-stt-v5",
+            "displayName": "Gemma 4 26B / Soniox pure STT",
+            "provider": "openrouter",
+            "providerModelId": "google/gemma-4-26b-a4b-it"
+          },
+          {
+            "participantId": "luna-asr-soniox-pure-stt-v5",
+            "displayName": "GPT-6 Luna none / Soniox pure STT",
+            "provider": "openrouter",
+            "providerModelId": "openai/gpt-6-luna-effort-none"
+          }
+        ],
+        "translationConcurrencyPerModel": 6,
+        "resume": false,
+        "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4",
+        "openRouterBatchJobIds": [
+          "batch-1790690620-5JC1PBYBXrnwUqF2VQ94"
+        ],
+        "openRouterBatchApiBaseUrl": "https://openrouter.ai/api",
+        "openRouterBatchModelId": "google/gemini-3.7-flash:batch"
+      },
+      "artifactSha256": {
+        "manifest.json": "b1663ce2b89eeba7051655b30f7cd3eeab5c45d283f87b47fc414453d1e0f4a2",
+        "translations.jsonl": "95cd40425eb72fd9ced61b775c3b30be60c18723f4f0ae9aacbe29b2d09f162f",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-provider-details.jsonl": "57a7453d708b7db4e4960f6aa91e9499b7ea596bf76dfbd3e7244c4768e1ebde",
+        "translation-metrics.jsonl": "f3396cb5c452e736d29e6c7e770f39d8c4f2d814895887df07aa3c053cecaf08"
+      },
+      "selectedTranslationCells": 1296,
+      "selectedUnresolvedTranslationFailures": 0,
+      "selectedReusedJudgeCells": 0
+    },
+    {
+      "runId": "unified-14arm-astra-high-20261008-001",
+      "participantIds": [
+        "gemini35-live-translate-two-voice",
+        "qwen38-live-translate-two-voice",
+        "soniox-translate-two-voice"
+      ],
+      "reuseJudges": true,
+      "manifestSha256": "3accd5484fb0163e3726ccd13d96e2164a24612bc47e9217003470df961b7469",
+      "manifestSnapshot": {
+        "manifestVersion": 3,
+        "runId": "unified-14arm-astra-high-20261008-001",
+        "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+        "datasetVersion": "runtime.json",
+        "datasetKind": "context",
+        "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+        "promptVersion": "puripuly-translation-latest.md",
+        "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+        "judgePromptVersion": "gemba-mqm-context-v2-compact",
+        "judgePromptSetId": "gemba-mqm-context-v2-compact",
+        "judgeBackend": "codex-oauth",
+        "judgeModelId": "gpt-6-astra-effort-high",
+        "targetLanguages": [
+          "en",
+          "ja",
+          "zh-Hans"
+        ],
+        "targetLanguageLabels": {
+          "en": "English",
+          "ja": "Japanese",
+          "zh-Hans": "Chinese Simplified"
+        },
+        "limitApplied": 216,
+        "participants": [
+          {
+            "participantId": "gemma4-e4b-qat-q4",
+            "displayName": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+            "provider": "llamacpp",
+            "providerModelId": "gemma-4-E4B-it-qat-UD-Q4_K_XL",
+            "promptFile": "source-repository/data/prompts/puripuly-translation-latest.md",
+            "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+            "llamaCppMode": "chat"
+          },
+          {
+            "participantId": "milmmt-4b-native",
+            "displayName": "MiLMMT 46-4B X0 (native)",
+            "provider": "llamacpp",
+            "providerModelId": "MiLMMT-46-4B-v1.0.f16",
+            "promptFile": "source-repository/data/prompts/milmmt-x0-native.md",
+            "promptFingerprintSha256": "280b0ad35df1a53f4107d1d9402b896370c87fe407f7aea145ca193a0464e829",
+            "llamaCppMode": "completion"
+          },
+          {
+            "participantId": "gemma-4-26b-openrouter",
+            "displayName": "Gemma 4 26B via OpenRouter",
+            "provider": "openrouter",
+            "providerModelId": "google/gemma-4-26b-a4b-it"
+          },
+          {
+            "participantId": "google-cloud-translate-basic",
+            "displayName": "Google Cloud Translation Basic",
+            "provider": "google-translate-basic",
+            "providerModelId": "google-translate-basic"
+          },
+          {
+            "participantId": "deepl-api",
+            "displayName": "DeepL API",
+            "provider": "deepl",
+            "providerModelId": "deepl-api"
+          },
+          {
+            "participantId": "papago-web",
+            "displayName": "Papago Web",
+            "provider": "papago",
+            "providerModelId": "papago-web"
+          },
+          {
+            "participantId": "deepseek-v4-flash-0731-openrouter",
+            "displayName": "DeepSeek V4 Flash (0731) via OpenRouter",
+            "provider": "openrouter",
+            "providerModelId": "deepseek/deepseek-v4-flash-0731"
+          },
+          {
+            "participantId": "gemini35-live-translate-two-voice",
+            "displayName": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+            "provider": "gemini-live-translate",
+            "providerModelId": "gemini-3.5-live-translate-preview",
+            "promptFile": "source-repository/data/prompts/gemini-live-translate-no-prompt.md",
+            "promptFingerprintSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+            "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+            "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+            "audioAssetProvenance": {
+              "assetId": "gemba-mqm-context-v1-two-voice",
+              "provider": "local",
+              "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+              "modelFileSha256s": [
+                "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+                "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+              ],
+              "runtime": {
+                "name": "qwentts.cpp",
+                "version": "qwentts.cpp a8a7716 (2026-08-07)",
+                "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+                "backend": "vulkan",
+                "buildOptions": {
+                  "CMAKE_BUILD_TYPE": "Release",
+                  "GGML_NATIVE": true,
+                  "GGML_OPENMP": true,
+                  "GGML_VULKAN": true,
+                  "GGML_VULKAN_CHECK_RESULTS": false,
+                  "GGML_VULKAN_RUN_TESTS": false
+                },
+                "runtimeOptions": {
+                  "forcedPrimaryBackend": "Vulkan0",
+                  "mode": "resident-tts-server",
+                  "serializedRequests": true,
+                  "subtalkerSampling": "mirrors-talker-http-overrides",
+                  "flashAttention": true,
+                  "clampFp16": false,
+                  "maxBatch": 1,
+                  "codecChunkDurationSeconds": 24
+                },
+                "backendEvidence": {
+                  "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                  "bulkSessions": [
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+                  ]
+                },
+                "artifacts": {
+                  "qwenTtsExecutable": {
+                    "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  },
+                  "ttsServerExecutable": {
+                    "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  }
+                }
+              },
+              "inference": {
+                "seed": 1234,
+                "parameters": {
+                  "seed": 1234,
+                  "maxNewTokens": 2048,
+                  "temperature": 0.9,
+                  "topK": 50,
+                  "topP": 1,
+                  "repetitionPenalty": 1.05
+                }
+              },
+              "converter": {
+                "name": "ffmpeg",
+                "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+                "arguments": [
+                  "-hide_banner",
+                  "-loglevel",
+                  "error",
+                  "-nostdin",
+                  "-y",
+                  "-i",
+                  "{input}",
+                  "-map_metadata",
+                  "-1",
+                  "-vn",
+                  "-ac",
+                  "1",
+                  "-ar",
+                  "16000",
+                  "-c:a",
+                  "pcm_s16le",
+                  "-f",
+                  "s16le",
+                  "{output}"
+                ]
+              },
+              "audioFormat": {
+                "encoding": "pcm_s16le",
+                "sampleRateHz": 16000,
+                "channels": 1,
+                "sampleWidthBits": 16
+              },
+              "voices": {
+                "self": {
+                  "providerVoiceId": "sohee"
+                },
+                "other": {
+                  "providerVoiceId": "uncle_fu"
+                }
+              }
+            }
+          },
+          {
+            "participantId": "hymt2-7b-q4xl",
+            "displayName": "Hy-MT2 7B",
+            "provider": "llamacpp",
+            "providerModelId": "Hy-MT2-7B-UD-Q4_K_XL",
+            "llamaCppMode": "chat",
+            "llamaCppSampling": "hymt2"
+          },
+          {
+            "participantId": "gpt6-luna-openrouter",
+            "displayName": "GPT-6 Luna (OpenRouter)",
+            "provider": "openrouter",
+            "providerModelId": "openai/gpt-6-luna"
+          },
+          {
+            "participantId": "qwen38-live-translate-two-voice",
+            "displayName": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+            "provider": "qwen-live-translate",
+            "providerModelId": "qwen3.8-livetranslate-flash-realtime",
+            "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+            "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+            "audioAssetProvenance": {
+              "assetId": "gemba-mqm-context-v1-two-voice",
+              "provider": "local",
+              "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+              "modelFileSha256s": [
+                "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+                "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+              ],
+              "runtime": {
+                "name": "qwentts.cpp",
+                "version": "qwentts.cpp a8a7716 (2026-08-07)",
+                "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+                "backend": "vulkan",
+                "buildOptions": {
+                  "CMAKE_BUILD_TYPE": "Release",
+                  "GGML_NATIVE": true,
+                  "GGML_OPENMP": true,
+                  "GGML_VULKAN": true,
+                  "GGML_VULKAN_CHECK_RESULTS": false,
+                  "GGML_VULKAN_RUN_TESTS": false
+                },
+                "runtimeOptions": {
+                  "forcedPrimaryBackend": "Vulkan0",
+                  "mode": "resident-tts-server",
+                  "serializedRequests": true,
+                  "subtalkerSampling": "mirrors-talker-http-overrides",
+                  "flashAttention": true,
+                  "clampFp16": false,
+                  "maxBatch": 1,
+                  "codecChunkDurationSeconds": 24
+                },
+                "backendEvidence": {
+                  "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                  "bulkSessions": [
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+                  ]
+                },
+                "artifacts": {
+                  "qwenTtsExecutable": {
+                    "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  },
+                  "ttsServerExecutable": {
+                    "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  }
+                }
+              },
+              "inference": {
+                "seed": 1234,
+                "parameters": {
+                  "seed": 1234,
+                  "maxNewTokens": 2048,
+                  "temperature": 0.9,
+                  "topK": 50,
+                  "topP": 1,
+                  "repetitionPenalty": 1.05
+                }
+              },
+              "converter": {
+                "name": "ffmpeg",
+                "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+                "arguments": [
+                  "-hide_banner",
+                  "-loglevel",
+                  "error",
+                  "-nostdin",
+                  "-y",
+                  "-i",
+                  "{input}",
+                  "-map_metadata",
+                  "-1",
+                  "-vn",
+                  "-ac",
+                  "1",
+                  "-ar",
+                  "16000",
+                  "-c:a",
+                  "pcm_s16le",
+                  "-f",
+                  "s16le",
+                  "{output}"
+                ]
+              },
+              "audioFormat": {
+                "encoding": "pcm_s16le",
+                "sampleRateHz": 16000,
+                "channels": 1,
+                "sampleWidthBits": 16
+              },
+              "voices": {
+                "self": {
+                  "providerVoiceId": "sohee"
+                },
+                "other": {
+                  "providerVoiceId": "uncle_fu"
+                }
+              }
+            }
+          },
+          {
+            "participantId": "soniox-translate-two-voice",
+            "displayName": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+            "provider": "soniox-translate",
+            "providerModelId": "stt-rt-v5",
+            "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+            "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+            "audioAssetProvenance": {
+              "assetId": "gemba-mqm-context-v1-two-voice",
+              "provider": "local",
+              "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+              "modelFileSha256s": [
+                "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+                "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+              ],
+              "runtime": {
+                "name": "qwentts.cpp",
+                "version": "qwentts.cpp a8a7716 (2026-08-07)",
+                "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+                "backend": "vulkan",
+                "buildOptions": {
+                  "CMAKE_BUILD_TYPE": "Release",
+                  "GGML_NATIVE": true,
+                  "GGML_OPENMP": true,
+                  "GGML_VULKAN": true,
+                  "GGML_VULKAN_CHECK_RESULTS": false,
+                  "GGML_VULKAN_RUN_TESTS": false
+                },
+                "runtimeOptions": {
+                  "forcedPrimaryBackend": "Vulkan0",
+                  "mode": "resident-tts-server",
+                  "serializedRequests": true,
+                  "subtalkerSampling": "mirrors-talker-http-overrides",
+                  "flashAttention": true,
+                  "clampFp16": false,
+                  "maxBatch": 1,
+                  "codecChunkDurationSeconds": 24
+                },
+                "backendEvidence": {
+                  "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                  "bulkSessions": [
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+                    "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+                  ]
+                },
+                "artifacts": {
+                  "qwenTtsExecutable": {
+                    "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  },
+                  "ttsServerExecutable": {
+                    "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+                    "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+                  }
+                }
+              },
+              "inference": {
+                "seed": 1234,
+                "parameters": {
+                  "seed": 1234,
+                  "maxNewTokens": 2048,
+                  "temperature": 0.9,
+                  "topK": 50,
+                  "topP": 1,
+                  "repetitionPenalty": 1.05
+                }
+              },
+              "converter": {
+                "name": "ffmpeg",
+                "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+                "arguments": [
+                  "-hide_banner",
+                  "-loglevel",
+                  "error",
+                  "-nostdin",
+                  "-y",
+                  "-i",
+                  "{input}",
+                  "-map_metadata",
+                  "-1",
+                  "-vn",
+                  "-ac",
+                  "1",
+                  "-ar",
+                  "16000",
+                  "-c:a",
+                  "pcm_s16le",
+                  "-f",
+                  "s16le",
+                  "{output}"
+                ]
+              },
+              "audioFormat": {
+                "encoding": "pcm_s16le",
+                "sampleRateHz": 16000,
+                "channels": 1,
+                "sampleWidthBits": 16
+              },
+              "voices": {
+                "self": {
+                  "providerVoiceId": "sohee"
+                },
+                "other": {
+                  "providerVoiceId": "uncle_fu"
+                }
+              }
+            }
+          },
+          {
+            "participantId": "deepseek-v4.1-flash-openrouter",
+            "displayName": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+            "provider": "openrouter",
+            "providerModelId": "deepseek/deepseek-v4.1-flash"
+          },
+          {
+            "participantId": "claude-haiku-5.5-openrouter",
+            "displayName": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+            "provider": "openrouter",
+            "providerModelId": "anthropic/claude-haiku-5.5"
+          }
+        ],
+        "translationConcurrencyPerModel": 1,
+        "resume": false,
+        "forkFromRunId": "unified-17arm-gpt6-luna-audio-haiku55-ds41-20261008-001",
+        "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4"
+      },
+      "artifactSha256": {
+        "manifest.json": "3accd5484fb0163e3726ccd13d96e2164a24612bc47e9217003470df961b7469",
+        "translations.jsonl": "181f40f76b0b6d33d0f3748936d97cfb012dd32d42ee6c531419ad6e67d68bda",
+        "translation-failures.jsonl": "4a45b89f6eddf7b531155c0cbf513686f56cbceafc39649316d8c7cbdb0d4310",
+        "translation-provider-details.jsonl": "868b34f0369815fc0834693fc563b4ddf5bbfd2f7cac22b228742a7b813ffffe",
+        "translation-metrics.jsonl": "841d7329a1635366ea7296df064e168755c46691e6bad384091d27c6f3b79ad2",
+        "judge-normalized.jsonl": "2111b89e03cdd4392d8a88b98cc1ba8961d12293b541c6f388fc22196f1d6c01",
+        "judge-raw.jsonl": "772f0e7a3132e7cd130e7a7474d05b677276c3b836a102e93ea40c83ec28a567",
+        "judge-metrics.jsonl": "7a303c99a56051d9e314886a7ad09a165a4df0f0a0f187aff9acef287b429a6c"
+      },
+      "selectedTranslationCells": 1931,
+      "selectedUnresolvedTranslationFailures": 13,
+      "selectedReusedJudgeCells": 1931
+    }
+  ],
+  "preparedArtifactSha256": {
+    "translation-failures.jsonl": "0f9bc27dd2f1ba2843df63a0be9fe21a7a36bab0baf596724f6c9ed7bfb81e41",
+    "translations.jsonl": "2ed11a7b94d7e3956b7d1a271ca24afc5824516949eada0fa3b9cd620c30b92d",
+    "translation-provider-details.jsonl": "7929ba70f81fedc8327b3e946c03cf2e0a3d4c95439246fde6903e03cb0581b0",
+    "translation-metrics.jsonl": "fd0f1ef3af1a0d3bc94dbfa811c47e0cd1e51594b199e8fe8dbba3a1a6296963",
+    "judge-normalized.jsonl": "1f043131ca9352b61cc6deaba060670620b32829ef4564913ac5b283fbb37160",
+    "judge-raw.jsonl": "8c52f0c78363b1b2d9d06d7eeba55840c3be7ea4badc1e0e000653213f56f706",
+    "judge-metrics.jsonl": "df661b3384cea94e89e885e4f67828c38d4150313573730af37726de66d9a529",
+    "translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "judge-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "manifest.json": "34d4021ce4ae91a8ab92ba6e97fd6478182e732c15fcb284baff70243faeb27e"
+  },
+  "sourceRunUntouched": true,
+  "meteredCalls": 0,
+  "coverageValidated": true,
+  "explicitMeteredApprovalRequired": true
+}

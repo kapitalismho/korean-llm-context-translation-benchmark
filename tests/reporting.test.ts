@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 import { buildBenchmarkReports } from '../src/reporting.js';
+import { computeTrimmedCodepointCer, isCurrentCerPrimaryCell, type CurrentCerSelectionCell } from '../src/saved-experiments.js';
 
 test('buildBenchmarkReports returns per-language leaderboard, breakdowns, and failure counts', () => {
   const reports = buildBenchmarkReports(
@@ -302,4 +303,28 @@ test('buildBenchmarkReports preserves the supplied participant order for leaderb
     reports.summaryOverallNormalized.map((row) => row.participant_id),
     ['model-b', 'model-a'],
   );
+});
+
+test('current-CER headline selection is inclusive, current-only, and excludes unavailable or failed cells', () => {
+  const eligible = { recognition: 'available', translated: true, translationFailed: false, judgeStatus: 'ok', currentCer: 0.05, contextCer: 0.9 };
+  assert.equal(isCurrentCerPrimaryCell(eligible), true);
+  assert.equal(isCurrentCerPrimaryCell({ ...eligible, currentCer: 0 }), true);
+  for (const currentCer of [0.050505050505050504, 0.05263157894736842, -0.01, NaN, Infinity, null, undefined]) {
+    assert.equal(isCurrentCerPrimaryCell({ ...eligible, currentCer }), false);
+  }
+  for (const excluded of [
+    { recognition: 'missing' }, { recognition: 'unknown' }, { recognition: undefined },
+    { translated: false }, { translated: undefined }, { translationFailed: true }, { translationFailed: undefined },
+    { judgeStatus: 'judge_failed' }, { judgeStatus: undefined },
+  ] satisfies CurrentCerSelectionCell[]) {
+    assert.equal(isCurrentCerPrimaryCell({ ...eligible, ...excluded }), false);
+  }
+});
+
+test('saved transcript CER uses Unicode codepoints and trim-only normalization', () => {
+  assert.equal(computeTrimmedCodepointCer(' 가😀나 ', '\n가😃나\t'), 1 / 3);
+  assert.equal(computeTrimmedCodepointCer('가 나.', '가나'), 2 / 4);
+  assert.equal(computeTrimmedCodepointCer('é', 'e\u0301'), 2);
+  assert.equal(computeTrimmedCodepointCer('가', ''), 1);
+  assert.equal(computeTrimmedCodepointCer('  ', ''), null);
 });

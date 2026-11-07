@@ -1,0 +1,13 @@
+{
+  "benchmarkValid": false,
+  "totalExpected": 5832,
+  "sourceStatusTotalExpected": 5819,
+  "sourceStatusTotalExpectedScope": "Legacy available-translation counter, not the full participant grid; preparation.expectedCells and fullstack-comparison.status.expectedSlots corroborate the full grid",
+  "totalTranslations": 5819,
+  "totalNormalized": 5819,
+  "translationFailureHistoricalCount": 13,
+  "translationFailureUnresolvedCount": 13,
+  "commonCellCount": 635,
+  "newApiCallCount": 0,
+  "newApiSpendUsd": 0
+}

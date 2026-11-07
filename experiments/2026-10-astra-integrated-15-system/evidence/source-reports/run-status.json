@@ -1,0 +1,211 @@
+{
+  "benchmarkValid": false,
+  "totalExpected": 9720,
+  "totalNormalized": 9703,
+  "totalTranslations": 9703,
+  "translationFailureHistoricalCount": 22,
+  "translationFailureUnresolvedCount": 17,
+  "commonCellCount": 631,
+  "commonCellParticipantIds": [
+    "gemma4-e4b-qat-q4",
+    "milmmt-4b-native",
+    "gemma-4-26b-openrouter",
+    "google-cloud-translate-basic",
+    "deepl-api",
+    "papago-web",
+    "deepseek-v4-flash-0731-openrouter",
+    "gemini35-live-translate-two-voice",
+    "hymt2-7b-q4xl",
+    "gpt6-luna-openrouter",
+    "qwen38-live-translate-two-voice",
+    "soniox-translate-two-voice",
+    "deepseek-v4.1-flash-openrouter",
+    "claude-haiku-5.5-openrouter",
+    "index-translate-35b-a3b-free-api-production"
+  ],
+  "unjudgedTranslationCount": 0,
+  "unjudgedParticipantIds": [],
+  "judgeFailureRatesByParticipantLanguage": {
+    "gemma4-e4b-qat-q4::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma4-e4b-qat-q4::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma4-e4b-qat-q4::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepl-api::en": {
+      "ok": 214,
+      "failed": 0
+    },
+    "deepl-api::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepl-api::zh-Hans": {
+      "ok": 214,
+      "failed": 0
+    },
+    "papago-web::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "papago-web::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "papago-web::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::en": {
+      "ok": 214,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::ja": {
+      "ok": 213,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::zh-Hans": {
+      "ok": 213,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::en": {
+      "ok": 215,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::ja": {
+      "ok": 214,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::zh-Hans": {
+      "ok": 214,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    }
+  },
+  "newApiCallCount": 0
+}

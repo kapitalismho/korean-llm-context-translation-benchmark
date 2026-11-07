@@ -1,0 +1,47 @@
+[
+  {
+    "participant_id": "gpt6luna-none-asr-gemini35",
+    "participant_display_name": "GPT-6 Luna via OpenRouter, reasoning none (Gemini 3.5 Transcribe ASR)",
+    "normalized_macro_mean_penalty": 0
+  },
+  {
+    "participant_id": "gemma26b-asr-qwen06",
+    "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-0.6B transcript)",
+    "normalized_macro_mean_penalty": 0.9600798403193612
+  },
+  {
+    "participant_id": "gemma26b-asr-qwen17",
+    "participant_display_name": "Gemma 4 26B via OpenRouter (Qwen3-ASR-1.7B transcript)",
+    "normalized_macro_mean_penalty": 0.39346897705289724
+  },
+  {
+    "participant_id": "gemma26b-asr-gemini35",
+    "participant_display_name": "Gemma 4 26B via OpenRouter (Gemini 3.5 Transcribe transcript)",
+    "normalized_macro_mean_penalty": 0.26462929025289017
+  },
+  {
+    "participant_id": "gemma-asr-soniox-pure-stt-v5",
+    "participant_display_name": "Gemma 4 26B / Soniox pure STT",
+    "normalized_macro_mean_penalty": 0.3909791321603027
+  },
+  {
+    "participant_id": "luna-asr-soniox-pure-stt-v5",
+    "participant_display_name": "GPT-6 Luna none / Soniox pure STT",
+    "normalized_macro_mean_penalty": 0.09173683514670518
+  },
+  {
+    "participant_id": "gemma26b-asr-funmlt-q8-current",
+    "participant_display_name": "Gemma 4 26B / current Fun-ASR-MLT-Nano Q8_0",
+    "normalized_macro_mean_penalty": 0.5045390924842489
+  },
+  {
+    "participant_id": "index35b-asr-funmlt-q8-current",
+    "participant_display_name": "Index Translator 35B / current Fun-ASR-MLT-Nano Q8_0",
+    "normalized_macro_mean_penalty": 0.8920985208212345
+  },
+  {
+    "participant_id": "index35b-asr-gemini35",
+    "participant_display_name": "Index Translator 35B / saved Gemini 3.5 Transcribe snapshot",
+    "normalized_macro_mean_penalty": 0.5610945976049132
+  }
+]

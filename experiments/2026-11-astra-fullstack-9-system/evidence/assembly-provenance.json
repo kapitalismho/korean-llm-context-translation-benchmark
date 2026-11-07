@@ -1,0 +1,66 @@
+{
+  "runId": "fullstack-9arm-current-20261107-001",
+  "assembledAtUtc": "2026-11-07T05:48:26.831Z",
+  "mergeTool": "scripts/merge-audio-runs.ts",
+  "judgeReasoningEffort": "high",
+  "forkFromRun": false,
+  "resume": false,
+  "allowUnjudged": false,
+  "sourceRuns": [
+    {
+      "role": "base",
+      "runId": "fullstack-6arm-astra-high-20261008-001",
+      "benchmarkValid": true,
+      "manifestSha256": "1c59a95de4b1e34ed1e49b85b385d4bc35cdd40b472a8d898227a453be1b1a83",
+      "openRouterBatchJobIds": [],
+      "artifactSha256": {
+        "translations.jsonl": "9da844ebc9fe7d4155fa19416be8221b7dfa599d602f56bbcc70786dd15f2242",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-metrics.jsonl": "4a452a551ada1a4a33cf3741f33d072224485e881e1fcdcc688c5ba431c06c2d",
+        "translation-provider-details.jsonl": "a60f0b88b38855e14ddf8ca24292c5218ab8cbaf90475e829318b26f8edb66ac",
+        "judge-normalized.jsonl": "2e0e000312bc6157f3f251c224c888f75233b4915010762d808484638a7a1271",
+        "judge-raw.jsonl": "2289eaf584d1142caab324afe087e79f4cdcadaf7b879a869ff009ba1a911410",
+        "judge-metrics.jsonl": "927e08db6b5d6e5a7acfc27e31c2d60bc7729c36dfa90998d1359b78fe0dc6c8",
+        "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "translationCount": 3888,
+      "historicalTranslationFailureCount": 0,
+      "unresolvedTranslationCount": 0,
+      "failedJudgeCount": 0
+    },
+    {
+      "role": "source",
+      "runId": "fullstack-3arm-current-20261107-001",
+      "benchmarkValid": true,
+      "manifestSha256": "aff996040e39bf0d90afd0cebb365e41764f885e34aa923a0f52fd2266ea7b8c",
+      "openRouterBatchJobIds": [],
+      "artifactSha256": {
+        "translations.jsonl": "ec346734affa0ba6c4e48558e5641cbfb57f3fb32a8d315d055b84ea56f7e2ce",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-metrics.jsonl": "2a876fd282fc1f3e9cb3c3168d39baaa1a7a5801ef97842ef1465f8091135c8c",
+        "translation-provider-details.jsonl": "111c09eafccfffb0f42056ccd5356f1ea8c7941694a07098a98301b7bb995d4b",
+        "judge-normalized.jsonl": "524cabe7b64e2063466be910e190523a99ec50440398553da0873a29b94eef2f",
+        "judge-raw.jsonl": "f98c02b8b51c3e9d5b64763feb15b25061e97af8fd61c790c648314c79c7fc0f",
+        "judge-metrics.jsonl": "86f2ab8a399a7c653f026f5859122e6c0e25a5019fa2ee5a67d7f2cb53eb038e",
+        "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "translationCount": 1944,
+      "historicalTranslationFailureCount": 0,
+      "unresolvedTranslationCount": 0,
+      "failedJudgeCount": 0
+    }
+  ],
+  "carriedTranslationCount": 3888,
+  "carriedJudgeCount": 3888,
+  "carriedHistoricalTranslationFailureCount": 0,
+  "carriedUnresolvedTranslationCount": 0,
+  "carriedFailedJudgeCount": 0,
+  "reusedTranslationCount": 5832,
+  "reusedJudgeCount": 5832,
+  "unjudgedTranslationCount": 0,
+  "historicalTranslationFailureCount": 0,
+  "unresolvedTranslationCount": 0,
+  "failedJudgeCount": 0,
+  "translationFailuresArtifact": "translation-failures.jsonl",
+  "newApiCallCount": 0
+}

@@ -1,0 +1,696 @@
+{
+  "runId": "unified-15arm-astra-high-20261017-001",
+  "assemblyTool": "output/unified-15arm-astra-high-20261017-001/assemble.ts",
+  "assemblyToolSha256": "937fd707c3b15d9fd5e0915cf631f4fb7a56e5b04cc5609a49445e65bea73b5e",
+  "mode": "deterministic-offline-saved-score-append",
+  "newApiCallCount": 0,
+  "newTranslationCallCount": 0,
+  "newJudgeCallCount": 0,
+  "newTtsCallCount": 0,
+  "benchmarkValid": false,
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeReasoningEffort": "high",
+  "sourceRuns": [
+    {
+      "runId": "unified-14arm-astra-high-20261008-001",
+      "role": "existing-integrated-base",
+      "manifestSha256": "3accd5484fb0163e3726ccd13d96e2164a24612bc47e9217003470df961b7469",
+      "artifactSha256": {
+        "translations.jsonl": "181f40f76b0b6d33d0f3748936d97cfb012dd32d42ee6c531419ad6e67d68bda",
+        "translation-failures.jsonl": "4a45b89f6eddf7b531155c0cbf513686f56cbceafc39649316d8c7cbdb0d4310",
+        "translation-metrics.jsonl": "841d7329a1635366ea7296df064e168755c46691e6bad384091d27c6f3b79ad2",
+        "translation-provider-details.jsonl": "868b34f0369815fc0834693fc563b4ddf5bbfd2f7cac22b228742a7b813ffffe",
+        "judge-raw.jsonl": "772f0e7a3132e7cd130e7a7474d05b677276c3b836a102e93ea40c83ec28a567",
+        "judge-normalized.jsonl": "2111b89e03cdd4392d8a88b98cc1ba8961d12293b541c6f388fc22196f1d6c01",
+        "judge-metrics.jsonl": "7a303c99a56051d9e314886a7ad09a165a4df0f0a0f187aff9acef287b429a6c",
+        "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sourceBenchmarkValid": false,
+      "sourceArtifactCounts": {
+        "translations.jsonl": 9055,
+        "translation-failures.jsonl": 22,
+        "translation-metrics.jsonl": 8407,
+        "translation-provider-details.jsonl": 1931,
+        "judge-raw.jsonl": 9055,
+        "judge-normalized.jsonl": 9055,
+        "judge-metrics.jsonl": 9055,
+        "judge-failures.jsonl": 0
+      },
+      "importedArtifactCounts": {
+        "translations.jsonl": 9055,
+        "translation-failures.jsonl": 22,
+        "translation-metrics.jsonl": 8407,
+        "translation-provider-details.jsonl": 1931,
+        "judge-raw.jsonl": 9055,
+        "judge-normalized.jsonl": 9055,
+        "judge-metrics.jsonl": 9055,
+        "judge-failures.jsonl": 0
+      }
+    },
+    {
+      "runId": "index-translate-35b-production-astra-high-20261017-001",
+      "role": "production35-translations-details-and-astra-judges",
+      "manifestSha256": "7c03df9ab2a590361ce8121ae7cb9794f7adba323558e5e32e9c0ff45122799e",
+      "artifactSha256": {
+        "translations.jsonl": "b668b2f7688d85beb289163a7781959ad54e1b627f2d4642f6262262f701629c",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-provider-details.jsonl": "d7cb2e4114a9a4e376dc36dd85ba16ff24999e06bd3310782ad7a9eeeed5e041",
+        "judge-raw.jsonl": "90244895dd915ff45179d29510f6a68895e9dab4ebcc3695992c521be037bd22",
+        "judge-normalized.jsonl": "270e1327678aa79681ce57ab55dff53794f2f65684f3f6050ad3208e864548c3",
+        "judge-metrics.jsonl": "e7991fa4ecc4c39176c4c0d3a0074bc8a36ce816774aee0083a6503aeecc00c1",
+        "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sourceBenchmarkValid": true,
+      "sourceArtifactCounts": {
+        "translations.jsonl": 648,
+        "translation-failures.jsonl": 0,
+        "translation-metrics.jsonl": 0,
+        "translation-provider-details.jsonl": 648,
+        "judge-raw.jsonl": 648,
+        "judge-normalized.jsonl": 648,
+        "judge-metrics.jsonl": 648,
+        "judge-failures.jsonl": 0
+      },
+      "importedArtifactCounts": {
+        "translations.jsonl": 648,
+        "translation-failures.jsonl": 0,
+        "translation-metrics.jsonl": 0,
+        "translation-provider-details.jsonl": 648,
+        "judge-raw.jsonl": 648,
+        "judge-normalized.jsonl": 648,
+        "judge-metrics.jsonl": 648,
+        "judge-failures.jsonl": 0
+      }
+    },
+    {
+      "runId": "index-translate-35b-production-api-20261017-001",
+      "role": "translation-metrics-only",
+      "manifestSha256": "d12e5e549a20d6b8f315a1b165cdf02f4f46cbd023c34bc792eb7596bef0ad66",
+      "artifactSha256": {
+        "translations.jsonl": "ec29c7101b9fb8a5fdaa5e68a1f25e636c250b59e800d38fb52f1ab7de517121",
+        "translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "translation-metrics.jsonl": "5729b005f155df4ad8fac43fd641eb6711005c8cd9e294c3bc3d3ee771753e16",
+        "translation-provider-details.jsonl": "b3439f039ed904be0be13586e50d5ab0702a556208d97f88c225b729416f7fc5",
+        "judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sourceBenchmarkValid": false,
+      "sourceArtifactCounts": {
+        "translations.jsonl": 648,
+        "translation-failures.jsonl": 0,
+        "translation-metrics.jsonl": 648,
+        "translation-provider-details.jsonl": 648,
+        "judge-raw.jsonl": 0,
+        "judge-normalized.jsonl": 0,
+        "judge-metrics.jsonl": 0,
+        "judge-failures.jsonl": 0
+      },
+      "importedArtifactCounts": {
+        "translations.jsonl": 0,
+        "translation-failures.jsonl": 0,
+        "translation-metrics.jsonl": 648,
+        "translation-provider-details.jsonl": 0,
+        "judge-raw.jsonl": 0,
+        "judge-normalized.jsonl": 0,
+        "judge-metrics.jsonl": 0,
+        "judge-failures.jsonl": 0
+      }
+    }
+  ],
+  "dataset": {
+    "file": "data/datasets/gemba-mqm-context-v1/runtime.json",
+    "sha256Before": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+    "sha256After": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+    "unchanged": true
+  },
+  "mixedParticipantPromptCondition": true,
+  "baseGlobalFallbackPromptVersion": "puripuly-translation-latest.md",
+  "baseGlobalFallbackPromptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+  "production35PromptFingerprintSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+  "productionRequestProvenance": {
+    "runId": "index-translate-35b-production-prepare-20261017-001",
+    "provenanceFile": "output/index-translate-35b-production-prepare-20261017-001/provenance.json",
+    "provenanceSha256": "2ed67262c688e6d9966b8f418e67661f3c29fdf0285162324061a0d479401396",
+    "requestsFile": "output/index-translate-35b-production-prepare-20261017-001/requests.jsonl",
+    "requestsSha256": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+    "requestCount": 648,
+    "configFile": "output/index-translate-35b-production-prepare-20261017-001/benchmark-config.json",
+    "configSha256": "3920371cf0b06ccc97ccb857fc7e8508098a27bc6a5721a08177d9b4d001face",
+    "promptSnapshotFile": "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt.md",
+    "promptSnapshotSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+    "conditions": {
+      "sourceLanguage": "Korean",
+      "sourceSpecified": true,
+      "inputChannels": [
+        "self"
+      ],
+      "context": "Frozen benchmark history, 1-3 chronological turns, formatted by production ContextResolver; other maps to peer.",
+      "scene": "Unknown: canonical benchmark has no VRChat participant-count observation; omit scene exactly as production does for unavailable metadata. Do not invent People: 2.",
+      "scope": "Production prompt rendering, language rules/examples, channel labels, and user-message formatting; not live ASR, timed history selection, or VRChat scene capture.",
+      "model": "Index-Translate-35B-A3B",
+      "endpoint": "https://index-translate.bilibili.com/v1/chat/completions",
+      "temperature": 0,
+      "maxTokens": 1024,
+      "thinkingEnabled": false,
+      "translationConcurrency": 1
+    },
+    "frozenProductionProvenance": {
+      "runId": "index-translate-35b-production-prepare-20261017-001",
+      "sourcePrompt": "production-app/prompts/translation_prompt.md",
+      "sourcePromptSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+      "datasetSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "requestsSha256": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+      "requestCount": 648,
+      "byteIdenticalProductionRenderCount": 648,
+      "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+      "assets": [
+        {
+          "source": "production-app/prompts/translation_prompt.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\translation_prompt.md",
+          "sha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad"
+        },
+        {
+          "source": "production-app/prompts/translation_prompt_luna.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\translation_prompt_luna.md",
+          "sha256": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c"
+        },
+        {
+          "source": "production-app/prompts/prompt-rules/target-language/chinese.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\chinese.md",
+          "sha256": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd"
+        },
+        {
+          "source": "production-app/prompts/prompt-rules/target-language/english.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\english.md",
+          "sha256": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b"
+        },
+        {
+          "source": "production-app/prompts/prompt-rules/target-language/japanese.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\japanese.md",
+          "sha256": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186"
+        },
+        {
+          "source": "production-app/prompts/prompt-rules/target-language/korean.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-rules\\target-language\\korean.md",
+          "sha256": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-english.md",
+          "sha256": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-japanese.md",
+          "sha256": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\chinese-simplified-to-korean.md",
+          "sha256": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-chinese-simplified.md",
+          "sha256": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/english-to-japanese.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-japanese.md",
+          "sha256": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/english-to-korean.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\english-to-korean.md",
+          "sha256": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/fallback.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\fallback.md",
+          "sha256": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-chinese-simplified.md",
+          "sha256": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-english.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-english.md",
+          "sha256": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/japanese-to-korean.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\japanese-to-korean.md",
+          "sha256": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-chinese-simplified.md",
+          "sha256": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/korean-to-english.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-english.md",
+          "sha256": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570"
+        },
+        {
+          "source": "production-app/prompts/prompt-examples/language-pair/korean-to-japanese.md",
+          "snapshot": "output\\index-translate-35b-production-prepare-20261017-001\\prompts\\prompt-examples\\language-pair\\korean-to-japanese.md",
+          "sha256": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f"
+        }
+      ],
+      "productionModules": [
+        {
+          "path": "production-app/src/puripuly_heart/config/prompts.py",
+          "sha256": "8f74b1f1aa08799d3ff7efb771a20692a0bf46868b1c10340b1cd2fd45a5be40"
+        },
+        {
+          "path": "production-app/src/puripuly_heart/core/language.py",
+          "sha256": "acdd6988d8b943ce7da089987da33b27c0f8aa3581b28ba3bfd5a5eecd585b28"
+        },
+        {
+          "path": "production-app/src/puripuly_heart/core/orchestrator/channel_runtime.py",
+          "sha256": "d59be878cc499c5d670730f54834cf4fa46f947d792c3c2fc8dcb2959febaf94"
+        },
+        {
+          "path": "production-app/src/puripuly_heart/core/orchestrator/context.py",
+          "sha256": "9c94281829b18deaa608110606cb73247befa32cfd361f1dca49f6bff4aa274c"
+        },
+        {
+          "path": "production-app/src/puripuly_heart/providers/llm/messages.py",
+          "sha256": "4ea9cd96b3bd9d5376971c193aa7ed0306c513d154caacd7d9b6d3c445123e8f"
+        }
+      ],
+      "conditions": {
+        "sourceLanguage": "Korean",
+        "sourceSpecified": true,
+        "inputChannels": [
+          "self"
+        ],
+        "context": "Frozen benchmark history, 1-3 chronological turns, formatted by production ContextResolver; other maps to peer.",
+        "scene": "Unknown: canonical benchmark has no VRChat participant-count observation; omit scene exactly as production does for unavailable metadata. Do not invent People: 2.",
+        "scope": "Production prompt rendering, language rules/examples, channel labels, and user-message formatting; not live ASR, timed history selection, or VRChat scene capture.",
+        "model": "Index-Translate-35B-A3B",
+        "endpoint": "https://index-translate.bilibili.com/v1/chat/completions",
+        "temperature": 0,
+        "maxTokens": 1024,
+        "thinkingEnabled": false,
+        "translationConcurrency": 1
+      },
+      "billing": {
+        "apiCalls": 0,
+        "judgeCalls": 0
+      }
+    }
+  },
+  "retargetPolicy": "Only top-level stable_key and run_id equal to the immediate artifact source are retargeted. Translation provenance is stamped only when absent. Older source_run_id/source_stable_key, all contents, raw judge text, scores, errors, nested provider details, and historical failures are preserved.",
+  "donorEquivalence": {
+    "key": [
+      "source_id",
+      "target_language",
+      "participant_id"
+    ],
+    "exactTranslationContentMatches": 648,
+    "importedTranslationMetrics": 648,
+    "originalMetricRunId": "index-translate-35b-production-api-20261017-001",
+    "observedTranslationLatency": {
+      "count": 648,
+      "meanMs": 298,
+      "p50Ms": 282,
+      "p90Ms": 388,
+      "p95Ms": 429,
+      "minMs": 185,
+      "maxMs": 1528,
+      "totalOutputTokens": 16518,
+      "outputTokensPerSecond": 85.62
+    }
+  },
+  "preservation": {
+    "baseParticipants": 14,
+    "appendedParticipants": [
+      "index-translate-35b-a3b-free-api-production"
+    ],
+    "translations": 9703,
+    "normalizedJudges": 9703,
+    "expectedCells": 9720,
+    "historicalTranslationFailures": 22,
+    "unresolvedTranslationFailures": 17,
+    "commonSuccessfulCells": 631,
+    "translationMetrics": 9055,
+    "historicalTranslationsWithoutTiming": 648,
+    "emptyEvents": true,
+    "copiedRunState": false
+  },
+  "sourceArtifactHashesBefore": {
+    "unified-14arm-astra-high-20261008-001": {
+      "output/unified-14arm-astra-high-20261008-001/completion.json": "19d224b7ac41b6a0acabe3276d2d7d6730ecb7408a2909c305c56ee6907b4ef4",
+      "output/unified-14arm-astra-high-20261008-001/console.log": "ca7fd270bc632e8e2455f2d14a50da24f28cf165702c1875e686159cdb5f953c",
+      "output/unified-14arm-astra-high-20261008-001/fork-prepared.json": "b18eef0685db9e28deb6112af50f58d45d38da138c36f781baec3f5b64a51e27",
+      "output/unified-14arm-astra-high-20261008-001/judge-events.jsonl": "9fc3fe993297bdac01ac2e351879cf5684fa61f4aa79afe10c3ed11a4fe9a89e",
+      "output/unified-14arm-astra-high-20261008-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-14arm-astra-high-20261008-001/judge-metrics.jsonl": "7a303c99a56051d9e314886a7ad09a165a4df0f0a0f187aff9acef287b429a6c",
+      "output/unified-14arm-astra-high-20261008-001/judge-normalized.jsonl": "2111b89e03cdd4392d8a88b98cc1ba8961d12293b541c6f388fc22196f1d6c01",
+      "output/unified-14arm-astra-high-20261008-001/judge-raw.jsonl": "772f0e7a3132e7cd130e7a7474d05b677276c3b836a102e93ea40c83ec28a567",
+      "output/unified-14arm-astra-high-20261008-001/launch-observation.json": "6d017b0986022c47ea5a3fa472ce0d295f73887df4710602813eeec48d267f7a",
+      "output/unified-14arm-astra-high-20261008-001/launch.ps1": "ff9c856634ed27e349f50e8f54b9efc66274dd429fea303fbb2ac81df7d1ce22",
+      "output/unified-14arm-astra-high-20261008-001/manifest.json": "3accd5484fb0163e3726ccd13d96e2164a24612bc47e9217003470df961b7469",
+      "output/unified-14arm-astra-high-20261008-001/preparation.json": "305bf96d92f85840c03a999daa6228e58683a90d3d00ba660f6f2921e3a02dc3",
+      "output/unified-14arm-astra-high-20261008-001/prepare.ts": "7a4b836a1b9b5c3059d074f7357bcd3c0efe9d8e1caed7b0b525a9d9c00894da",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-astra-high.json": "68e08e337007cde0acef07c8139b0e734ec7724202f263d59e7e97df54c965b8",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-cells.jsonl": "28e478a3cb5cc80de2f683d21b93662da45f97041c30abb3ecff72131497285b",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-comparison.json": "1ac23e0ef4da20c663731d274cd0ce500fd261ac3b5390e1acfc88c4b381daac",
+      "output/unified-14arm-astra-high-20261008-001/reports/context-behavior.counts.json": "0d201c635ca67481ff1323bc56a7d11c5a2b5906c3efafa391a5ffa079272a29",
+      "output/unified-14arm-astra-high-20261008-001/reports/context-behavior.rates.json": "1404b59fae81b8c0dc95f43428e693bc89343397cd299ae499f70369a24d71a1",
+      "output/unified-14arm-astra-high-20261008-001/reports/cost-by-model.json": "109f7cdd490b537dcddd34a75657952eb113789352c21fdc7ef07d024d06897a",
+      "output/unified-14arm-astra-high-20261008-001/reports/cost-summary.json": "831945981ebbd098b8d929f7e06dedd51a351956400bcf93d09aff18a45536c6",
+      "output/unified-14arm-astra-high-20261008-001/reports/error-class-breakdown.by-language.json": "c1a32c915feb61a613d2a1745dddcbf0e81feea6e0e955077c07b44c9156d122",
+      "output/unified-14arm-astra-high-20261008-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-expectation.common-cell.json": "815d2424f2737a374f8a2c66c10f64e4b77c2aaf49b1d5647d59437bc900c535",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-expectation.json": "87cc14fbf825770cf78b3aad76c7be0f06eacbc9e8efb88085b28630b3b32816",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "f217b6004fb90cb0f2b3252571387548c8d901eda7af724672edf2ae525ca2c9",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-turn-count.json": "a7389e5cdb03a9f7a7cc43b631ccb2d2107850253b1e9f46f3829b7546c995d1",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-language.common-cell.json": "e230b150df69787df63020dd8811e601ba5b38799f9a6e08dc17dbe203e50cf2",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-language.json": "0680d6cd77323fb4f79121f8687d5000045b4ab6917ff0bba6d0cf9250357418",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-primary-phenomenon.json": "310f39b06d53b5282445a616f8193845c4e9cd65752689190aa3f862051be7e8",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-speaker-mode.json": "98a2b2f8af787dccbbafc2f14446eab367518a9ca2b3b3e65534c9710e5847d2",
+      "output/unified-14arm-astra-high-20261008-001/reports/run-status.json": "1d33d40e76453f3499207ad6fdb1afd9f8ff7e5663a615daa603867d8736c971",
+      "output/unified-14arm-astra-high-20261008-001/reports/severity-breakdown.by-language.json": "18a3151ab52fc0018df7109aab1f1dceedfcdf3e4a9cd20be4ee87f4d4435b80",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.normalized.json": "ed9623c5ded6309a7fa3bc12f75b4eb42b7b42aaac975c0db705c1d7fb276878",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.penalty.common-cell.json": "71019654f9c60ddf10fc9a3d7ae2a292d63b447f11af95247ca9c95f4165d448",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.penalty.json": "b87e1068bb09cd529a212ddc2f57f914c35fcd7f571a604039452c3889705dea",
+      "output/unified-14arm-astra-high-20261008-001/run-state.json": "cd42958c4d38b7eecc3571837db4a685f8b47be4c4dcaa8f378f065f0b4f8ff6",
+      "output/unified-14arm-astra-high-20261008-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-14arm-astra-high-20261008-001/translation-failures.jsonl": "4a45b89f6eddf7b531155c0cbf513686f56cbceafc39649316d8c7cbdb0d4310",
+      "output/unified-14arm-astra-high-20261008-001/translation-metrics.jsonl": "841d7329a1635366ea7296df064e168755c46691e6bad384091d27c6f3b79ad2",
+      "output/unified-14arm-astra-high-20261008-001/translation-provider-details.jsonl": "868b34f0369815fc0834693fc563b4ddf5bbfd2f7cac22b228742a7b813ffffe",
+      "output/unified-14arm-astra-high-20261008-001/translations.jsonl": "181f40f76b0b6d33d0f3748936d97cfb012dd32d42ee6c531419ad6e67d68bda"
+    },
+    "index-translate-35b-production-astra-high-20261017-001": {
+      "output/index-translate-35b-production-astra-high-20261017-001/compare.mjs": "a1758e4ae267af5669ba8ab0a073bd4da5650cf640289318dd048f1d8389f8c6",
+      "output/index-translate-35b-production-astra-high-20261017-001/completion.json": "6ea9a1e72db23077861ae3517289354d484c12a4a1af771077ad8177e46406d1",
+      "output/index-translate-35b-production-astra-high-20261017-001/console.log": "5d5d817e381c7734f0a8d1ea85cdbdae632051bed4552044b4b677a511752695",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-metrics.jsonl": "e7991fa4ecc4c39176c4c0d3a0074bc8a36ce816774aee0083a6503aeecc00c1",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-normalized.jsonl": "270e1327678aa79681ce57ab55dff53794f2f65684f3f6050ad3208e864548c3",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-raw.jsonl": "90244895dd915ff45179d29510f6a68895e9dab4ebcc3695992c521be037bd22",
+      "output/index-translate-35b-production-astra-high-20261017-001/launch.ps1": "7a8b1d4d3ced573f859cbfc1fdac77111e9b68a1e2104d8e380b03c86e343919",
+      "output/index-translate-35b-production-astra-high-20261017-001/manifest.json": "7c03df9ab2a590361ce8121ae7cb9794f7adba323558e5e32e9c0ff45122799e",
+      "output/index-translate-35b-production-astra-high-20261017-001/paired-cell-penalties.json": "11436e3afffa799460e1f8f39c7e8d2d92d37c5f64d3c480b71b7292c0e422f4",
+      "output/index-translate-35b-production-astra-high-20261017-001/paired-comparison.json": "6cf94ad757ab113d5e513bcf9898b13fbcee051a45f3b02b4936ee23b14436bc",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/context-behavior.counts.json": "6ed021d9fbc786622665bc8147ea13aeb2249b83ceee88b5dfbe45ae482ad6da",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/context-behavior.rates.json": "cef08fbe54ea3b1cfccd31ff95b95412aaefdcf661464339f014292634fe8992",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/cost-by-model.json": "e51bf89fa11cd4b37f810e64edf1832141eb2bd07e18392d419cdee274b7de96",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/cost-summary.json": "d76d2cbdbfa020591d1d078cce28f87872d6783144731026b4343ce17d9d40af",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/error-class-breakdown.by-language.json": "e04b3da80a6670047cce614c1d25ee529d00fe3d39040870a225a420831ac233",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-expectation.common-cell.json": "a89660b55cf6ccbae1413da97b2e0bcb16dc0b6adc3d7a0d59309da14718f7d0",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-expectation.json": "5e447a3317cd222bf64b48c6b6a68cefbf9c4a3a488c30101a157a90de26add0",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "076fe1ffa8978ac71e3f237fec5e319d9512f52d083f361e83697f74acead914",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-turn-count.json": "3c2400696cbddfca06e0f29b7e82d99c2e59fdeac723de9d70484297d6ad8c76",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-language.common-cell.json": "50f5af9e5f2d2691020bcd62a666d1426b28d5fc3e39b3e518da7e01812a0d3c",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-language.json": "83e9c6c02ebd4ba4f76bd18bbae0f87fb1c9950fed0ac39df157f72a26730547",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-primary-phenomenon.json": "a69a42ce3fcb207f9c6209b52bb2dccc72f63df3ffbf3fc8116e428317e2ea61",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-speaker-mode.json": "b203911434fa59a4d26d1f92d06e0b80c46e5d0475834513afb2b538e7169c8f",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/run-status.json": "7939a1ef70746810393213e03f69a18d02bb366cc9490928c35658eec4dec229",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/severity-breakdown.by-language.json": "5ec77c6a5c09ed562e52ebe3d81e5a3ed20d413d01c1c5ef5c1400131138ecdb",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.normalized.json": "8e1685bcb8482effbd12b2ac33f8d798fcd92ee50f8375603a26ed612302a31b",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.penalty.common-cell.json": "39250f153f427c443cb0c7a6fbb73cc6f83f7faba402267ac7de2618f962fdc1",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.penalty.json": "9982a3a1b0e664d8e7c9fdc76876199d9a48ea33b5c4c1370fc2de605122b91d",
+      "output/index-translate-35b-production-astra-high-20261017-001/run-state.json": "6da637a4a3fec373bbafcb8c58c73906b1c5b37aa18c725b57b61f2b0a4bc611",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-provider-details.jsonl": "d7cb2e4114a9a4e376dc36dd85ba16ff24999e06bd3310782ad7a9eeeed5e041",
+      "output/index-translate-35b-production-astra-high-20261017-001/translations.jsonl": "b668b2f7688d85beb289163a7781959ad54e1b627f2d4642f6262262f701629c"
+    },
+    "index-translate-35b-production-api-20261017-001": {
+      "output/index-translate-35b-production-api-20261017-001/completion.json": "6feeedb52c9ce50c7e680f4349f3e3b37af4fcb79b91140f949b954698fbb034",
+      "output/index-translate-35b-production-api-20261017-001/console.log": "a36602db8ecdb3f16acb1cd1f2733aeac1f60b070cf30db50355225c176dc50b",
+      "output/index-translate-35b-production-api-20261017-001/judge-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/launch.ps1": "a47a3bf3162b7b16abfa699fdbafd4a8d9e98d3c02f0309607459da8d30e8207",
+      "output/index-translate-35b-production-api-20261017-001/manifest.json": "d12e5e549a20d6b8f315a1b165cdf02f4f46cbd023c34bc792eb7596bef0ad66",
+      "output/index-translate-35b-production-api-20261017-001/reports/context-behavior.counts.json": "9f54a01c537ff5ee78837f336e654980bc2768fe02f14153adb739dcd6022e12",
+      "output/index-translate-35b-production-api-20261017-001/reports/context-behavior.rates.json": "aa1c8d0bb7816d08aea27bfdcfa6af45269424b0134d0894bb680969b3a5b100",
+      "output/index-translate-35b-production-api-20261017-001/reports/cost-by-model.json": "4f26395586b62894b94da6c2810abdf906f81681c336bea7b342f9783f3c9772",
+      "output/index-translate-35b-production-api-20261017-001/reports/cost-summary.json": "65c5dce4078c6a7ac6a8e20cc12dcb04eb5ddebc315d41385880b805c1327e30",
+      "output/index-translate-35b-production-api-20261017-001/reports/error-class-breakdown.by-language.json": "ebdb1d24fcf8b9aca77051af453b8ee608270e0d69bee8c0efda903c71e65209",
+      "output/index-translate-35b-production-api-20261017-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/index-translate-35b-production-api-20261017-001/reports/latency-summary.json": "5cd9417025e8620c6dd9c0e422814c1c6bb6ecd8e478683ba707597fdbc79b49",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-expectation.common-cell.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-expectation.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-turn-count.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-language.common-cell.json": "074c1ab24f24c8cc1bc689bb4ee882fdc0471df7eb5f5df1170b77def69f120d",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-language.json": "851d84f29fd395957dc61e2e61244f6924a93f25775f5e1310a2beba8f8c0a99",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-primary-phenomenon.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-speaker-mode.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/run-status.json": "f89e0d5d51b595092df3063d6c7377e588a1b33b0c725476f0c05d97b74b70d4",
+      "output/index-translate-35b-production-api-20261017-001/reports/severity-breakdown.by-language.json": "3f3e3734d9d833fb4849ba35a4049b9a8695077a3ac604eb9787866fa3e0fc28",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.normalized.json": "b324535bf93962a08e0a4cb0103090e42535c2fead5bc1ea2b165a7dc703e18c",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.penalty.common-cell.json": "f23b3b0aa14032ad8cb8cd4a83aff1034925edae513e63d245176f602ad6ae67",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.penalty.json": "333f2bd31981559799bf6308b7b88a530698199f902d3312fef31afff278e48d",
+      "output/index-translate-35b-production-api-20261017-001/run-state.json": "4d9846d87f0d925739a29ec66226fae32435648ed88934130bd7bbb574349ce6",
+      "output/index-translate-35b-production-api-20261017-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/translation-metrics.jsonl": "5729b005f155df4ad8fac43fd641eb6711005c8cd9e294c3bc3d3ee771753e16",
+      "output/index-translate-35b-production-api-20261017-001/translation-provider-details.jsonl": "b3439f039ed904be0be13586e50d5ab0702a556208d97f88c225b729416f7fc5",
+      "output/index-translate-35b-production-api-20261017-001/translations.jsonl": "ec29c7101b9fb8a5fdaa5e68a1f25e636c250b59e800d38fb52f1ab7de517121"
+    },
+    "index-translate-35b-production-prepare-20261017-001": {
+      "output/index-translate-35b-production-prepare-20261017-001/benchmark-config.json": "3920371cf0b06ccc97ccb857fc7e8508098a27bc6a5721a08177d9b4d001face",
+      "output/index-translate-35b-production-prepare-20261017-001/prepare.py": "693b907b69d13a3a86d5bb8c8c1294fa8b67642a3d77c643487883e26de9a49d",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-japanese.md": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-korean.md": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/fallback.md": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-english.md": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-korean.md": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-english.md": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-japanese.md": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/chinese.md": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/english.md": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/japanese.md": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/korean.md": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt.md": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt_luna.md": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c",
+      "output/index-translate-35b-production-prepare-20261017-001/provenance.json": "2ed67262c688e6d9966b8f418e67661f3c29fdf0285162324061a0d479401396",
+      "output/index-translate-35b-production-prepare-20261017-001/requests.jsonl": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+      "output/index-translate-35b-production-prepare-20261017-001/run.ts": "01e5bf6497231e1d493e8973d8cb8adbba38aa20dacdcd0336ad3b3a73b04976",
+      "output/index-translate-35b-production-prepare-20261017-001/smoke.json": "4dd10a83beccbf73f0fcc2da76cd2388cb45c1633f27fecef1c19c25b0a45f5d"
+    }
+  },
+  "sourceArtifactHashesAfter": {
+    "unified-14arm-astra-high-20261008-001": {
+      "output/unified-14arm-astra-high-20261008-001/completion.json": "19d224b7ac41b6a0acabe3276d2d7d6730ecb7408a2909c305c56ee6907b4ef4",
+      "output/unified-14arm-astra-high-20261008-001/console.log": "ca7fd270bc632e8e2455f2d14a50da24f28cf165702c1875e686159cdb5f953c",
+      "output/unified-14arm-astra-high-20261008-001/fork-prepared.json": "b18eef0685db9e28deb6112af50f58d45d38da138c36f781baec3f5b64a51e27",
+      "output/unified-14arm-astra-high-20261008-001/judge-events.jsonl": "9fc3fe993297bdac01ac2e351879cf5684fa61f4aa79afe10c3ed11a4fe9a89e",
+      "output/unified-14arm-astra-high-20261008-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-14arm-astra-high-20261008-001/judge-metrics.jsonl": "7a303c99a56051d9e314886a7ad09a165a4df0f0a0f187aff9acef287b429a6c",
+      "output/unified-14arm-astra-high-20261008-001/judge-normalized.jsonl": "2111b89e03cdd4392d8a88b98cc1ba8961d12293b541c6f388fc22196f1d6c01",
+      "output/unified-14arm-astra-high-20261008-001/judge-raw.jsonl": "772f0e7a3132e7cd130e7a7474d05b677276c3b836a102e93ea40c83ec28a567",
+      "output/unified-14arm-astra-high-20261008-001/launch-observation.json": "6d017b0986022c47ea5a3fa472ce0d295f73887df4710602813eeec48d267f7a",
+      "output/unified-14arm-astra-high-20261008-001/launch.ps1": "ff9c856634ed27e349f50e8f54b9efc66274dd429fea303fbb2ac81df7d1ce22",
+      "output/unified-14arm-astra-high-20261008-001/manifest.json": "3accd5484fb0163e3726ccd13d96e2164a24612bc47e9217003470df961b7469",
+      "output/unified-14arm-astra-high-20261008-001/preparation.json": "305bf96d92f85840c03a999daa6228e58683a90d3d00ba660f6f2921e3a02dc3",
+      "output/unified-14arm-astra-high-20261008-001/prepare.ts": "7a4b836a1b9b5c3059d074f7357bcd3c0efe9d8e1caed7b0b525a9d9c00894da",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-astra-high.json": "68e08e337007cde0acef07c8139b0e734ec7724202f263d59e7e97df54c965b8",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-cells.jsonl": "28e478a3cb5cc80de2f683d21b93662da45f97041c30abb3ecff72131497285b",
+      "output/unified-14arm-astra-high-20261008-001/reports/audio-current-cer-le5-comparison.json": "1ac23e0ef4da20c663731d274cd0ce500fd261ac3b5390e1acfc88c4b381daac",
+      "output/unified-14arm-astra-high-20261008-001/reports/context-behavior.counts.json": "0d201c635ca67481ff1323bc56a7d11c5a2b5906c3efafa391a5ffa079272a29",
+      "output/unified-14arm-astra-high-20261008-001/reports/context-behavior.rates.json": "1404b59fae81b8c0dc95f43428e693bc89343397cd299ae499f70369a24d71a1",
+      "output/unified-14arm-astra-high-20261008-001/reports/cost-by-model.json": "109f7cdd490b537dcddd34a75657952eb113789352c21fdc7ef07d024d06897a",
+      "output/unified-14arm-astra-high-20261008-001/reports/cost-summary.json": "831945981ebbd098b8d929f7e06dedd51a351956400bcf93d09aff18a45536c6",
+      "output/unified-14arm-astra-high-20261008-001/reports/error-class-breakdown.by-language.json": "c1a32c915feb61a613d2a1745dddcbf0e81feea6e0e955077c07b44c9156d122",
+      "output/unified-14arm-astra-high-20261008-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-expectation.common-cell.json": "815d2424f2737a374f8a2c66c10f64e4b77c2aaf49b1d5647d59437bc900c535",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-expectation.json": "87cc14fbf825770cf78b3aad76c7be0f06eacbc9e8efb88085b28630b3b32816",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "f217b6004fb90cb0f2b3252571387548c8d901eda7af724672edf2ae525ca2c9",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-context-turn-count.json": "a7389e5cdb03a9f7a7cc43b631ccb2d2107850253b1e9f46f3829b7546c995d1",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-language.common-cell.json": "e230b150df69787df63020dd8811e601ba5b38799f9a6e08dc17dbe203e50cf2",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-language.json": "0680d6cd77323fb4f79121f8687d5000045b4ab6917ff0bba6d0cf9250357418",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-primary-phenomenon.json": "310f39b06d53b5282445a616f8193845c4e9cd65752689190aa3f862051be7e8",
+      "output/unified-14arm-astra-high-20261008-001/reports/leaderboard.by-speaker-mode.json": "98a2b2f8af787dccbbafc2f14446eab367518a9ca2b3b3e65534c9710e5847d2",
+      "output/unified-14arm-astra-high-20261008-001/reports/run-status.json": "1d33d40e76453f3499207ad6fdb1afd9f8ff7e5663a615daa603867d8736c971",
+      "output/unified-14arm-astra-high-20261008-001/reports/severity-breakdown.by-language.json": "18a3151ab52fc0018df7109aab1f1dceedfcdf3e4a9cd20be4ee87f4d4435b80",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.normalized.json": "ed9623c5ded6309a7fa3bc12f75b4eb42b7b42aaac975c0db705c1d7fb276878",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.penalty.common-cell.json": "71019654f9c60ddf10fc9a3d7ae2a292d63b447f11af95247ca9c95f4165d448",
+      "output/unified-14arm-astra-high-20261008-001/reports/summary-overall.penalty.json": "b87e1068bb09cd529a212ddc2f57f914c35fcd7f571a604039452c3889705dea",
+      "output/unified-14arm-astra-high-20261008-001/run-state.json": "cd42958c4d38b7eecc3571837db4a685f8b47be4c4dcaa8f378f065f0b4f8ff6",
+      "output/unified-14arm-astra-high-20261008-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-14arm-astra-high-20261008-001/translation-failures.jsonl": "4a45b89f6eddf7b531155c0cbf513686f56cbceafc39649316d8c7cbdb0d4310",
+      "output/unified-14arm-astra-high-20261008-001/translation-metrics.jsonl": "841d7329a1635366ea7296df064e168755c46691e6bad384091d27c6f3b79ad2",
+      "output/unified-14arm-astra-high-20261008-001/translation-provider-details.jsonl": "868b34f0369815fc0834693fc563b4ddf5bbfd2f7cac22b228742a7b813ffffe",
+      "output/unified-14arm-astra-high-20261008-001/translations.jsonl": "181f40f76b0b6d33d0f3748936d97cfb012dd32d42ee6c531419ad6e67d68bda"
+    },
+    "index-translate-35b-production-astra-high-20261017-001": {
+      "output/index-translate-35b-production-astra-high-20261017-001/compare.mjs": "a1758e4ae267af5669ba8ab0a073bd4da5650cf640289318dd048f1d8389f8c6",
+      "output/index-translate-35b-production-astra-high-20261017-001/completion.json": "6ea9a1e72db23077861ae3517289354d484c12a4a1af771077ad8177e46406d1",
+      "output/index-translate-35b-production-astra-high-20261017-001/console.log": "5d5d817e381c7734f0a8d1ea85cdbdae632051bed4552044b4b677a511752695",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-metrics.jsonl": "e7991fa4ecc4c39176c4c0d3a0074bc8a36ce816774aee0083a6503aeecc00c1",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-normalized.jsonl": "270e1327678aa79681ce57ab55dff53794f2f65684f3f6050ad3208e864548c3",
+      "output/index-translate-35b-production-astra-high-20261017-001/judge-raw.jsonl": "90244895dd915ff45179d29510f6a68895e9dab4ebcc3695992c521be037bd22",
+      "output/index-translate-35b-production-astra-high-20261017-001/launch.ps1": "7a8b1d4d3ced573f859cbfc1fdac77111e9b68a1e2104d8e380b03c86e343919",
+      "output/index-translate-35b-production-astra-high-20261017-001/manifest.json": "7c03df9ab2a590361ce8121ae7cb9794f7adba323558e5e32e9c0ff45122799e",
+      "output/index-translate-35b-production-astra-high-20261017-001/paired-cell-penalties.json": "11436e3afffa799460e1f8f39c7e8d2d92d37c5f64d3c480b71b7292c0e422f4",
+      "output/index-translate-35b-production-astra-high-20261017-001/paired-comparison.json": "6cf94ad757ab113d5e513bcf9898b13fbcee051a45f3b02b4936ee23b14436bc",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/context-behavior.counts.json": "6ed021d9fbc786622665bc8147ea13aeb2249b83ceee88b5dfbe45ae482ad6da",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/context-behavior.rates.json": "cef08fbe54ea3b1cfccd31ff95b95412aaefdcf661464339f014292634fe8992",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/cost-by-model.json": "e51bf89fa11cd4b37f810e64edf1832141eb2bd07e18392d419cdee274b7de96",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/cost-summary.json": "d76d2cbdbfa020591d1d078cce28f87872d6783144731026b4343ce17d9d40af",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/error-class-breakdown.by-language.json": "e04b3da80a6670047cce614c1d25ee529d00fe3d39040870a225a420831ac233",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-expectation.common-cell.json": "a89660b55cf6ccbae1413da97b2e0bcb16dc0b6adc3d7a0d59309da14718f7d0",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-expectation.json": "5e447a3317cd222bf64b48c6b6a68cefbf9c4a3a488c30101a157a90de26add0",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "076fe1ffa8978ac71e3f237fec5e319d9512f52d083f361e83697f74acead914",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-context-turn-count.json": "3c2400696cbddfca06e0f29b7e82d99c2e59fdeac723de9d70484297d6ad8c76",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-language.common-cell.json": "50f5af9e5f2d2691020bcd62a666d1426b28d5fc3e39b3e518da7e01812a0d3c",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-language.json": "83e9c6c02ebd4ba4f76bd18bbae0f87fb1c9950fed0ac39df157f72a26730547",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-primary-phenomenon.json": "a69a42ce3fcb207f9c6209b52bb2dccc72f63df3ffbf3fc8116e428317e2ea61",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/leaderboard.by-speaker-mode.json": "b203911434fa59a4d26d1f92d06e0b80c46e5d0475834513afb2b538e7169c8f",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/run-status.json": "7939a1ef70746810393213e03f69a18d02bb366cc9490928c35658eec4dec229",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/severity-breakdown.by-language.json": "5ec77c6a5c09ed562e52ebe3d81e5a3ed20d413d01c1c5ef5c1400131138ecdb",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.normalized.json": "8e1685bcb8482effbd12b2ac33f8d798fcd92ee50f8375603a26ed612302a31b",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.penalty.common-cell.json": "39250f153f427c443cb0c7a6fbb73cc6f83f7faba402267ac7de2618f962fdc1",
+      "output/index-translate-35b-production-astra-high-20261017-001/reports/summary-overall.penalty.json": "9982a3a1b0e664d8e7c9fdc76876199d9a48ea33b5c4c1370fc2de605122b91d",
+      "output/index-translate-35b-production-astra-high-20261017-001/run-state.json": "6da637a4a3fec373bbafcb8c58c73906b1c5b37aa18c725b57b61f2b0a4bc611",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-astra-high-20261017-001/translation-provider-details.jsonl": "d7cb2e4114a9a4e376dc36dd85ba16ff24999e06bd3310782ad7a9eeeed5e041",
+      "output/index-translate-35b-production-astra-high-20261017-001/translations.jsonl": "b668b2f7688d85beb289163a7781959ad54e1b627f2d4642f6262262f701629c"
+    },
+    "index-translate-35b-production-api-20261017-001": {
+      "output/index-translate-35b-production-api-20261017-001/completion.json": "6feeedb52c9ce50c7e680f4349f3e3b37af4fcb79b91140f949b954698fbb034",
+      "output/index-translate-35b-production-api-20261017-001/console.log": "a36602db8ecdb3f16acb1cd1f2733aeac1f60b070cf30db50355225c176dc50b",
+      "output/index-translate-35b-production-api-20261017-001/judge-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/launch.ps1": "a47a3bf3162b7b16abfa699fdbafd4a8d9e98d3c02f0309607459da8d30e8207",
+      "output/index-translate-35b-production-api-20261017-001/manifest.json": "d12e5e549a20d6b8f315a1b165cdf02f4f46cbd023c34bc792eb7596bef0ad66",
+      "output/index-translate-35b-production-api-20261017-001/reports/context-behavior.counts.json": "9f54a01c537ff5ee78837f336e654980bc2768fe02f14153adb739dcd6022e12",
+      "output/index-translate-35b-production-api-20261017-001/reports/context-behavior.rates.json": "aa1c8d0bb7816d08aea27bfdcfa6af45269424b0134d0894bb680969b3a5b100",
+      "output/index-translate-35b-production-api-20261017-001/reports/cost-by-model.json": "4f26395586b62894b94da6c2810abdf906f81681c336bea7b342f9783f3c9772",
+      "output/index-translate-35b-production-api-20261017-001/reports/cost-summary.json": "65c5dce4078c6a7ac6a8e20cc12dcb04eb5ddebc315d41385880b805c1327e30",
+      "output/index-translate-35b-production-api-20261017-001/reports/error-class-breakdown.by-language.json": "ebdb1d24fcf8b9aca77051af453b8ee608270e0d69bee8c0efda903c71e65209",
+      "output/index-translate-35b-production-api-20261017-001/reports/failed-samples.by-language.json": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "output/index-translate-35b-production-api-20261017-001/reports/latency-summary.json": "5cd9417025e8620c6dd9c0e422814c1c6bb6ecd8e478683ba707597fdbc79b49",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-expectation.common-cell.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-expectation.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-context-turn-count.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-language.common-cell.json": "074c1ab24f24c8cc1bc689bb4ee882fdc0471df7eb5f5df1170b77def69f120d",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-language.json": "851d84f29fd395957dc61e2e61244f6924a93f25775f5e1310a2beba8f8c0a99",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-primary-phenomenon.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/leaderboard.by-speaker-mode.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "output/index-translate-35b-production-api-20261017-001/reports/run-status.json": "f89e0d5d51b595092df3063d6c7377e588a1b33b0c725476f0c05d97b74b70d4",
+      "output/index-translate-35b-production-api-20261017-001/reports/severity-breakdown.by-language.json": "3f3e3734d9d833fb4849ba35a4049b9a8695077a3ac604eb9787866fa3e0fc28",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.normalized.json": "b324535bf93962a08e0a4cb0103090e42535c2fead5bc1ea2b165a7dc703e18c",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.penalty.common-cell.json": "f23b3b0aa14032ad8cb8cd4a83aff1034925edae513e63d245176f602ad6ae67",
+      "output/index-translate-35b-production-api-20261017-001/reports/summary-overall.penalty.json": "333f2bd31981559799bf6308b7b88a530698199f902d3312fef31afff278e48d",
+      "output/index-translate-35b-production-api-20261017-001/run-state.json": "4d9846d87f0d925739a29ec66226fae32435648ed88934130bd7bbb574349ce6",
+      "output/index-translate-35b-production-api-20261017-001/translation-events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/index-translate-35b-production-api-20261017-001/translation-metrics.jsonl": "5729b005f155df4ad8fac43fd641eb6711005c8cd9e294c3bc3d3ee771753e16",
+      "output/index-translate-35b-production-api-20261017-001/translation-provider-details.jsonl": "b3439f039ed904be0be13586e50d5ab0702a556208d97f88c225b729416f7fc5",
+      "output/index-translate-35b-production-api-20261017-001/translations.jsonl": "ec29c7101b9fb8a5fdaa5e68a1f25e636c250b59e800d38fb52f1ab7de517121"
+    },
+    "index-translate-35b-production-prepare-20261017-001": {
+      "output/index-translate-35b-production-prepare-20261017-001/benchmark-config.json": "3920371cf0b06ccc97ccb857fc7e8508098a27bc6a5721a08177d9b4d001face",
+      "output/index-translate-35b-production-prepare-20261017-001/prepare.py": "693b907b69d13a3a86d5bb8c8c1294fa8b67642a3d77c643487883e26de9a49d",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-japanese.md": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-korean.md": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/fallback.md": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-english.md": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-korean.md": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-english.md": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-japanese.md": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/chinese.md": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/english.md": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/japanese.md": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/korean.md": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt.md": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+      "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt_luna.md": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c",
+      "output/index-translate-35b-production-prepare-20261017-001/provenance.json": "2ed67262c688e6d9966b8f418e67661f3c29fdf0285162324061a0d479401396",
+      "output/index-translate-35b-production-prepare-20261017-001/requests.jsonl": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+      "output/index-translate-35b-production-prepare-20261017-001/run.ts": "01e5bf6497231e1d493e8973d8cb8adbba38aa20dacdcd0336ad3b3a73b04976",
+      "output/index-translate-35b-production-prepare-20261017-001/smoke.json": "4dd10a83beccbf73f0fcc2da76cd2388cb45c1633f27fecef1c19c25b0a45f5d"
+    }
+  },
+  "immutableSourcePostchecks": [
+    {
+      "runId": "unified-14arm-astra-high-20261008-001",
+      "unchanged": true,
+      "checkedFileCount": 41
+    },
+    {
+      "runId": "index-translate-35b-production-astra-high-20261017-001",
+      "unchanged": true,
+      "checkedFileCount": 37
+    },
+    {
+      "runId": "index-translate-35b-production-api-20261017-001",
+      "unchanged": true,
+      "checkedFileCount": 35
+    },
+    {
+      "runId": "index-translate-35b-production-prepare-20261017-001",
+      "unchanged": true,
+      "checkedFileCount": 25
+    }
+  ],
+  "sourceRunsUnchanged": true,
+  "genericReportFiles": [
+    "run-status.json",
+    "leaderboard.by-language.json",
+    "severity-breakdown.by-language.json",
+    "error-class-breakdown.by-language.json",
+    "failed-samples.by-language.json",
+    "summary-overall.penalty.json",
+    "summary-overall.penalty.common-cell.json",
+    "leaderboard.by-language.common-cell.json",
+    "leaderboard.by-context-expectation.common-cell.json",
+    "summary-overall.normalized.json",
+    "leaderboard.by-context-turn-count.json",
+    "leaderboard.by-speaker-mode.json",
+    "leaderboard.by-context-turn-count-and-speaker-mode.json",
+    "leaderboard.by-primary-phenomenon.json",
+    "leaderboard.by-context-expectation.json",
+    "context-behavior.counts.json",
+    "context-behavior.rates.json",
+    "cost-summary.json",
+    "cost-by-model.json",
+    "latency-by-participant.json",
+    "latency-summary.json",
+    "ranking-common-cell-summary.json",
+    "participant-prompt-modality-provenance.json",
+    "translation-failures.unresolved.json"
+  ],
+  "audioReports": "Not created here; refresh-audio.ts must regenerate the three existing audio subjects with 35B as a text comparator only."
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "runIds": [
+    "unified-15arm-astra-high-20261017-001",
+    "fullstack-9arm-astra-high-20261008-001"
+  ],
+  "scope": "The same saved direct-speech observations are reused across experiments, not independently replicated. Payload equality excludes only publication run identity and preparation lineage; original lineage is retained in imported evidence.",
+  "ignoredFields": [
+    "stable_key",
+    "run_id",
+    "source_run_id",
+    "source_stable_key",
+    "preparation_source_run_id",
+    "preparation_source_stable_key",
+    "preparation_original_lineage"
+  ],
+  "artifacts": [
+    {
+      "artifact": "translations.jsonl",
+      "equivalentRows": 1931,
+      "byParticipant": {
+        "gemini35-live-translate-two-voice": 640,
+        "qwen38-live-translate-two-voice": 648,
+        "soniox-translate-two-voice": 643
+      }
+    },
+    {
+      "artifact": "judge-normalized.jsonl",
+      "equivalentRows": 1931,
+      "byParticipant": {
+        "gemini35-live-translate-two-voice": 640,
+        "qwen38-live-translate-two-voice": 648,
+        "soniox-translate-two-voice": 643
+      }
+    },
+    {
+      "artifact": "judge-raw.jsonl",
+      "equivalentRows": 1931,
+      "byParticipant": {
+        "gemini35-live-translate-two-voice": 640,
+        "qwen38-live-translate-two-voice": 648,
+        "soniox-translate-two-voice": 643
+      }
+    }
+  ],
+  "independentReplication": false,
+  "newProviderCalls": 0
+}

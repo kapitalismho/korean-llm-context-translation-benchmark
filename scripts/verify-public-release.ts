@@ -2,6 +2,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { CURRENT_FULLSTACK_EXPERIMENT, SAVED_EXPERIMENTS, verifySavedExperiments } from '../src/saved-experiments.js';
+
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const REQUIRED_ROOT_FILES = [
@@ -15,6 +17,8 @@ const REQUIRED_ROOT_FILES = [
   'src/index.ts',
   'tests/index.js',
   'tests/reporting.test.ts',
+  'scripts/saved-experiments.ts',
+  'src/saved-experiments.ts',
   'data/datasets/gemba-mqm-context-v1/runtime.json',
   'data/datasets/gemba-mqm-context-v1.authoring/README.md',
   'vendor/gemba',
@@ -45,7 +49,7 @@ const REQUIRED_REPORTS = [
   'experiments/2026-08-issue1-milmmt-e4b-papago-deepseek-0731-archived/reports/context-behavior.rates.json',
   'experiments/2026-08-gemini35-live-10p-highjudge/README.md',
   'experiments/2026-08-gemini35-live-10p-highjudge/manifest.json',
-  'experiments/2026-08-gemini35-live-10p-highjudge/fork-prepared.json',
+  'experiments/2026-08-gemini35-live-10p-highjudge/run-state.json',
   'experiments/2026-08-gemini35-live-10p-highjudge/reports/summary-overall.penalty.json',
   'experiments/2026-08-gemini35-live-10p-highjudge/reports/run-status.json',
   'experiments/2026-08-gemini35-live-10p-highjudge/reports/leaderboard.by-language.json',
@@ -77,6 +81,7 @@ const BLOCKED_PATHS = [
   'reports',
   'scripts/experiment',
   'output',
+  'experiments/2026-10-astra-fullstack-6-system',
   'node_modules',
   '.ruff_cache',
   'batch1.txt',
@@ -257,6 +262,30 @@ for (const required of [...REQUIRED_ROOT_FILES, ...REQUIRED_DOCS]) {
 for (const report of REQUIRED_REPORTS) {
   assertReportFile(publicRoot, report);
 }
+
+for (const experiment of SAVED_EXPERIMENTS) {
+  const experimentRoot = `experiments/${experiment.directory}`;
+  for (const relativePath of ['README.md', 'manifest.json', 'import-provenance.json', 'inputs/runtime.json', 'assets/leaderboard.svg', 'reports/ranking-summary.json', 'evidence/cell-manifest.jsonl', `evidence/${experiment.provenanceFile}`, ...(experiment.comparison === 'speech-input' ? ['reports/shared-direct-observations.json', 'reports/metric-capture-summary.json', 'evidence/completion.json', 'evidence/source-reports/fullstack-comparison.json', 'evidence/source-reports/fullstack-current-cer-le5-comparison.json', 'evidence/source-reports/fullstack-current-cer-le5-cells.jsonl'] : [])]) {
+    assertReportFile(publicRoot, `${experimentRoot}/${relativePath}`);
+  }
+  if (experiment.comparison === 'integrated') {
+    for (const relativePath of ['reports/summary-overall.penalty.primary.json', 'reports/leaderboard.by-language.primary.json', 'reports/primary-selected-cells.jsonl', 'evidence/source-reports/audio-current-cer-le5-astra-high.json', 'evidence/source-reports/audio-current-cer-le5-cells.jsonl']) {
+      assertReportFile(publicRoot, `${experimentRoot}/${relativePath}`);
+    }
+  }
+  if (experiment.runId === 'fullstack-9arm-current-20261107-001') {
+    for (const relativePath of ['evidence/experiment-summary.json', 'evidence/source-reports/latency-by-participant.json', 'reports/metric-capture-summary.json']) {
+      assertReportFile(publicRoot, `${experimentRoot}/${relativePath}`);
+    }
+  }
+}
+
+for (const relativePath of ['README.md', 'manifest.json', 'assembly-provenance.json', 'inputs/runtime.json', 'assets/leaderboard.svg', 'reports/ranking-summary.json', 'reports/run-status.json', 'reports/common-cell-keys.json', 'reports/metric-capture-summary.json', 'evidence/cell-manifest.jsonl', 'evidence/translations.jsonl', 'evidence/judge-normalized.jsonl', 'evidence/judge-raw.jsonl', 'evidence/translation-failures.jsonl']) {
+  assertReportFile(publicRoot, `experiments/${CURRENT_FULLSTACK_EXPERIMENT.directory}/${relativePath}`);
+}
+
+// Recompute from the release's own pinned inputs, not the working/source repository.
+verifySavedExperiments(publicRoot);
 
 for (const blocked of BLOCKED_PATHS) {
   assertAbsent(publicRoot, blocked);
