@@ -1,0 +1,13 @@
+{
+  "benchmarkValid": false,
+  "totalExpected": 14256,
+  "sourceStatusTotalExpected": 14256,
+  "sourceStatusTotalExpectedScope": "Full participant grid",
+  "totalTranslations": 14239,
+  "totalNormalized": 14239,
+  "translationFailureHistoricalCount": 22,
+  "translationFailureUnresolvedCount": 17,
+  "commonCellCount": 631,
+  "newApiCallCount": 0,
+  "newApiSpendUsd": 0
+}

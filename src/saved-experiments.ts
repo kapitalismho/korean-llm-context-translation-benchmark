@@ -5,6 +5,7 @@ import path from 'node:path';
 
 import { computePenalty, countBySeverity, type NormalizedJudgeRecord, type TargetLanguageCode } from './benchmark-types.js';
 import type { ParticipantDefinition } from './participant-registry.js';
+import { renderAsrMtMatrixSvg, renderPanelLeaderboardSvg, type PanelColor } from './leaderboard-figures.js';
 import { renderColumnLeaderboardChartSvg, type RenderColumnLeaderboardChartOptions } from './ranking-chart.js';
 import { buildBenchmarkReports, buildCommonCellReports, type BenchmarkReports, type CommonCellLeaderboardRow } from './reporting.js';
 
@@ -40,6 +41,7 @@ const CURRENT_CASCADE_EVIDENCE = [
 ];
 const CURRENT_CER_INPUTS = ['audio-current-cer-le5-astra-high.json', 'audio-current-cer-le5-cells.jsonl'];
 const TEXT_PRIMARY_CONDITION = 'unfiltered-all-system-common-631';
+const TEXT_AVAILABLE_CONDITION = 'own-available-successful';
 const SPEECH_PRIMARY_CONDITION = 'own-current-cer-le5-successful';
 const PRIMARY_SELECTION = {
   text: '12 text systems retain their unfiltered 631 all-system common source-language cells each.',
@@ -52,13 +54,78 @@ const PRIMARY_SELECTION = {
   selectedCellsReport: 'reports/primary-selected-cells.jsonl',
   unfilteredAudit: 'commonCellRanking and availableCellRanking retain the unfiltered historical summaries.',
 };
+const PRIMARY_SELECTION_22 = {
+  text: '19 text systems each use all of their own successfully judged cells: 648 each, except DeepL 644 (4 historical unresolved translations).',
+  speech: PRIMARY_SELECTION.speech,
+  comparison: 'Mixed denominators and sample composition; not an all-22-system matched comparison. Text systems are not restricted to the 631-cell all-system intersection. No context-CER requirement or shared clean intersection.',
+  cerMethod: PRIMARY_SELECTION.cerMethod,
+  fullGridSpeechCells: 1944,
+  selectedSpeechCells: 867,
+  selectedObservations: 18 * 648 + 644 + 867,
+  selectedCellsReport: 'reports/primary-selected-cells.jsonl',
+  unfilteredAudit: 'commonCellRanking (631 all-system cells) and availableCellRanking retain the unfiltered summaries.',
+};
+// Current-publication figure groupings and short labels (historical snapshots keep their original charts).
+// A [label, detail] pair renders the detail (local weights/quantization) as a small second line.
+const INTEGRATED_PANELS: Array<{ title: string; color: PanelColor; ids: Record<string, string | [string, string]> }> = [
+  { title: 'Hosted LLM', color: 'hosted', ids: { 'gpt6-luna-openrouter': 'GPT-6 Luna', 'deepseek-v4.1-flash-openrouter': 'DeepSeek V4.1 Flash', 'gemma-4-26b-openrouter': 'Gemma 4 26B A4B', 'deepseek-v4-flash-0731-openrouter': 'DeepSeek V4 Flash 0731', 'k-exaone-2.5-reasoning-low': 'K-EXAONE 2.5', [INDEX_ID]: 'Index-Translate 35B-A3B', 'claude-haiku-5.5-openrouter': 'Claude Haiku 5.5' } },
+  { title: 'Local model', color: 'local', ids: { 'gemma4-e4b-qat-q4': ['Gemma 4 E4B QAT', 'UD-Q4_K_XL'], 'hymt3-7b-q8': ['Hy-MT3 7B', 'Q8_0'], 'hymt2-7b-q4xl': ['Hy-MT2 7B', 'UD-Q4_K_XL'], 'plamo3-translate-2b-q4km': ['PLaMo 3 Translate 2B', 'Q4_K_M'], 'milmmt-4b-native': ['MiLMMT 46-4B', 'F16'], 'plamo3-translate-0.8b-q4km': ['PLaMo 3 Translate 0.8B', 'Q4_K_M'], 'hymt3-1.8b-q8-default': ['Hy-MT3 1.8B', 'Q8_0'], 'hymt2-1.8b-q4km-default': ['Hy-MT2 1.8B', 'Q4_K_M'] } },
+  { title: 'MT service', color: 'service', ids: { 'papago-web': 'Papago', 'deepl-api': 'DeepL', 'google-cloud-translate-basic': 'Google Cloud Translation' } },
+  { title: 'Other service', color: 'other', ids: { 'vrcls-server': 'VRCLS' } },
+  { title: 'Direct speech', color: 'speech', ids: { 'qwen38-live-translate-two-voice': 'Qwen 3.8 Live Translate', 'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate', 'soniox-translate-two-voice': 'Soniox STT-RT v5' } },
+];
+const FULLSTACK_MATRIX = {
+  rows: ['Gemini 3.5 Transcribe', 'Soniox STT v5', 'Qwen3-ASR 1.7B', 'Fun-ASR-MLT-Nano'],
+  columns: ['GPT-6 Luna', 'Gemma 4 26B A4B', 'Index-Translate 35B'],
+  ids: [
+    ['gpt6luna-none-asr-gemini35', 'gemma26b-asr-gemini35', 'index35b-asr-gemini35'],
+    ['luna-asr-soniox-pure-stt-v5', 'gemma-asr-soniox-pure-stt-v5', null],
+    [null, 'gemma26b-asr-qwen17', null],
+    [null, 'gemma26b-asr-funmlt-q8-current', 'index35b-asr-funmlt-q8-current'],
+  ] as (string | null)[][],
+  direct: [['qwen38-live-translate-two-voice', 'Qwen 3.8 Live'], ['gemini35-live-translate-two-voice', 'Gemini 3.5 Live'], ['soniox-translate-two-voice', 'Soniox STT-RT v5']] as const,
+};
+
+function panelFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty: number | null }>, title: string, subtitle: string, speechTitle: string): string {
+  const means = new Map(rows.map((row) => [row.participant_id, row.mean_penalty]));
+  const placed = INTEGRATED_PANELS.flatMap((panel) => Object.keys(panel.ids)).filter((id) => means.has(id));
+  assert.deepEqual(new Set(placed), new Set(means.keys()), 'Every charted participant needs a figure panel');
+  const groups = INTEGRATED_PANELS.map((panel) => ({
+    title: panel.color === 'speech' ? speechTitle : panel.title, color: panel.color,
+    rows: Object.entries(panel.ids).filter(([id]) => means.has(id)).map(([id, label]) => (typeof label === 'string' ? { label, value: means.get(id)! } : { label: label[0], detail: label[1], value: means.get(id)! })),
+  }));
+  return `${renderPanelLeaderboardSvg({ title, subtitle, groups })}\n`;
+}
+
+function matrixFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty: number | null }>, title: string, subtitle: string): string {
+  const means = new Map(rows.map((row) => [row.participant_id, row.mean_penalty]));
+  const value = (id: string): number => { const mean = means.get(id); assert(typeof mean === 'number', `Missing matrix value: ${id}`); return mean; };
+  const used = [...FULLSTACK_MATRIX.ids.flat().filter((id): id is string => id !== null), ...FULLSTACK_MATRIX.direct.map(([id]) => id)];
+  assert.deepEqual(new Set(used), new Set(means.keys()), 'Every Experiment 2 participant needs a matrix cell');
+  return `${renderAsrMtMatrixSvg({
+    title, subtitle, rowHeader: 'ASR × translation model', rows: FULLSTACK_MATRIX.rows, columns: FULLSTACK_MATRIX.columns,
+    values: FULLSTACK_MATRIX.ids.map((row) => row.map((id) => (id === null ? null : value(id)))),
+    extraTitle: 'All-in-one speech translation', extra: FULLSTACK_MATRIX.direct.map(([id, label]) => ({ label, value: value(id) })), scaleMax: 5,
+  })}\n`;
+}
+
+const INTEGRATED_PRIMARY = {
+  common: { textCondition: TEXT_PRIMARY_CONDITION, selection: PRIMARY_SELECTION, textSubtitle: 'Text: 631 common cells each' },
+  available: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_22, textSubtitle: 'Text: own valid cells (648; DeepL 644)' },
+} as const;
 
 export const SAVED_EXPERIMENTS = [
   {
     directory: '2026-10-astra-integrated-15-system', runId: 'unified-15arm-astra-high-20261017-001',
     expected: 9720, assessed: 9703, common: 631, historicalFailures: 22, unresolved: 17, benchmarkValid: false,
-    sourceStatusExpected: 9720, provenanceFile: 'assembly-provenance.json', comparison: 'integrated',
+    sourceStatusExpected: 9720, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'common', current: false,
     participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID],
+  },
+  {
+    directory: '2026-11-astra-integrated-22-system', runId: 'unified-22arm-astra-high-20261125-001',
+    expected: 14256, assessed: 14239, common: 631, historicalFailures: 22, unresolved: 17, benchmarkValid: false,
+    sourceStatusExpected: 14256, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available', current: true,
+    participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID, 'hymt2-1.8b-q4km-default', 'plamo3-translate-0.8b-q4km', 'vrcls-server', 'k-exaone-2.5-reasoning-low', 'hymt3-7b-q8', 'hymt3-1.8b-q8-default', 'plamo3-translate-2b-q4km'],
   },
   {
     directory: '2026-10-astra-fullstack-9-system', runId: 'fullstack-9arm-astra-high-20261008-001',
@@ -213,7 +280,7 @@ function inside(root: string, relative: string): string {
 // No private originals (including compressed originals) enter the public tree.
 const MACHINE_PATH = /\b[A-Za-z]:[\\/](?:[^\s\n\r"<>|])*|\/(?:Users|home)\/[^\s\n\r"<>|]*/g;
 const SECRET = /\b(?:AIza[0-9A-Za-z_-]{20,}|sk-[0-9A-Za-z_-]{20,}|Bearer [0-9A-Za-z._-]{20,})|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY/;
-const OMIT_FIELDS: Record<string, true> = { credentialProbes: true, vertexProject: true, vertexRegion: true, llamaCppServerUrl: true };
+const OMIT_FIELDS: Record<string, true> = { credentialProbes: true, vertexProject: true, vertexRegion: true, llamaCppServerUrl: true, excludedByUser: true };
 
 function sanitize(value: unknown): unknown {
   if (typeof value === 'string') return value.replace(MACHINE_PATH, (original) => {
@@ -298,6 +365,11 @@ export function importSavedExperiments(projectRoot: string, sourceRoot: string):
       exclusions: ['Provider raw payloads and translation-provider-details.jsonl', 'Console logs, launch scripts, OAuth/credentials, local server URLs and project/region identifiers', 'Source harness and model/ASR/TTS binaries or audio waveforms'],
       limitations: ['Exact source bytes are retained except explicitly mapped sanitized JSON/JSONL. Original source hashes for transformed files cannot be independently reconstructed without the private source; local hashes remain verifiable.', 'Source input-fingerprint/lineage hashes are historical claims, not a claim that every upstream run is bundled.', 'Rebuild recomputes saved MQM summaries/intersections, not translation, model judgment, ASR inference, or fresh end-to-end latency.', ...(experiment.comparison === 'speech-input' ? ['Source run-status.totalExpected=5819 is a legacy available-translation counter. The independently enumerated full grid is 5832, corroborated by preparation.expectedCells and fullstack-comparison.status.expectedSlots.', 'Source verification.json is a historical pre-flight check (liveRunNotYetStarted), not final completion. completion.json records benchmark/report exit codes; final imported normalized judgments and reports establish observed coverage.', 'The three direct-speech systems reuse the same saved translations and Astra judgments as the integrated experiment; they are not independent replications.'] : [])],
     };
+    if (experiment.comparison === 'integrated' && experiment.current) provenance.limitations.push(
+      'The 15 systems of the preserved October snapshot (unified-15arm-astra-high-20261017-001) are carried without rejudging; seven text systems are appended from separate translation-only runs plus Astra high rejudge-from-run judgments.',
+      'Eighteen judgments of the November additions first exhausted three attempts on HTTP 429 rate limits and were re-requested with --resume; every final judgment is status ok. Those transient rows stay in the private source runs and are listed in evidence/assembly-provenance.json (resolvedJudgeFailureHistoryOmitted), not in evidence/judge-failures.jsonl.',
+      'Speech CER inputs are carried from the 15-system snapshot with only the run identity retargeted; the three direct-speech translations and judgments are identical to that snapshot.',
+    );
     if (experiment.comparison === 'all-cascades') provenance.limitations.push(
       'Six historical cascades retain 3888 saved Astra scores without rejudging; the old judge audit was skipped at the user request. Only the three added arms have 1944 new translations/judgments.',
       'Saved Fun Q8_0 and Gemini transcript inputs and runtime/model provenance are bundled; raw ASR/provider payloads, binaries and audio are excluded. Gemini recognition is a reused September snapshot, not a new cloud ASR run.',
@@ -730,25 +802,32 @@ function selectPrimarySpeechCells(root: string, experiment: Experiment, data: Sa
   return selected;
 }
 
-function buildIntegratedPrimary(root: string, experiment: Experiment, data: SavedExperimentInputs, common: CommonCellLeaderboardRow[], commonKeys: string[]) {
+function integratedPrimary(experiment: Experiment) {
+  assert('textPrimary' in experiment, `Not an integrated experiment: ${experiment.directory}`);
+  return INTEGRATED_PRIMARY[experiment.textPrimary];
+}
+
+function buildIntegratedPrimary(root: string, experiment: Experiment, data: SavedExperimentInputs, common: CommonCellLeaderboardRow[], available: CommonCellLeaderboardRow[], commonKeys: string[]) {
+  const config = integratedPrimary(experiment);
+  const useAvailable = config === INTEGRATED_PRIMARY.available;
   const speech = selectPrimarySpeechCells(root, experiment, data);
   const commonSet = new Set(commonKeys);
   const selectedJudges = data.judges.filter((judge) => SPEECH_IDS[judge.participant_id]
     ? speech.has(judge.stable_key)
-    : commonSet.has(`${judge.source_id}::${judge.target_language}`));
-  assert.equal(selectedJudges.length, PRIMARY_SELECTION.selectedObservations);
+    : useAvailable || commonSet.has(`${judge.source_id}::${judge.target_language}`));
+  assert.equal(selectedJudges.length, config.selection.selectedObservations);
   const summarize = (rows: NormalizedJudgeRecord[]) => data.manifest.participants.map((participant) => {
     const selected = rows.filter((row) => row.participant_id === participant.participantId);
     return {
       participant_id: participant.participantId, participant_display_name: participant.displayName,
       mean_penalty: selected.length ? selected.reduce((sum, row) => sum + row.summary!.total_penalty, 0) / selected.length : null,
       samples: selected.length,
-      condition: SPEECH_IDS[participant.participantId] ? SPEECH_PRIMARY_CONDITION : TEXT_PRIMARY_CONDITION,
+      condition: SPEECH_IDS[participant.participantId] ? SPEECH_PRIMARY_CONDITION : config.textCondition,
     };
   });
   const overall = summarize(selectedJudges);
   for (const row of overall.filter((row) => !SPEECH_IDS[row.participant_id])) {
-    const original = common.find((entry) => entry.participant_id === row.participant_id)!;
+    const original = (useAvailable ? available : common).find((entry) => entry.participant_id === row.participant_id)!;
     assert.equal(row.samples, original.samples);
     assert.equal(row.mean_penalty, original.mean_penalty, `Text primary mean must remain unchanged: ${row.participant_id}`);
   }
@@ -759,7 +838,7 @@ function buildIntegratedPrimary(root: string, experiment: Experiment, data: Save
     return {
       stable_key: judge.stable_key, source_id: judge.source_id, target_language: judge.target_language,
       participant_id: judge.participant_id, participant_display_name: data.manifest.participants.find((participant) => participant.participantId === judge.participant_id)!.displayName,
-      condition: audio ? SPEECH_PRIMARY_CONDITION : TEXT_PRIMARY_CONDITION,
+      condition: audio ? SPEECH_PRIMARY_CONDITION : config.textCondition,
       source: translation.source, translation: translation.translation, judge_status: judge.status,
       judge_model_id: judge.judge_model_id, penalty: judge.summary!.total_penalty,
       ...(audio ? { recognition: 'available', current_reference: audio.current_reference, current_transcript: audio.current_transcript, current_cer: audio.current_cer, context_cer: audio.context_cer } : {}),
@@ -794,14 +873,14 @@ function buildOutputs(root: string, experiment: Experiment, artifacts?: Artifact
   const commonKeys = dataset.flatMap((sample) => LANGUAGE_CODES.map((language) => `${sample.sampleId}::${language}`)).filter((key) => manifest.participants.every((participant) => data.judgeByKey.has(`${experiment.runId}::${key}::${participant.participantId}`)));
   emit('common-cell-keys.json', commonKeys);
   emit('translation-failures.unresolved.json', data.unresolved);
-  const available = reports.summaryOverallPenalty.map((row) => ({ ...row, samples: judges.filter((judge) => judge.participant_id === row.participant_id).length }));
   const rank = <T extends { mean_penalty: number | null; participant_id: string }>(rows: T[]) => [...rows].sort((a, b) => (a.mean_penalty ?? Infinity) - (b.mean_penalty ?? Infinity) || a.participant_id.localeCompare(b.participant_id)).map((row, index) => ({ rank: index + 1, ...row }));
   const cascadeSummary = experiment.comparison === 'all-cascades' ? validateCurrentCascades(root, experiment, data, reports) : undefined;
   if (cascadeSummary) {
     assert.deepEqual(cascadeSummary.ranking, rank(common.overall), 'Source experiment-summary ranking differs from recomputed full-grid MQM');
     emit('reused-cascade-observations.json', validateReusedCascades(root, experiment));
   }
-  const primary = experiment.comparison === 'integrated' ? buildIntegratedPrimary(root, experiment, data, common.overall, commonKeys) : undefined;
+  const available = reports.summaryOverallPenalty.map((row) => ({ ...row, samples: judges.filter((judge) => judge.participant_id === row.participant_id).length }));
+  const primary = experiment.comparison === 'integrated' ? buildIntegratedPrimary(root, experiment, data, common.overall, available, commonKeys) : undefined;
   if (primary) {
     emit('summary-overall.penalty.primary.json', primary.overall);
     emit('leaderboard.by-language.primary.json', primary.byLanguage);
@@ -810,24 +889,36 @@ function buildOutputs(root: string, experiment: Experiment, artifacts?: Artifact
   const publicationIdentity = experiment.comparison === 'composed-fullstack'
     ? { publicationAssembly: true, upstreamCollectionRun: false, sourceRunIds: experiment.sourceRunIds }
     : { sourceStatusTotalExpected: experiment.sourceStatusExpected };
-  emit('ranking-summary.json', { runId: experiment.runId, judgeModelId: JUDGE_MODEL, judgeBackend: 'codex-oauth', judgePromptSetId: JUDGE_PROMPT, datasetSha256: DATASET_SHA256, benchmarkValid: experiment.benchmarkValid, totalExpected: experiment.expected, ...publicationIdentity, assessedCells: judges.length, commonCellCount: common.commonCellCount, commonCellCountsByLanguage: Object.fromEntries(LANGUAGE_CODES.map((language) => [language, common.byLanguage[language][0].samples])), mixedParticipantPromptCondition: manifest.participants.some((participant) => participant.participantId === INDEX_ID), ...(primary ? { primaryIsMatchedComparison: false, primarySelection: PRIMARY_SELECTION, primaryRanking: rank(primary.overall) } : {}), ...(cascadeSummary ? { comparison: '9 ASR-then-translation cascades; no direct-speech translators', sourceExperimentSummary: 'evidence/experiment-summary.json', oldJudgeAuditSkippedAtUserRequest: true, oldScoresReusedWithoutRejudging: 3888, newSuccessfulJudgmentCount: 1944 } : {}), ...(experiment.comparison === 'composed-fullstack' ? { comparison: '8 ASR-then-translation cascades + 3 saved direct-speech systems; no CER filter', assemblyProvenance: 'assembly-provenance.json', primaryIsMatchedComparison: true } : {}), commonCellRanking: rank(common.overall), availableCellRanking: rank(available), noProviderCalls: true });
+  emit('ranking-summary.json', { runId: experiment.runId, judgeModelId: JUDGE_MODEL, judgeBackend: 'codex-oauth', judgePromptSetId: JUDGE_PROMPT, datasetSha256: DATASET_SHA256, benchmarkValid: experiment.benchmarkValid, totalExpected: experiment.expected, ...publicationIdentity, assessedCells: judges.length, commonCellCount: common.commonCellCount, commonCellCountsByLanguage: Object.fromEntries(LANGUAGE_CODES.map((language) => [language, common.byLanguage[language][0].samples])), mixedParticipantPromptCondition: manifest.participants.some((participant) => participant.participantId === INDEX_ID), ...(primary ? { primaryIsMatchedComparison: false, primarySelection: integratedPrimary(experiment).selection, primaryRanking: rank(primary.overall) } : {}), ...(cascadeSummary ? { comparison: '9 ASR-then-translation cascades; no direct-speech translators', sourceExperimentSummary: 'evidence/experiment-summary.json', oldJudgeAuditSkippedAtUserRequest: true, oldScoresReusedWithoutRejudging: 3888, newSuccessfulJudgmentCount: 1944 } : {}), ...(experiment.comparison === 'composed-fullstack' ? { comparison: '8 ASR-then-translation cascades + 3 saved direct-speech systems; no CER filter', assemblyProvenance: 'assembly-provenance.json', primaryIsMatchedComparison: true } : {}), commonCellRanking: rank(common.overall), availableCellRanking: rank(available), noProviderCalls: true });
   emit('run-status.json', { benchmarkValid: experiment.benchmarkValid, totalExpected: experiment.expected, ...publicationIdentity, ...(experiment.comparison === 'composed-fullstack' ? { runId: experiment.runId, judgeFailureCount: 0, unjudgedTranslationCount: 0, unjudgedParticipantIds: [], cascadeAssessedCells: experiment.cascadeAssessed, directSpeechAssessedCells: experiment.directAssessed } : { sourceStatusTotalExpectedScope: experiment.sourceStatusExpected === experiment.expected ? 'Full participant grid' : 'Legacy available-translation counter, not the full participant grid; preparation.expectedCells and fullstack-comparison.status.expectedSlots corroborate the full grid' }), totalTranslations: data.translations.length, totalNormalized: judges.length, translationFailureHistoricalCount: experiment.historicalFailures, translationFailureUnresolvedCount: data.unresolved.length, commonCellCount: common.commonCellCount, newApiCallCount: 0, newApiSpendUsd: 0 });
   emit('metric-capture-summary.json', { scope: 'Historical captured per-request translation/judge latency only; not fresh end-to-end/ASR/TTS latency or a controlled speed comparison. Missing metric rows remain missing.', quantiles: 'nearest-rank', translation: metricCapture(data.translationMetrics, experiment.participantIds), judge: metricCapture(data.judgeMetrics, experiment.participantIds) });
   const chart = (rows: typeof common.overall, subtitle: string, title: string, annotations?: RenderColumnLeaderboardChartOptions['annotations']) => `${renderColumnLeaderboardChartSvg({ rows, title, subtitle, annotations, judgeLabel: 'GPT-6 Astra · high effort · compact context-v2 MQM' })}\n`;
-  outputs.set('assets/leaderboard.svg', primary
-    ? chart(primary.overall, 'Text: 631 common cells each · Speech: own current-CER ≤ 5% subsets · Mixed denominators, not matched', 'Experiment 1: mixed-denominator MQM penalty (lower is better)', Object.fromEntries(primary.overall.map((row) => [row.participant_id, SPEECH_IDS[row.participant_id] ? `CER ≤ 5% · n=${row.samples}` : `n=${row.samples}`])))
-    : chart(common.overall, `${common.commonCellCount} identical source-language cells per system · Saved MQM penalty · Lower is better`, experiment.comparison === 'composed-fullstack' ? 'Experiment 2: eleven speech-input systems (8 cascades + 3 direct)' : experiment.comparison === 'all-cascades' ? 'Nine ASR-then-translation cascades (no direct translators)' : 'Nine speech-input systems (6 cascades + 3 direct)'));
+  const currentIntegrated = experiment.comparison === 'integrated' && experiment.current;
+  const composed = experiment.comparison === 'composed-fullstack';
+  outputs.set('assets/leaderboard.svg', currentIntegrated && primary
+    ? panelFigure(primary.overall, `Experiment 1 — ${manifest.participants.length} translation systems`, 'Mean MQM penalty, lower is better · text: all valid cells · speech: current-utterance CER ≤ 5% cells', 'Direct speech (CER ≤ 5% cells)')
+    : composed
+      ? matrixFigure(common.overall, 'Experiment 2 — speech-input translation', `Mean MQM penalty on ${common.commonCellCount} matched cells, lower is better`)
+      : primary
+    ? chart(primary.overall, `${integratedPrimary(experiment).textSubtitle} · Speech: own current-CER ≤ 5% subsets · Mixed denominators, not matched`, 'Experiment 1: mixed-denominator MQM penalty (lower is better)', Object.fromEntries(primary.overall.map((row) => [row.participant_id, SPEECH_IDS[row.participant_id] ? `CER ≤ 5% · n=${row.samples}` : `n=${row.samples}`])))
+    : chart(common.overall, `${common.commonCellCount} identical source-language cells per system · Saved MQM penalty · Lower is better`, experiment.comparison === 'all-cascades' ? 'Nine ASR-then-translation cascades (no direct translators)' : 'Nine speech-input systems (6 cascades + 3 direct)'));
   const minAvailable = Math.min(...available.map((row) => row.samples));
   const maxAvailable = Math.max(...available.map((row) => row.samples));
   const availableCoverage = minAvailable === maxAvailable ? `${minAvailable}` : `${minAvailable}–${maxAvailable}`;
   const unequalCoverage = minAvailable === maxAvailable ? '' : ' · Unequal coverage';
-  outputs.set('reports/leaderboard.available.svg', chart(available, `${availableCoverage} available cells per system${unequalCoverage} · Lower is better`, experiment.comparison === 'integrated' ? 'Unfiltered available-cell MQM penalty (audit only)' : 'Available-cell MQM penalty (coverage diagnostic)'));
+  outputs.set('reports/leaderboard.available.svg', currentIntegrated
+    ? panelFigure(available, 'Experiment 1 — all valid cells (audit)', 'Mean MQM penalty, lower is better · no CER condition', 'Direct speech (all valid cells)')
+    : composed
+      ? matrixFigure(available, 'Experiment 2 — all valid cells (audit)', 'Mean MQM penalty on each system\'s own valid cells, lower is better')
+      : chart(available, `${availableCoverage} available cells per system${unequalCoverage} · Lower is better`, experiment.comparison === 'integrated' ? 'Unfiltered available-cell MQM penalty (audit only)' : 'Available-cell MQM penalty (coverage diagnostic)'));
   if (experiment.comparison === 'integrated') {
     const textParticipants = participants.filter((participant) => !SPEECH_IDS[participant.participantId]);
     const text = buildCommonCellReports(judges, textParticipants, LANGUAGE_CODES);
     emit('text-only/summary-overall.penalty.common-cell.json', text.overall);
-    emit('text-only/ranking-summary.json', { scope: '12 text systems only; mixed participant prompt conditions remain', commonCellCount: text.commonCellCount, ranking: rank(text.overall) });
-    outputs.set('reports/text-only/leaderboard.common-cell.svg', chart(text.overall, `${text.commonCellCount} shared text-system source-language cells · Mixed prompts · Lower is better`, 'Text-only 12-system comparison (audit only)'));
+    emit('text-only/ranking-summary.json', { scope: `${textParticipants.length} text systems only; mixed participant prompt conditions remain`, commonCellCount: text.commonCellCount, ranking: rank(text.overall) });
+    outputs.set('reports/text-only/leaderboard.common-cell.svg', experiment.current
+      ? panelFigure(text.overall, `Text systems — ${text.commonCellCount} shared cells (audit)`, 'Mean MQM penalty, lower is better', 'Direct speech')
+      : chart(text.overall, `${text.commonCellCount} shared text-system source-language cells · Mixed prompts · Lower is better`, `Text-only ${textParticipants.length}-system comparison (audit only)`));
   }
   const cells = dataset.flatMap((sample) => LANGUAGE_CODES.flatMap((language) => manifest.participants.map((participant) => {
     const key = `${experiment.runId}::${sample.sampleId}::${language}::${participant.participantId}`;
@@ -875,7 +966,7 @@ function verifyMappings(root: string, experiment: ImportedExperiment): void {
 }
 
 function sharedDirectObservationOutput(projectRoot: string): [string, string] {
-  const integrated = SAVED_EXPERIMENTS.find((experiment) => experiment.comparison === 'integrated')!;
+  const integrated = SAVED_EXPERIMENTS.find((experiment) => experiment.comparison === 'integrated' && experiment.current)!;
   const speech = SAVED_EXPERIMENTS.find((experiment) => experiment.comparison === 'speech-input')!;
   const identityFields: Record<string, true> = { stable_key: true, run_id: true, source_run_id: true, source_stable_key: true, preparation_source_run_id: true, preparation_source_stable_key: true, preparation_original_lineage: true };
   const expectedCounts: Record<string, number> = { 'gemini35-live-translate-two-voice': 640, 'qwen38-live-translate-two-voice': 648, 'soniox-translate-two-voice': 643 };

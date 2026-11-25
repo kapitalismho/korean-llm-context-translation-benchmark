@@ -14,7 +14,7 @@
 
 The primary ranking uses the same **635 source-language cells successfully judged across all 11 systems**. No CER filter is applied. All-valid means use each participant's own successful coverage and are not the primary ranking. Failed or missing translations are never assigned zero penalty.
 
-![Eleven speech-input systems ranked by Astra high MQM penalty on 635 matched cells](assets/leaderboard.svg)
+![Eleven speech-input systems: ASR × translation-model matrix of Astra high MQM penalty on 635 matched cells, with three all-in-one systems below](assets/leaderboard.svg)
 
 | Rank | Speech → translation system | Architecture | Common mean, n=635 | All-valid mean | Valid / 648 |
 | ---: | --- | --- | ---: | ---: | ---: |
@@ -44,7 +44,7 @@ Gemini Transcribe→Luna has the lowest observed mean. Qwen has the lowest penal
 - **1,931 all-in-one observations:** Qwen 648, Gemini 640, Soniox 643, reused from `fullstack-9arm-astra-high-20261008-001`, with the 13 unresolved translation cells preserved.
 - **Zero new provider calls or rejudgments during composition.** November's original source retains its `oldJudgeAuditSkippedAtUserRequest: true` disclosure; assembly does not retrospectively rerun old judge sessions.
 
-The three all-in-one systems reuse the same saved translations and judgments as [Experiment 1](../2026-10-astra-integrated-15-system/), not independent replications. Here their means use the unfiltered common-635 set. Experiment 1 still uses each speech system's own current-CER ≤ 5% subset; those different selection conditions must not be treated as a model change. Experiment 1's scores are unchanged.
+The three all-in-one systems reuse the same saved translations and judgments as [Experiment 1](../2026-11-astra-integrated-22-system/), not independent replications. Here their means use the unfiltered common-635 set. Experiment 1 still uses each speech system's own current-CER ≤ 5% subset; those different selection conditions must not be treated as a model change. Experiment 1's scores are unchanged.
 
 ## Recognition, Timing, and Prompt Boundaries
 

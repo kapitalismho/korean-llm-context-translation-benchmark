@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "runIds": [
-    "unified-15arm-astra-high-20261017-001",
+    "unified-22arm-astra-high-20261125-001",
     "fullstack-9arm-astra-high-20261008-001"
   ],
   "scope": "The same saved direct-speech observations are reused across experiments, not independently replicated. Payload equality excludes only publication run identity and preparation lineage; original lineage is retained in imported evidence.",

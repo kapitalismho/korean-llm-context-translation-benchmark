@@ -1,4 +1,6 @@
-# Main Experiment 1 — Astra High 15-System Integrated Comparison
+# Historical Experiment 1 — October Astra High 15-System Integrated Comparison
+
+Superseded as the current Experiment 1 by the [November 22-system comparison](../2026-11-astra-integrated-22-system/), which carries these 15 systems unchanged, appends seven text systems, and scores text systems on their own valid cells instead of this snapshot's 631-cell intersection. This directory preserves the original 15-system evidence and its headline; it is not the current leaderboard.
 
 ## Setup
 

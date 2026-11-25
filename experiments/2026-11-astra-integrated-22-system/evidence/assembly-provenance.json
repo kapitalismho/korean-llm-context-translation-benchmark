@@ -1,0 +1,525 @@
+{
+  "runId": "unified-22arm-astra-high-20261125-001",
+  "assemblyTool": "output/unified-22arm-astra-high-20261125-001/assemble.ts",
+  "assemblyToolSha256": "06ba364dc12c49d6494eeab90d22c43fba871c11494369cdbf80011607aa5b15",
+  "mode": "deterministic-offline-saved-score-append",
+  "newApiCallCount": 0,
+  "newTranslationCallCount": 0,
+  "newJudgeCallCount": 0,
+  "benchmarkValid": false,
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeReasoningEffort": "high",
+  "baseRunId": "unified-15arm-astra-high-20261017-001",
+  "preparationRunIds": [
+    "exp1-smallmodels-prepare-20261109-001",
+    "exp1-hymt3-plamo2b-prepare-20261125-001"
+  ],
+  "appendedParticipants": [
+    "hymt2-1.8b-q4km-default",
+    "plamo3-translate-0.8b-q4km",
+    "vrcls-server",
+    "k-exaone-2.5-reasoning-low",
+    "hymt3-7b-q8",
+    "hymt3-1.8b-q8-default",
+    "plamo3-translate-2b-q4km"
+  ],
+  "resolvedJudgeFailureHistoryOmitted": [
+    {
+      "sourceRunId": "exp1-hymt3-7b-q8-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-7b-q8-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-004::en::hymt3-7b-q8",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-7b-q8-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-7b-q8-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-004::ja::hymt3-7b-q8",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-7b-q8-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-7b-q8-astra-high-20261125-002::ctx1-dyadic-use-pragmatic_intent_resolution-002::en::hymt3-7b-q8",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-7b-q8-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-7b-q8-astra-high-20261125-002::ctx1-dyadic-use-pragmatic_intent_resolution-002::ja::hymt3-7b-q8",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-001::zh-Hans::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-001::ja::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-002::en::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-dyadic-use-ellipsis_completion-001::ja::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-dyadic-use-ellipsis_completion-001::zh-Hans::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-dyadic-use-ellipsis_completion-002::en::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002",
+      "stableKey": "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002::ctx1-dyadic-use-ellipsis_completion-002::ja::hymt3-1.8b-q8-default",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-004::en::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-004::ja::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-single-use-temporal_or_causal_linkage-004::zh-Hans::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-single-ignore-topic_shift_independence-001::en::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-dyadic-use-sense_disambiguation-003::zh-Hans::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-dyadic-use-sense_disambiguation-004::en::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    },
+    {
+      "sourceRunId": "exp1-plamo3-2b-q4km-astra-high-20261125-002",
+      "stableKey": "exp1-plamo3-2b-q4km-astra-high-20261125-002::ctx1-dyadic-use-sense_disambiguation-004::ja::plamo3-translate-2b-q4km",
+      "error": "Codex OAuth API error 429: {\"detail\":\"Rate limit exceeded\",\"error\":{\"code\":\"route_rate_limit_exceeded\",\"message\":\"Rate l"
+    }
+  ],
+  "carriedAudioCerReports": {
+    "sourceRunId": "unified-15arm-astra-high-20261017-001",
+    "files": [
+      "audio-current-cer-le5-astra-high.json",
+      "audio-current-cer-le5-cells.jsonl"
+    ],
+    "transformation": "Only the run ID string unified-15arm-astra-high-20261017-001 replaced by unified-22arm-astra-high-20261125-001; every speech cell's translation and saved Astra penalty verified identical.",
+    "notCarried": {
+      "audio-current-cer-le5-comparison.json": "Contains 15-system text-comparator and all-participant rankings that would not describe this 20-system run."
+    },
+    "pairedTextComparatorsNote": "pairedComparators inside the carried CER report remain the original 15-system text comparators."
+  },
+  "sourceArtifactHashesBefore": {
+    "unified-15arm-astra-high-20261017-001": {
+      "output/unified-15arm-astra-high-20261017-001/manifest.json": "79dd4f66f16b9c99a474cd2f87b301327264678b853a729a0d4b5f9d6885fa0b",
+      "output/unified-15arm-astra-high-20261017-001/translations.jsonl": "ca339a2e7131127963b4e48f1371682a17305f4b74e07b53e2c389f8f22531b2",
+      "output/unified-15arm-astra-high-20261017-001/translation-failures.jsonl": "aabb41d1cd2595ff08aa2a3502f6748fe4d914834d622a2be2070d8930ccf216",
+      "output/unified-15arm-astra-high-20261017-001/translation-metrics.jsonl": "e50bfbd2a4806fb75e52f5e0e147d7f497f67a275206ae6af6eecabe30b0749b",
+      "output/unified-15arm-astra-high-20261017-001/translation-provider-details.jsonl": "2893b1f6ddeb36009c9d027960c829ca0efc01ef1703f4121695a28c458365fb",
+      "output/unified-15arm-astra-high-20261017-001/judge-raw.jsonl": "0da661adbf67e1fcef7413d171008844135d2992605559c65fc7dad251c77658",
+      "output/unified-15arm-astra-high-20261017-001/judge-normalized.jsonl": "2c867c2e68b6aa74bcdff83d418cf3fe1029fefc497a77730e9ceae0aaba6cf2",
+      "output/unified-15arm-astra-high-20261017-001/judge-metrics.jsonl": "bb65bdf719d661918ea1aee3ac6a04d333c4161c837ac743e2e330b5c035aaaa",
+      "output/unified-15arm-astra-high-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-15arm-astra-high-20261017-001/reports/run-status.json": "a8545f27c4739af803b16e102368a4aa322d89c9c92ac2ed71a49eb4d58a3e83"
+    },
+    "exp1-hymt2-1.8b-default-20261109-001": {
+      "output/exp1-hymt2-1.8b-default-20261109-001/manifest.json": "9e7af93f1d02da53640b77d92102f9aa1e08775d439808d4f6fe2f9ca3808695",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translations.jsonl": "d989bb53fb20d255b249d716a6010e59aac88d8d4afca5a3f3dc324de779337f",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-metrics.jsonl": "9bdbee868c31ccc8828c6c5b4930202a20656d43dfc816542eb9244fecf10419",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/reports/run-status.json": "2825ae9e078a6aa26f85e41c12b78ccdb1c1c31b4c24caaca49a94dfcbf8b4c0"
+    },
+    "exp1-hymt2-1.8b-default-astra-high-20261109-001": {
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/manifest.json": "23a1603ba306f6b4f370837a3ac56ea5ac04f1ecb74406b9c70cdee6a86627e8",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translations.jsonl": "e249486a35a7ab5135533b8210c036ef0fd0cd6af84811a9fd960147aa04d38b",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-raw.jsonl": "85ae5edca0d7beff725ba70c3093f061f19e5cfdba2b1cce4f2ad83c83b8ecc8",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-normalized.jsonl": "93eeb45d525389bb986d61dec9435417627a04c7a29bc25556c5e43d16bde98e",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-metrics.jsonl": "da20262a9500bff3d443583917d696e6a5cd69f39a4b60c86874b7e471d20e07",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/reports/run-status.json": "ce76923656e448ee2004d69ea6f32f78af9bc8bea7d95530e6a3db0d34325bc6"
+    },
+    "exp1-plamo3-0.8b-q4km-20261109-001": {
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/manifest.json": "dce9fc91ba15061ac4a82925400502a1f45a849e36a0010de17ebecc9ba8f6fb",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translations.jsonl": "053fc9ce7e1319f6902eda5c9d2f6e229687258eb47169ef444cd26a5bb3ef0d",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-metrics.jsonl": "31abbef9fe8e20df76060c51b644c2ef3b45b05906de6e7a70fb7c8abd2a951b",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/reports/run-status.json": "57852432d6a01cfc6f1db3632a57815b609dadfded9f9d0f63d7337096893caa"
+    },
+    "exp1-plamo3-0.8b-q4km-astra-high-20261109-001": {
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/manifest.json": "8ba2a6d3ebea95fc984fcf5ddfafbfb2c5b41eb164e37bbbf3dca4a72de13724",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translations.jsonl": "3173b6814f368e73c50b05f775c0e029b7f243ae2903140c24868a6bb58c7abf",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-raw.jsonl": "9d5a42ad7df70e43a588ad792a555be22a24d72a61942da91c3863900ff17fd9",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-normalized.jsonl": "3a98eb90945cef4e3854890ddf681ee129ea6a8c3e4b40dfc737da35d7182621",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-metrics.jsonl": "2a112a0917d94c133393fe9dc51e58fee79da5d2aebe293d7c6b5bc960394465",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/reports/run-status.json": "aac26e89437730d32876c74df01df5a39411ece8991d6ca6a386eec87fdf4093"
+    },
+    "exp1-vrcls-20261109-001": {
+      "output/exp1-vrcls-20261109-001/manifest.json": "f4b512ffb3584800bfc3dd89b76fae525ff42af12076796c5074f5175e19e039",
+      "output/exp1-vrcls-20261109-001/translations.jsonl": "62867faedc812bfb9b6b1a76005f2ac61a2aca1b50feb4f0a50667ce54802956",
+      "output/exp1-vrcls-20261109-001/translation-failures.jsonl": "0f1bf885e36eab98e0ec1c39e37b6213484b989c4742a85fa2ea6d41d9a8751d",
+      "output/exp1-vrcls-20261109-001/translation-metrics.jsonl": "dcfe1d52a79aea40b115024554617a1df8a778f416a72de7da5f0975d7b31ca8",
+      "output/exp1-vrcls-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/reports/run-status.json": "46d2bb7c07c9cb00e93a1d8675d8de6bc1fdbedaa2c5ea6871003f402e1f8530"
+    },
+    "exp1-vrcls-astra-high-20261109-001": {
+      "output/exp1-vrcls-astra-high-20261109-001/manifest.json": "bd9c53510aafca91a8150adfaceab6d449b053cbbbc588fad04ea2520f4e6ebb",
+      "output/exp1-vrcls-astra-high-20261109-001/translations.jsonl": "5e237736fb16c15ea7e3e3af0cf787be9fb1dc72788fbe80b3220fec974a8190",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-raw.jsonl": "9b545937dd19e77f0f0eb5a2af4ba70e0837fb49f5f39e51879d0ce1d8c0a4b3",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-normalized.jsonl": "4fcdfc3b8a51c27250d63fb1d645e121d63b3c9039ce2a4d266c64ffdea01229",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-metrics.jsonl": "d65159d971ccea37bc63906fbea2c7afb2056cd3005f6e977cf4f97a32050d47",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/reports/run-status.json": "c95dc5fcfa7fa9ab4c93874b39fb898efb823c9469144ebf2970ef293e57b8bf"
+    },
+    "exp1-exaone25-low-20261109-001": {
+      "output/exp1-exaone25-low-20261109-001/manifest.json": "34a0f4e69ba9d49f02fc3963552b61fc267383cdbdca999aa2083c4936976ff7",
+      "output/exp1-exaone25-low-20261109-001/translations.jsonl": "ea9099e89e6e37eda94e4977b8a2d211bc37b3529e99d5fc42e8449a1e235b4b",
+      "output/exp1-exaone25-low-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/translation-metrics.jsonl": "ba54e9507894e33120c71d7798ef5635a3b08497f0dd3f37ca58f87b21742540",
+      "output/exp1-exaone25-low-20261109-001/translation-provider-details.jsonl": "020fe4d699ccc6cba6e82ecaf34a856a2725e9ea8591b4699eb3ff2eed315829",
+      "output/exp1-exaone25-low-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/reports/run-status.json": "e003f2e1fd6b94a215fe6fa7053149df89983685a11913b695f57d98d7060c06"
+    },
+    "exp1-exaone25-low-astra-high-20261109-001": {
+      "output/exp1-exaone25-low-astra-high-20261109-001/manifest.json": "5036c62595f1188eafb9b1a3e80a0f36fe5d3f57691823b4e699851b30b03f38",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translations.jsonl": "cc702a51f74b01b5e62d9417763c02771552224c3e54edde2151a6941d4fbf1d",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-provider-details.jsonl": "a9aa443587e2832df240a317fc34c20e7b1a8d20cc57c259f339acd950c6f264",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-raw.jsonl": "bb49d5bcbaf3216dbd94e134691b3a183e5f9091625e771f860a0f5cd0aaaeae",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-normalized.jsonl": "87825caf2769bb98b9fa2c12c1d394821f8f0c3a6b3c9b072905658e1c09a653",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-metrics.jsonl": "07453de134b812ddd7c82d82c8e543294d00121d683a0a8fa5d264b0e02ed523",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/reports/run-status.json": "001fab469f72e02df2347f0077bc86169e52e39e45406716ae62208013b13ab5"
+    },
+    "exp1-hymt3-7b-q8-20261125-001": {
+      "output/exp1-hymt3-7b-q8-20261125-001/manifest.json": "24b4e815ee6334e578061747b735c04f65f851618b498f21a2be487dea065f9d",
+      "output/exp1-hymt3-7b-q8-20261125-001/translations.jsonl": "11272ae5b9125e21a5bcb8501f983036c57b11b31c2c62767de885b4c462048a",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-metrics.jsonl": "0f9b551f474a35ba8142781a2e5e0cf2ce7ca1d65c831970aa1af8db1f1874cc",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/reports/run-status.json": "b784d49953370a4fc16f33b7abc6d9e28e1df7c0a61b1a52ad27d176421f118e"
+    },
+    "exp1-hymt3-7b-q8-astra-high-20261125-002": {
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/manifest.json": "24da0c9a5ea5396949e8684c6e40d64386415882d3f8810ec00cd2988ee932a0",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translations.jsonl": "7dfb6e51226c326d518ee099053931260022855ecb7a0cb89b912fc2cb6b8ec0",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-raw.jsonl": "31745da4471a6cc4158c5c3acffab7c53129de8b23b50cec8a259365a64dc2b3",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-normalized.jsonl": "49486bd5ccbb6bd45920fe175a2f39284e4ac2179c412027655b29d8ac98565c",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-metrics.jsonl": "517fd05f0c4d7a74e4f26916f4068c2fd096b870c62b9c5a23f2d707f418f068",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-failures.jsonl": "c99fa8ec5056fada5c9771eafaec35c58db17acba9288c3f166690d50fb5b9e7",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/reports/run-status.json": "67a71518634c01ca891e4573178fec7187373fae5592ff6dc8c29c9e22df4f70"
+    },
+    "exp1-hymt3-1.8b-q8-default-20261125-001": {
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/manifest.json": "2fe999fce2faed1bbf550f9db36a33807244fabdcd627757201f5f6400aec756",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translations.jsonl": "02182374afdd8c3d241baebba06295d7cdedae019d1e28ccb64b77677ed9fbdf",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-metrics.jsonl": "ac7a20dab2a3f4207770df06f8a049e77915bad112f9eafde17b03208b66ec09",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/reports/run-status.json": "b41e8625c358114ced9e9e5897711c12d296866441bb3098e73bcea11682153c"
+    },
+    "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002": {
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/manifest.json": "75ed77868791112121ce72c37a4e655e419004894ba72ed68586ee1e2dcbafba",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translations.jsonl": "75ab42ed11c1365e4c0b4cd88c105e93e6570b240514444f2a37b385c95c9031",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-raw.jsonl": "56596fe39a079745d4d609391ba52998ae30b6450399477c8837d4fafdd819a7",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-normalized.jsonl": "22d001dbc3d108f5ef6a4e3608698f4379e8abf64e814df8496888681f3614cc",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-metrics.jsonl": "0e2012c12a487d2db1e6c5a58f35af9f5ad47179d990497a1807cc6a504e9643",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-failures.jsonl": "0dd7b9b505093df03df1a89698eb3d973aad6a9b7f76a0b43ab97f58cc0df3ac",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/reports/run-status.json": "4f0d221f11651bfcbdc8cd954f5b88e205b6241fb6b4d5eac1125f15002f4b03"
+    },
+    "exp1-plamo3-2b-q4km-20261125-001": {
+      "output/exp1-plamo3-2b-q4km-20261125-001/manifest.json": "bb7cc685e7f108c8900fbc8bcd8cdaa3dae4597ff82e28feb1920a611b385e49",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translations.jsonl": "55a5fca9cf7e35773ece1cc8888a96d74a2bed076b0355c06453868267859382",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-metrics.jsonl": "346959c65b0dfece6e36d8feab2e7767837a1e52ce85141e4422ba399e47a628",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/reports/run-status.json": "9facbdfba14f23ab918680a0687d7daf059fa5187dd5acc34387c64f42684148"
+    },
+    "exp1-plamo3-2b-q4km-astra-high-20261125-002": {
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/manifest.json": "b154983232bd0fbc44e950ead09b7b46706b2e6d696848671da07a5931ee9077",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translations.jsonl": "71da269bdbac59083cb1d2f4daf58803ced73bc8ecd2a354388ea06661dca5f4",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-raw.jsonl": "d82c680936d5bb146cfbc71d75278c361735e110434659b2078097bad53394ff",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-normalized.jsonl": "1aab163488ee232562120ac8c761a777ffc26c283586324fcd837a1a1383868b",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-metrics.jsonl": "4fc50942335dcddbe2f2be050e05a4fab6cc36cc2c2e79b306c229db411088fd",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-failures.jsonl": "0418ac4385d7e5cfeb9a137534754514000fb6316ab2445448fc98f1bdbe8679",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/reports/run-status.json": "5f8ceca9ec18cd9d33199cd4019ba1fcd4c3b557039e1f92704cdeccc00606e6"
+    }
+  },
+  "sourceArtifactHashesAfter": {
+    "unified-15arm-astra-high-20261017-001": {
+      "output/unified-15arm-astra-high-20261017-001/manifest.json": "79dd4f66f16b9c99a474cd2f87b301327264678b853a729a0d4b5f9d6885fa0b",
+      "output/unified-15arm-astra-high-20261017-001/translations.jsonl": "ca339a2e7131127963b4e48f1371682a17305f4b74e07b53e2c389f8f22531b2",
+      "output/unified-15arm-astra-high-20261017-001/translation-failures.jsonl": "aabb41d1cd2595ff08aa2a3502f6748fe4d914834d622a2be2070d8930ccf216",
+      "output/unified-15arm-astra-high-20261017-001/translation-metrics.jsonl": "e50bfbd2a4806fb75e52f5e0e147d7f497f67a275206ae6af6eecabe30b0749b",
+      "output/unified-15arm-astra-high-20261017-001/translation-provider-details.jsonl": "2893b1f6ddeb36009c9d027960c829ca0efc01ef1703f4121695a28c458365fb",
+      "output/unified-15arm-astra-high-20261017-001/judge-raw.jsonl": "0da661adbf67e1fcef7413d171008844135d2992605559c65fc7dad251c77658",
+      "output/unified-15arm-astra-high-20261017-001/judge-normalized.jsonl": "2c867c2e68b6aa74bcdff83d418cf3fe1029fefc497a77730e9ceae0aaba6cf2",
+      "output/unified-15arm-astra-high-20261017-001/judge-metrics.jsonl": "bb65bdf719d661918ea1aee3ac6a04d333c4161c837ac743e2e330b5c035aaaa",
+      "output/unified-15arm-astra-high-20261017-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-15arm-astra-high-20261017-001/reports/run-status.json": "a8545f27c4739af803b16e102368a4aa322d89c9c92ac2ed71a49eb4d58a3e83"
+    },
+    "exp1-hymt2-1.8b-default-20261109-001": {
+      "output/exp1-hymt2-1.8b-default-20261109-001/manifest.json": "9e7af93f1d02da53640b77d92102f9aa1e08775d439808d4f6fe2f9ca3808695",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translations.jsonl": "d989bb53fb20d255b249d716a6010e59aac88d8d4afca5a3f3dc324de779337f",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-metrics.jsonl": "9bdbee868c31ccc8828c6c5b4930202a20656d43dfc816542eb9244fecf10419",
+      "output/exp1-hymt2-1.8b-default-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-20261109-001/reports/run-status.json": "2825ae9e078a6aa26f85e41c12b78ccdb1c1c31b4c24caaca49a94dfcbf8b4c0"
+    },
+    "exp1-hymt2-1.8b-default-astra-high-20261109-001": {
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/manifest.json": "23a1603ba306f6b4f370837a3ac56ea5ac04f1ecb74406b9c70cdee6a86627e8",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translations.jsonl": "e249486a35a7ab5135533b8210c036ef0fd0cd6af84811a9fd960147aa04d38b",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-raw.jsonl": "85ae5edca0d7beff725ba70c3093f061f19e5cfdba2b1cce4f2ad83c83b8ecc8",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-normalized.jsonl": "93eeb45d525389bb986d61dec9435417627a04c7a29bc25556c5e43d16bde98e",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-metrics.jsonl": "da20262a9500bff3d443583917d696e6a5cd69f39a4b60c86874b7e471d20e07",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt2-1.8b-default-astra-high-20261109-001/reports/run-status.json": "ce76923656e448ee2004d69ea6f32f78af9bc8bea7d95530e6a3db0d34325bc6"
+    },
+    "exp1-plamo3-0.8b-q4km-20261109-001": {
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/manifest.json": "dce9fc91ba15061ac4a82925400502a1f45a849e36a0010de17ebecc9ba8f6fb",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translations.jsonl": "053fc9ce7e1319f6902eda5c9d2f6e229687258eb47169ef444cd26a5bb3ef0d",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-metrics.jsonl": "31abbef9fe8e20df76060c51b644c2ef3b45b05906de6e7a70fb7c8abd2a951b",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-20261109-001/reports/run-status.json": "57852432d6a01cfc6f1db3632a57815b609dadfded9f9d0f63d7337096893caa"
+    },
+    "exp1-plamo3-0.8b-q4km-astra-high-20261109-001": {
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/manifest.json": "8ba2a6d3ebea95fc984fcf5ddfafbfb2c5b41eb164e37bbbf3dca4a72de13724",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translations.jsonl": "3173b6814f368e73c50b05f775c0e029b7f243ae2903140c24868a6bb58c7abf",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-raw.jsonl": "9d5a42ad7df70e43a588ad792a555be22a24d72a61942da91c3863900ff17fd9",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-normalized.jsonl": "3a98eb90945cef4e3854890ddf681ee129ea6a8c3e4b40dfc737da35d7182621",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-metrics.jsonl": "2a112a0917d94c133393fe9dc51e58fee79da5d2aebe293d7c6b5bc960394465",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-0.8b-q4km-astra-high-20261109-001/reports/run-status.json": "aac26e89437730d32876c74df01df5a39411ece8991d6ca6a386eec87fdf4093"
+    },
+    "exp1-vrcls-20261109-001": {
+      "output/exp1-vrcls-20261109-001/manifest.json": "f4b512ffb3584800bfc3dd89b76fae525ff42af12076796c5074f5175e19e039",
+      "output/exp1-vrcls-20261109-001/translations.jsonl": "62867faedc812bfb9b6b1a76005f2ac61a2aca1b50feb4f0a50667ce54802956",
+      "output/exp1-vrcls-20261109-001/translation-failures.jsonl": "0f1bf885e36eab98e0ec1c39e37b6213484b989c4742a85fa2ea6d41d9a8751d",
+      "output/exp1-vrcls-20261109-001/translation-metrics.jsonl": "dcfe1d52a79aea40b115024554617a1df8a778f416a72de7da5f0975d7b31ca8",
+      "output/exp1-vrcls-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-20261109-001/reports/run-status.json": "46d2bb7c07c9cb00e93a1d8675d8de6bc1fdbedaa2c5ea6871003f402e1f8530"
+    },
+    "exp1-vrcls-astra-high-20261109-001": {
+      "output/exp1-vrcls-astra-high-20261109-001/manifest.json": "bd9c53510aafca91a8150adfaceab6d449b053cbbbc588fad04ea2520f4e6ebb",
+      "output/exp1-vrcls-astra-high-20261109-001/translations.jsonl": "5e237736fb16c15ea7e3e3af0cf787be9fb1dc72788fbe80b3220fec974a8190",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-raw.jsonl": "9b545937dd19e77f0f0eb5a2af4ba70e0837fb49f5f39e51879d0ce1d8c0a4b3",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-normalized.jsonl": "4fcdfc3b8a51c27250d63fb1d645e121d63b3c9039ce2a4d266c64ffdea01229",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-metrics.jsonl": "d65159d971ccea37bc63906fbea2c7afb2056cd3005f6e977cf4f97a32050d47",
+      "output/exp1-vrcls-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-vrcls-astra-high-20261109-001/reports/run-status.json": "c95dc5fcfa7fa9ab4c93874b39fb898efb823c9469144ebf2970ef293e57b8bf"
+    },
+    "exp1-exaone25-low-20261109-001": {
+      "output/exp1-exaone25-low-20261109-001/manifest.json": "34a0f4e69ba9d49f02fc3963552b61fc267383cdbdca999aa2083c4936976ff7",
+      "output/exp1-exaone25-low-20261109-001/translations.jsonl": "ea9099e89e6e37eda94e4977b8a2d211bc37b3529e99d5fc42e8449a1e235b4b",
+      "output/exp1-exaone25-low-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/translation-metrics.jsonl": "ba54e9507894e33120c71d7798ef5635a3b08497f0dd3f37ca58f87b21742540",
+      "output/exp1-exaone25-low-20261109-001/translation-provider-details.jsonl": "020fe4d699ccc6cba6e82ecaf34a856a2725e9ea8591b4699eb3ff2eed315829",
+      "output/exp1-exaone25-low-20261109-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-20261109-001/reports/run-status.json": "e003f2e1fd6b94a215fe6fa7053149df89983685a11913b695f57d98d7060c06"
+    },
+    "exp1-exaone25-low-astra-high-20261109-001": {
+      "output/exp1-exaone25-low-astra-high-20261109-001/manifest.json": "5036c62595f1188eafb9b1a3e80a0f36fe5d3f57691823b4e699851b30b03f38",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translations.jsonl": "cc702a51f74b01b5e62d9417763c02771552224c3e54edde2151a6941d4fbf1d",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/translation-provider-details.jsonl": "a9aa443587e2832df240a317fc34c20e7b1a8d20cc57c259f339acd950c6f264",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-raw.jsonl": "bb49d5bcbaf3216dbd94e134691b3a183e5f9091625e771f860a0f5cd0aaaeae",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-normalized.jsonl": "87825caf2769bb98b9fa2c12c1d394821f8f0c3a6b3c9b072905658e1c09a653",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-metrics.jsonl": "07453de134b812ddd7c82d82c8e543294d00121d683a0a8fa5d264b0e02ed523",
+      "output/exp1-exaone25-low-astra-high-20261109-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-exaone25-low-astra-high-20261109-001/reports/run-status.json": "001fab469f72e02df2347f0077bc86169e52e39e45406716ae62208013b13ab5"
+    },
+    "exp1-hymt3-7b-q8-20261125-001": {
+      "output/exp1-hymt3-7b-q8-20261125-001/manifest.json": "24b4e815ee6334e578061747b735c04f65f851618b498f21a2be487dea065f9d",
+      "output/exp1-hymt3-7b-q8-20261125-001/translations.jsonl": "11272ae5b9125e21a5bcb8501f983036c57b11b31c2c62767de885b4c462048a",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-metrics.jsonl": "0f9b551f474a35ba8142781a2e5e0cf2ce7ca1d65c831970aa1af8db1f1874cc",
+      "output/exp1-hymt3-7b-q8-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-20261125-001/reports/run-status.json": "b784d49953370a4fc16f33b7abc6d9e28e1df7c0a61b1a52ad27d176421f118e"
+    },
+    "exp1-hymt3-7b-q8-astra-high-20261125-002": {
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/manifest.json": "24da0c9a5ea5396949e8684c6e40d64386415882d3f8810ec00cd2988ee932a0",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translations.jsonl": "7dfb6e51226c326d518ee099053931260022855ecb7a0cb89b912fc2cb6b8ec0",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-raw.jsonl": "31745da4471a6cc4158c5c3acffab7c53129de8b23b50cec8a259365a64dc2b3",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-normalized.jsonl": "49486bd5ccbb6bd45920fe175a2f39284e4ac2179c412027655b29d8ac98565c",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-metrics.jsonl": "517fd05f0c4d7a74e4f26916f4068c2fd096b870c62b9c5a23f2d707f418f068",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/judge-failures.jsonl": "c99fa8ec5056fada5c9771eafaec35c58db17acba9288c3f166690d50fb5b9e7",
+      "output/exp1-hymt3-7b-q8-astra-high-20261125-002/reports/run-status.json": "67a71518634c01ca891e4573178fec7187373fae5592ff6dc8c29c9e22df4f70"
+    },
+    "exp1-hymt3-1.8b-q8-default-20261125-001": {
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/manifest.json": "2fe999fce2faed1bbf550f9db36a33807244fabdcd627757201f5f6400aec756",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translations.jsonl": "02182374afdd8c3d241baebba06295d7cdedae019d1e28ccb64b77677ed9fbdf",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-metrics.jsonl": "ac7a20dab2a3f4207770df06f8a049e77915bad112f9eafde17b03208b66ec09",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-20261125-001/reports/run-status.json": "b41e8625c358114ced9e9e5897711c12d296866441bb3098e73bcea11682153c"
+    },
+    "exp1-hymt3-1.8b-q8-default-astra-high-20261125-002": {
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/manifest.json": "75ed77868791112121ce72c37a4e655e419004894ba72ed68586ee1e2dcbafba",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translations.jsonl": "75ab42ed11c1365e4c0b4cd88c105e93e6570b240514444f2a37b385c95c9031",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-raw.jsonl": "56596fe39a079745d4d609391ba52998ae30b6450399477c8837d4fafdd819a7",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-normalized.jsonl": "22d001dbc3d108f5ef6a4e3608698f4379e8abf64e814df8496888681f3614cc",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-metrics.jsonl": "0e2012c12a487d2db1e6c5a58f35af9f5ad47179d990497a1807cc6a504e9643",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/judge-failures.jsonl": "0dd7b9b505093df03df1a89698eb3d973aad6a9b7f76a0b43ab97f58cc0df3ac",
+      "output/exp1-hymt3-1.8b-q8-default-astra-high-20261125-002/reports/run-status.json": "4f0d221f11651bfcbdc8cd954f5b88e205b6241fb6b4d5eac1125f15002f4b03"
+    },
+    "exp1-plamo3-2b-q4km-20261125-001": {
+      "output/exp1-plamo3-2b-q4km-20261125-001/manifest.json": "bb7cc685e7f108c8900fbc8bcd8cdaa3dae4597ff82e28feb1920a611b385e49",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translations.jsonl": "55a5fca9cf7e35773ece1cc8888a96d74a2bed076b0355c06453868267859382",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-metrics.jsonl": "346959c65b0dfece6e36d8feab2e7767837a1e52ce85141e4422ba399e47a628",
+      "output/exp1-plamo3-2b-q4km-20261125-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-20261125-001/reports/run-status.json": "9facbdfba14f23ab918680a0687d7daf059fa5187dd5acc34387c64f42684148"
+    },
+    "exp1-plamo3-2b-q4km-astra-high-20261125-002": {
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/manifest.json": "b154983232bd0fbc44e950ead09b7b46706b2e6d696848671da07a5931ee9077",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translations.jsonl": "71da269bdbac59083cb1d2f4daf58803ced73bc8ecd2a354388ea06661dca5f4",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-raw.jsonl": "d82c680936d5bb146cfbc71d75278c361735e110434659b2078097bad53394ff",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-normalized.jsonl": "1aab163488ee232562120ac8c761a777ffc26c283586324fcd837a1a1383868b",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-metrics.jsonl": "4fc50942335dcddbe2f2be050e05a4fab6cc36cc2c2e79b306c229db411088fd",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/judge-failures.jsonl": "0418ac4385d7e5cfeb9a137534754514000fb6316ab2445448fc98f1bdbe8679",
+      "output/exp1-plamo3-2b-q4km-astra-high-20261125-002/reports/run-status.json": "5f8ceca9ec18cd9d33199cd4019ba1fcd4c3b557039e1f92704cdeccc00606e6"
+    }
+  },
+  "sourceRunsUnchanged": true,
+  "retargetPolicy": "Only top-level stable_key and run_id equal to the immediate artifact source are retargeted. Translation provenance is stamped only when absent. Contents, raw judge text, scores and historical failures are preserved.",
+  "genericReportFiles": [
+    "run-status.json",
+    "leaderboard.by-language.json",
+    "severity-breakdown.by-language.json",
+    "error-class-breakdown.by-language.json",
+    "failed-samples.by-language.json",
+    "summary-overall.penalty.json",
+    "summary-overall.penalty.common-cell.json",
+    "leaderboard.by-language.common-cell.json",
+    "leaderboard.by-context-expectation.common-cell.json",
+    "summary-overall.normalized.json",
+    "leaderboard.by-context-turn-count.json",
+    "leaderboard.by-speaker-mode.json",
+    "leaderboard.by-context-turn-count-and-speaker-mode.json",
+    "leaderboard.by-primary-phenomenon.json",
+    "leaderboard.by-context-expectation.json",
+    "context-behavior.counts.json",
+    "context-behavior.rates.json",
+    "cost-summary.json",
+    "cost-by-model.json",
+    "latency-by-participant.json",
+    "latency-summary.json",
+    "ranking-common-cell-summary.json",
+    "participant-prompt-modality-provenance.json",
+    "translation-failures.unresolved.json",
+    "audio-current-cer-le5-astra-high.json"
+  ]
+}

@@ -39,7 +39,7 @@ const LLM_FILL = '#3b82f6';
 const DEEPL_CONTEXT_FILL = '#15803d';
 const DEEPL_NOCONTEXT_FILL = '#86efac';
 const GOOGLE_FILL = '#94a3b8';
-const COMMERCIAL_IDS = new Set(['deepl-api', 'deepl-api-nocontext', 'google-cloud-translate-basic', 'papago-web']);
+const COMMERCIAL_IDS = new Set(['deepl-api', 'deepl-api-nocontext', 'google-cloud-translate-basic', 'papago-web', 'vrcls-server']);
 const DEEPL_IDS = ['deepl-api', 'deepl-api-nocontext'] as const;
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -398,6 +398,13 @@ const COLUMN_SHORT_LABELS: Record<string, string> = {
   'gemma4-e4b-qat-q4': 'Gemma 4 E4B IT QAT (UD-Q4_K_XL)',
   'gemma4-e4b-qat-q2': 'Gemma 4 E4B QAT Q2',
   'hymt2-7b-q4xl': 'Hy-MT2-7B (UD-Q4_K_XL)',
+  'hymt3-7b-q8': 'Hy-MT3-7B (Q8_0)',
+  'hymt3-1.8b-q8-default': 'Hy-MT3-1.8B (Q8_0, model-card prompt)',
+  'hymt2-1.8b-q4km-default': 'Hy-MT2-1.8B (Q4_K_M, model-card prompt)',
+  'plamo3-translate-2b-q4km': 'PLaMo 3 Translate 2B (Q4_K_M)',
+  'plamo3-translate-0.8b-q4km': 'PLaMo 3 Translate 0.8B (Q4_K_M)',
+  'vrcls-server': 'VRCLS server translation',
+  'k-exaone-2.5-reasoning-low': 'K-EXAONE 2.5 (reasoning low)',
   'gemini35-live-cer-le5-subset': 'Gemini 3.5 Live Translate, CER ≤ 5% subset',
   'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate Preview (speech)',
   'qwen38-live-translate-two-voice': 'Qwen 3.8 LiveTranslate Flash Realtime (speech)',

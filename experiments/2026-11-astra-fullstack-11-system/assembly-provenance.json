@@ -373,8 +373,8 @@
   "generatedArtifacts": [
     {
       "path": "assets/leaderboard.svg",
-      "sha256": "44deb7b7c405968ebf383a8773c64e9b07be150957f15eb8cac4d4e139efb671",
-      "bytes": 5794
+      "sha256": "a453573fff3120abc2b65938f583754b27459574031d03ff86aef302e1922e41",
+      "bytes": 5381
     },
     {
       "path": "evidence/cell-manifest.jsonl",
@@ -478,8 +478,8 @@
     },
     {
       "path": "reports/leaderboard.available.svg",
-      "sha256": "a1845ab493fcad3eb8329236002814f5baedc132d4cb87b9016756d86309c2c6",
-      "bytes": 5766
+      "sha256": "1efd6c5c295c88f1f407ec33c3f453b344b259262a08b7052263bb67c105458b",
+      "bytes": 5391
     },
     {
       "path": "reports/leaderboard.by-context-expectation.common-cell.json",

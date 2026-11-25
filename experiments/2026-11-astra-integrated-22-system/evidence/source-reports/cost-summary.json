@@ -1,0 +1,106 @@
+{
+  "byPhase": {
+    "translation": {
+      "totalCostUsd": 0.065839,
+      "unknownCostRecordCount": 12295
+    },
+    "judge": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 14239
+    }
+  },
+  "byModel": {
+    "google/gemma-4-26b-a4b-it": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "google-translate-basic": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "deepl-api": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 644
+    },
+    "MiLMMT-46-4B-v1.0.f16": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "gemma-4-E4B-it-qat-UD-Q4_K_XL": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "papago-web": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "gemini-3.5-live-translate-preview": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 640
+    },
+    "openai/gpt-6-luna": {
+      "totalCostUsd": 0.065839,
+      "unknownCostRecordCount": 0
+    },
+    "qwen3.8-livetranslate-flash-realtime": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "stt-rt-v5": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 643
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "anthropic/claude-haiku-5.5": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "Index-Translate-35B-A3B": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 0
+    },
+    "Hy-MT2-1.8B-Q4_K_M": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "plamo-3-translate-0.8b-Q4_K_M": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "vrcls-webtranslate-v2": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "k-exaone_v2.5-reasoning-low": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "Hy-MT3-7B-Q8_0": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "Hy-MT3-1.8B-Q8_0": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "plamo-3-translate-2b-Q4_K_M": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 648
+    },
+    "gpt-6-astra-effort-high": {
+      "totalCostUsd": 0,
+      "unknownCostRecordCount": 14239
+    }
+  },
+  "overall": {
+    "totalCostUsd": 0.065839,
+    "unknownCostRecordCount": 26534
+  }
+}
