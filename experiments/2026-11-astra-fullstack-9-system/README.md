@@ -1,6 +1,6 @@
 # Source Snapshot — November Astra High Nine-Cascade Translation
 
-The [current Experiment 2](../2026-11-astra-fullstack-11-system/) selects eight cascades from this snapshot, excludes Qwen3-ASR 0.6B→Gemma, and adds three saved all-in-one speech translators. This directory preserves the original nine-cascade source evidence and 648-cell scores; it is not the current 11-system leaderboard.
+The [current Experiment 2](../2026-12-astra-fullstack-12-system/) (like the [November 11-system publication](../2026-11-astra-fullstack-11-system/) before it) selects eight cascades from this snapshot, excludes Qwen3-ASR 0.6B→Gemma, and adds saved all-in-one speech translators. This directory preserves the original nine-cascade source evidence and 648-cell scores; it is not the current leaderboard.
 
 ## Setup
 

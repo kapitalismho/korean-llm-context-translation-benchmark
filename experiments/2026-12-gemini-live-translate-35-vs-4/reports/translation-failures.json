@@ -1,0 +1,28 @@
+{
+  "studyId": "gemini-live-35-vs-4-study-20261204",
+  "policy": "Unresolved translation failures are excluded from scores.",
+  "unresolved": [
+    {
+      "stableKey": "exp1-gemini-live-35-vs-4-20261203-002::ctx1-dyadic-use-register_carryover-002::ja::gemini4-live-translate-two-voice",
+      "participantId": "gemini4-live-translate-two-voice",
+      "sourceId": "ctx1-dyadic-use-register_carryover-002",
+      "targetLanguage": "ja",
+      "attemptsUsed": 5,
+      "finalDisposition": "retry_exhausted",
+      "errorClass": "timeout",
+      "lastError": "AbortError: Live session became inactive."
+    },
+    {
+      "stableKey": "exp1-gemini-live-35-vs-4-20261203-002::ctx3-dyadic-use-pragmatic_intent_resolution-003::ja::gemini4-live-translate-two-voice",
+      "participantId": "gemini4-live-translate-two-voice",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "attemptsUsed": 5,
+      "finalDisposition": "retry_exhausted",
+      "errorClass": "timeout",
+      "lastError": "AbortError: Live session became inactive."
+    }
+  ],
+  "attemptHistoryRows": 4,
+  "diagnosis": "evidence/failure-diagnosis/probe-failed-cells.log.txt: a later rerun of both cells per model. Gemini 4 transcribed the Korean audio of the failing turn as Japanese kana and emitted no translation text until the client timed out; Gemini 3.5 translated both cells."
+}

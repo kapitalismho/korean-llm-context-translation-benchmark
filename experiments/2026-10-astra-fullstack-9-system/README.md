@@ -1,6 +1,6 @@
 # Historical Experiment 2 — October Astra High Nine-System Full-Stack Translation
 
-Superseded as the current Experiment 2 by the [November 11-system comparison](../2026-11-astra-fullstack-11-system/): eight cascades plus three all-in-one speech translators. This snapshot retains its original six-cascade + three-direct roster, 635-cell intersection, and incomplete coverage. Its three direct systems are reused in the current comparison; its roster-specific CER intersections are not current 11-system diagnostics.
+Superseded as the current Experiment 2 by the [November 11-system comparison](../2026-11-astra-fullstack-11-system/) and then the [December 12-system comparison](../2026-12-astra-fullstack-12-system/). This snapshot retains its original six-cascade + three-direct roster, 635-cell intersection, and incomplete coverage. Its Qwen and Soniox direct systems are reused in the current comparison (the November publication also reused its Gemini 3.5 Live rows); its roster-specific CER intersections are not current diagnostics.
 
 ## Setup
 

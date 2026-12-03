@@ -1,0 +1,2509 @@
+{
+  "runId": "unified-23arm-astra-high-20261204-001",
+  "translationCellCount": 14893,
+  "translationMetricCount": 14245,
+  "explanation": "Only saved measured timings are aggregated; base-run cells without timing rows stay without timing. Gemini Live latency is whole-session wall time including real-time audio streaming.",
+  "latency": {
+    "percentileMethod": "r7-linear-interpolation",
+    "overall": {
+      "count": 14245,
+      "meanMs": 8314,
+      "p50Ms": 581,
+      "p90Ms": 32173,
+      "p95Ms": 52209,
+      "minMs": 0,
+      "maxMs": 116374,
+      "totalOutputTokens": 1048662,
+      "outputTokensPerSecond": 8.85
+    },
+    "byTargetLanguage": {
+      "en": {
+        "count": 4749,
+        "meanMs": 8100,
+        "p50Ms": 585,
+        "p90Ms": 31160,
+        "p95Ms": 51255,
+        "minMs": 1,
+        "maxMs": 109583,
+        "totalOutputTokens": 312024,
+        "outputTokensPerSecond": 8.11
+      },
+      "ja": {
+        "count": 4748,
+        "meanMs": 8588,
+        "p50Ms": 580,
+        "p90Ms": 33964,
+        "p95Ms": 53132,
+        "minMs": 0,
+        "maxMs": 109789,
+        "totalOutputTokens": 423442,
+        "outputTokensPerSecond": 10.38
+      },
+      "zh-Hans": {
+        "count": 4748,
+        "meanMs": 8255,
+        "p50Ms": 580,
+        "p90Ms": 31640,
+        "p95Ms": 51701,
+        "minMs": 1,
+        "maxMs": 116374,
+        "totalOutputTokens": 313196,
+        "outputTokensPerSecond": 7.99
+      }
+    },
+    "byContextTurnCount": {
+      "1": {
+        "count": 4746,
+        "meanMs": 4267,
+        "p50Ms": 431,
+        "p90Ms": 18550,
+        "p95Ms": 22715,
+        "minMs": 26,
+        "maxMs": 49162,
+        "totalOutputTokens": 175939,
+        "outputTokensPerSecond": 8.69
+      },
+      "2": {
+        "count": 4752,
+        "meanMs": 7158,
+        "p50Ms": 534,
+        "p90Ms": 33056,
+        "p95Ms": 40123,
+        "minMs": 0,
+        "maxMs": 51666,
+        "totalOutputTokens": 272694,
+        "outputTokensPerSecond": 8.02
+      },
+      "3": {
+        "count": 4747,
+        "meanMs": 13518,
+        "p50Ms": 792,
+        "p90Ms": 62749,
+        "p95Ms": 72530,
+        "minMs": 90,
+        "maxMs": 116374,
+        "totalOutputTokens": 600029,
+        "outputTokensPerSecond": 9.35
+      }
+    },
+    "bySpeakerMode": {
+      "dyadic": {
+        "count": 7123,
+        "meanMs": 7576,
+        "p50Ms": 526,
+        "p90Ms": 30517,
+        "p95Ms": 46588,
+        "minMs": 0,
+        "maxMs": 86865,
+        "totalOutputTokens": 467879,
+        "outputTokensPerSecond": 8.67
+      },
+      "single": {
+        "count": 7122,
+        "meanMs": 9053,
+        "p50Ms": 641,
+        "p90Ms": 34096,
+        "p95Ms": 58750,
+        "minMs": 48,
+        "maxMs": 116374,
+        "totalOutputTokens": 580783,
+        "outputTokensPerSecond": 9.01
+      }
+    }
+  },
+  "byParticipant": {
+    "gemma4-e4b-qat-q4": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 407,
+        "p50Ms": 364,
+        "p90Ms": 649,
+        "p95Ms": 736,
+        "minMs": 142,
+        "maxMs": 1104,
+        "totalOutputTokens": 16241,
+        "outputTokensPerSecond": 61.57
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 407,
+          "p50Ms": 382,
+          "p90Ms": 652,
+          "p95Ms": 708,
+          "minMs": 144,
+          "maxMs": 844,
+          "totalOutputTokens": 5435,
+          "outputTokensPerSecond": 61.88
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 427,
+          "p50Ms": 381,
+          "p90Ms": 657,
+          "p95Ms": 806,
+          "minMs": 143,
+          "maxMs": 1104,
+          "totalOutputTokens": 5796,
+          "outputTokensPerSecond": 62.78
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 387,
+          "p50Ms": 339,
+          "p90Ms": 608,
+          "p95Ms": 740,
+          "minMs": 142,
+          "maxMs": 1059,
+          "totalOutputTokens": 5010,
+          "outputTokensPerSecond": 59.91
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 285,
+          "p50Ms": 280,
+          "p90Ms": 379,
+          "p95Ms": 425,
+          "minMs": 142,
+          "maxMs": 611,
+          "totalOutputTokens": 3360,
+          "outputTokensPerSecond": 54.52
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 362,
+          "p50Ms": 353,
+          "p90Ms": 454,
+          "p95Ms": 490,
+          "minMs": 213,
+          "maxMs": 577,
+          "totalOutputTokens": 4732,
+          "outputTokensPerSecond": 60.58
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 574,
+          "p50Ms": 551,
+          "p90Ms": 789,
+          "p95Ms": 843,
+          "minMs": 305,
+          "maxMs": 1104,
+          "totalOutputTokens": 8149,
+          "outputTokensPerSecond": 65.7
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 358,
+          "p50Ms": 331,
+          "p90Ms": 540,
+          "p95Ms": 601,
+          "minMs": 142,
+          "maxMs": 856,
+          "totalOutputTokens": 6872,
+          "outputTokensPerSecond": 59.2
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 456,
+          "p50Ms": 399,
+          "p90Ms": 716,
+          "p95Ms": 812,
+          "minMs": 183,
+          "maxMs": 1104,
+          "totalOutputTokens": 9369,
+          "outputTokensPerSecond": 63.44
+        }
+      }
+    },
+    "milmmt-4b-native": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 567,
+        "p50Ms": 505,
+        "p90Ms": 914,
+        "p95Ms": 1082,
+        "minMs": 119,
+        "maxMs": 4746,
+        "totalOutputTokens": 17668,
+        "outputTokensPerSecond": 48.13
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 565,
+          "p50Ms": 517,
+          "p90Ms": 931,
+          "p95Ms": 1035,
+          "minMs": 123,
+          "maxMs": 1498,
+          "totalOutputTokens": 5889,
+          "outputTokensPerSecond": 48.29
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 593,
+          "p50Ms": 515,
+          "p90Ms": 926,
+          "p95Ms": 1106,
+          "minMs": 137,
+          "maxMs": 4746,
+          "totalOutputTokens": 6200,
+          "outputTokensPerSecond": 48.4
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 542,
+          "p50Ms": 475,
+          "p90Ms": 874,
+          "p95Ms": 1072,
+          "minMs": 119,
+          "maxMs": 1799,
+          "totalOutputTokens": 5579,
+          "outputTokensPerSecond": 47.66
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 375,
+          "p50Ms": 368,
+          "p90Ms": 514,
+          "p95Ms": 544,
+          "minMs": 119,
+          "maxMs": 4746,
+          "totalOutputTokens": 3676,
+          "outputTokensPerSecond": 45.43
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 498,
+          "p50Ms": 489,
+          "p90Ms": 669,
+          "p95Ms": 704,
+          "minMs": 226,
+          "maxMs": 871,
+          "totalOutputTokens": 5094,
+          "outputTokensPerSecond": 47.38
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 827,
+          "p50Ms": 787,
+          "p90Ms": 1219,
+          "p95Ms": 1340,
+          "minMs": 395,
+          "maxMs": 1799,
+          "totalOutputTokens": 8898,
+          "outputTokensPerSecond": 49.81
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 491,
+          "p50Ms": 435,
+          "p90Ms": 757,
+          "p95Ms": 851,
+          "minMs": 119,
+          "maxMs": 4746,
+          "totalOutputTokens": 7534,
+          "outputTokensPerSecond": 47.39
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 642,
+          "p50Ms": 547,
+          "p90Ms": 1036,
+          "p95Ms": 1255,
+          "minMs": 155,
+          "maxMs": 1799,
+          "totalOutputTokens": 10134,
+          "outputTokensPerSecond": 48.69
+        }
+      }
+    },
+    "gemma-4-26b-openrouter": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 726,
+        "p50Ms": 614,
+        "p90Ms": 958,
+        "p95Ms": 1133,
+        "minMs": 199,
+        "maxMs": 14938,
+        "totalOutputTokens": 17285,
+        "outputTokensPerSecond": 36.74
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 758,
+          "p50Ms": 607,
+          "p90Ms": 897,
+          "p95Ms": 1024,
+          "minMs": 222,
+          "maxMs": 14938,
+          "totalOutputTokens": 5812,
+          "outputTokensPerSecond": 35.51
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 719,
+          "p50Ms": 626,
+          "p90Ms": 1043,
+          "p95Ms": 1197,
+          "minMs": 199,
+          "maxMs": 9253,
+          "totalOutputTokens": 6107,
+          "outputTokensPerSecond": 39.34
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 702,
+          "p50Ms": 613,
+          "p90Ms": 958,
+          "p95Ms": 1127,
+          "minMs": 258,
+          "maxMs": 11732,
+          "totalOutputTokens": 5366,
+          "outputTokensPerSecond": 35.4
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 612,
+          "p50Ms": 519,
+          "p90Ms": 765,
+          "p95Ms": 950,
+          "minMs": 199,
+          "maxMs": 11732,
+          "totalOutputTokens": 3540,
+          "outputTokensPerSecond": 26.77
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 618,
+          "p50Ms": 588,
+          "p90Ms": 869,
+          "p95Ms": 948,
+          "minMs": 244,
+          "maxMs": 1521,
+          "totalOutputTokens": 5030,
+          "outputTokensPerSecond": 37.7
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 948,
+          "p50Ms": 743,
+          "p90Ms": 1093,
+          "p95Ms": 1220,
+          "minMs": 288,
+          "maxMs": 14938,
+          "totalOutputTokens": 8715,
+          "outputTokensPerSecond": 42.55
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 642,
+          "p50Ms": 566,
+          "p90Ms": 840,
+          "p95Ms": 963,
+          "minMs": 199,
+          "maxMs": 14099,
+          "totalOutputTokens": 7306,
+          "outputTokensPerSecond": 35.13
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 810,
+          "p50Ms": 645,
+          "p90Ms": 1081,
+          "p95Ms": 1225,
+          "minMs": 238,
+          "maxMs": 14938,
+          "totalOutputTokens": 9979,
+          "outputTokensPerSecond": 38.02
+        }
+      }
+    },
+    "google-cloud-translate-basic": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 198,
+        "p50Ms": 187,
+        "p90Ms": 259,
+        "p95Ms": 297,
+        "minMs": 100,
+        "maxMs": 515,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 176,
+          "p50Ms": 171,
+          "p90Ms": 209,
+          "p95Ms": 233,
+          "minMs": 101,
+          "maxMs": 431,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 177,
+          "p50Ms": 175,
+          "p90Ms": 217,
+          "p95Ms": 231,
+          "minMs": 100,
+          "maxMs": 355,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 242,
+          "p50Ms": 232,
+          "p90Ms": 313,
+          "p95Ms": 355,
+          "minMs": 101,
+          "maxMs": 515,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 185,
+          "p50Ms": 176,
+          "p90Ms": 252,
+          "p95Ms": 274,
+          "minMs": 100,
+          "maxMs": 431,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 199,
+          "p50Ms": 183,
+          "p90Ms": 258,
+          "p95Ms": 308,
+          "minMs": 104,
+          "maxMs": 414,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 210,
+          "p50Ms": 200,
+          "p90Ms": 267,
+          "p95Ms": 304,
+          "minMs": 138,
+          "maxMs": 515,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 190,
+          "p50Ms": 178,
+          "p90Ms": 253,
+          "p95Ms": 290,
+          "minMs": 100,
+          "maxMs": 414,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 206,
+          "p50Ms": 194,
+          "p90Ms": 268,
+          "p95Ms": 307,
+          "minMs": 102,
+          "maxMs": 515,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "deepl-api": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 644,
+        "meanMs": 430,
+        "p50Ms": 376,
+        "p90Ms": 622,
+        "p95Ms": 736,
+        "minMs": 282,
+        "maxMs": 1371,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 214,
+          "meanMs": 361,
+          "p50Ms": 351,
+          "p90Ms": 415,
+          "p95Ms": 446,
+          "minMs": 285,
+          "maxMs": 925,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 377,
+          "p50Ms": 361,
+          "p90Ms": 438,
+          "p95Ms": 489,
+          "minMs": 282,
+          "maxMs": 883,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 214,
+          "meanMs": 551,
+          "p50Ms": 520,
+          "p90Ms": 753,
+          "p95Ms": 803,
+          "minMs": 350,
+          "maxMs": 1371,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 374,
+          "p50Ms": 348,
+          "p90Ms": 446,
+          "p95Ms": 511,
+          "minMs": 282,
+          "maxMs": 925,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 410,
+          "p50Ms": 366,
+          "p90Ms": 543,
+          "p95Ms": 573,
+          "minMs": 305,
+          "maxMs": 862,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 212,
+          "meanMs": 506,
+          "p50Ms": 429,
+          "p90Ms": 736,
+          "p95Ms": 809,
+          "minMs": 309,
+          "maxMs": 1371,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 412,
+          "p50Ms": 364,
+          "p90Ms": 595,
+          "p95Ms": 713,
+          "minMs": 282,
+          "maxMs": 883,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 320,
+          "meanMs": 448,
+          "p50Ms": 392,
+          "p90Ms": 650,
+          "p95Ms": 757,
+          "minMs": 303,
+          "maxMs": 1371,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "papago-web": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 349,
+        "p50Ms": 331,
+        "p90Ms": 494,
+        "p95Ms": 565,
+        "minMs": 0,
+        "maxMs": 848.6,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 330,
+          "p50Ms": 320,
+          "p90Ms": 449,
+          "p95Ms": 526,
+          "minMs": 1,
+          "maxMs": 713.8,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 303,
+          "p50Ms": 287,
+          "p90Ms": 407,
+          "p95Ms": 486,
+          "minMs": 0,
+          "maxMs": 634.7,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 414,
+          "p50Ms": 399,
+          "p90Ms": 571,
+          "p95Ms": 648,
+          "minMs": 1,
+          "maxMs": 848.6,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 281,
+          "p50Ms": 273,
+          "p90Ms": 370,
+          "p95Ms": 401,
+          "minMs": 109.6,
+          "maxMs": 505.7,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 329,
+          "p50Ms": 322,
+          "p90Ms": 426,
+          "p95Ms": 458,
+          "minMs": 0,
+          "maxMs": 655.5,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 437,
+          "p50Ms": 418,
+          "p90Ms": 589,
+          "p95Ms": 652,
+          "minMs": 251,
+          "maxMs": 848.6,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 318,
+          "p50Ms": 309,
+          "p90Ms": 433,
+          "p95Ms": 492,
+          "minMs": 0,
+          "maxMs": 668.5,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 379,
+          "p50Ms": 351,
+          "p90Ms": 535,
+          "p95Ms": 622,
+          "minMs": 186.7,
+          "maxMs": 848.6,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 922,
+        "p50Ms": 835,
+        "p90Ms": 1314,
+        "p95Ms": 1531,
+        "minMs": 351,
+        "maxMs": 4478,
+        "totalOutputTokens": 17348,
+        "outputTokensPerSecond": 29.05
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 982,
+          "p50Ms": 857,
+          "p90Ms": 1396,
+          "p95Ms": 1787,
+          "minMs": 405,
+          "maxMs": 4478,
+          "totalOutputTokens": 5614,
+          "outputTokensPerSecond": 26.47
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 995,
+          "p50Ms": 932,
+          "p90Ms": 1448,
+          "p95Ms": 1550,
+          "minMs": 446,
+          "maxMs": 2746,
+          "totalOutputTokens": 7211,
+          "outputTokensPerSecond": 33.55
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 788,
+          "p50Ms": 725,
+          "p90Ms": 1074,
+          "p95Ms": 1226,
+          "minMs": 351,
+          "maxMs": 2534,
+          "totalOutputTokens": 4523,
+          "outputTokensPerSecond": 26.57
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 744,
+          "p50Ms": 704,
+          "p90Ms": 1069,
+          "p95Ms": 1148,
+          "minMs": 351,
+          "maxMs": 1938,
+          "totalOutputTokens": 3478,
+          "outputTokensPerSecond": 21.65
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 833,
+          "p50Ms": 793,
+          "p90Ms": 1083,
+          "p95Ms": 1150,
+          "minMs": 504,
+          "maxMs": 3027,
+          "totalOutputTokens": 4993,
+          "outputTokensPerSecond": 27.73
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 1188,
+          "p50Ms": 1066,
+          "p90Ms": 1627,
+          "p95Ms": 2038,
+          "minMs": 600,
+          "maxMs": 4478,
+          "totalOutputTokens": 8877,
+          "outputTokensPerSecond": 34.6
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 844,
+          "p50Ms": 787,
+          "p90Ms": 1148,
+          "p95Ms": 1351,
+          "minMs": 400,
+          "maxMs": 3027,
+          "totalOutputTokens": 7281,
+          "outputTokensPerSecond": 26.63
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 999,
+          "p50Ms": 897,
+          "p90Ms": 1449,
+          "p95Ms": 1627,
+          "minMs": 351,
+          "maxMs": 4478,
+          "totalOutputTokens": 10067,
+          "outputTokensPerSecond": 31.09
+        }
+      }
+    },
+    "gemini35-live-translate-two-voice": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 45121,
+        "p50Ms": 40538,
+        "p90Ms": 77492,
+        "p95Ms": 84712,
+        "minMs": 17065,
+        "maxMs": 109402,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 45117,
+          "p50Ms": 40467,
+          "p90Ms": 77408,
+          "p95Ms": 84473,
+          "minMs": 17065,
+          "maxMs": 109402,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 45120,
+          "p50Ms": 40549,
+          "p90Ms": 77510,
+          "p95Ms": 84374,
+          "minMs": 17071,
+          "maxMs": 109226,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 45125,
+          "p50Ms": 40603,
+          "p90Ms": 77413,
+          "p95Ms": 84623,
+          "minMs": 17149,
+          "maxMs": 109252,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 22462,
+          "p50Ms": 22771,
+          "p90Ms": 25859,
+          "p95Ms": 27585,
+          "minMs": 17065,
+          "maxMs": 28917,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 40058,
+          "p50Ms": 40538,
+          "p90Ms": 45362,
+          "p95Ms": 47793,
+          "minMs": 31257,
+          "maxMs": 50196,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 72843,
+          "p50Ms": 71024,
+          "p90Ms": 85832,
+          "p95Ms": 94590,
+          "minMs": 54006,
+          "maxMs": 109402,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 41651,
+          "p50Ms": 37368,
+          "p90Ms": 68473,
+          "p95Ms": 75206,
+          "minMs": 17065,
+          "maxMs": 81876,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 48591,
+          "p50Ms": 41513,
+          "p90Ms": 84726,
+          "p95Ms": 90878,
+          "minMs": 20500,
+          "maxMs": 109402,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "hymt2-7b-q4xl": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 0,
+        "meanMs": 0,
+        "p50Ms": 0,
+        "p90Ms": 0,
+        "p95Ms": 0,
+        "minMs": 0,
+        "maxMs": 0,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": null
+      },
+      "byTargetLanguage": {},
+      "byContextTurnCount": {},
+      "bySpeakerMode": {}
+    },
+    "gpt6-luna-openrouter": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 1260,
+        "p50Ms": 1189,
+        "p90Ms": 1606,
+        "p95Ms": 1797,
+        "minMs": 820,
+        "maxMs": 5385,
+        "totalOutputTokens": 21888,
+        "outputTokensPerSecond": 26.8
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 1145,
+          "p50Ms": 1074,
+          "p90Ms": 1492,
+          "p95Ms": 1662,
+          "minMs": 820,
+          "maxMs": 3247,
+          "totalOutputTokens": 6222,
+          "outputTokensPerSecond": 25.15
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 1215,
+          "p50Ms": 1166,
+          "p90Ms": 1516,
+          "p95Ms": 1697,
+          "minMs": 821,
+          "maxMs": 2577,
+          "totalOutputTokens": 8774,
+          "outputTokensPerSecond": 33.43
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 1420,
+          "p50Ms": 1317,
+          "p90Ms": 1784,
+          "p95Ms": 2070,
+          "minMs": 920,
+          "maxMs": 5385,
+          "totalOutputTokens": 6892,
+          "outputTokensPerSecond": 22.47
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 1209,
+          "p50Ms": 1111,
+          "p90Ms": 1547,
+          "p95Ms": 1786,
+          "minMs": 820,
+          "maxMs": 3472,
+          "totalOutputTokens": 4657,
+          "outputTokensPerSecond": 17.83
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 1188,
+          "p50Ms": 1152,
+          "p90Ms": 1415,
+          "p95Ms": 1640,
+          "minMs": 846,
+          "maxMs": 2468,
+          "totalOutputTokens": 6493,
+          "outputTokensPerSecond": 25.31
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 1384,
+          "p50Ms": 1300,
+          "p90Ms": 1738,
+          "p95Ms": 1845,
+          "minMs": 880,
+          "maxMs": 5385,
+          "totalOutputTokens": 10738,
+          "outputTokensPerSecond": 35.92
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 1212,
+          "p50Ms": 1151,
+          "p90Ms": 1535,
+          "p95Ms": 1724,
+          "minMs": 820,
+          "maxMs": 2937,
+          "totalOutputTokens": 9305,
+          "outputTokensPerSecond": 23.7
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 1309,
+          "p50Ms": 1228,
+          "p90Ms": 1683,
+          "p95Ms": 1848,
+          "minMs": 846,
+          "maxMs": 5385,
+          "totalOutputTokens": 12583,
+          "outputTokensPerSecond": 29.67
+        }
+      }
+    },
+    "qwen38-live-translate-two-voice": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 32916,
+        "p50Ms": 28452,
+        "p90Ms": 61006,
+        "p95Ms": 68108,
+        "minMs": 8994,
+        "maxMs": 92450,
+        "totalOutputTokens": 386821,
+        "outputTokensPerSecond": 18.14
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 32904,
+          "p50Ms": 28410,
+          "p90Ms": 61012,
+          "p95Ms": 68163,
+          "minMs": 8994,
+          "maxMs": 92427,
+          "totalOutputTokens": 145281,
+          "outputTokensPerSecond": 20.44
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 32918,
+          "p50Ms": 28453,
+          "p90Ms": 60927,
+          "p95Ms": 68095,
+          "minMs": 9020,
+          "maxMs": 92450,
+          "totalOutputTokens": 133282,
+          "outputTokensPerSecond": 18.75
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 32925,
+          "p50Ms": 28392,
+          "p90Ms": 60965,
+          "p95Ms": 68005,
+          "minMs": 9046,
+          "maxMs": 92349,
+          "totalOutputTokens": 108258,
+          "outputTokensPerSecond": 15.22
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 14395,
+          "p50Ms": 14722,
+          "p90Ms": 17758,
+          "p95Ms": 19505,
+          "minMs": 8994,
+          "maxMs": 20747,
+          "totalOutputTokens": 23742,
+          "outputTokensPerSecond": 7.64
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 27935,
+          "p50Ms": 28452,
+          "p90Ms": 33193,
+          "p95Ms": 35591,
+          "minMs": 19189,
+          "maxMs": 38507,
+          "totalOutputTokens": 77558,
+          "outputTokensPerSecond": 12.85
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 56417,
+          "p50Ms": 54498,
+          "p90Ms": 69292,
+          "p95Ms": 77913,
+          "minMs": 37719,
+          "maxMs": 92450,
+          "totalOutputTokens": 285521,
+          "outputTokensPerSecond": 23.43
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 29483,
+          "p50Ms": 25290,
+          "p90Ms": 52171,
+          "p95Ms": 58733,
+          "minMs": 8994,
+          "maxMs": 65984,
+          "totalOutputTokens": 170269,
+          "outputTokensPerSecond": 17.82
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 36348,
+          "p50Ms": 29355,
+          "p90Ms": 68109,
+          "p95Ms": 74282,
+          "minMs": 12515,
+          "maxMs": 92450,
+          "totalOutputTokens": 216552,
+          "outputTokensPerSecond": 18.39
+        }
+      }
+    },
+    "soniox-translate-two-voice": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 643,
+        "meanMs": 33996,
+        "p50Ms": 29291,
+        "p90Ms": 62246,
+        "p95Ms": 69359,
+        "minMs": 9914,
+        "maxMs": 93761,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 215,
+          "meanMs": 33954,
+          "p50Ms": 29192,
+          "p90Ms": 62153,
+          "p95Ms": 69105,
+          "minMs": 9914,
+          "maxMs": 93761,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 214,
+          "meanMs": 34029,
+          "p50Ms": 29316,
+          "p90Ms": 62234,
+          "p95Ms": 69030,
+          "minMs": 9991,
+          "maxMs": 93705,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 214,
+          "meanMs": 34005,
+          "p50Ms": 29321,
+          "p90Ms": 61953,
+          "p95Ms": 69097,
+          "minMs": 9935,
+          "maxMs": 93458,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 211,
+          "meanMs": 15176,
+          "p50Ms": 15461,
+          "p90Ms": 18692,
+          "p95Ms": 20191,
+          "minMs": 9914,
+          "maxMs": 21746,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 28876,
+          "p50Ms": 29266,
+          "p90Ms": 34104,
+          "p95Ms": 36672,
+          "minMs": 20082,
+          "maxMs": 39177,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 57500,
+          "p50Ms": 55713,
+          "p90Ms": 70389,
+          "p95Ms": 78988,
+          "minMs": 38730,
+          "maxMs": 93761,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 321,
+          "meanMs": 30565,
+          "p50Ms": 26192,
+          "p90Ms": 53167,
+          "p95Ms": 59886,
+          "minMs": 9914,
+          "maxMs": 66414,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 322,
+          "meanMs": 37416,
+          "p50Ms": 30377,
+          "p90Ms": 69359,
+          "p95Ms": 75533,
+          "minMs": 13393,
+          "maxMs": 93761,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 482,
+        "p50Ms": 447,
+        "p90Ms": 635,
+        "p95Ms": 698,
+        "minMs": 337,
+        "maxMs": 1888,
+        "totalOutputTokens": 17707,
+        "outputTokensPerSecond": 56.72
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 470,
+          "p50Ms": 434,
+          "p90Ms": 588,
+          "p95Ms": 656,
+          "minMs": 339,
+          "maxMs": 1888,
+          "totalOutputTokens": 5824,
+          "outputTokensPerSecond": 57.35
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 533,
+          "p50Ms": 494,
+          "p90Ms": 698,
+          "p95Ms": 760,
+          "minMs": 340,
+          "maxMs": 1809,
+          "totalOutputTokens": 7304,
+          "outputTokensPerSecond": 63.38
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 442,
+          "p50Ms": 419,
+          "p90Ms": 553,
+          "p95Ms": 600,
+          "minMs": 337,
+          "maxMs": 867,
+          "totalOutputTokens": 4579,
+          "outputTokensPerSecond": 47.99
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 426,
+          "p50Ms": 399,
+          "p90Ms": 493,
+          "p95Ms": 550,
+          "minMs": 337,
+          "maxMs": 1809,
+          "totalOutputTokens": 3534,
+          "outputTokensPerSecond": 38.42
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 455,
+          "p50Ms": 434,
+          "p90Ms": 571,
+          "p95Ms": 623,
+          "minMs": 350,
+          "maxMs": 731,
+          "totalOutputTokens": 5038,
+          "outputTokensPerSecond": 51.22
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 564,
+          "p50Ms": 532,
+          "p90Ms": 715,
+          "p95Ms": 769,
+          "minMs": 372,
+          "maxMs": 1888,
+          "totalOutputTokens": 9135,
+          "outputTokensPerSecond": 74.97
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 461,
+          "p50Ms": 422,
+          "p90Ms": 562,
+          "p95Ms": 649,
+          "minMs": 337,
+          "maxMs": 1888,
+          "totalOutputTokens": 7411,
+          "outputTokensPerSecond": 49.59
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 502,
+          "p50Ms": 471,
+          "p90Ms": 668,
+          "p95Ms": 725,
+          "minMs": 339,
+          "maxMs": 1136,
+          "totalOutputTokens": 10296,
+          "outputTokensPerSecond": 63.27
+        }
+      }
+    },
+    "claude-haiku-5.5-openrouter": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 1377,
+        "p50Ms": 1328,
+        "p90Ms": 1582,
+        "p95Ms": 1769,
+        "minMs": 1071,
+        "maxMs": 3704,
+        "totalOutputTokens": 27499,
+        "outputTokensPerSecond": 30.83
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 1337,
+          "p50Ms": 1288,
+          "p90Ms": 1498,
+          "p95Ms": 1702,
+          "minMs": 1074,
+          "maxMs": 2943,
+          "totalOutputTokens": 8250,
+          "outputTokensPerSecond": 28.56
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 1400,
+          "p50Ms": 1363,
+          "p90Ms": 1636,
+          "p95Ms": 1769,
+          "minMs": 1097,
+          "maxMs": 3419,
+          "totalOutputTokens": 10792,
+          "outputTokensPerSecond": 35.68
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 1392,
+          "p50Ms": 1353,
+          "p90Ms": 1647,
+          "p95Ms": 1803,
+          "minMs": 1071,
+          "maxMs": 3704,
+          "totalOutputTokens": 8457,
+          "outputTokensPerSecond": 28.13
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 1298,
+          "p50Ms": 1242,
+          "p90Ms": 1459,
+          "p95Ms": 1657,
+          "minMs": 1071,
+          "maxMs": 2943,
+          "totalOutputTokens": 5965,
+          "outputTokensPerSecond": 21.28
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 1358,
+          "p50Ms": 1324,
+          "p90Ms": 1492,
+          "p95Ms": 1720,
+          "minMs": 1136,
+          "maxMs": 2533,
+          "totalOutputTokens": 8289,
+          "outputTokensPerSecond": 28.26
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 1474,
+          "p50Ms": 1429,
+          "p90Ms": 1675,
+          "p95Ms": 1876,
+          "minMs": 1175,
+          "maxMs": 3704,
+          "totalOutputTokens": 13245,
+          "outputTokensPerSecond": 41.6
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 1334,
+          "p50Ms": 1299,
+          "p90Ms": 1478,
+          "p95Ms": 1581,
+          "minMs": 1108,
+          "maxMs": 3704,
+          "totalOutputTokens": 11218,
+          "outputTokensPerSecond": 25.95
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 1419,
+          "p50Ms": 1372,
+          "p90Ms": 1703,
+          "p95Ms": 1881,
+          "minMs": 1071,
+          "maxMs": 3419,
+          "totalOutputTokens": 16281,
+          "outputTokensPerSecond": 35.41
+        }
+      }
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 298,
+        "p50Ms": 282,
+        "p90Ms": 388,
+        "p95Ms": 429,
+        "minMs": 185,
+        "maxMs": 1528,
+        "totalOutputTokens": 16518,
+        "outputTokensPerSecond": 85.62
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 309,
+          "p50Ms": 289,
+          "p90Ms": 395,
+          "p95Ms": 437,
+          "minMs": 196,
+          "maxMs": 1528,
+          "totalOutputTokens": 6038,
+          "outputTokensPerSecond": 90.39
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 306,
+          "p50Ms": 293,
+          "p90Ms": 404,
+          "p95Ms": 437,
+          "minMs": 192,
+          "maxMs": 662,
+          "totalOutputTokens": 5901,
+          "outputTokensPerSecond": 89.2
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 278,
+          "p50Ms": 267,
+          "p90Ms": 342,
+          "p95Ms": 393,
+          "minMs": 185,
+          "maxMs": 606,
+          "totalOutputTokens": 4579,
+          "outputTokensPerSecond": 76.36
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 255,
+          "p50Ms": 246,
+          "p90Ms": 292,
+          "p95Ms": 309,
+          "minMs": 185,
+          "maxMs": 1528,
+          "totalOutputTokens": 3583,
+          "outputTokensPerSecond": 64.99
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 282,
+          "p50Ms": 274,
+          "p90Ms": 324,
+          "p95Ms": 340,
+          "minMs": 220,
+          "maxMs": 662,
+          "totalOutputTokens": 4836,
+          "outputTokensPerSecond": 79.25
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 355,
+          "p50Ms": 342,
+          "p90Ms": 438,
+          "p95Ms": 475,
+          "minMs": 234,
+          "maxMs": 606,
+          "totalOutputTokens": 8099,
+          "outputTokensPerSecond": 105.5
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 281,
+          "p50Ms": 269,
+          "p90Ms": 344,
+          "p95Ms": 376,
+          "minMs": 185,
+          "maxMs": 1528,
+          "totalOutputTokens": 7110,
+          "outputTokensPerSecond": 78.04
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 314,
+          "p50Ms": 295,
+          "p90Ms": 421,
+          "p95Ms": 452,
+          "minMs": 201,
+          "maxMs": 662,
+          "totalOutputTokens": 9408,
+          "outputTokensPerSecond": 92.41
+        }
+      }
+    },
+    "hymt2-1.8b-q4km-default": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 221,
+        "p50Ms": 198,
+        "p90Ms": 366,
+        "p95Ms": 431,
+        "minMs": 33,
+        "maxMs": 870,
+        "totalOutputTokens": 18625,
+        "outputTokensPerSecond": 129.88
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 215,
+          "p50Ms": 192,
+          "p90Ms": 334,
+          "p95Ms": 400,
+          "minMs": 33,
+          "maxMs": 870,
+          "totalOutputTokens": 5876,
+          "outputTokensPerSecond": 126.59
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 273,
+          "p50Ms": 243,
+          "p90Ms": 433,
+          "p95Ms": 504,
+          "minMs": 45,
+          "maxMs": 808,
+          "totalOutputTokens": 8031,
+          "outputTokensPerSecond": 136.07
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 176,
+          "p50Ms": 155,
+          "p90Ms": 280,
+          "p95Ms": 330,
+          "minMs": 33,
+          "maxMs": 448,
+          "totalOutputTokens": 4718,
+          "outputTokensPerSecond": 124.27
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 152,
+          "p50Ms": 138,
+          "p90Ms": 221,
+          "p95Ms": 243,
+          "minMs": 33,
+          "maxMs": 870,
+          "totalOutputTokens": 3772,
+          "outputTokensPerSecond": 115.03
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 194,
+          "p50Ms": 187,
+          "p90Ms": 260,
+          "p95Ms": 300,
+          "minMs": 88,
+          "maxMs": 371,
+          "totalOutputTokens": 5453,
+          "outputTokensPerSecond": 129.91
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 318,
+          "p50Ms": 299,
+          "p90Ms": 454,
+          "p95Ms": 513,
+          "minMs": 131,
+          "maxMs": 808,
+          "totalOutputTokens": 9400,
+          "outputTokensPerSecond": 136.95
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 194,
+          "p50Ms": 183,
+          "p90Ms": 301,
+          "p95Ms": 359,
+          "minMs": 33,
+          "maxMs": 870,
+          "totalOutputTokens": 7839,
+          "outputTokensPerSecond": 124.6
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 248,
+          "p50Ms": 222,
+          "p90Ms": 418,
+          "p95Ms": 463,
+          "minMs": 66,
+          "maxMs": 808,
+          "totalOutputTokens": 10786,
+          "outputTokensPerSecond": 134
+        }
+      }
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 262,
+        "p50Ms": 220,
+        "p90Ms": 490,
+        "p95Ms": 616,
+        "minMs": 33,
+        "maxMs": 1108,
+        "totalOutputTokens": 15964,
+        "outputTokensPerSecond": 93.88
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 316,
+          "p50Ms": 260,
+          "p90Ms": 568,
+          "p95Ms": 691,
+          "minMs": 75,
+          "maxMs": 1108,
+          "totalOutputTokens": 4660,
+          "outputTokensPerSecond": 68.26
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 181,
+          "p50Ms": 154,
+          "p90Ms": 310,
+          "p95Ms": 380,
+          "minMs": 33,
+          "maxMs": 657,
+          "totalOutputTokens": 4295,
+          "outputTokensPerSecond": 110.07
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 291,
+          "p50Ms": 244,
+          "p90Ms": 536,
+          "p95Ms": 648,
+          "minMs": 49,
+          "maxMs": 1041,
+          "totalOutputTokens": 7009,
+          "outputTokensPerSecond": 111.7
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 146,
+          "p50Ms": 140,
+          "p90Ms": 220,
+          "p95Ms": 242,
+          "minMs": 33,
+          "maxMs": 368,
+          "totalOutputTokens": 3061,
+          "outputTokensPerSecond": 97.29
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 220,
+          "p50Ms": 221,
+          "p90Ms": 316,
+          "p95Ms": 345,
+          "minMs": 87,
+          "maxMs": 448,
+          "totalOutputTokens": 4567,
+          "outputTokensPerSecond": 95.9
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 421,
+          "p50Ms": 392,
+          "p90Ms": 686,
+          "p95Ms": 745,
+          "minMs": 130,
+          "maxMs": 1108,
+          "totalOutputTokens": 8336,
+          "outputTokensPerSecond": 91.65
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 221,
+          "p50Ms": 190,
+          "p90Ms": 407,
+          "p95Ms": 475,
+          "minMs": 33,
+          "maxMs": 766,
+          "totalOutputTokens": 6635,
+          "outputTokensPerSecond": 92.67
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 304,
+          "p50Ms": 254,
+          "p90Ms": 576,
+          "p95Ms": 703,
+          "minMs": 60,
+          "maxMs": 1108,
+          "totalOutputTokens": 9329,
+          "outputTokensPerSecond": 94.77
+        }
+      }
+    },
+    "vrcls-server": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 610,
+        "p50Ms": 536,
+        "p90Ms": 906,
+        "p95Ms": 1039,
+        "minMs": 196,
+        "maxMs": 4215,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 624,
+          "p50Ms": 557,
+          "p90Ms": 909,
+          "p95Ms": 1058,
+          "minMs": 202,
+          "maxMs": 4215,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 620,
+          "p50Ms": 546,
+          "p90Ms": 908,
+          "p95Ms": 1025,
+          "minMs": 196,
+          "maxMs": 3820,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 586,
+          "p50Ms": 514,
+          "p90Ms": 873,
+          "p95Ms": 1009,
+          "minMs": 199,
+          "maxMs": 3989,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 484,
+          "p50Ms": 421,
+          "p90Ms": 666,
+          "p95Ms": 765,
+          "minMs": 196,
+          "maxMs": 3989,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 554,
+          "p50Ms": 503,
+          "p90Ms": 690,
+          "p95Ms": 866,
+          "minMs": 310,
+          "maxMs": 3015,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 792,
+          "p50Ms": 741,
+          "p90Ms": 1038,
+          "p95Ms": 1156,
+          "minMs": 402,
+          "maxMs": 4215,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 584,
+          "p50Ms": 492,
+          "p90Ms": 806,
+          "p95Ms": 986,
+          "minMs": 196,
+          "maxMs": 4215,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 637,
+          "p50Ms": 581,
+          "p90Ms": 930,
+          "p95Ms": 1079,
+          "minMs": 245,
+          "maxMs": 3015,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 16044,
+        "p50Ms": 11901,
+        "p90Ms": 32793,
+        "p95Ms": 43145,
+        "minMs": 1575,
+        "maxMs": 116374,
+        "totalOutputTokens": 416696,
+        "outputTokensPerSecond": 40.08
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 11154,
+          "p50Ms": 9717,
+          "p90Ms": 18357,
+          "p95Ms": 26158,
+          "minMs": 1935,
+          "maxMs": 42325,
+          "totalOutputTokens": 89840,
+          "outputTokensPerSecond": 37.29
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 22450,
+          "p50Ms": 17806,
+          "p90Ms": 44432,
+          "p95Ms": 54029,
+          "minMs": 3420,
+          "maxMs": 92304,
+          "totalOutputTokens": 196859,
+          "outputTokensPerSecond": 40.6
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 14529,
+          "p50Ms": 10256,
+          "p90Ms": 27248,
+          "p95Ms": 36429,
+          "minMs": 1575,
+          "maxMs": 116374,
+          "totalOutputTokens": 129997,
+          "outputTokensPerSecond": 41.42
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 11810,
+          "p50Ms": 9794,
+          "p90Ms": 21258,
+          "p95Ms": 28316,
+          "minMs": 1935,
+          "maxMs": 49162,
+          "totalOutputTokens": 101996,
+          "outputTokensPerSecond": 39.98
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 11378,
+          "p50Ms": 10010,
+          "p90Ms": 18518,
+          "p95Ms": 24405,
+          "minMs": 1575,
+          "maxMs": 51666,
+          "totalOutputTokens": 123099,
+          "outputTokensPerSecond": 50.09
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 24945,
+          "p50Ms": 19938,
+          "p90Ms": 49696,
+          "p95Ms": 59189,
+          "minMs": 2164,
+          "maxMs": 116374,
+          "totalOutputTokens": 191601,
+          "outputTokensPerSecond": 35.56
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 14562,
+          "p50Ms": 10503,
+          "p90Ms": 28912,
+          "p95Ms": 39439,
+          "minMs": 1935,
+          "maxMs": 86865,
+          "totalOutputTokens": 194372,
+          "outputTokensPerSecond": 41.2
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 17527,
+          "p50Ms": 13076,
+          "p90Ms": 34519,
+          "p95Ms": 44585,
+          "minMs": 1575,
+          "maxMs": 116374,
+          "totalOutputTokens": 222324,
+          "outputTokensPerSecond": 39.15
+        }
+      }
+    },
+    "hymt3-7b-q8": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 682,
+        "p50Ms": 593,
+        "p90Ms": 1173,
+        "p95Ms": 1357,
+        "minMs": 159,
+        "maxMs": 2573,
+        "totalOutputTokens": 21722,
+        "outputTokensPerSecond": 49.14
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 633,
+          "p50Ms": 560,
+          "p90Ms": 995,
+          "p95Ms": 1240,
+          "minMs": 170,
+          "maxMs": 2291,
+          "totalOutputTokens": 6438,
+          "outputTokensPerSecond": 47.09
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 847,
+          "p50Ms": 751,
+          "p90Ms": 1437,
+          "p95Ms": 1682,
+          "minMs": 195,
+          "maxMs": 2573,
+          "totalOutputTokens": 9963,
+          "outputTokensPerSecond": 54.46
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 566,
+          "p50Ms": 495,
+          "p90Ms": 974,
+          "p95Ms": 1109,
+          "minMs": 159,
+          "maxMs": 1685,
+          "totalOutputTokens": 5321,
+          "outputTokensPerSecond": 43.5
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 428,
+          "p50Ms": 397,
+          "p90Ms": 649,
+          "p95Ms": 744,
+          "minMs": 159,
+          "maxMs": 1067,
+          "totalOutputTokens": 4698,
+          "outputTokensPerSecond": 50.84
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 588,
+          "p50Ms": 557,
+          "p90Ms": 801,
+          "p95Ms": 916,
+          "minMs": 306,
+          "maxMs": 1335,
+          "totalOutputTokens": 6219,
+          "outputTokensPerSecond": 48.97
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 1031,
+          "p50Ms": 961,
+          "p90Ms": 1459,
+          "p95Ms": 1772,
+          "minMs": 479,
+          "maxMs": 2573,
+          "totalOutputTokens": 10805,
+          "outputTokensPerSecond": 48.54
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 576,
+          "p50Ms": 519,
+          "p90Ms": 933,
+          "p95Ms": 1135,
+          "minMs": 159,
+          "maxMs": 2291,
+          "totalOutputTokens": 8837,
+          "outputTokensPerSecond": 47.34
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 788,
+          "p50Ms": 673,
+          "p90Ms": 1340,
+          "p95Ms": 1480,
+          "minMs": 203,
+          "maxMs": 2573,
+          "totalOutputTokens": 12885,
+          "outputTokensPerSecond": 50.47
+        }
+      }
+    },
+    "hymt3-1.8b-q8-default": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 155,
+        "p50Ms": 137,
+        "p90Ms": 254,
+        "p95Ms": 308,
+        "minMs": 26,
+        "maxMs": 662,
+        "totalOutputTokens": 19599,
+        "outputTokensPerSecond": 194.99
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 150,
+          "p50Ms": 132,
+          "p90Ms": 232,
+          "p95Ms": 287,
+          "minMs": 27,
+          "maxMs": 662,
+          "totalOutputTokens": 6087,
+          "outputTokensPerSecond": 187.89
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 195,
+          "p50Ms": 175,
+          "p90Ms": 317,
+          "p95Ms": 361,
+          "minMs": 35,
+          "maxMs": 589,
+          "totalOutputTokens": 8658,
+          "outputTokensPerSecond": 206.03
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 121,
+          "p50Ms": 109,
+          "p90Ms": 186,
+          "p95Ms": 223,
+          "minMs": 26,
+          "maxMs": 331,
+          "totalOutputTokens": 4854,
+          "outputTokensPerSecond": 186.02
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 104,
+          "p50Ms": 96,
+          "p90Ms": 154,
+          "p95Ms": 167,
+          "minMs": 26,
+          "maxMs": 662,
+          "totalOutputTokens": 3771,
+          "outputTokensPerSecond": 167.58
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 137,
+          "p50Ms": 128,
+          "p90Ms": 192,
+          "p95Ms": 220,
+          "minMs": 62,
+          "maxMs": 254,
+          "totalOutputTokens": 5701,
+          "outputTokensPerSecond": 192.17
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 224,
+          "p50Ms": 207,
+          "p90Ms": 333,
+          "p95Ms": 367,
+          "minMs": 90,
+          "maxMs": 589,
+          "totalOutputTokens": 10127,
+          "outputTokensPerSecond": 209.48
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 136,
+          "p50Ms": 122,
+          "p90Ms": 220,
+          "p95Ms": 256,
+          "minMs": 26,
+          "maxMs": 662,
+          "totalOutputTokens": 8221,
+          "outputTokensPerSecond": 186.35
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 174,
+          "p50Ms": 155,
+          "p90Ms": 287,
+          "p95Ms": 343,
+          "minMs": 48,
+          "maxMs": 589,
+          "totalOutputTokens": 11378,
+          "outputTokensPerSecond": 201.75
+        }
+      }
+    },
+    "plamo3-translate-2b-q4km": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 648,
+        "meanMs": 970,
+        "p50Ms": 772,
+        "p90Ms": 1739,
+        "p95Ms": 2053,
+        "minMs": 119,
+        "maxMs": 31636,
+        "totalOutputTokens": 17081,
+        "outputTokensPerSecond": 27.18
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 1147,
+          "p50Ms": 969,
+          "p90Ms": 2041,
+          "p95Ms": 2426,
+          "minMs": 256,
+          "maxMs": 3955,
+          "totalOutputTokens": 4758,
+          "outputTokensPerSecond": 19.21
+        },
+        "ja": {
+          "count": 216,
+          "meanMs": 615,
+          "p50Ms": 547,
+          "p90Ms": 1041,
+          "p95Ms": 1279,
+          "minMs": 119,
+          "maxMs": 1946,
+          "totalOutputTokens": 4269,
+          "outputTokensPerSecond": 32.14
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 1148,
+          "p50Ms": 860,
+          "p90Ms": 1784,
+          "p95Ms": 2279,
+          "minMs": 162,
+          "maxMs": 31636,
+          "totalOutputTokens": 8054,
+          "outputTokensPerSecond": 32.48
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 216,
+          "meanMs": 519,
+          "p50Ms": 515,
+          "p90Ms": 796,
+          "p95Ms": 873,
+          "minMs": 119,
+          "maxMs": 1182,
+          "totalOutputTokens": 3106,
+          "outputTokensPerSecond": 27.69
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 926,
+          "p50Ms": 767,
+          "p90Ms": 1138,
+          "p95Ms": 1236,
+          "minMs": 263,
+          "maxMs": 31636,
+          "totalOutputTokens": 5592,
+          "outputTokensPerSecond": 27.97
+        },
+        "3": {
+          "count": 216,
+          "meanMs": 1465,
+          "p50Ms": 1381,
+          "p90Ms": 2312,
+          "p95Ms": 2607,
+          "minMs": 467,
+          "maxMs": 3955,
+          "totalOutputTokens": 8383,
+          "outputTokensPerSecond": 26.49
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 324,
+          "meanMs": 868,
+          "p50Ms": 690,
+          "p90Ms": 1429,
+          "p95Ms": 1699,
+          "minMs": 119,
+          "maxMs": 31636,
+          "totalOutputTokens": 7669,
+          "outputTokensPerSecond": 27.26
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 1072,
+          "p50Ms": 906,
+          "p90Ms": 2007,
+          "p95Ms": 2445,
+          "minMs": 175,
+          "maxMs": 3955,
+          "totalOutputTokens": 9412,
+          "outputTokensPerSecond": 27.11
+        }
+      }
+    },
+    "gemini4-live-translate-two-voice": {
+      "percentileMethod": "r7-linear-interpolation",
+      "overall": {
+        "count": 646,
+        "meanMs": 45185,
+        "p50Ms": 40469,
+        "p90Ms": 77610,
+        "p95Ms": 84608,
+        "minMs": 17061,
+        "maxMs": 109789,
+        "totalOutputTokens": 0,
+        "outputTokensPerSecond": 0
+      },
+      "byTargetLanguage": {
+        "en": {
+          "count": 216,
+          "meanMs": 45196,
+          "p50Ms": 40484,
+          "p90Ms": 77587,
+          "p95Ms": 84481,
+          "minMs": 17061,
+          "maxMs": 109583,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "ja": {
+          "count": 214,
+          "meanMs": 45210,
+          "p50Ms": 40478,
+          "p90Ms": 77541,
+          "p95Ms": 84433,
+          "minMs": 17142,
+          "maxMs": 109789,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "zh-Hans": {
+          "count": 216,
+          "meanMs": 45149,
+          "p50Ms": 40469,
+          "p90Ms": 77608,
+          "p95Ms": 84496,
+          "minMs": 17088,
+          "maxMs": 109304,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "byContextTurnCount": {
+        "1": {
+          "count": 215,
+          "meanMs": 22490,
+          "p50Ms": 22758,
+          "p90Ms": 25966,
+          "p95Ms": 27607,
+          "minMs": 17061,
+          "maxMs": 28961,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "2": {
+          "count": 216,
+          "meanMs": 40081,
+          "p50Ms": 40469,
+          "p90Ms": 45365,
+          "p95Ms": 47830,
+          "minMs": 31258,
+          "maxMs": 50611,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "3": {
+          "count": 215,
+          "meanMs": 73007,
+          "p50Ms": 71192,
+          "p90Ms": 86363,
+          "p95Ms": 94562,
+          "minMs": 54034,
+          "maxMs": 109789,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      },
+      "bySpeakerMode": {
+        "dyadic": {
+          "count": 322,
+          "meanMs": 41713,
+          "p50Ms": 37327,
+          "p90Ms": 68631,
+          "p95Ms": 75380,
+          "minMs": 17061,
+          "maxMs": 82267,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        },
+        "single": {
+          "count": 324,
+          "meanMs": 48635,
+          "p50Ms": 41475,
+          "p90Ms": 84596,
+          "p95Ms": 90869,
+          "minMs": 20535,
+          "maxMs": 109789,
+          "totalOutputTokens": 0,
+          "outputTokensPerSecond": 0
+        }
+      }
+    }
+  }
+}

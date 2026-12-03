@@ -1,0 +1,47 @@
+{
+  "extractId": "gemini-live-35-vs-4-text-timing-20261204-001",
+  "sourceRunId": "exp1-gemini-live-35-vs-4-20261203-002",
+  "sourceFile": "output/exp1-gemini-live-35-vs-4-20261203-002/translation-provider-details.jsonl",
+  "sourceSha256": "4207778ce3909d48baf975c3a9f98d1aa224c38a75cc78f93ba63488b5563d99",
+  "extractTool": "output/gemini-live-35-vs-4-text-timing-20261204-001/extract.ts",
+  "extractToolSha256": "034a57d138cd90f87fd37ec2b9255e000f8aa6a93673a6943aa82a698c3d09db",
+  "outputFile": "live-transcript-timing.jsonl",
+  "outputSha256": "980a106702850c80e9e7ba25bf81fe7805ab142aadaa4b384a2a7253f581c781",
+  "sessions": 1294,
+  "sessionsByParticipant": {
+    "gemini35-live-translate-two-voice": 648,
+    "gemini4-live-translate-two-voice": 646
+  },
+  "fields": {
+    "session": [
+      "stable_key",
+      "source_id",
+      "target_language",
+      "participant_id",
+      "model",
+      "trailing_silence_ms",
+      "setup_complete_ms"
+    ],
+    "turnTimings": [
+      "turnKind",
+      "turnIndex",
+      "audioStartMs",
+      "speechOnsetMs",
+      "speechEndMs",
+      "audioStreamEndMs",
+      "collectedMs"
+    ],
+    "transcriptEvents": [
+      "turnKind",
+      "turnIndex",
+      "text",
+      "finished",
+      "languageCode",
+      "speakerLabel",
+      "receivedAtMs"
+    ]
+  },
+  "clock": "All *Ms values are milliseconds since the client opened the Live session. speechOnsetMs/speechEndMs are the capture-equivalent instants of the first/last voiced 10 ms window (-40 dBFS RMS) of each turn's input audio, streamed in real time; receivedAtMs is when the client received the transcript fragment.",
+  "excluded": "Provider usage metadata, input audio asset descriptors, output-audio timing and token counts.",
+  "newApiCallCount": 0
+}

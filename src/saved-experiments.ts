@@ -19,7 +19,12 @@ const PREPARE_RUN = 'index-translate-35b-production-prepare-20261017-001';
 const LANGUAGE_CODES: TargetLanguageCode[] = ['en', 'ja', 'zh-Hans'];
 const CORE_ARTIFACTS = ['translations.jsonl', 'judge-normalized.jsonl', 'judge-raw.jsonl', 'translation-failures.jsonl', 'judge-failures.jsonl', 'translation-metrics.jsonl', 'judge-metrics.jsonl'];
 const JUDGE_FILES = ['manifest.json', 'system.md', 'user-template.md', 'few-shot-messages.json', 'response-schema.json'];
-const SPEECH_IDS: Record<string, true> = { 'gemini35-live-translate-two-voice': true, 'qwen38-live-translate-two-voice': true, 'soniox-translate-two-voice': true };
+const GEMINI4_LIVE_ID = 'gemini4-live-translate-two-voice';
+// The three direct-speech systems of the October-November snapshots, in their saved report order.
+const LEGACY_SPEECH_IDS = ['gemini35-live-translate-two-voice', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice'] as const;
+// December snapshot: Gemini 3.5 Live re-collected with Gemini 4 Live under one client protocol, in report order.
+const CURRENT_SPEECH_IDS = ['gemini35-live-translate-two-voice', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', GEMINI4_LIVE_ID] as const;
+const SPEECH_IDS: Record<string, true> = Object.fromEntries(CURRENT_SPEECH_IDS.map((id) => [id, true]));
 const HISTORICAL_CASCADE_IDS = ['gpt6luna-none-asr-gemini35', 'gemma26b-asr-qwen06', 'gemma26b-asr-qwen17', 'gemma26b-asr-gemini35', 'gemma-asr-soniox-pure-stt-v5', 'luna-asr-soniox-pure-stt-v5'] as const;
 const NEW_CASCADE_IDS = ['gemma26b-asr-funmlt-q8-current', 'index35b-asr-funmlt-q8-current', 'index35b-asr-gemini35'] as const;
 const CASCADE_IDS: Record<string, true> = Object.fromEntries([...HISTORICAL_CASCADE_IDS, ...NEW_CASCADE_IDS].map((id) => [id, true]));
@@ -65,6 +70,20 @@ const PRIMARY_SELECTION_22 = {
   selectedCellsReport: 'reports/primary-selected-cells.jsonl',
   unfilteredAudit: 'commonCellRanking (631 all-system cells) and availableCellRanking retain the unfiltered summaries.',
 };
+const PRIMARY_SELECTION_23 = {
+  text: PRIMARY_SELECTION_22.text,
+  speech: 'Each of the 4 speech systems uses its own full-grid cells with available recognition, unrounded current-utterance CER <= 0.05, successful translation and status-ok MQM judgment.',
+  comparison: 'Mixed denominators and sample composition; not an all-23-system matched comparison. Text systems are not restricted to the all-system intersection. No context-CER requirement or shared clean intersection.',
+  cerMethod: PRIMARY_SELECTION.cerMethod,
+  fullGridSpeechCells: 4 * 648,
+  selectedSpeechCells: 1291,
+  selectedObservations: 18 * 648 + 644 + 1291,
+  selectedCellsReport: 'reports/primary-selected-cells.jsonl',
+  unfilteredAudit: 'commonCellRanking (637 all-system cells) and availableCellRanking retain the unfiltered summaries.',
+};
+// Own current-CER <= 5% speech selections: participants in source report order, per-participant counts, export rows.
+const LEGACY_SPEECH_PRIMARY = { ids: LEGACY_SPEECH_IDS, counts: { 'gemini35-live-translate-two-voice': 224, 'qwen38-live-translate-two-voice': 286, 'soniox-translate-two-voice': 357 }, exportRows: 867 };
+const CURRENT_SPEECH_PRIMARY = { ids: CURRENT_SPEECH_IDS, counts: { 'gemini35-live-translate-two-voice': 264, 'qwen38-live-translate-two-voice': 286, 'soniox-translate-two-voice': 357, [GEMINI4_LIVE_ID]: 384 }, exportRows: 1291 };
 // Current-publication figure groupings and short labels (historical snapshots keep their original charts).
 // A [label, detail] pair renders the detail (local weights/quantization) as a small second line.
 const INTEGRATED_PANELS: Array<{ title: string; color: PanelColor; ids: Record<string, string | [string, string]> }> = [
@@ -72,7 +91,7 @@ const INTEGRATED_PANELS: Array<{ title: string; color: PanelColor; ids: Record<s
   { title: 'Local model', color: 'local', ids: { 'gemma4-e4b-qat-q4': ['Gemma 4 E4B QAT', 'UD-Q4_K_XL'], 'hymt3-7b-q8': ['Hy-MT3 7B', 'Q8_0'], 'hymt2-7b-q4xl': ['Hy-MT2 7B', 'UD-Q4_K_XL'], 'plamo3-translate-2b-q4km': ['PLaMo 3 Translate 2B', 'Q4_K_M'], 'milmmt-4b-native': ['MiLMMT 46-4B', 'F16'], 'plamo3-translate-0.8b-q4km': ['PLaMo 3 Translate 0.8B', 'Q4_K_M'], 'hymt3-1.8b-q8-default': ['Hy-MT3 1.8B', 'Q8_0'], 'hymt2-1.8b-q4km-default': ['Hy-MT2 1.8B', 'Q4_K_M'] } },
   { title: 'MT service', color: 'service', ids: { 'papago-web': 'Papago', 'deepl-api': 'DeepL', 'google-cloud-translate-basic': 'Google Cloud Translation' } },
   { title: 'Other service', color: 'other', ids: { 'vrcls-server': 'VRCLS' } },
-  { title: 'Direct speech', color: 'speech', ids: { 'qwen38-live-translate-two-voice': 'Qwen 3.8 Live Translate', 'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate', 'soniox-translate-two-voice': 'Soniox STT-RT v5' } },
+  { title: 'Direct speech', color: 'speech', ids: { 'qwen38-live-translate-two-voice': 'Qwen 3.8 Live Translate', [GEMINI4_LIVE_ID]: 'Gemini 4 Live Translate', 'gemini35-live-translate-two-voice': 'Gemini 3.5 Live Translate', 'soniox-translate-two-voice': 'Soniox STT-RT v5' } },
 ];
 const FULLSTACK_MATRIX = {
   rows: ['Gemini 3.5 Transcribe', 'Soniox STT v5', 'Qwen3-ASR 1.7B', 'Fun-ASR-MLT-Nano'],
@@ -83,8 +102,10 @@ const FULLSTACK_MATRIX = {
     [null, 'gemma26b-asr-qwen17', null],
     [null, 'gemma26b-asr-funmlt-q8-current', 'index35b-asr-funmlt-q8-current'],
   ] as (string | null)[][],
-  direct: [['qwen38-live-translate-two-voice', 'Qwen 3.8 Live'], ['gemini35-live-translate-two-voice', 'Gemini 3.5 Live'], ['soniox-translate-two-voice', 'Soniox STT-RT v5']] as const,
 };
+const LEGACY_MATRIX_DIRECT = [['qwen38-live-translate-two-voice', 'Qwen 3.8 Live'], ['gemini35-live-translate-two-voice', 'Gemini 3.5 Live'], ['soniox-translate-two-voice', 'Soniox STT-RT v5']] as const;
+const CURRENT_MATRIX_DIRECT = [['qwen38-live-translate-two-voice', 'Qwen 3.8 Live'], [GEMINI4_LIVE_ID, 'Gemini 4 Live'], ['gemini35-live-translate-two-voice', 'Gemini 3.5 Live'], ['soniox-translate-two-voice', 'Soniox STT-RT v5']] as const;
+type MatrixDirect = ReadonlyArray<readonly [string, string]>;
 
 function panelFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty: number | null }>, title: string, subtitle: string, speechTitle: string): string {
   const means = new Map(rows.map((row) => [row.participant_id, row.mean_penalty]));
@@ -97,35 +118,53 @@ function panelFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty:
   return `${renderPanelLeaderboardSvg({ title, subtitle, groups })}\n`;
 }
 
-function matrixFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty: number | null }>, title: string, subtitle: string): string {
+function matrixFigure(rows: ReadonlyArray<{ participant_id: string; mean_penalty: number | null }>, title: string, subtitle: string, direct: MatrixDirect): string {
   const means = new Map(rows.map((row) => [row.participant_id, row.mean_penalty]));
   const value = (id: string): number => { const mean = means.get(id); assert(typeof mean === 'number', `Missing matrix value: ${id}`); return mean; };
-  const used = [...FULLSTACK_MATRIX.ids.flat().filter((id): id is string => id !== null), ...FULLSTACK_MATRIX.direct.map(([id]) => id)];
+  const used = [...FULLSTACK_MATRIX.ids.flat().filter((id): id is string => id !== null), ...direct.map(([id]) => id)];
   assert.deepEqual(new Set(used), new Set(means.keys()), 'Every Experiment 2 participant needs a matrix cell');
   return `${renderAsrMtMatrixSvg({
     title, subtitle, rowHeader: 'ASR × translation model', rows: FULLSTACK_MATRIX.rows, columns: FULLSTACK_MATRIX.columns,
     values: FULLSTACK_MATRIX.ids.map((row) => row.map((id) => (id === null ? null : value(id)))),
-    extraTitle: 'All-in-one speech translation', extra: FULLSTACK_MATRIX.direct.map(([id, label]) => ({ label, value: value(id) })), scaleMax: 5,
+    extraTitle: 'All-in-one speech translation', extra: direct.map(([id, label]) => ({ label, value: value(id) })), scaleMax: 5,
   })}\n`;
 }
 
 const INTEGRATED_PRIMARY = {
-  common: { textCondition: TEXT_PRIMARY_CONDITION, selection: PRIMARY_SELECTION, textSubtitle: 'Text: 631 common cells each' },
-  available: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_22, textSubtitle: 'Text: own valid cells (648; DeepL 644)' },
+  common: { textCondition: TEXT_PRIMARY_CONDITION, selection: PRIMARY_SELECTION, textSubtitle: 'Text: 631 common cells each', speech: LEGACY_SPEECH_PRIMARY },
+  available: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_22, textSubtitle: 'Text: own valid cells (648; DeepL 644)', speech: LEGACY_SPEECH_PRIMARY },
+  available23: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_23, textSubtitle: 'Text: own valid cells (648; DeepL 644)', speech: CURRENT_SPEECH_PRIMARY },
 } as const;
+const LIMITATIONS_22 = [
+  'The 15 systems of the preserved October snapshot (unified-15arm-astra-high-20261017-001) are carried without rejudging; seven text systems are appended from separate translation-only runs plus Astra high rejudge-from-run judgments.',
+  'Eighteen judgments of the November additions first exhausted three attempts on HTTP 429 rate limits and were re-requested with --resume; every final judgment is status ok. Those transient rows stay in the private source runs and are listed in evidence/assembly-provenance.json (resolvedJudgeFailureHistoryOmitted), not in evidence/judge-failures.jsonl.',
+  'Speech CER inputs are carried from the 15-system snapshot with only the run identity retargeted; the three direct-speech translations and judgments are identical to that snapshot.',
+];
+const LIMITATIONS_23 = [
+  'The 19 text systems and the Qwen and Soniox direct-speech systems of the preserved 22-system snapshot (unified-22arm-astra-high-20261125-001) are carried without rejudging. Gemini 3.5 Live is replaced by a December re-collection and Gemini 4 Live is appended, both from translation run exp1-gemini-live-35-vs-4-20261203-002 plus Astra high rejudge-from-run judgments.',
+  'The December Gemini Live client streams 3,000 ms of trailing silence per turn; the October Gemini 3.5 Live row preserved in the 22-system snapshot used 700 ms. The two Gemini 3.5 rows are different collections, not a replication.',
+  'Two Gemini 4 Live cells produced no translation text in ten attempts and remain unresolved translation failures, excluded from every score. The source judge run also scored them as empty translations (25 penalty each) for sensitivity only; those judgments are listed in evidence/assembly-provenance.json, not in the canonical evidence.',
+  'Speech CER inputs were recomputed with the existing offline reporter for all four direct-speech systems; the Qwen and Soniox measurements and selected rows equal the 22-system snapshot after run-identity retargeting.',
+];
 
 export const SAVED_EXPERIMENTS = [
   {
     directory: '2026-10-astra-integrated-15-system', runId: 'unified-15arm-astra-high-20261017-001',
     expected: 9720, assessed: 9703, common: 631, historicalFailures: 22, unresolved: 17, benchmarkValid: false,
-    sourceStatusExpected: 9720, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'common', current: false,
+    sourceStatusExpected: 9720, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'common', figure: 'column', importLimitations: [],
     participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID],
   },
   {
     directory: '2026-11-astra-integrated-22-system', runId: 'unified-22arm-astra-high-20261125-001',
     expected: 14256, assessed: 14239, common: 631, historicalFailures: 22, unresolved: 17, benchmarkValid: false,
-    sourceStatusExpected: 14256, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available', current: true,
+    sourceStatusExpected: 14256, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available', figure: 'panel', importLimitations: LIMITATIONS_22,
     participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID, 'hymt2-1.8b-q4km-default', 'plamo3-translate-0.8b-q4km', 'vrcls-server', 'k-exaone-2.5-reasoning-low', 'hymt3-7b-q8', 'hymt3-1.8b-q8-default', 'plamo3-translate-2b-q4km'],
+  },
+  {
+    directory: '2026-12-astra-integrated-23-system', runId: 'unified-23arm-astra-high-20261204-001',
+    expected: 14904, assessed: 14893, common: 637, historicalFailures: 18, unresolved: 11, benchmarkValid: false,
+    sourceStatusExpected: 14904, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available23', figure: 'panel', importLimitations: LIMITATIONS_23,
+    participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID, 'hymt2-1.8b-q4km-default', 'plamo3-translate-0.8b-q4km', 'vrcls-server', 'k-exaone-2.5-reasoning-low', 'hymt3-7b-q8', 'hymt3-1.8b-q8-default', 'plamo3-translate-2b-q4km', GEMINI4_LIVE_ID],
   },
   {
     directory: '2026-10-astra-fullstack-9-system', runId: 'fullstack-9arm-astra-high-20261008-001',
@@ -140,19 +179,63 @@ export const SAVED_EXPERIMENTS = [
     participantIds: [...HISTORICAL_CASCADE_IDS, ...NEW_CASCADE_IDS],
   },
 ] as const;
-export const CURRENT_FULLSTACK_EXPERIMENT = {
-  directory: '2026-11-astra-fullstack-11-system', runId: 'fullstack-11arm-publication-20261107',
-  expected: 7128, assessed: 7115, common: 635, historicalFailures: 13, unresolved: 13, benchmarkValid: false,
-  comparison: 'composed-fullstack', provenanceFile: 'assembly-provenance.json',
-  cascadeExpected: 5184, cascadeAssessed: 5184, directExpected: 1944, directAssessed: 1931,
-  sourceDirectories: { cascades: '2026-11-astra-fullstack-9-system', directSpeech: '2026-10-astra-fullstack-9-system' },
-  sourceRunIds: ['fullstack-9arm-current-20261107-001', 'fullstack-9arm-astra-high-20261008-001'],
-  participantIds: [
-    ...HISTORICAL_CASCADE_IDS.filter((id) => id !== 'gemma26b-asr-qwen06'), ...NEW_CASCADE_IDS, ...Object.keys(SPEECH_IDS),
-  ],
+const SELECTED_CASCADE_IDS = [...HISTORICAL_CASCADE_IDS.filter((id) => id !== 'gemma26b-asr-qwen06'), ...NEW_CASCADE_IDS];
+const CASCADE_SOURCE = {
+  directory: '2026-11-astra-fullstack-9-system', runId: 'fullstack-9arm-current-20261107-001', role: 'eight-selected-cascades',
+  participantIds: SELECTED_CASCADE_IDS, expected: 5184, assessed: 5184, unresolved: 0,
 } as const;
+const COMPOSED_AVAILABLE_COMPARISON = 'Every saved status-ok judgment for each selected participant, retaining unequal direct-speech coverage.';
+// Publication-owned compositions of bundled snapshots (Experiment 2). The last entry is the current one.
+export const COMPOSED_EXPERIMENTS = [
+  {
+    directory: '2026-11-astra-fullstack-11-system', runId: 'fullstack-11arm-publication-20261107',
+    expected: 7128, assessed: 7115, common: 635, historicalFailures: 13, unresolved: 13, benchmarkValid: false,
+    comparison: 'composed-fullstack', provenanceFile: 'assembly-provenance.json',
+    cascadeExpected: 5184, cascadeAssessed: 5184, directExpected: 1944, directAssessed: 1931,
+    sources: [CASCADE_SOURCE, {
+      directory: '2026-10-astra-fullstack-9-system', runId: 'fullstack-9arm-astra-high-20261008-001', role: 'three-unfiltered-direct-speech-systems',
+      participantIds: LEGACY_SPEECH_IDS, expected: 1944, assessed: 1931, unresolved: 13,
+    }],
+    sourceRunIds: ['fullstack-9arm-current-20261107-001', 'fullstack-9arm-astra-high-20261008-001'],
+    participantIds: [...SELECTED_CASCADE_IDS, ...LEGACY_SPEECH_IDS],
+    directFailures: { 'gemini35-live-translate-two-voice': 8, 'qwen38-live-translate-two-voice': 0, 'soniox-translate-two-voice': 5 },
+    selection: {
+      participantIds: [...SELECTED_CASCADE_IDS, ...LEGACY_SPEECH_IDS], excludedParticipantIds: ['gemma26b-asr-qwen06'],
+      cascades: 'Eight complete November cascades, excluding the Qwen3-ASR 0.6B cascade.',
+      directSpeech: 'All saved October direct-speech cells, equivalent to Experiment 1 evidence; no CER or recognition filter.',
+      primaryComparison: 'Identical source-language cells with status-ok judgments for all eleven systems.',
+      availableComparison: COMPOSED_AVAILABLE_COMPARISON,
+    },
+    matrixDirect: LEGACY_MATRIX_DIRECT,
+  },
+  {
+    directory: '2026-12-astra-fullstack-12-system', runId: 'fullstack-12arm-publication-20261204',
+    expected: 7776, assessed: 7769, common: 641, historicalFailures: 7, unresolved: 7, benchmarkValid: false,
+    comparison: 'composed-fullstack', provenanceFile: 'assembly-provenance.json',
+    cascadeExpected: 5184, cascadeAssessed: 5184, directExpected: 2592, directAssessed: 2585,
+    sources: [CASCADE_SOURCE, {
+      directory: '2026-10-astra-fullstack-9-system', runId: 'fullstack-9arm-astra-high-20261008-001', role: 'two-unfiltered-direct-speech-systems',
+      participantIds: ['qwen38-live-translate-two-voice', 'soniox-translate-two-voice'], expected: 1296, assessed: 1291, unresolved: 5,
+    }, {
+      directory: '2026-12-astra-integrated-23-system', runId: 'unified-23arm-astra-high-20261204-001', role: 'two-unfiltered-gemini-live-systems',
+      participantIds: ['gemini35-live-translate-two-voice', GEMINI4_LIVE_ID], expected: 1296, assessed: 1294, unresolved: 2,
+    }],
+    sourceRunIds: ['fullstack-9arm-current-20261107-001', 'fullstack-9arm-astra-high-20261008-001', 'unified-23arm-astra-high-20261204-001'],
+    participantIds: [...SELECTED_CASCADE_IDS, 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'gemini35-live-translate-two-voice', GEMINI4_LIVE_ID],
+    directFailures: { 'gemini35-live-translate-two-voice': 0, 'qwen38-live-translate-two-voice': 0, 'soniox-translate-two-voice': 5, [GEMINI4_LIVE_ID]: 2 },
+    selection: {
+      participantIds: [...SELECTED_CASCADE_IDS, 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'gemini35-live-translate-two-voice', GEMINI4_LIVE_ID], excludedParticipantIds: ['gemma26b-asr-qwen06'],
+      cascades: 'Eight complete November cascades, excluding the Qwen3-ASR 0.6B cascade.',
+      directSpeech: 'All saved October Qwen and Soniox direct-speech cells, plus all saved December Gemini 3.5 and Gemini 4 Live cells from the 23-system Experiment 1 evidence; no CER or recognition filter. The October Gemini 3.5 Live collection is not used.',
+      primaryComparison: 'Identical source-language cells with status-ok judgments for all twelve systems.',
+      availableComparison: COMPOSED_AVAILABLE_COMPARISON,
+    },
+    matrixDirect: CURRENT_MATRIX_DIRECT,
+  },
+] as const;
 type ImportedExperiment = typeof SAVED_EXPERIMENTS[number];
-type Experiment = ImportedExperiment | typeof CURRENT_FULLSTACK_EXPERIMENT;
+type ComposedExperiment = typeof COMPOSED_EXPERIMENTS[number];
+type Experiment = ImportedExperiment | ComposedExperiment;
 type ArtifactContents = ReadonlyMap<string, string | Buffer>;
 type JsonObject = Record<string, unknown>;
 interface Participant extends JsonObject {
@@ -179,11 +262,11 @@ interface SavedExperimentInputs {
   translationByKey: Map<string, Translation>; judgeByKey: Map<string, NormalizedJudgeRecord>;
   unresolved: CellRecord[]; translationMetrics: Metric[]; judgeMetrics: Metric[];
 }
-interface FileMapping {
+export interface FileMapping {
   source: string; local: string; sourceSha256: string; localSha256: string; sourceBytes: number; localBytes: number;
   transformation: 'byte-identical' | 'sanitized-json' | 'sanitized-jsonl';
 }
-interface Provenance {
+export interface Provenance {
   schemaVersion: number; runId: string; mode: string; files: FileMapping[]; exclusions: string[]; limitations: string[];
 }
 interface AsrInputTurn {
@@ -255,21 +338,21 @@ export function computeTrimmedCodepointCer(reference: string, transcript: string
   return distances[recognized.length] / expected.length;
 }
 
-const jsonText = (value: unknown): string => `${JSON.stringify(value, null, 2)}\n`;
-const jsonlText = (rows: readonly unknown[]): string => rows.length ? `${rows.map((row) => JSON.stringify(row)).join('\n')}\n` : '';
-const sha256 = (value: string | Buffer): string => createHash('sha256').update(value).digest('hex');
+export const jsonText = (value: unknown): string => `${JSON.stringify(value, null, 2)}\n`;
+export const jsonlText = (rows: readonly unknown[]): string => rows.length ? `${rows.map((row) => JSON.stringify(row)).join('\n')}\n` : '';
+export const sha256 = (value: string | Buffer): string => createHash('sha256').update(value).digest('hex');
 const slash = (value: string): string => value.replaceAll('\\', '/');
-const readJson = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, '')) as T;
-const readRows = <T>(file: string): T[] => readFileSync(file, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line) as T);
+export const readJson = <T>(file: string): T => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, '')) as T;
+export const readRows = <T>(file: string): T[] => readFileSync(file, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line) as T);
 
-function writeChanged(file: string, contents: string | Buffer): void {
+export function writeChanged(file: string, contents: string | Buffer): void {
   const bytes = typeof contents === 'string' ? Buffer.from(contents, 'utf8') : contents;
   if (existsSync(file) && readFileSync(file).equals(bytes)) return;
   mkdirSync(path.dirname(file), { recursive: true });
   writeFileSync(file, bytes);
 }
 
-function inside(root: string, relative: string): string {
+export function inside(root: string, relative: string): string {
   assert(!relative.includes('\\') && !path.isAbsolute(relative), `Not a relative public path: ${relative}`);
   const resolved = path.resolve(root, relative);
   const remainder = path.relative(root, resolved);
@@ -296,7 +379,7 @@ function sanitize(value: unknown): unknown {
   return value;
 }
 
-function copyEvidence(sourceRoot: string, experimentRoot: string, source: string, local: string, files: FileMapping[]): void {
+export function copyEvidence(sourceRoot: string, experimentRoot: string, source: string, local: string, files: FileMapping[]): void {
   const bytes = readFileSync(inside(sourceRoot, source));
   let localBytes = bytes;
   let transformation: FileMapping['transformation'] = 'byte-identical';
@@ -365,11 +448,7 @@ export function importSavedExperiments(projectRoot: string, sourceRoot: string):
       exclusions: ['Provider raw payloads and translation-provider-details.jsonl', 'Console logs, launch scripts, OAuth/credentials, local server URLs and project/region identifiers', 'Source harness and model/ASR/TTS binaries or audio waveforms'],
       limitations: ['Exact source bytes are retained except explicitly mapped sanitized JSON/JSONL. Original source hashes for transformed files cannot be independently reconstructed without the private source; local hashes remain verifiable.', 'Source input-fingerprint/lineage hashes are historical claims, not a claim that every upstream run is bundled.', 'Rebuild recomputes saved MQM summaries/intersections, not translation, model judgment, ASR inference, or fresh end-to-end latency.', ...(experiment.comparison === 'speech-input' ? ['Source run-status.totalExpected=5819 is a legacy available-translation counter. The independently enumerated full grid is 5832, corroborated by preparation.expectedCells and fullstack-comparison.status.expectedSlots.', 'Source verification.json is a historical pre-flight check (liveRunNotYetStarted), not final completion. completion.json records benchmark/report exit codes; final imported normalized judgments and reports establish observed coverage.', 'The three direct-speech systems reuse the same saved translations and Astra judgments as the integrated experiment; they are not independent replications.'] : [])],
     };
-    if (experiment.comparison === 'integrated' && experiment.current) provenance.limitations.push(
-      'The 15 systems of the preserved October snapshot (unified-15arm-astra-high-20261017-001) are carried without rejudging; seven text systems are appended from separate translation-only runs plus Astra high rejudge-from-run judgments.',
-      'Eighteen judgments of the November additions first exhausted three attempts on HTTP 429 rate limits and were re-requested with --resume; every final judgment is status ok. Those transient rows stay in the private source runs and are listed in evidence/assembly-provenance.json (resolvedJudgeFailureHistoryOmitted), not in evidence/judge-failures.jsonl.',
-      'Speech CER inputs are carried from the 15-system snapshot with only the run identity retargeted; the three direct-speech translations and judgments are identical to that snapshot.',
-    );
+    if ('importLimitations' in experiment) provenance.limitations.push(...experiment.importLimitations);
     if (experiment.comparison === 'all-cascades') provenance.limitations.push(
       'Six historical cascades retain 3888 saved Astra scores without rejudging; the old judge audit was skipped at the user request. Only the three added arms have 1944 new translations/judgments.',
       'Saved Fun Q8_0 and Gemini transcript inputs and runtime/model provenance are bundled; raw ASR/provider payloads, binaries and audio are excluded. Gemini recognition is a reused September snapshot, not a new cloud ASR run.',
@@ -474,9 +553,7 @@ function validateInputs(root: string, experiment: Experiment, artifacts?: Artifa
     uniqueRows(failures, 'assembled translation failures');
     assert.equal(translations.filter((row) => !SPEECH_IDS[row.participant_id]).length, experiment.cascadeAssessed);
     assert.equal(translations.filter((row) => SPEECH_IDS[row.participant_id]).length, experiment.directAssessed);
-    assert.deepEqual(Object.fromEntries(Object.keys(SPEECH_IDS).map((id) => [id, failures.filter((row) => row.participant_id === id).length])), {
-      'gemini35-live-translate-two-voice': 8, 'qwen38-live-translate-two-voice': 0, 'soniox-translate-two-voice': 5,
-    });
+    assert.deepEqual(Object.fromEntries(Object.keys(experiment.directFailures).map((id) => [id, failures.filter((row) => row.participant_id === id).length])), experiment.directFailures);
     for (const row of [...translations, ...judges, ...raw, ...failures]) {
       assert.equal(row.run_id, experiment.runId);
       assert('extraction_lineage' in row && row.extraction_lineage, `Missing publication extraction lineage: ${row.stable_key}`);
@@ -747,14 +824,14 @@ function selectPrimarySpeechCells(root: string, experiment: Experiment, data: Sa
   assert.equal(report.datasetFingerprintSha256, DATASET_SHA256);
   assert.equal(report.judge.modelId, JUDGE_MODEL);
   assert.equal(report.judge.backend, 'codex-oauth');
-  assert.deepEqual(new Set(report.participants.map((participant) => participant.participantId)), new Set(Object.keys(SPEECH_IDS)));
-  assert.equal(report.participants.length, 3);
+  const speechPrimary = integratedPrimary(experiment).speech;
+  assert.deepEqual(report.participants.map((participant) => participant.participantId), [...speechPrimary.ids]);
   const exported = uniqueRows(readRows<SelectedAudioCell>(path.join(root, 'evidence/source-reports', CURRENT_CER_INPUTS[1])), 'source selected CER export');
-  assert.equal(exported.size, 867);
+  assert.equal(exported.size, speechPrimary.exportRows);
   const samples = new Map(data.dataset.map((sample) => [sample.sampleId, sample]));
   const unresolved = new Set(data.unresolved.map((row) => row.stable_key));
   const selected = new Map<string, SelectedAudioCell>();
-  const expectedCounts: Record<string, number> = { 'gemini35-live-translate-two-voice': 224, 'qwen38-live-translate-two-voice': 286, 'soniox-translate-two-voice': 357 };
+  const expectedCounts: Record<string, number> = speechPrimary.counts;
   for (const participant of report.participants) {
     const expectedKeys = new Set(data.dataset.flatMap((sample) => LANGUAGE_CODES.map((language) => `${experiment.runId}::${sample.sampleId}::${language}::${participant.participantId}`)));
     assert.equal(participant.cells.length, 648);
@@ -798,7 +875,7 @@ function selectPrimarySpeechCells(root: string, experiment: Experiment, data: Sa
     assert.equal(count, participant.currentCleanLe5Inclusive.judgedOkCells);
     assert.equal(totalPenalty / count, participant.currentCleanLe5Inclusive.meanPenalty);
   }
-  assert.deepEqual(new Set(selected.keys()), new Set(exported.keys()), 'Full-grid selection must equal the complete 867-row source export');
+  assert.deepEqual(new Set(selected.keys()), new Set(exported.keys()), `Full-grid selection must equal the complete ${speechPrimary.exportRows}-row source export`);
   return selected;
 }
 
@@ -809,7 +886,7 @@ function integratedPrimary(experiment: Experiment) {
 
 function buildIntegratedPrimary(root: string, experiment: Experiment, data: SavedExperimentInputs, common: CommonCellLeaderboardRow[], available: CommonCellLeaderboardRow[], commonKeys: string[]) {
   const config = integratedPrimary(experiment);
-  const useAvailable = config === INTEGRATED_PRIMARY.available;
+  const useAvailable = config.textCondition === TEXT_AVAILABLE_CONDITION;
   const speech = selectPrimarySpeechCells(root, experiment, data);
   const commonSet = new Set(commonKeys);
   const selectedJudges = data.judges.filter((judge) => SPEECH_IDS[judge.participant_id]
@@ -893,12 +970,12 @@ function buildOutputs(root: string, experiment: Experiment, artifacts?: Artifact
   emit('run-status.json', { benchmarkValid: experiment.benchmarkValid, totalExpected: experiment.expected, ...publicationIdentity, ...(experiment.comparison === 'composed-fullstack' ? { runId: experiment.runId, judgeFailureCount: 0, unjudgedTranslationCount: 0, unjudgedParticipantIds: [], cascadeAssessedCells: experiment.cascadeAssessed, directSpeechAssessedCells: experiment.directAssessed } : { sourceStatusTotalExpectedScope: experiment.sourceStatusExpected === experiment.expected ? 'Full participant grid' : 'Legacy available-translation counter, not the full participant grid; preparation.expectedCells and fullstack-comparison.status.expectedSlots corroborate the full grid' }), totalTranslations: data.translations.length, totalNormalized: judges.length, translationFailureHistoricalCount: experiment.historicalFailures, translationFailureUnresolvedCount: data.unresolved.length, commonCellCount: common.commonCellCount, newApiCallCount: 0, newApiSpendUsd: 0 });
   emit('metric-capture-summary.json', { scope: 'Historical captured per-request translation/judge latency only; not fresh end-to-end/ASR/TTS latency or a controlled speed comparison. Missing metric rows remain missing.', quantiles: 'nearest-rank', translation: metricCapture(data.translationMetrics, experiment.participantIds), judge: metricCapture(data.judgeMetrics, experiment.participantIds) });
   const chart = (rows: typeof common.overall, subtitle: string, title: string, annotations?: RenderColumnLeaderboardChartOptions['annotations']) => `${renderColumnLeaderboardChartSvg({ rows, title, subtitle, annotations, judgeLabel: 'GPT-6 Astra · high effort · compact context-v2 MQM' })}\n`;
-  const currentIntegrated = experiment.comparison === 'integrated' && experiment.current;
+  const panelIntegrated = experiment.comparison === 'integrated' && experiment.figure === 'panel';
   const composed = experiment.comparison === 'composed-fullstack';
-  outputs.set('assets/leaderboard.svg', currentIntegrated && primary
+  outputs.set('assets/leaderboard.svg', panelIntegrated && primary
     ? panelFigure(primary.overall, `Experiment 1 — ${manifest.participants.length} translation systems`, 'Mean MQM penalty, lower is better · text: all valid cells · speech: current-utterance CER ≤ 5% cells', 'Direct speech (CER ≤ 5% cells)')
     : composed
-      ? matrixFigure(common.overall, 'Experiment 2 — speech-input translation', `Mean MQM penalty on ${common.commonCellCount} matched cells, lower is better`)
+      ? matrixFigure(common.overall, 'Experiment 2 — speech-input translation', `Mean MQM penalty on ${common.commonCellCount} matched cells, lower is better`, experiment.matrixDirect)
       : primary
     ? chart(primary.overall, `${integratedPrimary(experiment).textSubtitle} · Speech: own current-CER ≤ 5% subsets · Mixed denominators, not matched`, 'Experiment 1: mixed-denominator MQM penalty (lower is better)', Object.fromEntries(primary.overall.map((row) => [row.participant_id, SPEECH_IDS[row.participant_id] ? `CER ≤ 5% · n=${row.samples}` : `n=${row.samples}`])))
     : chart(common.overall, `${common.commonCellCount} identical source-language cells per system · Saved MQM penalty · Lower is better`, experiment.comparison === 'all-cascades' ? 'Nine ASR-then-translation cascades (no direct translators)' : 'Nine speech-input systems (6 cascades + 3 direct)'));
@@ -906,17 +983,17 @@ function buildOutputs(root: string, experiment: Experiment, artifacts?: Artifact
   const maxAvailable = Math.max(...available.map((row) => row.samples));
   const availableCoverage = minAvailable === maxAvailable ? `${minAvailable}` : `${minAvailable}–${maxAvailable}`;
   const unequalCoverage = minAvailable === maxAvailable ? '' : ' · Unequal coverage';
-  outputs.set('reports/leaderboard.available.svg', currentIntegrated
+  outputs.set('reports/leaderboard.available.svg', panelIntegrated
     ? panelFigure(available, 'Experiment 1 — all valid cells (audit)', 'Mean MQM penalty, lower is better · no CER condition', 'Direct speech (all valid cells)')
     : composed
-      ? matrixFigure(available, 'Experiment 2 — all valid cells (audit)', 'Mean MQM penalty on each system\'s own valid cells, lower is better')
+      ? matrixFigure(available, 'Experiment 2 — all valid cells (audit)', 'Mean MQM penalty on each system\'s own valid cells, lower is better', experiment.matrixDirect)
       : chart(available, `${availableCoverage} available cells per system${unequalCoverage} · Lower is better`, experiment.comparison === 'integrated' ? 'Unfiltered available-cell MQM penalty (audit only)' : 'Available-cell MQM penalty (coverage diagnostic)'));
   if (experiment.comparison === 'integrated') {
     const textParticipants = participants.filter((participant) => !SPEECH_IDS[participant.participantId]);
     const text = buildCommonCellReports(judges, textParticipants, LANGUAGE_CODES);
     emit('text-only/summary-overall.penalty.common-cell.json', text.overall);
     emit('text-only/ranking-summary.json', { scope: `${textParticipants.length} text systems only; mixed participant prompt conditions remain`, commonCellCount: text.commonCellCount, ranking: rank(text.overall) });
-    outputs.set('reports/text-only/leaderboard.common-cell.svg', experiment.current
+    outputs.set('reports/text-only/leaderboard.common-cell.svg', panelIntegrated
       ? panelFigure(text.overall, `Text systems — ${text.commonCellCount} shared cells (audit)`, 'Mean MQM penalty, lower is better', 'Direct speech')
       : chart(text.overall, `${text.commonCellCount} shared text-system source-language cells · Mixed prompts · Lower is better`, `Text-only ${textParticipants.length}-system comparison (audit only)`));
   }
@@ -966,7 +1043,8 @@ function verifyMappings(root: string, experiment: ImportedExperiment): void {
 }
 
 function sharedDirectObservationOutput(projectRoot: string): [string, string] {
-  const integrated = SAVED_EXPERIMENTS.find((experiment) => experiment.comparison === 'integrated' && experiment.current)!;
+  // Fixed pair: the 22-system snapshot and the October speech-input snapshot share the same October direct-speech observations.
+  const integrated = SAVED_EXPERIMENTS.find((experiment) => experiment.directory === '2026-11-astra-integrated-22-system')!;
   const speech = SAVED_EXPERIMENTS.find((experiment) => experiment.comparison === 'speech-input')!;
   const identityFields: Record<string, true> = { stable_key: true, run_id: true, source_run_id: true, source_stable_key: true, preparation_source_run_id: true, preparation_source_stable_key: true, preparation_original_lineage: true };
   const expectedCounts: Record<string, number> = { 'gemini35-live-translate-two-voice': 640, 'qwen38-live-translate-two-voice': 648, 'soniox-translate-two-voice': 643 };
@@ -979,18 +1057,16 @@ function sharedDirectObservationOutput(projectRoot: string): [string, string] {
       assert(other, `Missing shared direct observation: ${name}/${key}`);
       assert.deepEqual(Object.fromEntries(Object.entries(other).filter(([field]) => !identityFields[field])), Object.fromEntries(Object.entries(row).filter(([field]) => !identityFields[field])), `Shared saved payload differs: ${name}/${key}`);
     }
-    const byParticipant = Object.fromEntries(Object.keys(SPEECH_IDS).map((id) => [id, [...left.values()].filter((row) => row.participant_id === id).length]));
+    const byParticipant = Object.fromEntries(LEGACY_SPEECH_IDS.map((id) => [id, [...left.values()].filter((row) => row.participant_id === id).length]));
     assert.deepEqual(byParticipant, expectedCounts, `Shared direct coverage: ${name}`);
     return { artifact: name, equivalentRows: left.size, byParticipant };
   });
   return [`experiments/${speech.directory}/reports/shared-direct-observations.json`, jsonText({ schemaVersion: 1, runIds: [integrated.runId, speech.runId], scope: 'The same saved direct-speech observations are reused across experiments, not independently replicated. Payload equality excludes only publication run identity and preparation lineage; original lineage is retained in imported evidence.', ignoredFields: Object.keys(identityFields), artifacts, independentReplication: false, newProviderCalls: 0 })];
 }
 
-function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string | Buffer> {
-  const experiment = CURRENT_FULLSTACK_EXPERIMENT;
+function buildComposedOutputs(projectRoot: string, experiment: ComposedExperiment): Map<string, string | Buffer> {
   const root = path.join(projectRoot, 'experiments', experiment.directory);
   const outputs = new Map<string, string | Buffer>();
-  const sources = [experiment.sourceDirectories.cascades, experiment.sourceDirectories.directSpeech];
   const sourceRuns: JsonObject[] = [];
   const artifacts = new Map(CORE_ARTIFACTS.map((name) => [name, [] as Array<JsonObject & { stable_key: string }>]));
   const participants: Participant[] = [];
@@ -1000,9 +1076,11 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
     if (previous !== undefined) assert((typeof previous === 'string' ? Buffer.from(previous, 'utf8') : previous).equals(bytes), `Different source input identities: ${relative}`);
     else outputs.set(relative, bytes);
   };
-  for (const [sourceIndex, directory] of sources.entries()) {
+  for (const [sourceIndex, source] of experiment.sources.entries()) {
+    const directory = source.directory;
     const sourceExperiment = SAVED_EXPERIMENTS.find((entry) => entry.directory === directory);
     assert(sourceExperiment, `Missing imported source configuration: ${directory}`);
+    assert.equal(sourceExperiment.runId, source.runId);
     assert.equal(sourceExperiment.runId, experiment.sourceRunIds[sourceIndex]);
     const sourceDirectory = `experiments/${directory}`;
     const sourceRoot = inside(projectRoot, sourceDirectory);
@@ -1033,7 +1111,7 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
         assert.deepEqual(manifest[field], referenceManifest[field], `Assembly source identity differs: ${field}`);
       }
     } else referenceManifest = manifest;
-    const selectedIds = experiment.participantIds.filter((id) => sourceIndex === 0 ? !SPEECH_IDS[id] : SPEECH_IDS[id]);
+    const selectedIds: string[] = experiment.participantIds.filter((id) => (source.participantIds as readonly string[]).includes(id));
     const selected = manifest.participants.filter((participant) => selectedIds.includes(participant.participantId));
     assert.deepEqual(selected.map((participant) => participant.participantId), selectedIds);
     participants.push(...selected);
@@ -1045,12 +1123,24 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
     const promptNames = new Set([manifest.promptVersion, ...selected.flatMap((participant) => participant.promptFile ? [slash(participant.promptFile).split('/').at(-1)!] : [])]);
     for (const name of [...promptNames].sort()) retainInput(`inputs/prompts/${name}`, readSource(`inputs/prompts/${name}`));
     const selectedCounts: Record<string, number> = {};
+    let omittedFailureHistoryRows = 0;
     for (const name of CORE_ARTIFACTS) {
       const relative = `evidence/${name}`;
       const bytes = readSource(relative);
       const mapping = imported.files.find((entry) => entry.local === relative)!;
       const rows = bytes.toString('utf8').replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean).map((line) => JSON.parse(line) as JsonObject & { stable_key: string });
-      const chosen = rows.filter((row) => selectedIds.includes(row.stable_key.split('::')[3]));
+      let chosen = rows.filter((row) => selectedIds.includes(row.stable_key.split('::')[3]));
+      // A failure history may hold several attempts per unresolved cell; the composition keeps the latest row per cell.
+      if (name === 'translation-failures.jsonl') {
+        const latest = new Map<string, JsonObject & { stable_key: string }>();
+        for (const row of chosen) {
+          const previous = latest.get(row.stable_key);
+          if (!previous || String(previous.recorded_at) <= String(row.recorded_at)) latest.set(row.stable_key, row);
+        }
+        const omitted = chosen.length - latest.size;
+        chosen = chosen.filter((row) => latest.get(row.stable_key) === row);
+        if (omitted > 0) omittedFailureHistoryRows = omitted;
+      }
       selectedCounts[name] = chosen.length;
       for (const row of chosen) {
         const [runId, sourceId, language, participantId, extra] = row.stable_key.split('::');
@@ -1074,14 +1164,16 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
         });
       }
     }
-    const assessed = sourceIndex === 0 ? experiment.cascadeAssessed : experiment.directAssessed;
+    const assessed = source.assessed;
     for (const name of ['translations.jsonl', 'judge-normalized.jsonl', 'judge-raw.jsonl', 'judge-metrics.jsonl']) assert.equal(selectedCounts[name], assessed, `Selected source coverage: ${directory}/${name}`);
-    assert.equal(selectedCounts['translation-failures.jsonl'], sourceIndex === 0 ? 0 : experiment.unresolved);
+    assert.equal(selectedCounts['translation-failures.jsonl'], source.unresolved);
     assert.equal(selectedCounts['judge-failures.jsonl'], 0);
     sourceRuns.push({
-      runId: sourceExperiment.runId, directory: sourceDirectory, role: sourceIndex === 0 ? 'eight-selected-cascades' : 'three-unfiltered-direct-speech-systems',
-      selectedParticipantIds: selectedIds, expectedCells: sourceIndex === 0 ? experiment.cascadeExpected : experiment.directExpected,
-      assessedCells: assessed, selectedArtifactRows: selectedCounts, files: pinnedFiles.sort((a, b) => String(a.path).localeCompare(String(b.path))),
+      runId: sourceExperiment.runId, directory: sourceDirectory, role: source.role,
+      selectedParticipantIds: selectedIds, expectedCells: source.expected,
+      assessedCells: assessed, selectedArtifactRows: selectedCounts,
+      ...(omittedFailureHistoryRows > 0 ? { omittedEarlierFailureHistoryRows: omittedFailureHistoryRows } : {}),
+      files: pinnedFiles.sort((a, b) => String(a.path).localeCompare(String(b.path))),
     });
   }
   assert(referenceManifest);
@@ -1103,22 +1195,18 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
     outputs.set(`evidence/${name}`, jsonlText(rows));
   }
   for (const [relative, contents] of buildOutputs(root, experiment, outputs)) outputs.set(relative, contents);
-  for (const [relative, contents] of outputs) assert(!contents.toString().includes('gemma26b-asr-qwen06'), `Excluded participant in current artifact: ${relative}`);
+  for (const excluded of experiment.selection.excludedParticipantIds) {
+    for (const [relative, contents] of outputs) assert(!contents.toString().includes(excluded), `Excluded participant in current artifact: ${relative}`);
+  }
   outputs.set('assembly-provenance.json', jsonText({
     schemaVersion: 1, runId: experiment.runId, mode: 'offline-bundled-evidence-composition',
     publicationOwnedIdentity: true, upstreamCollectionRun: false, independentReplication: false,
     datasetSha256: DATASET_SHA256, judge: { backend: 'codex-oauth', model: JUDGE_MODEL, reasoningEffort: 'high', promptSetId: JUDGE_PROMPT },
-    selection: {
-      participantIds: experiment.participantIds, excludedParticipantIds: ['gemma26b-asr-qwen06'],
-      cascades: 'Eight complete November cascades, excluding the Qwen3-ASR 0.6B cascade.',
-      directSpeech: 'All saved October direct-speech cells, equivalent to Experiment 1 evidence; no CER or recognition filter.',
-      primaryComparison: 'Identical source-language cells with status-ok judgments for all eleven systems.',
-      availableComparison: 'Every saved status-ok judgment for each selected participant, retaining unequal direct-speech coverage.',
-    },
+    selection: experiment.selection,
     expectedCells: experiment.expected, assessedCells: experiment.assessed, commonCells: experiment.common,
     cascadeAssessedCells: experiment.cascadeAssessed, directSpeechAssessedCells: experiment.directAssessed,
     unresolvedTranslationFailures: experiment.unresolved,
-    translationFailuresByParticipant: { 'gemini35-live-translate-two-voice': 8, 'soniox-translate-two-voice': 5 },
+    translationFailuresByParticipant: Object.fromEntries(Object.entries(experiment.directFailures).filter(([, count]) => count > 0)),
     judgeFailures: 0, unjudgedSuccessfulTranslations: 0, benchmarkValid: experiment.benchmarkValid,
     newProviderCalls: 0, newTranslationCalls: 0, newJudgeCalls: 0, newAsrCalls: 0, newApiSpendUsd: 0,
     sourceRuns,
@@ -1134,8 +1222,8 @@ function buildCurrentFullstackOutputs(projectRoot: string): Map<string, string |
   return outputs;
 }
 
-function verifyCurrentFullstackInventory(root: string, outputs: ArtifactContents): void {
-  assert(!existsSync(path.join(root, 'import-provenance.json')), 'Current composition is not an imported upstream run');
+function verifyComposedInventory(root: string, outputs: ArtifactContents): void {
+  assert(!existsSync(path.join(root, 'import-provenance.json')), 'A composition is not an imported upstream run');
   const visit = (relative: string): void => {
     const absolute = inside(root, relative);
     if (!existsSync(absolute)) return;
@@ -1159,10 +1247,12 @@ export function rebuildSavedExperiments(projectRoot: string): void {
   }
   const [relative, contents] = sharedDirectObservationOutput(projectRoot);
   writeChanged(inside(projectRoot, relative), contents);
-  const currentRoot = path.join(projectRoot, 'experiments', CURRENT_FULLSTACK_EXPERIMENT.directory);
-  const current = buildCurrentFullstackOutputs(projectRoot);
-  verifyCurrentFullstackInventory(currentRoot, current);
-  for (const [name, bytes] of current) writeChanged(inside(currentRoot, name), bytes);
+  for (const experiment of COMPOSED_EXPERIMENTS) {
+    const composedRoot = path.join(projectRoot, 'experiments', experiment.directory);
+    const composed = buildComposedOutputs(projectRoot, experiment);
+    verifyComposedInventory(composedRoot, composed);
+    for (const [name, bytes] of composed) writeChanged(inside(composedRoot, name), bytes);
+  }
 }
 
 export function verifySavedExperiments(projectRoot: string): void {
@@ -1173,11 +1263,13 @@ export function verifySavedExperiments(projectRoot: string): void {
   }
   const [relative, expected] = sharedDirectObservationOutput(projectRoot);
   assert.equal(readFileSync(inside(projectRoot, relative), 'utf8'), expected, `Shared direct observation report changed (run experiments:rebuild): ${relative}`);
-  const currentRoot = path.join(projectRoot, 'experiments', CURRENT_FULLSTACK_EXPERIMENT.directory);
-  const current = buildCurrentFullstackOutputs(projectRoot);
-  verifyCurrentFullstackInventory(currentRoot, current);
-  for (const [name, contents] of current) {
-    const bytes = typeof contents === 'string' ? Buffer.from(contents, 'utf8') : contents;
-    assert(readFileSync(inside(currentRoot, name)).equals(bytes), `Composed publication artifact changed (run experiments:rebuild): ${CURRENT_FULLSTACK_EXPERIMENT.directory}/${name}`);
+  for (const experiment of COMPOSED_EXPERIMENTS) {
+    const composedRoot = path.join(projectRoot, 'experiments', experiment.directory);
+    const composed = buildComposedOutputs(projectRoot, experiment);
+    verifyComposedInventory(composedRoot, composed);
+    for (const [name, contents] of composed) {
+      const bytes = typeof contents === 'string' ? Buffer.from(contents, 'utf8') : contents;
+      assert(readFileSync(inside(composedRoot, name)).equals(bytes), `Composed publication artifact changed (run experiments:rebuild): ${experiment.directory}/${name}`);
+    }
   }
 }

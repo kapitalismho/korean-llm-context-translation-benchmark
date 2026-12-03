@@ -110,7 +110,7 @@ export function renderAsrMtMatrixSvg(options: MatrixOptions): string {
   const x0 = 220;
   const cellWidth = 150;
   const rowHeight = 46;
-  const width = x0 + cellWidth * options.columns.length + 24;
+  const width = x0 + cellWidth * Math.max(options.columns.length, options.extra.length) + 24;
   const bucket = (value: number): number => Math.min(SEQUENTIAL.length - 1, Math.floor((SEQUENTIAL.length * Math.min(value, options.scaleMax - 1e-9)) / options.scaleMax));
   const cell = (x: number, y: number, value: number | null): string => {
     if (value === null) return `<rect x="${x + 1}" y="${y + 1}" width="${cellWidth - 2}" height="${rowHeight - 2}" rx="4" fill="none" class="empty" stroke-dasharray="4 3"/>`;

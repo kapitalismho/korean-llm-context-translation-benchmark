@@ -1,0 +1,86 @@
+{
+  "gpt6luna-none-asr-gemini35": {
+    "used_correctly": 401,
+    "missed_required_context": 18,
+    "ignored_irrelevant_context": 218,
+    "misused_context": 10,
+    "unclear": 1
+  },
+  "gemma26b-asr-qwen17": {
+    "used_correctly": 394,
+    "missed_required_context": 25,
+    "ignored_irrelevant_context": 208,
+    "misused_context": 18,
+    "unclear": 3
+  },
+  "gemma26b-asr-gemini35": {
+    "used_correctly": 380,
+    "missed_required_context": 29,
+    "ignored_irrelevant_context": 221,
+    "misused_context": 18,
+    "unclear": 0
+  },
+  "gemma-asr-soniox-pure-stt-v5": {
+    "used_correctly": 389,
+    "missed_required_context": 20,
+    "ignored_irrelevant_context": 214,
+    "misused_context": 24,
+    "unclear": 1
+  },
+  "luna-asr-soniox-pure-stt-v5": {
+    "used_correctly": 407,
+    "missed_required_context": 14,
+    "ignored_irrelevant_context": 203,
+    "misused_context": 23,
+    "unclear": 1
+  },
+  "gemma26b-asr-funmlt-q8-current": {
+    "used_correctly": 384,
+    "missed_required_context": 31,
+    "ignored_irrelevant_context": 211,
+    "misused_context": 22,
+    "unclear": 0
+  },
+  "index35b-asr-funmlt-q8-current": {
+    "used_correctly": 355,
+    "missed_required_context": 41,
+    "ignored_irrelevant_context": 212,
+    "misused_context": 40,
+    "unclear": 0
+  },
+  "index35b-asr-gemini35": {
+    "used_correctly": 359,
+    "missed_required_context": 40,
+    "ignored_irrelevant_context": 216,
+    "misused_context": 32,
+    "unclear": 1
+  },
+  "qwen38-live-translate-two-voice": {
+    "used_correctly": 360,
+    "missed_required_context": 34,
+    "ignored_irrelevant_context": 218,
+    "misused_context": 34,
+    "unclear": 2
+  },
+  "soniox-translate-two-voice": {
+    "used_correctly": 257,
+    "missed_required_context": 101,
+    "ignored_irrelevant_context": 251,
+    "misused_context": 19,
+    "unclear": 15
+  },
+  "gemini35-live-translate-two-voice": {
+    "used_correctly": 269,
+    "missed_required_context": 81,
+    "ignored_irrelevant_context": 263,
+    "misused_context": 29,
+    "unclear": 6
+  },
+  "gemini4-live-translate-two-voice": {
+    "used_correctly": 307,
+    "missed_required_context": 77,
+    "ignored_irrelevant_context": 238,
+    "misused_context": 19,
+    "unclear": 5
+  }
+}

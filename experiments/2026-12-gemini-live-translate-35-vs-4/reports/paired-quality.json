@@ -1,0 +1,211 @@
+{
+  "studyId": "gemini-live-35-vs-4-study-20261204",
+  "judge": "gpt-6-astra-effort-high",
+  "metric": "Saved MQM total penalty (minor 1, major 5, critical 25); lower is better.",
+  "sources": {
+    "snapshot": {
+      "directory": "2026-12-astra-integrated-23-system",
+      "runId": "unified-23arm-astra-high-20261204-001"
+    },
+    "pinnedFiles": [
+      {
+        "path": "experiments/2026-12-astra-integrated-23-system/inputs/runtime.json",
+        "sha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+        "bytes": 189052
+      },
+      {
+        "path": "experiments/2026-12-astra-integrated-23-system/evidence/judge-normalized.jsonl",
+        "sha256": "62cb102cbaf0200177709ce09a375ac4be5f0e787960b038abd5f7aa7bdaded7",
+        "bytes": 13601961
+      },
+      {
+        "path": "experiments/2026-12-astra-integrated-23-system/evidence/source-reports/audio-current-cer-le5-astra-high.json",
+        "sha256": "7d252e63c6d5897b4eb6945b2b1edbcce6fbbd6c6684331b3f40dd1b2e21cd8f",
+        "bytes": 1780746
+      },
+      {
+        "path": "experiments/2026-12-astra-integrated-23-system/evidence/assembly-provenance.json",
+        "sha256": "a49f6da829af2e9de9282975b8d5f43230d8ece4c25aea46a52b5bfac6e866b6",
+        "bytes": 17969
+      }
+    ]
+  },
+  "allValidCells": {
+    "gemini35-live-translate-two-voice": {
+      "cells": 648,
+      "meanPenalty": 3.544753086419753,
+      "withEmptyTranslationsScored": {
+        "cells": 648,
+        "meanPenalty": 3.544753086419753
+      }
+    },
+    "gemini4-live-translate-two-voice": {
+      "cells": 646,
+      "meanPenalty": 2.1331269349845203,
+      "withEmptyTranslationsScored": {
+        "cells": 648,
+        "meanPenalty": 2.2037037037037037
+      }
+    }
+  },
+  "matchedAllCells": {
+    "pairedCells": 646,
+    "meanPenalty": {
+      "gemini35-live-translate-two-voice": 3.544891640866873,
+      "gemini4-live-translate-two-voice": 2.1331269349845203
+    },
+    "meanDifferenceGemini4MinusGemini35": -1.411764705882353,
+    "bootstrap95": [
+      -1.6919504643962848,
+      -1.1362229102167183
+    ],
+    "gemini4Better": 330,
+    "gemini4Worse": 110,
+    "tied": 206,
+    "byLanguage": {
+      "en": {
+        "pairedCells": 216,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 4.425925925925926,
+          "gemini4-live-translate-two-voice": 2.9444444444444446
+        }
+      },
+      "ja": {
+        "pairedCells": 214,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 2.677570093457944,
+          "gemini4-live-translate-two-voice": 1.5093457943925233
+        }
+      },
+      "zh-Hans": {
+        "pairedCells": 216,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 3.5231481481481484,
+          "gemini4-live-translate-two-voice": 1.9398148148148149
+        }
+      }
+    }
+  },
+  "matchedBothCurrentCerLe5": {
+    "cerMethod": "Trim-only Unicode-codepoint Levenshtein, as Experiment 1.",
+    "pairedCells": 225,
+    "meanPenalty": {
+      "gemini35-live-translate-two-voice": 2.24,
+      "gemini4-live-translate-two-voice": 1.5377777777777777
+    },
+    "meanDifferenceGemini4MinusGemini35": -0.7022222222222222,
+    "bootstrap95": [
+      -1.0933333333333333,
+      -0.30666666666666664
+    ],
+    "gemini4Better": 85,
+    "gemini4Worse": 40,
+    "tied": 100,
+    "byLanguage": {
+      "en": {
+        "pairedCells": 74,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 3.364864864864865,
+          "gemini4-live-translate-two-voice": 2.5
+        }
+      },
+      "ja": {
+        "pairedCells": 74,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 1.0135135135135136,
+          "gemini4-live-translate-two-voice": 0.6081081081081081
+        }
+      },
+      "zh-Hans": {
+        "pairedCells": 77,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 2.3376623376623376,
+          "gemini4-live-translate-two-voice": 1.5064935064935066
+        }
+      }
+    }
+  },
+  "matchedBothNormalizedCurrentCerLe5": {
+    "cerMethod": "Diagnostic: NFC, Unicode whitespace and punctuation removed before the same Levenshtein.",
+    "pairedCells": 378,
+    "meanPenalty": {
+      "gemini35-live-translate-two-voice": 2.5952380952380953,
+      "gemini4-live-translate-two-voice": 1.58994708994709
+    },
+    "meanDifferenceGemini4MinusGemini35": -1.0052910052910053,
+    "bootstrap95": [
+      -1.3253968253968254,
+      -0.6904761904761905
+    ],
+    "gemini4Better": 161,
+    "gemini4Worse": 58,
+    "tied": 159,
+    "byLanguage": {
+      "en": {
+        "pairedCells": 127,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 3.574803149606299,
+          "gemini4-live-translate-two-voice": 2.4803149606299213
+        }
+      },
+      "ja": {
+        "pairedCells": 120,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 1.4916666666666667,
+          "gemini4-live-translate-two-voice": 0.7333333333333333
+        }
+      },
+      "zh-Hans": {
+        "pairedCells": 131,
+        "meanPenalty": {
+          "gemini35-live-translate-two-voice": 2.6564885496183206,
+          "gemini4-live-translate-two-voice": 1.5114503816793894
+        }
+      }
+    }
+  },
+  "ownCurrentCerLe5": {
+    "gemini35-live-translate-two-voice": {
+      "cells": 264,
+      "meanPenalty": 2.2803030303030303
+    },
+    "gemini4-live-translate-two-voice": {
+      "cells": 384,
+      "meanPenalty": 1.7552083333333333
+    }
+  },
+  "ownNormalizedCurrentCerLe5": {
+    "gemini35-live-translate-two-voice": {
+      "cells": 409,
+      "meanPenalty": 2.5403422982885084
+    },
+    "gemini4-live-translate-two-voice": {
+      "cells": 499,
+      "meanPenalty": 1.817635270541082
+    }
+  },
+  "recognition": {
+    "gemini35-live-translate-two-voice": {
+      "translatedCells": 648,
+      "recognitionAvailable": 648,
+      "medianCurrentCer": 0.06666666666666667,
+      "medianNormalizedCurrentCer": 0.03125
+    },
+    "gemini4-live-translate-two-voice": {
+      "translatedCells": 646,
+      "recognitionAvailable": 646,
+      "medianCurrentCer": 0.038461538461538464,
+      "medianNormalizedCurrentCer": 0
+    }
+  },
+  "bootstrap": {
+    "method": "Paired cell resampling with replacement; nearest-rank 2.5%/97.5% of resampled mean differences.",
+    "seed": 20261204,
+    "resamples": 10000
+  },
+  "notes": [
+    "Both systems received the same saved two-voice audio. Recognition differs per system, so own-CER subsets select different cells; the matched both-CER subsets compare identical cells.",
+    "Current CER <= 5% permits residual recognition errors and does not constrain context-turn recognition.",
+    "withEmptyTranslationsScored adds the two Gemini 4 cells without output as empty translations judged by the same Astra prompt (25 each); every other figure excludes them."
+  ]
+}

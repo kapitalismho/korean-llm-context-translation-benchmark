@@ -1,4 +1,6 @@
-# Main Experiment 1 — Astra High 22-System Integrated Comparison
+# Historical Experiment 1 — November Astra High 22-System Integrated Comparison
+
+Superseded as the current Experiment 1 by the [December 23-system comparison](../2026-12-astra-integrated-23-system/), which carries these systems unchanged except Gemini 3.5 Live Translate: that row is replaced by a December re-collection made together with the appended Gemini 4 Live Translate under a different client protocol (3,000 ms trailing silence per turn instead of this snapshot's 700 ms). This directory preserves the November evidence and headline; it is not the current leaderboard.
 
 ## Setup
 

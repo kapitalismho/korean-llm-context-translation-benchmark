@@ -1,0 +1,46 @@
+{
+  "studyId": "gemini-live-35-vs-4-study-20261204",
+  "publicationOwnedIdentity": true,
+  "upstreamCollectionRun": false,
+  "participants": [
+    {
+      "participantId": "gemini35-live-translate-two-voice",
+      "label": "Gemini 3.5 Live Translate",
+      "model": "gemini-3.5-live-translate-preview"
+    },
+    {
+      "participantId": "gemini4-live-translate-two-voice",
+      "label": "Gemini 4 Live Translate",
+      "model": "gemini-4-live-translate"
+    }
+  ],
+  "sourceRunIds": {
+    "translation": "exp1-gemini-live-35-vs-4-20261203-002",
+    "judge": "exp1-gemini-live-35-vs-4-astra-high-20261203-001",
+    "textTimingExtract": "gemini-live-35-vs-4-text-timing-20261204-001",
+    "qualitySnapshot": "unified-23arm-astra-high-20261204-001"
+  },
+  "generatedArtifacts": [
+    {
+      "path": "assets/text-timing.svg",
+      "sha256": "a14ada23c5de5c929a63297521b2420384d2b6b8b13d0a3ea111800c1dbf123d",
+      "bytes": 5438
+    },
+    {
+      "path": "reports/paired-quality.json",
+      "sha256": "7ab5f27e99f69f27a945302e2ab7ff9b7d4c159593c61d7230ab977f0ba698ce",
+      "bytes": 6831
+    },
+    {
+      "path": "reports/text-timing.summary.json",
+      "sha256": "89552db8838a7effb59d690cd25932a1f6435dd8ce1aab81a34de7c39e91627a",
+      "bytes": 46128
+    },
+    {
+      "path": "reports/translation-failures.json",
+      "sha256": "bbcbcfa86fde6e51ee3932a15e13ddb5beab66466ecf4d2e8d0a0df11831f15c",
+      "bytes": 1403
+    }
+  ],
+  "newProviderCalls": 0
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "runId": "gemini-live-35-vs-4-study-20261204",
+  "mode": "offline-saved-artifact-publication",
+  "files": [
+    {
+      "source": "output/exp1-gemini-live-timing-prepare-20261203-001/probe-failed-cells.log",
+      "local": "evidence/failure-diagnosis/probe-failed-cells.log.txt",
+      "sourceSha256": "d38803944f8e572dc480167c849624f09bbd732e47b81fc600c9a6d07ea31912",
+      "localSha256": "d38803944f8e572dc480167c849624f09bbd732e47b81fc600c9a6d07ea31912",
+      "sourceBytes": 4240,
+      "localBytes": 4240,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/exp1-gemini-live-timing-prepare-20261203-001/probe-failed-cells.ts",
+      "local": "evidence/failure-diagnosis/probe-failed-cells.ts",
+      "sourceSha256": "67d2c5c4b8ad81749d6a261c7785f8cc9a9a509979ba7f2d7dd3b3a3b67f762c",
+      "localSha256": "67d2c5c4b8ad81749d6a261c7785f8cc9a9a509979ba7f2d7dd3b3a3b67f762c",
+      "sourceBytes": 3888,
+      "localBytes": 3888,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/manifest.json",
+      "local": "evidence/judge-run/manifest.json",
+      "sourceSha256": "ec1342da4585d9cec237cbd0fc1aa845ef138086adbd71a580768fbfc8c2dd21",
+      "localSha256": "f308ad8aa2806b54cd24316841679efb48412cbfb54990c49c2c3a0a8b8d6314",
+      "sourceBytes": 10082,
+      "localBytes": 9887,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/exp1-gemini-live-35-vs-4-20261203-002/reports/live-timing-summary.json",
+      "local": "evidence/source-reports/live-timing-summary.json",
+      "sourceSha256": "56574d64e317936635df5254e1818c74f33c92673496971561efdd66192a497e",
+      "localSha256": "56574d64e317936635df5254e1818c74f33c92673496971561efdd66192a497e",
+      "sourceBytes": 46430,
+      "localBytes": 46430,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/exp1-gemini-live-35-vs-4-20261203-002/reports/live-timing-turns.jsonl",
+      "local": "evidence/source-reports/live-timing-turns.jsonl",
+      "sourceSha256": "64890bf7f1fe6694adec627cecfd5f4eefe6a5a655d5bfbd64f24936d5181f53",
+      "localSha256": "64890bf7f1fe6694adec627cecfd5f4eefe6a5a655d5bfbd64f24936d5181f53",
+      "sourceBytes": 2842941,
+      "localBytes": 2842941,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/gemini-live-35-vs-4-text-timing-20261204-001/extract.ts",
+      "local": "evidence/text-timing/extract.ts",
+      "sourceSha256": "034a57d138cd90f87fd37ec2b9255e000f8aa6a93673a6943aa82a698c3d09db",
+      "localSha256": "034a57d138cd90f87fd37ec2b9255e000f8aa6a93673a6943aa82a698c3d09db",
+      "sourceBytes": 5182,
+      "localBytes": 5182,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/gemini-live-35-vs-4-text-timing-20261204-001/extraction-provenance.json",
+      "local": "evidence/text-timing/extraction-provenance.json",
+      "sourceSha256": "e34d17456ae16275ece72ad1cd3fc5e2636dc1149a150e1a55b92420a561e600",
+      "localSha256": "e34d17456ae16275ece72ad1cd3fc5e2636dc1149a150e1a55b92420a561e600",
+      "sourceBytes": 1760,
+      "localBytes": 1760,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/gemini-live-35-vs-4-text-timing-20261204-001/live-transcript-timing.jsonl",
+      "local": "evidence/text-timing/live-transcript-timing.jsonl",
+      "sourceSha256": "980a106702850c80e9e7ba25bf81fe7805ab142aadaa4b384a2a7253f581c781",
+      "localSha256": "980a106702850c80e9e7ba25bf81fe7805ab142aadaa4b384a2a7253f581c781",
+      "sourceBytes": 13318846,
+      "localBytes": 13318846,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/exp1-gemini-live-35-vs-4-20261203-002/manifest.json",
+      "local": "evidence/translation-run/manifest.json",
+      "sourceSha256": "b711c0632611e697cd05f6edc760f83ab6c38dcd80816f9c3c7cc8f5be171d13",
+      "localSha256": "1f0c95e8dd1cee9e8fa4f614b4f2d98544dd30016e08b10eeb188dfde38c0314",
+      "sourceBytes": 9966,
+      "localBytes": 9771,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/exp1-gemini-live-35-vs-4-20261203-002/translation-failures.jsonl",
+      "local": "evidence/translation-run/translation-failures.jsonl",
+      "sourceSha256": "c7e7a6be9da98f0f709b0842f43f987e37c7bb2a9d0a656ab498646379ecd5ae",
+      "localSha256": "c7e7a6be9da98f0f709b0842f43f987e37c7bb2a9d0a656ab498646379ecd5ae",
+      "sourceBytes": 2252,
+      "localBytes": 2252,
+      "transformation": "byte-identical"
+    }
+  ],
+  "exclusions": [
+    "Provider raw payloads, usage metadata, audio waveforms and output-audio timing",
+    "Console logs, launch scripts and credentials"
+  ],
+  "limitations": [
+    "Quality figures are recomputed from the bundled 23-system Experiment 1 evidence; this directory adds no judgments.",
+    "Text timing is recomputed from the bundled transcript extract and checked against the collection report; it is one collection on one network path, not a controlled latency benchmark.",
+    "The failure-diagnosis log is a later rerun of the two failing cells and is descriptive only."
+  ]
+}

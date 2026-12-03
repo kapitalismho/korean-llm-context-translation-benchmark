@@ -3,3 +3,4 @@
 # normalization so commit/checkout preserve the recorded bytes.
 experiments/2026-10-astra-integrated-15-system/evidence/index-production/requests.jsonl -text
 experiments/2026-11-astra-integrated-22-system/evidence/index-production/requests.jsonl -text
+experiments/2026-12-astra-integrated-23-system/evidence/index-production/requests.jsonl -text

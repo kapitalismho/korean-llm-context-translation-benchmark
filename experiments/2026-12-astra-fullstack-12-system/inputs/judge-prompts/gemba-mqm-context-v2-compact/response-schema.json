@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["b", "e"],
+  "properties": {
+    "b": {
+      "type": "string",
+      "enum": [
+        "used_correctly",
+        "missed_required_context",
+        "ignored_irrelevant_context",
+        "misused_context",
+        "unclear"
+      ]
+    },
+    "e": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": false,
+        "prefixItems": [
+          {
+            "type": "string",
+            "enum": ["minor", "major", "critical"]
+          },
+          {
+            "type": "string",
+            "enum": [
+              "accuracy/addition",
+              "accuracy/mistranslation",
+              "accuracy/omission",
+              "accuracy/untranslated text",
+              "fluency/character encoding",
+              "fluency/grammar",
+              "fluency/inconsistency",
+              "fluency/punctuation",
+              "fluency/register",
+              "fluency/spelling",
+              "style/awkward",
+              "terminology/inappropriate for context",
+              "terminology/inconsistent use",
+              "non-translation",
+              "other"
+            ]
+          },
+          {
+            "type": ["string", "null"],
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "scope": "Historical captured per-request translation/judge latency only; not fresh end-to-end/ASR/TTS latency or a controlled speed comparison. Missing metric rows remain missing.",
+  "quantiles": "nearest-rank",
+  "translation": {
+    "gemma4-e4b-qat-q4": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 407.06635802469134,
+      "p50LatencyMs": 363,
+      "p95LatencyMs": 738
+    },
+    "milmmt-4b-native": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 566.5046296296297,
+      "p50LatencyMs": 505,
+      "p95LatencyMs": 1083
+    },
+    "gemma-4-26b-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 726.0478395061729,
+      "p50LatencyMs": 613,
+      "p95LatencyMs": 1135
+    },
+    "google-cloud-translate-basic": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 198.25154320987653,
+      "p50LatencyMs": 187,
+      "p95LatencyMs": 297
+    },
+    "deepl-api": {
+      "capturedRows": 644,
+      "measuredLatencies": 644,
+      "meanLatencyMs": 429.7919254658385,
+      "p50LatencyMs": 375,
+      "p95LatencyMs": 736
+    },
+    "papago-web": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 348.93163580246994,
+      "p50LatencyMs": 330.2,
+      "p95LatencyMs": 565
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 921.6728395061729,
+      "p50LatencyMs": 833,
+      "p95LatencyMs": 1539
+    },
+    "gemini35-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 45120.90586419753,
+      "p50LatencyMs": 40534,
+      "p95LatencyMs": 84807
+    },
+    "hymt2-7b-q4xl": {
+      "capturedRows": 0,
+      "measuredLatencies": 0,
+      "meanLatencyMs": null,
+      "p50LatencyMs": null,
+      "p95LatencyMs": null
+    },
+    "gpt6-luna-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1260.2654320987654,
+      "p50LatencyMs": 1189,
+      "p95LatencyMs": 1802
+    },
+    "qwen38-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 32915.60648148148,
+      "p50LatencyMs": 28418,
+      "p95LatencyMs": 68117
+    },
+    "soniox-translate-two-voice": {
+      "capturedRows": 643,
+      "measuredLatencies": 643,
+      "meanLatencyMs": 33995.7698289269,
+      "p50LatencyMs": 29291,
+      "p95LatencyMs": 69404
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 481.77314814814815,
+      "p50LatencyMs": 446,
+      "p95LatencyMs": 699
+    },
+    "claude-haiku-5.5-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 1376.5262345679012,
+      "p50LatencyMs": 1328,
+      "p95LatencyMs": 1780
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 297.712962962963,
+      "p50LatencyMs": 281,
+      "p95LatencyMs": 429
+    },
+    "hymt2-1.8b-q4km-default": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 221.30555555555554,
+      "p50LatencyMs": 198,
+      "p95LatencyMs": 431
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 262.41358024691357,
+      "p50LatencyMs": 219,
+      "p95LatencyMs": 620
+    },
+    "vrcls-server": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 610.0308641975308,
+      "p50LatencyMs": 535,
+      "p95LatencyMs": 1041
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 16044.399691358025,
+      "p50LatencyMs": 11867,
+      "p95LatencyMs": 43485
+    },
+    "hymt3-7b-q8": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 682.1003086419753,
+      "p50LatencyMs": 592,
+      "p95LatencyMs": 1358
+    },
+    "hymt3-1.8b-q8-default": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 155.11111111111111,
+      "p50LatencyMs": 136,
+      "p95LatencyMs": 309
+    },
+    "plamo3-translate-2b-q4km": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 969.9645061728395,
+      "p50LatencyMs": 771,
+      "p95LatencyMs": 2055
+    },
+    "gemini4-live-translate-two-voice": {
+      "capturedRows": 646,
+      "measuredLatencies": 646,
+      "meanLatencyMs": 45184.982972136226,
+      "p50LatencyMs": 40468,
+      "p95LatencyMs": 84668
+    }
+  },
+  "judge": {
+    "gemma4-e4b-qat-q4": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6067.770061728395,
+      "p50LatencyMs": 5427,
+      "p95LatencyMs": 11812
+    },
+    "milmmt-4b-native": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5903.182098765432,
+      "p50LatencyMs": 5232,
+      "p95LatencyMs": 10644
+    },
+    "gemma-4-26b-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4539.276234567901,
+      "p50LatencyMs": 3941,
+      "p95LatencyMs": 9471
+    },
+    "google-cloud-translate-basic": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6113.222222222223,
+      "p50LatencyMs": 5731,
+      "p95LatencyMs": 10644
+    },
+    "deepl-api": {
+      "capturedRows": 644,
+      "measuredLatencies": 644,
+      "meanLatencyMs": 6112.01397515528,
+      "p50LatencyMs": 5641,
+      "p95LatencyMs": 10142
+    },
+    "papago-web": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6216.067901234568,
+      "p50LatencyMs": 5681,
+      "p95LatencyMs": 10654
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4628.83950617284,
+      "p50LatencyMs": 4100,
+      "p95LatencyMs": 9859
+    },
+    "gemini35-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 8442.887345679012,
+      "p50LatencyMs": 8062,
+      "p95LatencyMs": 14534
+    },
+    "hymt2-7b-q4xl": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5422.657407407408,
+      "p50LatencyMs": 4778,
+      "p95LatencyMs": 9854
+    },
+    "gpt6-luna-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4035.4598765432097,
+      "p50LatencyMs": 3463,
+      "p95LatencyMs": 8306
+    },
+    "qwen38-live-translate-two-voice": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5297.429012345679,
+      "p50LatencyMs": 4850,
+      "p95LatencyMs": 9462
+    },
+    "soniox-translate-two-voice": {
+      "capturedRows": 643,
+      "measuredLatencies": 643,
+      "meanLatencyMs": 6168.203732503888,
+      "p50LatencyMs": 5636,
+      "p95LatencyMs": 10614
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4213.049382716049,
+      "p50LatencyMs": 3624,
+      "p95LatencyMs": 7953
+    },
+    "claude-haiku-5.5-openrouter": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 4766.243827160494,
+      "p50LatencyMs": 4108,
+      "p95LatencyMs": 8916
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 3697.746913580247,
+      "p50LatencyMs": 3278,
+      "p95LatencyMs": 6902
+    },
+    "hymt2-1.8b-q4km-default": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6531.475308641975,
+      "p50LatencyMs": 6338,
+      "p95LatencyMs": 10763
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5820.268518518518,
+      "p50LatencyMs": 5477,
+      "p95LatencyMs": 10062
+    },
+    "vrcls-server": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 7034.018518518518,
+      "p50LatencyMs": 6514,
+      "p95LatencyMs": 13273
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6415.265432098766,
+      "p50LatencyMs": 5963,
+      "p95LatencyMs": 12555
+    },
+    "hymt3-7b-q8": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5303.069444444444,
+      "p50LatencyMs": 4915,
+      "p95LatencyMs": 9409
+    },
+    "hymt3-1.8b-q8-default": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 6120.851851851852,
+      "p50LatencyMs": 5900,
+      "p95LatencyMs": 9999
+    },
+    "plamo3-translate-2b-q4km": {
+      "capturedRows": 648,
+      "measuredLatencies": 648,
+      "meanLatencyMs": 5360.615740740741,
+      "p50LatencyMs": 4993,
+      "p95LatencyMs": 9493
+    },
+    "gemini4-live-translate-two-voice": {
+      "capturedRows": 646,
+      "measuredLatencies": 646,
+      "meanLatencyMs": 7176.617647058823,
+      "p50LatencyMs": 6711,
+      "p95LatencyMs": 13963
+    }
+  }
+}

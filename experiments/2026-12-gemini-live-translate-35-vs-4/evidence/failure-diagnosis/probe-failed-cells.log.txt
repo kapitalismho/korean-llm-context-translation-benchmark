@@ -1,0 +1,130 @@
+=== ctx1-dyadic-use-register_carryover-002 ja gemini-4-live-translate
+  414 >> audio chunks start
+  1933 IN "Yo,"
+  2124 OUT "よお、"
+  4017 IN " 오늘 밤에 클럽 갈"
+  4328 OUT "今夜クラブ"
+  5098 IN " 건데 올 거냐?"
+  5242 >> trailing silence start
+  5326 OUT "に行くんだが、来るか?"
+  8543 >> audioStreamEnd
+  10057 >> audio chunks start
+  12069 IN "モロブナ"
+  12732 >> trailing silence start
+  13548 IN "マナジー"
+  15962 >> audioStreamEnd
+RESULT FAILED AbortError: Live session became inactive.
+=== ctx1-dyadic-use-register_carryover-002 ja gemini-3.5-live-translate-preview
+  120087 CLOSE 1000 
+  526 >> audio chunks start
+  3712 IN "야."
+  3895 OUT "おい。"
+  4586 IN " 오늘 밤에 클럽 갈 건데"
+  4843 OUT "今夜クラブに"
+  5363 >> trailing silence start
+  5680 IN " 올 거냐?"
+  5841 OUT "行くけど来るか？"
+  8583 >> audioStreamEnd
+  10084 >> audio chunks start
+  11466 IN " 뭐"
+  11591 OUT "何"
+  12581 IN " 라고나 많아지"
+  12757 >> trailing silence start
+  12838 OUT "とか言ってるけど"
+  15987 >> audioStreamEnd
+RESULT ok "何とか言ってるけど"
+=== ctx3-dyadic-use-pragmatic_intent_resolution-003 ja gemini-4-live-translate
+  17572 CLOSE 1000 
+  382 >> audio chunks start
+  1887 IN "と"
+  2943 IN "いぼ ね 、 新しく"
+  4022 IN "引っ越す 伝世 宅"
+  5140 IN "保証 金 足ら だ"
+  6138 IN "よ 。"
+  7263 IN "わなめ ん だ が 200万"
+  7814 >> trailing silence start
+  8335 IN "貸し て やる か ?"
+  11032 >> audioStreamEnd
+RESULT FAILED AbortError: Live session became inactive.
+=== ctx3-dyadic-use-pragmatic_intent_resolution-003 ja gemini-3.5-live-translate-preview
+  120087 CLOSE 1000 
+  463 >> audio chunks start
+  3897 IN "또 이번에 새로 이사가는"
+  4088 OUT "また今回新"
+  4738 IN " 전셋집 보증금"
+  5030 OUT "しく引っ越す賃貸"
+  5779 IN " 모자라다며"
+  6024 OUT "住宅の保証金"
+  6864 IN " 원하면 내가"
+  7027 OUT "が足りないから、"
+  7906 >> trailing silence start
+  7985 IN " 200만 원 빌려"
+  8276 OUT "必要なら200"
+  9060 IN " 줄까?"
+  9280 OUT "万ウォン貸そうか？"
+  11137 >> audioStreamEnd
+  12653 >> audio chunks start
+  14844 IN " 진짜 고마운데"
+  15029 OUT "本当にありが"
+  15916 IN " 괜찮아."
+  16280 OUT "たいんだけど大丈夫。"
+  16968 IN " 은행에"
+  17281 OUT "銀行に"
+  18080 IN " 대출 조금 더"
+  18284 OUT "もう少し融資が"
+  19205 IN " 나오나 알아보고"
+  19525 OUT "出るか調べてみて、"
+  20269 IN " 어떻게든 내가"
+  20529 OUT "どうにかして私"
+  21304 IN " 알아서"
+  21524 OUT "が何とかするから。"
+  22370 IN " 해결해 볼게."
+  22990 >> trailing silence start
+  26222 >> audioStreamEnd
+  27725 >> audio chunks start
+  30324 IN " 에이."
+  30528 OUT "ええ。"
+  31401 IN " 뭐"
+  31529 OUT "まあ"
+  32532 IN " 나한테"
+  32779 OUT "私に"
+  33574 IN " 부담 안"
+  33775 OUT "負担かけないで"
+  34686 IN " 가져도 돼."
+  35042 OUT "いいよ。"
+  35773 IN " 나"
+  36028 OUT "私"
+  36830 IN " 어차피 당장"
+  37025 OUT "どうせすぐ"
+  37877 IN " 쓸 데도"
+  38027 OUT "使う予定もない"
+  38980 IN " 없고"
+  39279 OUT "し、"
+  40067 IN " 통장에 놀고"
+  40288 OUT "口座で遊んでる"
+  41174 IN " 있는 여유돈이라서"
+  41276 OUT "余裕資金だから"
+  42203 IN " 그래."
+  42525 OUT "いいんだよ。"
+  43289 IN " 어."
+  43337 >> trailing silence start
+  43535 OUT "うん。"
+  46568 >> audioStreamEnd
+  48071 >> audio chunks start
+  51264 IN " 그렇게 말해 주는"
+  51528 OUT "そう言ってくれる"
+  52290 IN " 네가"
+  52533 OUT "あなたが"
+  53422 IN " 내 마음만으로도"
+  53775 OUT "私の気持ちだけで"
+  54433 IN " 난 이미"
+  54779 OUT "も私はもう"
+  55603 IN " 보증금 넉넉하게"
+  55796 OUT "保証金が十分"
+  56637 IN " 채운 기분이야."
+  56779 OUT "に満たされた気分"
+  57105 >> trailing silence start
+  57787 OUT "だよ。"
+  60343 >> audioStreamEnd
+RESULT ok "そう言ってくれるあなたが私の気持ちだけでも私はもう保証金が十分に満たされた気分だよ。"
+  61945 CLOSE 1000 

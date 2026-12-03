@@ -1,0 +1,315 @@
+{
+  "benchmarkValid": false,
+  "totalExpected": 14904,
+  "totalNormalized": 14893,
+  "totalTranslations": 14893,
+  "translationFailureHistoricalCount": 18,
+  "translationFailureUnresolvedCount": 11,
+  "commonCellCount": 637,
+  "commonCellParticipantIds": [
+    "gemma4-e4b-qat-q4",
+    "milmmt-4b-native",
+    "gemma-4-26b-openrouter",
+    "google-cloud-translate-basic",
+    "deepl-api",
+    "papago-web",
+    "deepseek-v4-flash-0731-openrouter",
+    "gemini35-live-translate-two-voice",
+    "hymt2-7b-q4xl",
+    "gpt6-luna-openrouter",
+    "qwen38-live-translate-two-voice",
+    "soniox-translate-two-voice",
+    "deepseek-v4.1-flash-openrouter",
+    "claude-haiku-5.5-openrouter",
+    "index-translate-35b-a3b-free-api-production",
+    "hymt2-1.8b-q4km-default",
+    "plamo3-translate-0.8b-q4km",
+    "vrcls-server",
+    "k-exaone-2.5-reasoning-low",
+    "hymt3-7b-q8",
+    "hymt3-1.8b-q8-default",
+    "plamo3-translate-2b-q4km",
+    "gemini4-live-translate-two-voice"
+  ],
+  "unjudgedTranslationCount": 0,
+  "unjudgedParticipantIds": [],
+  "judgeFailureRatesByParticipantLanguage": {
+    "gemma4-e4b-qat-q4::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma4-e4b-qat-q4::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma4-e4b-qat-q4::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "milmmt-4b-native::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemma-4-26b-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "google-cloud-translate-basic::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepl-api::en": {
+      "ok": 214,
+      "failed": 0
+    },
+    "deepl-api::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepl-api::zh-Hans": {
+      "ok": 214,
+      "failed": 0
+    },
+    "papago-web::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "papago-web::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "papago-web::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4-flash-0731-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini35-live-translate-two-voice::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-7b-q4xl::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gpt6-luna-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "qwen38-live-translate-two-voice::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::en": {
+      "ok": 215,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::ja": {
+      "ok": 214,
+      "failed": 0
+    },
+    "soniox-translate-two-voice::zh-Hans": {
+      "ok": 214,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "deepseek-v4.1-flash-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "claude-haiku-5.5-openrouter::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "index-translate-35b-a3b-free-api-production::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-1.8b-q4km-default::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-1.8b-q4km-default::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt2-1.8b-q4km-default::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-0.8b-q4km::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-0.8b-q4km::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-0.8b-q4km::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "vrcls-server::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "vrcls-server::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "vrcls-server::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "k-exaone-2.5-reasoning-low::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "k-exaone-2.5-reasoning-low::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "k-exaone-2.5-reasoning-low::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-7b-q8::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-7b-q8::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-7b-q8::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-1.8b-q8-default::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-1.8b-q8-default::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "hymt3-1.8b-q8-default::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-2b-q4km::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-2b-q4km::ja": {
+      "ok": 216,
+      "failed": 0
+    },
+    "plamo3-translate-2b-q4km::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini4-live-translate-two-voice::en": {
+      "ok": 216,
+      "failed": 0
+    },
+    "gemini4-live-translate-two-voice::ja": {
+      "ok": 214,
+      "failed": 0
+    },
+    "gemini4-live-translate-two-voice::zh-Hans": {
+      "ok": 216,
+      "failed": 0
+    }
+  },
+  "newApiCallCount": 0
+}

@@ -1,8 +1,10 @@
-# Experiment 2 — Eight Cascades + Three All-in-One Speech Translators
+# Historical Experiment 2 — November Eight Cascades + Three All-in-One Speech Translators
+
+Superseded as the current Experiment 2 by the [December 12-system comparison](../2026-12-astra-fullstack-12-system/), which keeps these eight cascades, Qwen and Soniox, replaces this publication's October Gemini 3.5 Live collection with the December re-collection, and adds Gemini 4 Live Translate. This publication is still rebuilt and verified byte-for-byte; it is not the current leaderboard.
 
 ## Setup
 
-- **Current roster:** eight ASR→translation cascades plus Qwen 3.8 LiveTranslate, Gemini 3.5 Live Translate, and Soniox STT-RT v5 Translate. **Qwen3-ASR 0.6B→Gemma is excluded** from this comparison; Qwen3-ASR 1.7B→Gemma and Qwen's all-in-one translator remain separate participants.
+- **Roster:** eight ASR→translation cascades plus Qwen 3.8 LiveTranslate, Gemini 3.5 Live Translate (October collection), and Soniox STT-RT v5 Translate. **Qwen3-ASR 0.6B→Gemma is excluded** from this comparison; Qwen3-ASR 1.7B→Gemma and Qwen's all-in-one translator remain separate participants.
 - **Publication ID:** `fullstack-11arm-publication-20261107`. This identifies an offline composition, **not a new upstream collection run**.
 - **Sources:** eight selected cascades from the [November nine-cascade snapshot](../2026-11-astra-fullstack-9-system/), plus the three direct speech systems from the [October speech-input snapshot](../2026-10-astra-fullstack-9-system/). Source artifacts remain unchanged, including the excluded 0.6B arm's historical evidence.
 - **Task:** Korean current utterance and conversational history → English, Japanese, or Simplified Chinese text. Cascades translate recognized current/context text; all-in-one systems consume current/context audio. The judge uses canonical Korean references for both, so recognition effects remain part of the translation penalty. Output speech/TTS quality is not evaluated.

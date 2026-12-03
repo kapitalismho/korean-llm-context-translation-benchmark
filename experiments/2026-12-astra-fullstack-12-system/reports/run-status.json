@@ -1,0 +1,24 @@
+{
+  "benchmarkValid": false,
+  "totalExpected": 7776,
+  "publicationAssembly": true,
+  "upstreamCollectionRun": false,
+  "sourceRunIds": [
+    "fullstack-9arm-current-20261107-001",
+    "fullstack-9arm-astra-high-20261008-001",
+    "unified-23arm-astra-high-20261204-001"
+  ],
+  "runId": "fullstack-12arm-publication-20261204",
+  "judgeFailureCount": 0,
+  "unjudgedTranslationCount": 0,
+  "unjudgedParticipantIds": [],
+  "cascadeAssessedCells": 5184,
+  "directSpeechAssessedCells": 2585,
+  "totalTranslations": 7769,
+  "totalNormalized": 7769,
+  "translationFailureHistoricalCount": 7,
+  "translationFailureUnresolvedCount": 7,
+  "commonCellCount": 641,
+  "newApiCallCount": 0,
+  "newApiSpendUsd": 0
+}

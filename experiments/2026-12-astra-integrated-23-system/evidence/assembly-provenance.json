@@ -1,0 +1,239 @@
+{
+  "runId": "unified-23arm-astra-high-20261204-001",
+  "assemblyTool": "output/unified-23arm-astra-high-20261204-001/assemble.ts",
+  "assemblyToolSha256": "ee71a66ce4b51578b8425e8dbaca099b8096f500cea89721aeef5bf4348e0c62",
+  "mode": "deterministic-offline-saved-score-replace-and-append",
+  "newApiCallCount": 0,
+  "newTranslationCallCount": 0,
+  "newJudgeCallCount": 0,
+  "benchmarkValid": false,
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeReasoningEffort": "high",
+  "baseRunId": "unified-22arm-astra-high-20261125-001",
+  "replacedParticipants": [
+    {
+      "participantId": "gemini35-live-translate-two-voice",
+      "removedBaseTranslations": 640,
+      "removedBaseUnresolvedFailures": 8,
+      "reason": "Re-collected together with Gemini 4 Live under one client protocol; the October rows (700 ms trailing silence) stay in the 22-system snapshot."
+    }
+  ],
+  "appendedParticipants": [
+    "gemini4-live-translate-two-voice"
+  ],
+  "liveTranslateSources": {
+    "translationRunId": "exp1-gemini-live-35-vs-4-20261203-002",
+    "scoredRunId": "exp1-gemini-live-35-vs-4-20261203-002-scored",
+    "judgeRunId": "exp1-gemini-live-35-vs-4-astra-high-20261203-001",
+    "protocol": {
+      "trailingSilenceMs": 3000,
+      "previousTrailingSilenceMs": 700,
+      "chunkMs": 100,
+      "condition": "Direct speech, two-voice audio history. Gemini Live Translate API (v1beta) session per cell: context turns then the current turn, streamed as real-time 100 ms PCM chunks with 3,000 ms trailing silence per turn; no audioStreamEnd within a turn; no system prompt; output transcription text is the translation. Gemini 3.5 and Gemini 4 were collected together under this protocol (December 2026)."
+    },
+    "unresolvedTranslationFailures": [
+      {
+        "stableKey": "exp1-gemini-live-35-vs-4-20261203-002::ctx1-dyadic-use-register_carryover-002::ja::gemini4-live-translate-two-voice",
+        "attemptsUsed": 5,
+        "finalDisposition": "retry_exhausted",
+        "error": "AbortError: Live session became inactive."
+      },
+      {
+        "stableKey": "exp1-gemini-live-35-vs-4-20261203-002::ctx3-dyadic-use-pragmatic_intent_resolution-003::ja::gemini4-live-translate-two-voice",
+        "attemptsUsed": 5,
+        "finalDisposition": "retry_exhausted",
+        "error": "AbortError: Live session became inactive."
+      }
+    ],
+    "excludedEmptyTranslationJudgments": {
+      "policy": "Unresolved translations stay unresolved failures and are excluded from scores, as for every other participant. The scored run judged these two cells as empty translations only as a sensitivity check; those judgments are not part of this run.",
+      "judgments": [
+        {
+          "cell": "ctx1-dyadic-use-register_carryover-002::ja::gemini4-live-translate-two-voice",
+          "judgeStableKey": "exp1-gemini-live-35-vs-4-astra-high-20261203-001::ctx1-dyadic-use-register_carryover-002::ja::gemini4-live-translate-two-voice",
+          "translation": "",
+          "summary": {
+            "has_no_error": false,
+            "critical_count": 1,
+            "major_count": 0,
+            "minor_count": 0,
+            "total_penalty": 25
+          },
+          "contextBehavior": "unclear",
+          "errors": [
+            {
+              "severity": "critical",
+              "class": "accuracy/omission",
+              "target_span_text": null,
+              "source_span_text": null
+            }
+          ]
+        },
+        {
+          "cell": "ctx3-dyadic-use-pragmatic_intent_resolution-003::ja::gemini4-live-translate-two-voice",
+          "judgeStableKey": "exp1-gemini-live-35-vs-4-astra-high-20261203-001::ctx3-dyadic-use-pragmatic_intent_resolution-003::ja::gemini4-live-translate-two-voice",
+          "translation": "",
+          "summary": {
+            "has_no_error": false,
+            "critical_count": 1,
+            "major_count": 0,
+            "minor_count": 0,
+            "total_penalty": 25
+          },
+          "contextBehavior": "unclear",
+          "errors": [
+            {
+              "severity": "critical",
+              "class": "accuracy/omission",
+              "target_span_text": null,
+              "source_span_text": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "speechCer": {
+    "reporter": "scripts/report-audio-asr.ts",
+    "participants": [
+      "gemini35-live-translate-two-voice",
+      "qwen38-live-translate-two-voice",
+      "soniox-translate-two-voice",
+      "gemini4-live-translate-two-voice"
+    ],
+    "currentCleanLe5Cells": {
+      "gemini35-live-translate-two-voice": 264,
+      "qwen38-live-translate-two-voice": 286,
+      "soniox-translate-two-voice": 357,
+      "gemini4-live-translate-two-voice": 384
+    },
+    "fourModelJointCleanCells": 107,
+    "carriedCheck": "Qwen and Soniox recognition measurements and selected rows equal the 22-system snapshot after run-ID retargeting."
+  },
+  "sourceArtifactHashesBefore": {
+    "unified-22arm-astra-high-20261125-001": {
+      "output/unified-22arm-astra-high-20261125-001/manifest.json": "4fee733318819db42a42bb1be8f0045366c1b35fc314b558483b15e0ecc3521f",
+      "output/unified-22arm-astra-high-20261125-001/translations.jsonl": "8ec7e27d8f66d775f60808de26d819823a6bf2fa54f28875790a40e9ed766d62",
+      "output/unified-22arm-astra-high-20261125-001/translation-failures.jsonl": "93cebc9cee730ccdb3dfa844bf49b9269a09396ca115fb8111a70bd8dcf44ee0",
+      "output/unified-22arm-astra-high-20261125-001/translation-metrics.jsonl": "ceda0f2ef344c122d29864abd83325cdaabb2c5bbe11eeb39701df33d87907ec",
+      "output/unified-22arm-astra-high-20261125-001/translation-provider-details.jsonl": "5500e53b3050d61d522f852e68a16b6be512529842282eaf5b0c1d2225b43039",
+      "output/unified-22arm-astra-high-20261125-001/judge-raw.jsonl": "392e660cd60ccda862f7cf37d17c5e83db98ffa4d9a3156f9a267a4c1f77125a",
+      "output/unified-22arm-astra-high-20261125-001/judge-normalized.jsonl": "1b4b4efe504836cbf7cb2d395f17aa9d1488076efcd710f5190d6d602f9c4f02",
+      "output/unified-22arm-astra-high-20261125-001/judge-metrics.jsonl": "f60a81f19ea55a96f83bf5fd12a6b0b7b1b88d0b7381eede632052c79063953c",
+      "output/unified-22arm-astra-high-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-22arm-astra-high-20261125-001/reports/run-status.json": "d327281311fcbbcd6ba44f97c91673bdb297f2144ea985bbaf0a2b95cc3df7aa",
+      "output/unified-22arm-astra-high-20261125-001/reports/audio-current-cer-le5-astra-high.json": "7130e615b2b94e3311a78d73585da49ad53767223f0d7645f07c7fd3bf62058d",
+      "output/unified-22arm-astra-high-20261125-001/reports/audio-current-cer-le5-cells.jsonl": "1f41f9127f3dcf23bf294a588e8a37853a71c61481880ef75c5c004e2fef5bec"
+    },
+    "exp1-gemini-live-35-vs-4-20261203-002": {
+      "output/exp1-gemini-live-35-vs-4-20261203-002/manifest.json": "b711c0632611e697cd05f6edc760f83ab6c38dcd80816f9c3c7cc8f5be171d13",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translations.jsonl": "0cb22ad794e06bc6155b2b41492b0fce5e140174ff1f94e11caba27fb71b35f1",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-failures.jsonl": "c7e7a6be9da98f0f709b0842f43f987e37c7bb2a9d0a656ab498646379ecd5ae",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-metrics.jsonl": "3952bb9a6957e263599f5893790e320204a6afb374048c535021c0df673dedda",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-provider-details.jsonl": "4207778ce3909d48baf975c3a9f98d1aa224c38a75cc78f93ba63488b5563d99",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/reports/run-status.json": "fadb2b338025272cebe690bc5f6207e5043dd59a8c3debed2d92fbb2ca1e283c"
+    },
+    "exp1-gemini-live-35-vs-4-20261203-002-scored": {
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/manifest.json": "106c7c518a862f721fd7243ad09042e3ab58b26964e022f0a6b19b1942e53964",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translations.jsonl": "d501d137e4e55b65f5cb60fde895e40829de388861db501f0679a3f4f463ae82",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-failures.jsonl": "9382bbfa23b8b85d43aa7653bee05389f8d75f1aed47fc6d2059fb617b36bbb9",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-metrics.jsonl": "9fa5c18d191504df98c843ca362181b0c1c40f26787b413220490088be9825ed",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-provider-details.jsonl": "76e84c88a30251e57e36f78458a75bff971ccb9599fe84f58930c9dd7a758b24"
+    },
+    "exp1-gemini-live-35-vs-4-astra-high-20261203-001": {
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/manifest.json": "ec1342da4585d9cec237cbd0fc1aa845ef138086adbd71a580768fbfc8c2dd21",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translations.jsonl": "76ca222d410129c38451c92ad37fe55c58e8ec17a39223d8f82d9b36488e5fb6",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-provider-details.jsonl": "4ced3db38182e84322f0cb432eb78d1f79ba60ea267d25a04b758869216fc9ec",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-raw.jsonl": "1cadaab60f58dd790ab3e1c22dc2dfe9c982f2eba48a959865eaa6af4dda161c",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-normalized.jsonl": "83627dcac1691b9f01edac5c2bee8356b6c41c81483003abd7724e56810684d3",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-metrics.jsonl": "acbf62973d4c7168f66d4b20c09074fade944abc2345d5171be15cbfc9e44eff",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/reports/run-status.json": "e12d649b696118aed986a1592933893842fc2ec619856a540230e32ab3fede4d"
+    }
+  },
+  "sourceArtifactHashesAfter": {
+    "unified-22arm-astra-high-20261125-001": {
+      "output/unified-22arm-astra-high-20261125-001/manifest.json": "4fee733318819db42a42bb1be8f0045366c1b35fc314b558483b15e0ecc3521f",
+      "output/unified-22arm-astra-high-20261125-001/translations.jsonl": "8ec7e27d8f66d775f60808de26d819823a6bf2fa54f28875790a40e9ed766d62",
+      "output/unified-22arm-astra-high-20261125-001/translation-failures.jsonl": "93cebc9cee730ccdb3dfa844bf49b9269a09396ca115fb8111a70bd8dcf44ee0",
+      "output/unified-22arm-astra-high-20261125-001/translation-metrics.jsonl": "ceda0f2ef344c122d29864abd83325cdaabb2c5bbe11eeb39701df33d87907ec",
+      "output/unified-22arm-astra-high-20261125-001/translation-provider-details.jsonl": "5500e53b3050d61d522f852e68a16b6be512529842282eaf5b0c1d2225b43039",
+      "output/unified-22arm-astra-high-20261125-001/judge-raw.jsonl": "392e660cd60ccda862f7cf37d17c5e83db98ffa4d9a3156f9a267a4c1f77125a",
+      "output/unified-22arm-astra-high-20261125-001/judge-normalized.jsonl": "1b4b4efe504836cbf7cb2d395f17aa9d1488076efcd710f5190d6d602f9c4f02",
+      "output/unified-22arm-astra-high-20261125-001/judge-metrics.jsonl": "f60a81f19ea55a96f83bf5fd12a6b0b7b1b88d0b7381eede632052c79063953c",
+      "output/unified-22arm-astra-high-20261125-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-22arm-astra-high-20261125-001/reports/run-status.json": "d327281311fcbbcd6ba44f97c91673bdb297f2144ea985bbaf0a2b95cc3df7aa",
+      "output/unified-22arm-astra-high-20261125-001/reports/audio-current-cer-le5-astra-high.json": "7130e615b2b94e3311a78d73585da49ad53767223f0d7645f07c7fd3bf62058d",
+      "output/unified-22arm-astra-high-20261125-001/reports/audio-current-cer-le5-cells.jsonl": "1f41f9127f3dcf23bf294a588e8a37853a71c61481880ef75c5c004e2fef5bec"
+    },
+    "exp1-gemini-live-35-vs-4-20261203-002": {
+      "output/exp1-gemini-live-35-vs-4-20261203-002/manifest.json": "b711c0632611e697cd05f6edc760f83ab6c38dcd80816f9c3c7cc8f5be171d13",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translations.jsonl": "0cb22ad794e06bc6155b2b41492b0fce5e140174ff1f94e11caba27fb71b35f1",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-failures.jsonl": "c7e7a6be9da98f0f709b0842f43f987e37c7bb2a9d0a656ab498646379ecd5ae",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-metrics.jsonl": "3952bb9a6957e263599f5893790e320204a6afb374048c535021c0df673dedda",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/translation-provider-details.jsonl": "4207778ce3909d48baf975c3a9f98d1aa224c38a75cc78f93ba63488b5563d99",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-20261203-002/reports/run-status.json": "fadb2b338025272cebe690bc5f6207e5043dd59a8c3debed2d92fbb2ca1e283c"
+    },
+    "exp1-gemini-live-35-vs-4-20261203-002-scored": {
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/manifest.json": "106c7c518a862f721fd7243ad09042e3ab58b26964e022f0a6b19b1942e53964",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translations.jsonl": "d501d137e4e55b65f5cb60fde895e40829de388861db501f0679a3f4f463ae82",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-failures.jsonl": "9382bbfa23b8b85d43aa7653bee05389f8d75f1aed47fc6d2059fb617b36bbb9",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-metrics.jsonl": "9fa5c18d191504df98c843ca362181b0c1c40f26787b413220490088be9825ed",
+      "output/exp1-gemini-live-35-vs-4-20261203-002-scored/translation-provider-details.jsonl": "76e84c88a30251e57e36f78458a75bff971ccb9599fe84f58930c9dd7a758b24"
+    },
+    "exp1-gemini-live-35-vs-4-astra-high-20261203-001": {
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/manifest.json": "ec1342da4585d9cec237cbd0fc1aa845ef138086adbd71a580768fbfc8c2dd21",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translations.jsonl": "76ca222d410129c38451c92ad37fe55c58e8ec17a39223d8f82d9b36488e5fb6",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/translation-provider-details.jsonl": "4ced3db38182e84322f0cb432eb78d1f79ba60ea267d25a04b758869216fc9ec",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-raw.jsonl": "1cadaab60f58dd790ab3e1c22dc2dfe9c982f2eba48a959865eaa6af4dda161c",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-normalized.jsonl": "83627dcac1691b9f01edac5c2bee8356b6c41c81483003abd7724e56810684d3",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-metrics.jsonl": "acbf62973d4c7168f66d4b20c09074fade944abc2345d5171be15cbfc9e44eff",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-gemini-live-35-vs-4-astra-high-20261203-001/reports/run-status.json": "e12d649b696118aed986a1592933893842fc2ec619856a540230e32ab3fede4d"
+    }
+  },
+  "sourceRunsUnchanged": true,
+  "retargetPolicy": "Only top-level stable_key and run_id equal to the immediate artifact source are retargeted. Translation provenance is stamped only when absent. Contents, raw judge text, scores and historical failures are preserved.",
+  "genericReportFiles": [
+    "run-status.json",
+    "leaderboard.by-language.json",
+    "severity-breakdown.by-language.json",
+    "error-class-breakdown.by-language.json",
+    "failed-samples.by-language.json",
+    "summary-overall.penalty.json",
+    "summary-overall.penalty.common-cell.json",
+    "leaderboard.by-language.common-cell.json",
+    "leaderboard.by-context-expectation.common-cell.json",
+    "summary-overall.normalized.json",
+    "leaderboard.by-context-turn-count.json",
+    "leaderboard.by-speaker-mode.json",
+    "leaderboard.by-context-turn-count-and-speaker-mode.json",
+    "leaderboard.by-primary-phenomenon.json",
+    "leaderboard.by-context-expectation.json",
+    "context-behavior.counts.json",
+    "context-behavior.rates.json",
+    "cost-summary.json",
+    "cost-by-model.json",
+    "latency-by-participant.json",
+    "latency-summary.json",
+    "ranking-common-cell-summary.json",
+    "participant-prompt-modality-provenance.json",
+    "translation-failures.unresolved.json",
+    "audio-current-cer-le5-astra-high.json",
+    "audio-current-cer-le5-cells.jsonl"
+  ]
+}

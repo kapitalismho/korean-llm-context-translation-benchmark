@@ -1,0 +1,50 @@
+{
+  "gpt6luna-none-asr-gemini35": {
+    "missed_required_context_rate": 0.041666666666666664,
+    "misused_context_rate": 0
+  },
+  "gemma26b-asr-qwen17": {
+    "missed_required_context_rate": 0.05324074074074074,
+    "misused_context_rate": 0.041666666666666664
+  },
+  "gemma26b-asr-gemini35": {
+    "missed_required_context_rate": 0.0625,
+    "misused_context_rate": 0.018518518518518517
+  },
+  "gemma-asr-soniox-pure-stt-v5": {
+    "missed_required_context_rate": 0.03935185185185185,
+    "misused_context_rate": 0.06944444444444445
+  },
+  "luna-asr-soniox-pure-stt-v5": {
+    "missed_required_context_rate": 0.020833333333333332,
+    "misused_context_rate": 0.05555555555555555
+  },
+  "gemma26b-asr-funmlt-q8-current": {
+    "missed_required_context_rate": 0.06712962962962964,
+    "misused_context_rate": 0.06018518518518518
+  },
+  "index35b-asr-funmlt-q8-current": {
+    "missed_required_context_rate": 0.08796296296296297,
+    "misused_context_rate": 0.08333333333333333
+  },
+  "index35b-asr-gemini35": {
+    "missed_required_context_rate": 0.08796296296296297,
+    "misused_context_rate": 0.041666666666666664
+  },
+  "qwen38-live-translate-two-voice": {
+    "missed_required_context_rate": 0.07407407407407407,
+    "misused_context_rate": 0.10185185185185185
+  },
+  "soniox-translate-two-voice": {
+    "missed_required_context_rate": 0.2154566744730679,
+    "misused_context_rate": 0.046296296296296294
+  },
+  "gemini35-live-translate-two-voice": {
+    "missed_required_context_rate": 0.17824074074074073,
+    "misused_context_rate": 0.06481481481481481
+  },
+  "gemini4-live-translate-two-voice": {
+    "missed_required_context_rate": 0.16744186046511628,
+    "misused_context_rate": 0.027777777777777776
+  }
+}

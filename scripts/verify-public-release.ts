@@ -2,7 +2,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { CURRENT_FULLSTACK_EXPERIMENT, SAVED_EXPERIMENTS, verifySavedExperiments } from '../src/saved-experiments.js';
+import { LIVE_STUDY, verifyLiveStudy } from '../src/live-translate-study.js';
+import { COMPOSED_EXPERIMENTS, SAVED_EXPERIMENTS, verifySavedExperiments } from '../src/saved-experiments.js';
 
 const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -19,6 +20,7 @@ const REQUIRED_ROOT_FILES = [
   'tests/reporting.test.ts',
   'scripts/saved-experiments.ts',
   'src/saved-experiments.ts',
+  'src/live-translate-study.ts',
   'data/datasets/gemba-mqm-context-v1/runtime.json',
   'data/datasets/gemba-mqm-context-v1.authoring/README.md',
   'vendor/gemba',
@@ -280,12 +282,18 @@ for (const experiment of SAVED_EXPERIMENTS) {
   }
 }
 
-for (const relativePath of ['README.md', 'manifest.json', 'assembly-provenance.json', 'inputs/runtime.json', 'assets/leaderboard.svg', 'reports/ranking-summary.json', 'reports/run-status.json', 'reports/common-cell-keys.json', 'reports/metric-capture-summary.json', 'evidence/cell-manifest.jsonl', 'evidence/translations.jsonl', 'evidence/judge-normalized.jsonl', 'evidence/judge-raw.jsonl', 'evidence/translation-failures.jsonl']) {
-  assertReportFile(publicRoot, `experiments/${CURRENT_FULLSTACK_EXPERIMENT.directory}/${relativePath}`);
+for (const composed of COMPOSED_EXPERIMENTS) {
+  for (const relativePath of ['README.md', 'manifest.json', 'assembly-provenance.json', 'inputs/runtime.json', 'assets/leaderboard.svg', 'reports/ranking-summary.json', 'reports/run-status.json', 'reports/common-cell-keys.json', 'reports/metric-capture-summary.json', 'evidence/cell-manifest.jsonl', 'evidence/translations.jsonl', 'evidence/judge-normalized.jsonl', 'evidence/judge-raw.jsonl', 'evidence/translation-failures.jsonl']) {
+    assertReportFile(publicRoot, `experiments/${composed.directory}/${relativePath}`);
+  }
+}
+for (const relativePath of ['README.md', 'manifest.json', 'import-provenance.json', 'reports/paired-quality.json', 'reports/text-timing.summary.json', 'reports/translation-failures.json', 'evidence/text-timing/live-transcript-timing.jsonl']) {
+  assertReportFile(publicRoot, `experiments/${LIVE_STUDY.directory}/${relativePath}`);
 }
 
 // Recompute from the release's own pinned inputs, not the working/source repository.
 verifySavedExperiments(publicRoot);
+verifyLiveStudy(publicRoot);
 
 for (const blocked of BLOCKED_PATHS) {
   assertAbsent(publicRoot, blocked);

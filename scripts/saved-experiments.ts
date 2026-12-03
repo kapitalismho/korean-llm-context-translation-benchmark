@@ -1,7 +1,8 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { CURRENT_FULLSTACK_EXPERIMENT, importSavedExperiments, rebuildSavedExperiments, SAVED_EXPERIMENTS, verifySavedExperiments } from '../src/saved-experiments.js';
+import { importLiveStudy, LIVE_STUDY, rebuildLiveStudy, verifyLiveStudy } from '../src/live-translate-study.js';
+import { COMPOSED_EXPERIMENTS, importSavedExperiments, rebuildSavedExperiments, SAVED_EXPERIMENTS, verifySavedExperiments } from '../src/saved-experiments.js';
 
 const defaultRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [command, ...argv] = process.argv.slice(2);
@@ -20,14 +21,16 @@ globalThis.fetch = async () => { throw new Error('Saved experiment publication p
 if (command === 'import') {
   if (!sourceRoot) throw new Error('import requires --source-root <saved-source-repository>');
   importSavedExperiments(root, sourceRoot);
+  importLiveStudy(root, sourceRoot);
 } else if (command === 'rebuild' || command === 'verify') {
   if (sourceRoot) throw new Error('--source-root is only valid for import; rebuild/verify use bundled evidence');
-  if (command === 'rebuild') rebuildSavedExperiments(root);
-  else verifySavedExperiments(root);
+  if (command === 'rebuild') { rebuildSavedExperiments(root); rebuildLiveStudy(root); }
+  else { verifySavedExperiments(root); verifyLiveStudy(root); }
 } else throw new Error('Expected command: import | rebuild | verify');
 console.log(JSON.stringify({
   command,
-  currentComposedPublication: { ...CURRENT_FULLSTACK_EXPERIMENT, publicationOwnedIdentity: true, upstreamCollectionRun: false },
+  composedPublications: COMPOSED_EXPERIMENTS.map(({ directory, runId, assessed, expected, common, sourceRunIds }) => ({ directory, runId, assessed, expected, common, sourceRunIds, publicationOwnedIdentity: true, upstreamCollectionRun: false })),
+  liveTranslateStudy: { directory: LIVE_STUDY.directory, studyId: LIVE_STUDY.studyId, qualitySnapshot: LIVE_STUDY.qualitySnapshot.runId },
   importedSourceSnapshots: SAVED_EXPERIMENTS.map(({ directory, runId, assessed, expected, common }) => ({ directory, runId, assessed, expected, common })),
   newProviderCalls: 0,
 }, null, 2));

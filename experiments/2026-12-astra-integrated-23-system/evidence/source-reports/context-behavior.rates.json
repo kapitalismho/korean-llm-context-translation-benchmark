@@ -1,0 +1,94 @@
+{
+  "gemma4-e4b-qat-q4": {
+    "missed_required_context_rate": 0.09722222222222222,
+    "misused_context_rate": 0.009259259259259259
+  },
+  "milmmt-4b-native": {
+    "missed_required_context_rate": 0.2824074074074074,
+    "misused_context_rate": 0.009259259259259259
+  },
+  "gemma-4-26b-openrouter": {
+    "missed_required_context_rate": 0.023148148148148147,
+    "misused_context_rate": 0.018518518518518517
+  },
+  "google-cloud-translate-basic": {
+    "missed_required_context_rate": 0.35185185185185186,
+    "misused_context_rate": 0.004629629629629629
+  },
+  "deepl-api": {
+    "missed_required_context_rate": 0.21395348837209302,
+    "misused_context_rate": 0.06074766355140187
+  },
+  "papago-web": {
+    "missed_required_context_rate": 0.3287037037037037,
+    "misused_context_rate": 0
+  },
+  "deepseek-v4-flash-0731-openrouter": {
+    "missed_required_context_rate": 0.03009259259259259,
+    "misused_context_rate": 0.004629629629629629
+  },
+  "gemini35-live-translate-two-voice": {
+    "missed_required_context_rate": 0.17824074074074073,
+    "misused_context_rate": 0.06481481481481481
+  },
+  "hymt2-7b-q4xl": {
+    "missed_required_context_rate": 0.0763888888888889,
+    "misused_context_rate": 0.09259259259259259
+  },
+  "gpt6-luna-openrouter": {
+    "missed_required_context_rate": 0.009259259259259259,
+    "misused_context_rate": 0
+  },
+  "qwen38-live-translate-two-voice": {
+    "missed_required_context_rate": 0.07407407407407407,
+    "misused_context_rate": 0.10185185185185185
+  },
+  "soniox-translate-two-voice": {
+    "missed_required_context_rate": 0.2154566744730679,
+    "misused_context_rate": 0.046296296296296294
+  },
+  "deepseek-v4.1-flash-openrouter": {
+    "missed_required_context_rate": 0.018518518518518517,
+    "misused_context_rate": 0.009259259259259259
+  },
+  "claude-haiku-5.5-openrouter": {
+    "missed_required_context_rate": 0.027777777777777776,
+    "misused_context_rate": 0.0787037037037037
+  },
+  "index-translate-35b-a3b-free-api-production": {
+    "missed_required_context_rate": 0.041666666666666664,
+    "misused_context_rate": 0.013888888888888888
+  },
+  "hymt2-1.8b-q4km-default": {
+    "missed_required_context_rate": 0.4074074074074074,
+    "misused_context_rate": 0.018518518518518517
+  },
+  "plamo3-translate-0.8b-q4km": {
+    "missed_required_context_rate": 0.3125,
+    "misused_context_rate": 0.037037037037037035
+  },
+  "vrcls-server": {
+    "missed_required_context_rate": 0.29398148148148145,
+    "misused_context_rate": 0.004629629629629629
+  },
+  "k-exaone-2.5-reasoning-low": {
+    "missed_required_context_rate": 0.05324074074074074,
+    "misused_context_rate": 0.018518518518518517
+  },
+  "hymt3-7b-q8": {
+    "missed_required_context_rate": 0.08333333333333333,
+    "misused_context_rate": 0.10185185185185185
+  },
+  "hymt3-1.8b-q8-default": {
+    "missed_required_context_rate": 0.3611111111111111,
+    "misused_context_rate": 0.013888888888888888
+  },
+  "plamo3-translate-2b-q4km": {
+    "missed_required_context_rate": 0.19907407407407407,
+    "misused_context_rate": 0.023148148148148147
+  },
+  "gemini4-live-translate-two-voice": {
+    "missed_required_context_rate": 0.16744186046511628,
+    "misused_context_rate": 0.027777777777777776
+  }
+}
