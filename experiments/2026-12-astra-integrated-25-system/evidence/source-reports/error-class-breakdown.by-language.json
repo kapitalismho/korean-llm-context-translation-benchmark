@@ -1,0 +1,783 @@
+{
+  "en": {
+    "gemma4-e4b-qat-q4": {
+      "accuracy/omission": 43,
+      "accuracy/mistranslation": 70,
+      "style/awkward": 23,
+      "accuracy/addition": 3,
+      "fluency/grammar": 6,
+      "fluency/spelling": 1,
+      "fluency/register": 3,
+      "terminology/inappropriate for context": 2,
+      "fluency/punctuation": 3
+    },
+    "milmmt-4b-native": {
+      "accuracy/omission": 26,
+      "accuracy/mistranslation": 136,
+      "style/awkward": 13,
+      "fluency/register": 3,
+      "fluency/grammar": 3,
+      "terminology/inappropriate for context": 2,
+      "accuracy/addition": 5,
+      "accuracy/untranslated text": 1
+    },
+    "gemma-4-26b-openrouter": {
+      "accuracy/addition": 2,
+      "accuracy/omission": 22,
+      "accuracy/mistranslation": 19,
+      "style/awkward": 8,
+      "fluency/grammar": 4,
+      "fluency/spelling": 1,
+      "fluency/register": 2,
+      "terminology/inappropriate for context": 1
+    },
+    "google-cloud-translate-basic": {
+      "accuracy/mistranslation": 80,
+      "accuracy/omission": 11,
+      "style/awkward": 28,
+      "fluency/grammar": 3,
+      "terminology/inappropriate for context": 1,
+      "fluency/register": 1,
+      "fluency/punctuation": 1
+    },
+    "deepl-api": {
+      "accuracy/mistranslation": 170,
+      "accuracy/omission": 69,
+      "style/awkward": 18,
+      "fluency/grammar": 3,
+      "fluency/punctuation": 3,
+      "fluency/register": 4,
+      "accuracy/addition": 8,
+      "fluency/inconsistency": 1,
+      "terminology/inappropriate for context": 2,
+      "accuracy/untranslated text": 2
+    },
+    "papago-web": {
+      "accuracy/mistranslation": 153,
+      "accuracy/addition": 8,
+      "style/awkward": 41,
+      "accuracy/omission": 14,
+      "fluency/punctuation": 4,
+      "terminology/inappropriate for context": 5,
+      "fluency/grammar": 6,
+      "fluency/register": 5
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "style/awkward": 19,
+      "accuracy/mistranslation": 33,
+      "accuracy/omission": 20,
+      "accuracy/addition": 3,
+      "fluency/register": 2,
+      "terminology/inappropriate for context": 1,
+      "accuracy/untranslated text": 1
+    },
+    "gemini35-live-translate-two-voice": {
+      "accuracy/mistranslation": 201,
+      "accuracy/addition": 30,
+      "accuracy/omission": 59,
+      "style/awkward": 24,
+      "fluency/grammar": 10,
+      "fluency/spelling": 2,
+      "fluency/register": 2,
+      "terminology/inappropriate for context": 3,
+      "fluency/punctuation": 5
+    },
+    "hymt2-7b-q4xl": {
+      "accuracy/addition": 24,
+      "accuracy/omission": 43,
+      "accuracy/mistranslation": 108,
+      "style/awkward": 13,
+      "fluency/grammar": 7,
+      "fluency/register": 3,
+      "terminology/inappropriate for context": 2,
+      "fluency/spelling": 1
+    },
+    "gpt6-luna-openrouter": {
+      "accuracy/omission": 14,
+      "accuracy/mistranslation": 14,
+      "accuracy/untranslated text": 1,
+      "style/awkward": 1,
+      "accuracy/addition": 2
+    },
+    "qwen38-live-translate-two-voice": {
+      "accuracy/omission": 32,
+      "accuracy/mistranslation": 89,
+      "fluency/punctuation": 7,
+      "accuracy/addition": 19,
+      "style/awkward": 21,
+      "fluency/grammar": 4,
+      "fluency/register": 1
+    },
+    "soniox-translate-two-voice": {
+      "accuracy/mistranslation": 233,
+      "style/awkward": 57,
+      "accuracy/addition": 19,
+      "accuracy/omission": 26,
+      "fluency/grammar": 8,
+      "fluency/punctuation": 11,
+      "terminology/inappropriate for context": 4,
+      "fluency/register": 1,
+      "fluency/spelling": 2
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "accuracy/omission": 6,
+      "accuracy/addition": 2,
+      "accuracy/mistranslation": 27,
+      "style/awkward": 28,
+      "fluency/grammar": 4,
+      "accuracy/untranslated text": 1,
+      "terminology/inappropriate for context": 2,
+      "fluency/register": 1
+    },
+    "claude-haiku-5.5-openrouter": {
+      "accuracy/addition": 19,
+      "accuracy/omission": 29,
+      "accuracy/mistranslation": 38,
+      "fluency/register": 2,
+      "style/awkward": 10,
+      "fluency/punctuation": 2,
+      "fluency/grammar": 1
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "accuracy/omission": 26,
+      "accuracy/mistranslation": 48,
+      "accuracy/addition": 8,
+      "terminology/inappropriate for context": 2,
+      "fluency/register": 3,
+      "style/awkward": 8,
+      "fluency/grammar": 2
+    },
+    "hymt2-1.8b-q4km-default": {
+      "accuracy/mistranslation": 259,
+      "accuracy/omission": 34,
+      "style/awkward": 30,
+      "fluency/grammar": 7,
+      "fluency/spelling": 5,
+      "accuracy/addition": 7,
+      "terminology/inappropriate for context": 5,
+      "fluency/register": 1,
+      "accuracy/untranslated text": 2
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "accuracy/omission": 40,
+      "accuracy/mistranslation": 202,
+      "fluency/register": 2,
+      "fluency/spelling": 2,
+      "style/awkward": 29,
+      "accuracy/addition": 5,
+      "fluency/punctuation": 1,
+      "terminology/inappropriate for context": 6,
+      "fluency/grammar": 2,
+      "accuracy/untranslated text": 2
+    },
+    "vrcls-server": {
+      "accuracy/mistranslation": 125,
+      "accuracy/omission": 41,
+      "style/awkward": 6,
+      "fluency/register": 6,
+      "accuracy/addition": 22,
+      "terminology/inappropriate for context": 1,
+      "fluency/spelling": 2
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "accuracy/addition": 2,
+      "accuracy/mistranslation": 34,
+      "style/awkward": 16,
+      "accuracy/omission": 9,
+      "fluency/register": 1,
+      "fluency/grammar": 5,
+      "terminology/inappropriate for context": 1,
+      "fluency/punctuation": 1
+    },
+    "hymt3-7b-q8": {
+      "accuracy/mistranslation": 101,
+      "accuracy/addition": 29,
+      "style/awkward": 28,
+      "fluency/grammar": 7,
+      "accuracy/omission": 13,
+      "fluency/register": 2,
+      "non-translation": 1,
+      "fluency/spelling": 1,
+      "terminology/inappropriate for context": 1
+    },
+    "hymt3-1.8b-q8-default": {
+      "accuracy/mistranslation": 226,
+      "style/awkward": 69,
+      "accuracy/omission": 12,
+      "fluency/grammar": 10,
+      "accuracy/addition": 8,
+      "terminology/inappropriate for context": 5,
+      "accuracy/untranslated text": 4,
+      "fluency/spelling": 2
+    },
+    "plamo3-translate-2b-q4km": {
+      "accuracy/mistranslation": 128,
+      "style/awkward": 18,
+      "accuracy/omission": 21,
+      "fluency/grammar": 3,
+      "accuracy/addition": 2,
+      "terminology/inappropriate for context": 4,
+      "fluency/register": 2,
+      "fluency/punctuation": 1
+    },
+    "gemini4-live-translate-two-voice": {
+      "accuracy/mistranslation": 115,
+      "accuracy/omission": 33,
+      "accuracy/addition": 23,
+      "style/awkward": 30,
+      "fluency/grammar": 17,
+      "fluency/punctuation": 9,
+      "terminology/inappropriate for context": 1,
+      "fluency/register": 3,
+      "fluency/spelling": 1
+    },
+    "inkling-2-mini-openrouter": {
+      "accuracy/mistranslation": 102,
+      "style/awkward": 36,
+      "accuracy/addition": 4,
+      "fluency/grammar": 6,
+      "fluency/register": 3,
+      "accuracy/omission": 35,
+      "fluency/spelling": 2,
+      "terminology/inappropriate for context": 3,
+      "accuracy/untranslated text": 6,
+      "non-translation": 1
+    },
+    "muse-ember-1.1-free-openrouter-minimal": {
+      "style/awkward": 16,
+      "accuracy/addition": 6,
+      "accuracy/mistranslation": 28,
+      "accuracy/omission": 8,
+      "fluency/grammar": 2,
+      "terminology/inappropriate for context": 3
+    }
+  },
+  "ja": {
+    "gemma4-e4b-qat-q4": {
+      "accuracy/mistranslation": 99,
+      "accuracy/addition": 5,
+      "accuracy/untranslated text": 10,
+      "fluency/grammar": 15,
+      "non-translation": 2,
+      "style/awkward": 22,
+      "fluency/register": 4,
+      "accuracy/omission": 17,
+      "terminology/inappropriate for context": 6,
+      "fluency/spelling": 2
+    },
+    "milmmt-4b-native": {
+      "accuracy/mistranslation": 151,
+      "accuracy/omission": 26,
+      "fluency/register": 14,
+      "fluency/spelling": 5,
+      "accuracy/untranslated text": 5,
+      "terminology/inappropriate for context": 6,
+      "accuracy/addition": 6,
+      "fluency/grammar": 11,
+      "style/awkward": 22
+    },
+    "gemma-4-26b-openrouter": {
+      "accuracy/mistranslation": 41,
+      "accuracy/addition": 1,
+      "accuracy/untranslated text": 6,
+      "style/awkward": 9,
+      "fluency/grammar": 6,
+      "terminology/inappropriate for context": 2,
+      "accuracy/omission": 6
+    },
+    "google-cloud-translate-basic": {
+      "accuracy/mistranslation": 420,
+      "accuracy/omission": 23,
+      "accuracy/addition": 4,
+      "fluency/grammar": 56,
+      "style/awkward": 62,
+      "fluency/register": 14,
+      "accuracy/untranslated text": 5,
+      "fluency/spelling": 4,
+      "terminology/inappropriate for context": 22
+    },
+    "deepl-api": {
+      "fluency/grammar": 7,
+      "style/awkward": 33,
+      "accuracy/mistranslation": 159,
+      "accuracy/omission": 24,
+      "fluency/register": 8,
+      "terminology/inappropriate for context": 14,
+      "accuracy/addition": 2,
+      "accuracy/untranslated text": 4,
+      "fluency/spelling": 1
+    },
+    "papago-web": {
+      "fluency/grammar": 10,
+      "accuracy/mistranslation": 118,
+      "terminology/inappropriate for context": 9,
+      "accuracy/addition": 1,
+      "style/awkward": 35,
+      "fluency/register": 5,
+      "fluency/punctuation": 2,
+      "accuracy/omission": 16,
+      "accuracy/untranslated text": 1
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "accuracy/mistranslation": 59,
+      "style/awkward": 15,
+      "fluency/register": 2,
+      "non-translation": 1,
+      "accuracy/omission": 13,
+      "accuracy/addition": 5,
+      "terminology/inappropriate for context": 3,
+      "fluency/spelling": 2,
+      "fluency/grammar": 1
+    },
+    "gemini35-live-translate-two-voice": {
+      "accuracy/mistranslation": 130,
+      "accuracy/addition": 27,
+      "style/awkward": 32,
+      "accuracy/omission": 24,
+      "fluency/register": 5,
+      "terminology/inappropriate for context": 4,
+      "fluency/grammar": 12,
+      "fluency/spelling": 8,
+      "fluency/punctuation": 2
+    },
+    "hymt2-7b-q4xl": {
+      "accuracy/addition": 12,
+      "accuracy/omission": 26,
+      "accuracy/mistranslation": 90,
+      "fluency/register": 6,
+      "style/awkward": 16,
+      "terminology/inappropriate for context": 8,
+      "fluency/grammar": 4,
+      "accuracy/untranslated text": 1,
+      "fluency/spelling": 2
+    },
+    "gpt6-luna-openrouter": {
+      "accuracy/mistranslation": 13,
+      "accuracy/addition": 1,
+      "style/awkward": 2,
+      "fluency/grammar": 2,
+      "accuracy/omission": 3
+    },
+    "qwen38-live-translate-two-voice": {
+      "accuracy/omission": 15,
+      "accuracy/mistranslation": 101,
+      "accuracy/addition": 21,
+      "fluency/register": 17,
+      "fluency/grammar": 10,
+      "style/awkward": 21,
+      "terminology/inappropriate for context": 3,
+      "fluency/punctuation": 6,
+      "fluency/spelling": 3
+    },
+    "soniox-translate-two-voice": {
+      "accuracy/mistranslation": 189,
+      "terminology/inappropriate for context": 13,
+      "fluency/register": 3,
+      "accuracy/addition": 15,
+      "style/awkward": 26,
+      "fluency/grammar": 20,
+      "accuracy/omission": 6,
+      "fluency/spelling": 4,
+      "accuracy/untranslated text": 1,
+      "fluency/punctuation": 1
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "accuracy/mistranslation": 30,
+      "accuracy/addition": 1,
+      "fluency/spelling": 2,
+      "style/awkward": 17,
+      "terminology/inappropriate for context": 5,
+      "accuracy/omission": 2,
+      "fluency/grammar": 2,
+      "accuracy/untranslated text": 1
+    },
+    "claude-haiku-5.5-openrouter": {
+      "accuracy/omission": 18,
+      "accuracy/mistranslation": 49,
+      "accuracy/addition": 18,
+      "style/awkward": 5,
+      "terminology/inappropriate for context": 1,
+      "fluency/spelling": 2,
+      "fluency/register": 1,
+      "fluency/grammar": 1
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "accuracy/mistranslation": 62,
+      "accuracy/omission": 14,
+      "accuracy/untranslated text": 4,
+      "fluency/grammar": 5,
+      "style/awkward": 12,
+      "fluency/register": 3,
+      "accuracy/addition": 3,
+      "terminology/inappropriate for context": 4,
+      "fluency/spelling": 1
+    },
+    "hymt2-1.8b-q4km-default": {
+      "accuracy/mistranslation": 246,
+      "fluency/grammar": 17,
+      "terminology/inappropriate for context": 19,
+      "accuracy/addition": 9,
+      "accuracy/omission": 33,
+      "style/awkward": 24,
+      "fluency/register": 11,
+      "accuracy/untranslated text": 6,
+      "fluency/spelling": 2
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "accuracy/mistranslation": 140,
+      "accuracy/omission": 10,
+      "style/awkward": 29,
+      "terminology/inappropriate for context": 13,
+      "fluency/register": 4,
+      "fluency/grammar": 10,
+      "fluency/spelling": 1,
+      "accuracy/untranslated text": 2
+    },
+    "vrcls-server": {
+      "accuracy/mistranslation": 164,
+      "fluency/register": 37,
+      "accuracy/omission": 38,
+      "style/awkward": 17,
+      "terminology/inappropriate for context": 5,
+      "accuracy/untranslated text": 8,
+      "non-translation": 1,
+      "fluency/spelling": 3,
+      "accuracy/addition": 8,
+      "fluency/grammar": 6
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "style/awkward": 36,
+      "fluency/register": 4,
+      "accuracy/omission": 8,
+      "accuracy/addition": 8,
+      "accuracy/mistranslation": 66,
+      "fluency/spelling": 8,
+      "non-translation": 1,
+      "terminology/inappropriate for context": 9,
+      "fluency/grammar": 11,
+      "accuracy/untranslated text": 1
+    },
+    "hymt3-7b-q8": {
+      "accuracy/addition": 15,
+      "style/awkward": 18,
+      "accuracy/mistranslation": 88,
+      "accuracy/omission": 10,
+      "fluency/register": 13,
+      "fluency/grammar": 5,
+      "terminology/inappropriate for context": 4,
+      "accuracy/untranslated text": 2,
+      "fluency/spelling": 1
+    },
+    "hymt3-1.8b-q8-default": {
+      "accuracy/mistranslation": 181,
+      "style/awkward": 37,
+      "terminology/inappropriate for context": 17,
+      "fluency/register": 7,
+      "fluency/grammar": 13,
+      "fluency/spelling": 4,
+      "accuracy/omission": 6,
+      "accuracy/addition": 6,
+      "accuracy/untranslated text": 2
+    },
+    "plamo3-translate-2b-q4km": {
+      "fluency/grammar": 9,
+      "accuracy/mistranslation": 94,
+      "accuracy/omission": 6,
+      "style/awkward": 18,
+      "fluency/register": 1,
+      "terminology/inappropriate for context": 4,
+      "accuracy/untranslated text": 1
+    },
+    "gemini4-live-translate-two-voice": {
+      "fluency/grammar": 13,
+      "accuracy/addition": 6,
+      "accuracy/omission": 17,
+      "style/awkward": 19,
+      "fluency/spelling": 2,
+      "accuracy/mistranslation": 76,
+      "fluency/register": 2,
+      "fluency/punctuation": 2,
+      "accuracy/untranslated text": 2
+    },
+    "inkling-2-mini-openrouter": {
+      "accuracy/mistranslation": 149,
+      "accuracy/addition": 7,
+      "accuracy/untranslated text": 12,
+      "terminology/inappropriate for context": 3,
+      "fluency/register": 8,
+      "fluency/grammar": 15,
+      "style/awkward": 43,
+      "accuracy/omission": 25,
+      "fluency/spelling": 3,
+      "non-translation": 2
+    },
+    "muse-ember-1.1-free-openrouter-minimal": {
+      "accuracy/mistranslation": 29,
+      "accuracy/addition": 1,
+      "fluency/grammar": 5,
+      "style/awkward": 15,
+      "accuracy/omission": 6,
+      "accuracy/untranslated text": 5
+    }
+  },
+  "zh-Hans": {
+    "gemma4-e4b-qat-q4": {
+      "accuracy/mistranslation": 111,
+      "fluency/grammar": 17,
+      "accuracy/omission": 34,
+      "style/awkward": 24,
+      "terminology/inappropriate for context": 5,
+      "accuracy/addition": 4,
+      "accuracy/untranslated text": 5,
+      "fluency/register": 1
+    },
+    "milmmt-4b-native": {
+      "accuracy/mistranslation": 196,
+      "accuracy/omission": 30,
+      "terminology/inappropriate for context": 6,
+      "style/awkward": 22,
+      "accuracy/addition": 15,
+      "fluency/grammar": 5,
+      "fluency/spelling": 3,
+      "fluency/register": 3,
+      "accuracy/untranslated text": 4
+    },
+    "gemma-4-26b-openrouter": {
+      "terminology/inappropriate for context": 3,
+      "accuracy/omission": 19,
+      "fluency/register": 2,
+      "accuracy/mistranslation": 37,
+      "fluency/punctuation": 1,
+      "accuracy/untranslated text": 1,
+      "style/awkward": 10,
+      "fluency/grammar": 4,
+      "accuracy/addition": 4
+    },
+    "google-cloud-translate-basic": {
+      "accuracy/mistranslation": 146,
+      "accuracy/omission": 34,
+      "terminology/inappropriate for context": 7,
+      "style/awkward": 8,
+      "fluency/grammar": 1,
+      "accuracy/addition": 8,
+      "fluency/register": 3
+    },
+    "deepl-api": {
+      "accuracy/mistranslation": 222,
+      "accuracy/omission": 83,
+      "fluency/punctuation": 11,
+      "accuracy/addition": 17,
+      "terminology/inappropriate for context": 6,
+      "fluency/register": 3,
+      "style/awkward": 7,
+      "accuracy/untranslated text": 1,
+      "fluency/inconsistency": 1
+    },
+    "papago-web": {
+      "fluency/grammar": 18,
+      "accuracy/mistranslation": 137,
+      "accuracy/omission": 15,
+      "terminology/inappropriate for context": 2,
+      "style/awkward": 51,
+      "fluency/register": 3,
+      "accuracy/untranslated text": 1,
+      "accuracy/addition": 6,
+      "fluency/punctuation": 1
+    },
+    "deepseek-v4-flash-0731-openrouter": {
+      "accuracy/omission": 21,
+      "fluency/grammar": 4,
+      "accuracy/mistranslation": 30,
+      "style/awkward": 10,
+      "terminology/inappropriate for context": 2,
+      "accuracy/untranslated text": 1,
+      "fluency/spelling": 3,
+      "accuracy/addition": 3
+    },
+    "gemini35-live-translate-two-voice": {
+      "accuracy/mistranslation": 146,
+      "accuracy/addition": 29,
+      "style/awkward": 29,
+      "accuracy/omission": 46,
+      "fluency/register": 6,
+      "fluency/grammar": 26,
+      "fluency/punctuation": 5,
+      "terminology/inappropriate for context": 2
+    },
+    "hymt2-7b-q4xl": {
+      "accuracy/addition": 26,
+      "accuracy/omission": 26,
+      "accuracy/mistranslation": 97,
+      "style/awkward": 6,
+      "fluency/grammar": 4,
+      "terminology/inappropriate for context": 3,
+      "fluency/spelling": 1,
+      "accuracy/untranslated text": 1,
+      "fluency/register": 1
+    },
+    "gpt6-luna-openrouter": {
+      "accuracy/mistranslation": 19,
+      "accuracy/omission": 8,
+      "fluency/grammar": 1,
+      "style/awkward": 5,
+      "accuracy/addition": 3
+    },
+    "qwen38-live-translate-two-voice": {
+      "fluency/punctuation": 5,
+      "accuracy/mistranslation": 83,
+      "accuracy/omission": 32,
+      "accuracy/addition": 27,
+      "fluency/inconsistency": 1,
+      "style/awkward": 11,
+      "terminology/inappropriate for context": 3,
+      "fluency/grammar": 8,
+      "fluency/register": 1
+    },
+    "soniox-translate-two-voice": {
+      "fluency/grammar": 17,
+      "accuracy/mistranslation": 227,
+      "style/awkward": 43,
+      "accuracy/addition": 21,
+      "fluency/punctuation": 6,
+      "accuracy/omission": 15,
+      "terminology/inappropriate for context": 7,
+      "accuracy/untranslated text": 5,
+      "fluency/spelling": 2
+    },
+    "deepseek-v4.1-flash-openrouter": {
+      "style/awkward": 17,
+      "accuracy/mistranslation": 20,
+      "fluency/punctuation": 1,
+      "accuracy/omission": 7,
+      "terminology/inappropriate for context": 1,
+      "accuracy/addition": 1,
+      "fluency/grammar": 2,
+      "fluency/spelling": 1
+    },
+    "claude-haiku-5.5-openrouter": {
+      "accuracy/omission": 27,
+      "accuracy/addition": 19,
+      "accuracy/mistranslation": 64,
+      "style/awkward": 12,
+      "fluency/grammar": 4,
+      "accuracy/untranslated text": 1,
+      "fluency/register": 1
+    },
+    "index-translate-35b-a3b-free-api-production": {
+      "terminology/inappropriate for context": 3,
+      "accuracy/omission": 20,
+      "accuracy/mistranslation": 63,
+      "accuracy/addition": 4,
+      "style/awkward": 5,
+      "accuracy/untranslated text": 1,
+      "fluency/punctuation": 1,
+      "fluency/register": 1
+    },
+    "hymt2-1.8b-q4km-default": {
+      "accuracy/mistranslation": 245,
+      "accuracy/omission": 48,
+      "style/awkward": 20,
+      "accuracy/addition": 13,
+      "fluency/spelling": 5,
+      "fluency/register": 3,
+      "terminology/inappropriate for context": 7,
+      "fluency/grammar": 4,
+      "accuracy/untranslated text": 1
+    },
+    "plamo3-translate-0.8b-q4km": {
+      "style/awkward": 39,
+      "accuracy/omission": 26,
+      "accuracy/mistranslation": 229,
+      "terminology/inappropriate for context": 12,
+      "fluency/grammar": 16,
+      "accuracy/addition": 4,
+      "fluency/register": 2
+    },
+    "vrcls-server": {
+      "accuracy/mistranslation": 160,
+      "accuracy/omission": 45,
+      "accuracy/addition": 8,
+      "style/awkward": 7,
+      "fluency/register": 5,
+      "fluency/grammar": 5,
+      "fluency/punctuation": 1,
+      "accuracy/untranslated text": 3,
+      "terminology/inappropriate for context": 2
+    },
+    "k-exaone-2.5-reasoning-low": {
+      "accuracy/mistranslation": 57,
+      "fluency/spelling": 9,
+      "fluency/grammar": 23,
+      "style/awkward": 39,
+      "accuracy/addition": 13,
+      "fluency/register": 2,
+      "accuracy/omission": 11,
+      "terminology/inappropriate for context": 3,
+      "accuracy/untranslated text": 1
+    },
+    "hymt3-7b-q8": {
+      "fluency/grammar": 18,
+      "accuracy/addition": 8,
+      "accuracy/mistranslation": 83,
+      "style/awkward": 25,
+      "accuracy/omission": 8,
+      "terminology/inappropriate for context": 6,
+      "fluency/register": 1,
+      "accuracy/untranslated text": 2,
+      "fluency/spelling": 1
+    },
+    "hymt3-1.8b-q8-default": {
+      "accuracy/mistranslation": 186,
+      "accuracy/omission": 12,
+      "terminology/inappropriate for context": 12,
+      "style/awkward": 31,
+      "accuracy/addition": 6,
+      "fluency/spelling": 4,
+      "fluency/register": 4,
+      "fluency/grammar": 11
+    },
+    "plamo3-translate-2b-q4km": {
+      "accuracy/mistranslation": 155,
+      "accuracy/omission": 15,
+      "fluency/register": 3,
+      "terminology/inappropriate for context": 13,
+      "fluency/grammar": 4,
+      "style/awkward": 21,
+      "accuracy/addition": 4
+    },
+    "gemini4-live-translate-two-voice": {
+      "fluency/grammar": 20,
+      "accuracy/mistranslation": 90,
+      "accuracy/addition": 9,
+      "style/awkward": 21,
+      "accuracy/untranslated text": 1,
+      "accuracy/omission": 15,
+      "fluency/punctuation": 3,
+      "fluency/spelling": 2,
+      "fluency/register": 1,
+      "terminology/inappropriate for context": 1
+    },
+    "inkling-2-mini-openrouter": {
+      "accuracy/addition": 10,
+      "accuracy/mistranslation": 137,
+      "accuracy/omission": 30,
+      "accuracy/untranslated text": 15,
+      "terminology/inappropriate for context": 7,
+      "fluency/register": 2,
+      "style/awkward": 35,
+      "fluency/grammar": 17,
+      "fluency/spelling": 2,
+      "fluency/punctuation": 1,
+      "fluency/character encoding": 1
+    },
+    "muse-ember-1.1-free-openrouter-minimal": {
+      "accuracy/mistranslation": 37,
+      "terminology/inappropriate for context": 3,
+      "style/awkward": 21,
+      "accuracy/omission": 7,
+      "fluency/grammar": 7,
+      "accuracy/addition": 1,
+      "accuracy/untranslated text": 3
+    }
+  }
+}

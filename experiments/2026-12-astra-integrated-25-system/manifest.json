@@ -1,0 +1,648 @@
+{
+  "manifestVersion": 3,
+  "runId": "unified-25arm-astra-high-20261209-001",
+  "benchmarkId": "gemba-mqm-context-v1-milmmt-e4b",
+  "datasetVersion": "runtime.json",
+  "datasetKind": "context",
+  "datasetFingerprintSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+  "promptVersion": "puripuly-translation-latest.md",
+  "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+  "judgePromptVersion": "gemba-mqm-context-v2-compact",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "targetLanguages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "targetLanguageLabels": {
+    "en": "English",
+    "ja": "Japanese",
+    "zh-Hans": "Chinese Simplified"
+  },
+  "limitApplied": 216,
+  "participants": [
+    {
+      "participantId": "gemma4-e4b-qat-q4",
+      "displayName": "Gemma 4 E4B QAT Q4 (llama.cpp)",
+      "provider": "llamacpp",
+      "providerModelId": "gemma-4-E4B-it-qat-UD-Q4_K_XL",
+      "promptFile": "source-repository/data/prompts/puripuly-translation-latest.md",
+      "promptFingerprintSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "llamaCppMode": "chat"
+    },
+    {
+      "participantId": "milmmt-4b-native",
+      "displayName": "MiLMMT 46-4B X0 (native)",
+      "provider": "llamacpp",
+      "providerModelId": "MiLMMT-46-4B-v1.0.f16",
+      "promptFile": "source-repository/data/prompts/milmmt-x0-native.md",
+      "promptFingerprintSha256": "280b0ad35df1a53f4107d1d9402b896370c87fe407f7aea145ca193a0464e829",
+      "llamaCppMode": "completion"
+    },
+    {
+      "participantId": "gemma-4-26b-openrouter",
+      "displayName": "Gemma 4 26B via OpenRouter",
+      "provider": "openrouter",
+      "providerModelId": "google/gemma-4-26b-a4b-it"
+    },
+    {
+      "participantId": "google-cloud-translate-basic",
+      "displayName": "Google Cloud Translation Basic",
+      "provider": "google-translate-basic",
+      "providerModelId": "google-translate-basic"
+    },
+    {
+      "participantId": "deepl-api",
+      "displayName": "DeepL API",
+      "provider": "deepl",
+      "providerModelId": "deepl-api"
+    },
+    {
+      "participantId": "papago-web",
+      "displayName": "Papago Web",
+      "provider": "papago",
+      "providerModelId": "papago-web"
+    },
+    {
+      "participantId": "deepseek-v4-flash-0731-openrouter",
+      "displayName": "DeepSeek V4 Flash (0731) via OpenRouter",
+      "provider": "openrouter",
+      "providerModelId": "deepseek/deepseek-v4-flash-0731"
+    },
+    {
+      "participantId": "gemini35-live-translate-two-voice",
+      "displayName": "Gemini 3.5 Live Translate (Audio-native Two Voice)",
+      "provider": "gemini-live-translate",
+      "providerModelId": "gemini-3.5-live-translate-preview",
+      "promptFile": "source-repository/data/prompts/gemini-live-translate-no-prompt.md",
+      "promptFingerprintSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+      "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+      "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "audioAssetProvenance": {
+        "assetId": "gemba-mqm-context-v1-two-voice",
+        "provider": "local",
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "modelFileSha256s": [
+          "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+          "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+        ],
+        "runtime": {
+          "name": "qwentts.cpp",
+          "version": "qwentts.cpp a8a7716 (2026-08-07)",
+          "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+          "backend": "vulkan",
+          "buildOptions": {
+            "CMAKE_BUILD_TYPE": "Release",
+            "GGML_NATIVE": true,
+            "GGML_OPENMP": true,
+            "GGML_VULKAN": true,
+            "GGML_VULKAN_CHECK_RESULTS": false,
+            "GGML_VULKAN_RUN_TESTS": false
+          },
+          "runtimeOptions": {
+            "forcedPrimaryBackend": "Vulkan0",
+            "mode": "resident-tts-server",
+            "serializedRequests": true,
+            "subtalkerSampling": "mirrors-talker-http-overrides",
+            "flashAttention": true,
+            "clampFp16": false,
+            "maxBatch": 1,
+            "codecChunkDurationSeconds": 24
+          },
+          "backendEvidence": {
+            "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+            "bulkSessions": [
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+            ]
+          },
+          "artifacts": {
+            "qwenTtsExecutable": {
+              "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            },
+            "ttsServerExecutable": {
+              "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            }
+          }
+        },
+        "inference": {
+          "seed": 1234,
+          "parameters": {
+            "seed": 1234,
+            "maxNewTokens": 2048,
+            "temperature": 0.9,
+            "topK": 50,
+            "topP": 1,
+            "repetitionPenalty": 1.05
+          }
+        },
+        "converter": {
+          "name": "ffmpeg",
+          "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+          "arguments": [
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-nostdin",
+            "-y",
+            "-i",
+            "{input}",
+            "-map_metadata",
+            "-1",
+            "-vn",
+            "-ac",
+            "1",
+            "-ar",
+            "16000",
+            "-c:a",
+            "pcm_s16le",
+            "-f",
+            "s16le",
+            "{output}"
+          ]
+        },
+        "audioFormat": {
+          "encoding": "pcm_s16le",
+          "sampleRateHz": 16000,
+          "channels": 1,
+          "sampleWidthBits": 16
+        },
+        "voices": {
+          "self": {
+            "providerVoiceId": "sohee"
+          },
+          "other": {
+            "providerVoiceId": "uncle_fu"
+          }
+        }
+      }
+    },
+    {
+      "participantId": "hymt2-7b-q4xl",
+      "displayName": "Hy-MT2 7B",
+      "provider": "llamacpp",
+      "providerModelId": "Hy-MT2-7B-UD-Q4_K_XL",
+      "llamaCppMode": "chat",
+      "llamaCppSampling": "hymt2"
+    },
+    {
+      "participantId": "gpt6-luna-openrouter",
+      "displayName": "GPT-6 Luna (OpenRouter)",
+      "provider": "openrouter",
+      "providerModelId": "openai/gpt-6-luna"
+    },
+    {
+      "participantId": "qwen38-live-translate-two-voice",
+      "displayName": "Qwen 3.8 LiveTranslate (two-voice audio history)",
+      "provider": "qwen-live-translate",
+      "providerModelId": "qwen3.8-livetranslate-flash-realtime",
+      "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+      "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "audioAssetProvenance": {
+        "assetId": "gemba-mqm-context-v1-two-voice",
+        "provider": "local",
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "modelFileSha256s": [
+          "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+          "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+        ],
+        "runtime": {
+          "name": "qwentts.cpp",
+          "version": "qwentts.cpp a8a7716 (2026-08-07)",
+          "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+          "backend": "vulkan",
+          "buildOptions": {
+            "CMAKE_BUILD_TYPE": "Release",
+            "GGML_NATIVE": true,
+            "GGML_OPENMP": true,
+            "GGML_VULKAN": true,
+            "GGML_VULKAN_CHECK_RESULTS": false,
+            "GGML_VULKAN_RUN_TESTS": false
+          },
+          "runtimeOptions": {
+            "forcedPrimaryBackend": "Vulkan0",
+            "mode": "resident-tts-server",
+            "serializedRequests": true,
+            "subtalkerSampling": "mirrors-talker-http-overrides",
+            "flashAttention": true,
+            "clampFp16": false,
+            "maxBatch": 1,
+            "codecChunkDurationSeconds": 24
+          },
+          "backendEvidence": {
+            "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+            "bulkSessions": [
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+            ]
+          },
+          "artifacts": {
+            "qwenTtsExecutable": {
+              "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            },
+            "ttsServerExecutable": {
+              "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            }
+          }
+        },
+        "inference": {
+          "seed": 1234,
+          "parameters": {
+            "seed": 1234,
+            "maxNewTokens": 2048,
+            "temperature": 0.9,
+            "topK": 50,
+            "topP": 1,
+            "repetitionPenalty": 1.05
+          }
+        },
+        "converter": {
+          "name": "ffmpeg",
+          "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+          "arguments": [
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-nostdin",
+            "-y",
+            "-i",
+            "{input}",
+            "-map_metadata",
+            "-1",
+            "-vn",
+            "-ac",
+            "1",
+            "-ar",
+            "16000",
+            "-c:a",
+            "pcm_s16le",
+            "-f",
+            "s16le",
+            "{output}"
+          ]
+        },
+        "audioFormat": {
+          "encoding": "pcm_s16le",
+          "sampleRateHz": 16000,
+          "channels": 1,
+          "sampleWidthBits": 16
+        },
+        "voices": {
+          "self": {
+            "providerVoiceId": "sohee"
+          },
+          "other": {
+            "providerVoiceId": "uncle_fu"
+          }
+        }
+      }
+    },
+    {
+      "participantId": "soniox-translate-two-voice",
+      "displayName": "Soniox STT-RT v5 one-way translation (two-voice audio history)",
+      "provider": "soniox-translate",
+      "providerModelId": "stt-rt-v5",
+      "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+      "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "audioAssetProvenance": {
+        "assetId": "gemba-mqm-context-v1-two-voice",
+        "provider": "local",
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "modelFileSha256s": [
+          "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+          "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+        ],
+        "runtime": {
+          "name": "qwentts.cpp",
+          "version": "qwentts.cpp a8a7716 (2026-08-07)",
+          "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+          "backend": "vulkan",
+          "buildOptions": {
+            "CMAKE_BUILD_TYPE": "Release",
+            "GGML_NATIVE": true,
+            "GGML_OPENMP": true,
+            "GGML_VULKAN": true,
+            "GGML_VULKAN_CHECK_RESULTS": false,
+            "GGML_VULKAN_RUN_TESTS": false
+          },
+          "runtimeOptions": {
+            "forcedPrimaryBackend": "Vulkan0",
+            "mode": "resident-tts-server",
+            "serializedRequests": true,
+            "subtalkerSampling": "mirrors-talker-http-overrides",
+            "flashAttention": true,
+            "clampFp16": false,
+            "maxBatch": 1,
+            "codecChunkDurationSeconds": 24
+          },
+          "backendEvidence": {
+            "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+            "bulkSessions": [
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+            ]
+          },
+          "artifacts": {
+            "qwenTtsExecutable": {
+              "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            },
+            "ttsServerExecutable": {
+              "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            }
+          }
+        },
+        "inference": {
+          "seed": 1234,
+          "parameters": {
+            "seed": 1234,
+            "maxNewTokens": 2048,
+            "temperature": 0.9,
+            "topK": 50,
+            "topP": 1,
+            "repetitionPenalty": 1.05
+          }
+        },
+        "converter": {
+          "name": "ffmpeg",
+          "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+          "arguments": [
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-nostdin",
+            "-y",
+            "-i",
+            "{input}",
+            "-map_metadata",
+            "-1",
+            "-vn",
+            "-ac",
+            "1",
+            "-ar",
+            "16000",
+            "-c:a",
+            "pcm_s16le",
+            "-f",
+            "s16le",
+            "{output}"
+          ]
+        },
+        "audioFormat": {
+          "encoding": "pcm_s16le",
+          "sampleRateHz": 16000,
+          "channels": 1,
+          "sampleWidthBits": 16
+        },
+        "voices": {
+          "self": {
+            "providerVoiceId": "sohee"
+          },
+          "other": {
+            "providerVoiceId": "uncle_fu"
+          }
+        }
+      }
+    },
+    {
+      "participantId": "deepseek-v4.1-flash-openrouter",
+      "displayName": "DeepSeek V4.1 Flash (OpenRouter, thinking disabled)",
+      "provider": "openrouter",
+      "providerModelId": "deepseek/deepseek-v4.1-flash"
+    },
+    {
+      "participantId": "claude-haiku-5.5-openrouter",
+      "displayName": "Claude Haiku 5.5 (OpenRouter, thinking disabled)",
+      "provider": "openrouter",
+      "providerModelId": "anthropic/claude-haiku-5.5"
+    },
+    {
+      "participantId": "index-translate-35b-a3b-free-api-production",
+      "displayName": "Index-Translate 35B official API (current PuriPuly production prompt)",
+      "provider": "index-translate-api",
+      "providerModelId": "Index-Translate-35B-A3B",
+      "promptFile": "source-repository/output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt.md",
+      "promptFingerprintSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad"
+    },
+    {
+      "participantId": "hymt2-1.8b-q4km-default",
+      "displayName": "Hy-MT2 1.8B (model-card default prompt)",
+      "provider": "llamacpp",
+      "providerModelId": "Hy-MT2-1.8B-Q4_K_M",
+      "promptFile": "source-repository/data/prompts/hymt2-default-translation.md",
+      "promptFingerprintSha256": "b2ae3fd4da7ecbd8602eb60bbb0c3351ac2b4453fe9df34d48f55f33f88b3c94",
+      "llamaCppMode": "user-prompt",
+      "llamaCppSampling": "hymt2-card"
+    },
+    {
+      "participantId": "plamo3-translate-0.8b-q4km",
+      "displayName": "PLaMo 3 Translate 0.8B",
+      "provider": "llamacpp",
+      "providerModelId": "plamo-3-translate-0.8b-Q4_K_M",
+      "llamaCppMode": "pfml3",
+      "llamaCppSampling": "plamo3-translate"
+    },
+    {
+      "participantId": "vrcls-server",
+      "displayName": "VRCLS (developer server translation)",
+      "provider": "vrcls-server",
+      "providerModelId": "vrcls-webtranslate-v2"
+    },
+    {
+      "participantId": "k-exaone-2.5-reasoning-low",
+      "displayName": "K-EXAONE 2.5 (reasoning low)",
+      "provider": "exaone",
+      "providerModelId": "k-exaone_v2.5-reasoning-low"
+    },
+    {
+      "participantId": "hymt3-7b-q8",
+      "displayName": "Hy-MT3 7B Q8_0",
+      "provider": "llamacpp",
+      "providerModelId": "Hy-MT3-7B-Q8_0",
+      "llamaCppMode": "chat",
+      "llamaCppSampling": "hymt3"
+    },
+    {
+      "participantId": "hymt3-1.8b-q8-default",
+      "displayName": "Hy-MT3 1.8B Q8_0 (model-card default prompt)",
+      "provider": "llamacpp",
+      "providerModelId": "Hy-MT3-1.8B-Q8_0",
+      "promptFile": "source-repository/data/prompts/hymt2-default-translation.md",
+      "promptFingerprintSha256": "b2ae3fd4da7ecbd8602eb60bbb0c3351ac2b4453fe9df34d48f55f33f88b3c94",
+      "llamaCppMode": "user-prompt",
+      "llamaCppSampling": "hymt3-card"
+    },
+    {
+      "participantId": "plamo3-translate-2b-q4km",
+      "displayName": "PLaMo 3 Translate 2B",
+      "provider": "llamacpp",
+      "providerModelId": "plamo-3-translate-2b-Q4_K_M",
+      "llamaCppMode": "pfml3",
+      "llamaCppSampling": "plamo3-translate"
+    },
+    {
+      "participantId": "gemini4-live-translate-two-voice",
+      "displayName": "Gemini 4 Live Translate (Audio-native Two Voice)",
+      "provider": "gemini-live-translate",
+      "providerModelId": "gemini-4-live-translate",
+      "promptFile": "source-repository/data/prompts/gemini-live-translate-no-prompt.md",
+      "promptFingerprintSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+      "audioAssetManifestFile": "source-repository/output/tts-assets/gemba-mqm-context-v1-two-voice/manifest.json",
+      "audioAssetManifestFingerprintSha256": "98779efb78936b92c4b03ab7bb3feb66f0d9124da459bfb24488f0a74c03225f",
+      "audioAssetProvenance": {
+        "assetId": "gemba-mqm-context-v1-two-voice",
+        "provider": "local",
+        "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
+        "modelFileSha256s": [
+          "4eb38675c736ed6ac72012846ac8d6ef80e5af8bc05726870f0b3a6569588519",
+          "1883beeed99348fc35e23dd225e9082f93f6f8c109330a33d935baa8acdbfd94"
+        ],
+        "runtime": {
+          "name": "qwentts.cpp",
+          "version": "qwentts.cpp a8a7716 (2026-08-07)",
+          "commit": "a8a7716b530e49fed537c57711247c12fbbb903c",
+          "backend": "vulkan",
+          "buildOptions": {
+            "CMAKE_BUILD_TYPE": "Release",
+            "GGML_NATIVE": true,
+            "GGML_OPENMP": true,
+            "GGML_VULKAN": true,
+            "GGML_VULKAN_CHECK_RESULTS": false,
+            "GGML_VULKAN_RUN_TESTS": false
+          },
+          "runtimeOptions": {
+            "forcedPrimaryBackend": "Vulkan0",
+            "mode": "resident-tts-server",
+            "serializedRequests": true,
+            "subtalkerSampling": "mirrors-talker-http-overrides",
+            "flashAttention": true,
+            "clampFp16": false,
+            "maxBatch": 1,
+            "codecChunkDurationSeconds": 24
+          },
+          "backendEvidence": {
+            "smoke": "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+            "bulkSessions": [
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)",
+              "[Load] Talker backend: Vulkan0 (CPU threads: 8)"
+            ]
+          },
+          "artifacts": {
+            "qwenTtsExecutable": {
+              "sha256": "afada1bb8b4e0225b051db94bf6cf06a6d9793832f5227ac62349099e6c6242f",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            },
+            "ttsServerExecutable": {
+              "sha256": "52726f304aae01983d42b78dc552c74d48afc6a015ec83d0727aa47bf6f54248",
+              "versionBanner": "qwentts.cpp a8a7716 (2026-08-07)"
+            }
+          }
+        },
+        "inference": {
+          "seed": 1234,
+          "parameters": {
+            "seed": 1234,
+            "maxNewTokens": 2048,
+            "temperature": 0.9,
+            "topK": 50,
+            "topP": 1,
+            "repetitionPenalty": 1.05
+          }
+        },
+        "converter": {
+          "name": "ffmpeg",
+          "version": "ffmpeg version 8.0.1-full_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+          "arguments": [
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-nostdin",
+            "-y",
+            "-i",
+            "{input}",
+            "-map_metadata",
+            "-1",
+            "-vn",
+            "-ac",
+            "1",
+            "-ar",
+            "16000",
+            "-c:a",
+            "pcm_s16le",
+            "-f",
+            "s16le",
+            "{output}"
+          ]
+        },
+        "audioFormat": {
+          "encoding": "pcm_s16le",
+          "sampleRateHz": 16000,
+          "channels": 1,
+          "sampleWidthBits": 16
+        },
+        "voices": {
+          "self": {
+            "providerVoiceId": "sohee"
+          },
+          "other": {
+            "providerVoiceId": "uncle_fu"
+          }
+        }
+      }
+    },
+    {
+      "participantId": "inkling-2-mini-openrouter",
+      "displayName": "Inkling 2 Mini (OpenRouter, reasoning disabled)",
+      "provider": "openrouter",
+      "providerModelId": "thinkingmachines/inkling-2-mini"
+    },
+    {
+      "participantId": "muse-ember-1.1-free-openrouter-minimal",
+      "displayName": "Muse Ember 1.1 (OpenRouter free, reasoning=minimal)",
+      "provider": "openrouter",
+      "providerModelId": "meta/muse-ember-1.1:free-effort-minimal"
+    }
+  ],
+  "translationConcurrencyPerModel": 1,
+  "resume": false,
+  "vendoredGembaCommit": "a7a7eff8e46998447c6cbf09d06affc8f1b99ab4"
+}

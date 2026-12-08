@@ -81,13 +81,24 @@ const PRIMARY_SELECTION_23 = {
   selectedCellsReport: 'reports/primary-selected-cells.jsonl',
   unfilteredAudit: 'commonCellRanking (637 all-system cells) and availableCellRanking retain the unfiltered summaries.',
 };
+const PRIMARY_SELECTION_25 = {
+  text: '21 text systems each use all of their own successfully judged cells: 648 each, except DeepL 644 (4 historical unresolved translations).',
+  speech: PRIMARY_SELECTION_23.speech,
+  comparison: 'Mixed denominators and sample composition; not an all-25-system matched comparison. Text systems are not restricted to the all-system intersection. No context-CER requirement or shared clean intersection.',
+  cerMethod: PRIMARY_SELECTION.cerMethod,
+  fullGridSpeechCells: 4 * 648,
+  selectedSpeechCells: 1291,
+  selectedObservations: 20 * 648 + 644 + 1291,
+  selectedCellsReport: 'reports/primary-selected-cells.jsonl',
+  unfilteredAudit: 'commonCellRanking (637 all-system cells) and availableCellRanking retain the unfiltered summaries.',
+};
 // Own current-CER <= 5% speech selections: participants in source report order, per-participant counts, export rows.
 const LEGACY_SPEECH_PRIMARY = { ids: LEGACY_SPEECH_IDS, counts: { 'gemini35-live-translate-two-voice': 224, 'qwen38-live-translate-two-voice': 286, 'soniox-translate-two-voice': 357 }, exportRows: 867 };
 const CURRENT_SPEECH_PRIMARY = { ids: CURRENT_SPEECH_IDS, counts: { 'gemini35-live-translate-two-voice': 264, 'qwen38-live-translate-two-voice': 286, 'soniox-translate-two-voice': 357, [GEMINI4_LIVE_ID]: 384 }, exportRows: 1291 };
 // Current-publication figure groupings and short labels (historical snapshots keep their original charts).
 // A [label, detail] pair renders the detail (local weights/quantization) as a small second line.
 const INTEGRATED_PANELS: Array<{ title: string; color: PanelColor; ids: Record<string, string | [string, string]> }> = [
-  { title: 'Hosted LLM', color: 'hosted', ids: { 'gpt6-luna-openrouter': 'GPT-6 Luna', 'deepseek-v4.1-flash-openrouter': 'DeepSeek V4.1 Flash', 'gemma-4-26b-openrouter': 'Gemma 4 26B A4B', 'deepseek-v4-flash-0731-openrouter': 'DeepSeek V4 Flash 0731', 'k-exaone-2.5-reasoning-low': 'K-EXAONE 2.5', [INDEX_ID]: 'Index-Translate 35B-A3B', 'claude-haiku-5.5-openrouter': 'Claude Haiku 5.5' } },
+  { title: 'Hosted LLM', color: 'hosted', ids: { 'gpt6-luna-openrouter': 'GPT-6 Luna', 'deepseek-v4.1-flash-openrouter': 'DeepSeek V4.1 Flash', 'muse-ember-1.1-free-openrouter-minimal': ['Muse Ember 1.1', 'free · reasoning minimal'], 'gemma-4-26b-openrouter': 'Gemma 4 26B A4B', 'deepseek-v4-flash-0731-openrouter': 'DeepSeek V4 Flash 0731', 'k-exaone-2.5-reasoning-low': 'K-EXAONE 2.5', [INDEX_ID]: 'Index-Translate 35B-A3B', 'claude-haiku-5.5-openrouter': 'Claude Haiku 5.5', 'inkling-2-mini-openrouter': 'Inkling 2 Mini' } },
   { title: 'Local model', color: 'local', ids: { 'gemma4-e4b-qat-q4': ['Gemma 4 E4B QAT', 'UD-Q4_K_XL'], 'hymt3-7b-q8': ['Hy-MT3 7B', 'Q8_0'], 'hymt2-7b-q4xl': ['Hy-MT2 7B', 'UD-Q4_K_XL'], 'plamo3-translate-2b-q4km': ['PLaMo 3 Translate 2B', 'Q4_K_M'], 'milmmt-4b-native': ['MiLMMT 46-4B', 'F16'], 'plamo3-translate-0.8b-q4km': ['PLaMo 3 Translate 0.8B', 'Q4_K_M'], 'hymt3-1.8b-q8-default': ['Hy-MT3 1.8B', 'Q8_0'], 'hymt2-1.8b-q4km-default': ['Hy-MT2 1.8B', 'Q4_K_M'] } },
   { title: 'MT service', color: 'service', ids: { 'papago-web': 'Papago', 'deepl-api': 'DeepL', 'google-cloud-translate-basic': 'Google Cloud Translation' } },
   { title: 'Other service', color: 'other', ids: { 'vrcls-server': 'VRCLS' } },
@@ -134,6 +145,7 @@ const INTEGRATED_PRIMARY = {
   common: { textCondition: TEXT_PRIMARY_CONDITION, selection: PRIMARY_SELECTION, textSubtitle: 'Text: 631 common cells each', speech: LEGACY_SPEECH_PRIMARY },
   available: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_22, textSubtitle: 'Text: own valid cells (648; DeepL 644)', speech: LEGACY_SPEECH_PRIMARY },
   available23: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_23, textSubtitle: 'Text: own valid cells (648; DeepL 644)', speech: CURRENT_SPEECH_PRIMARY },
+  available25: { textCondition: TEXT_AVAILABLE_CONDITION, selection: PRIMARY_SELECTION_25, textSubtitle: 'Text: own valid cells (648; DeepL 644)', speech: CURRENT_SPEECH_PRIMARY },
 } as const;
 const LIMITATIONS_22 = [
   'The 15 systems of the preserved October snapshot (unified-15arm-astra-high-20261017-001) are carried without rejudging; seven text systems are appended from separate translation-only runs plus Astra high rejudge-from-run judgments.',
@@ -145,6 +157,11 @@ const LIMITATIONS_23 = [
   'The December Gemini Live client streams 3,000 ms of trailing silence per turn; the October Gemini 3.5 Live row preserved in the 22-system snapshot used 700 ms. The two Gemini 3.5 rows are different collections, not a replication.',
   'Two Gemini 4 Live cells produced no translation text in ten attempts and remain unresolved translation failures, excluded from every score. The source judge run also scored them as empty translations (25 penalty each) for sensitivity only; those judgments are listed in evidence/assembly-provenance.json, not in the canonical evidence.',
   'Speech CER inputs were recomputed with the existing offline reporter for all four direct-speech systems; the Qwen and Soniox measurements and selected rows equal the 22-system snapshot after run-identity retargeting.',
+];
+const LIMITATIONS_25 = [
+  'The 23 systems of the preserved 23-system snapshot (unified-23arm-astra-high-20261204-001) are carried without rejudging. Inkling 2 Mini and Muse Ember 1.1 are appended from separate translation-only runs plus Astra high rejudge-from-run judgments (648 status-ok judgments each, no judge or translation failures).',
+  'Muse Ember 1.1 ran on the OpenRouter free endpoint (meta/muse-ember-1.1:free) at reasoning effort minimal; the endpoint rejects disabled reasoning. Its published display name states both conditions; the source participant snapshot differs only in displayName (evidence/assembly-provenance.json displayNameOverrides).',
+  'Speech CER inputs are carried from the 23-system snapshot with only the run identity retargeted; the four direct-speech translations and judgments are identical to that snapshot.',
 ];
 
 export const SAVED_EXPERIMENTS = [
@@ -165,6 +182,12 @@ export const SAVED_EXPERIMENTS = [
     expected: 14904, assessed: 14893, common: 637, historicalFailures: 18, unresolved: 11, benchmarkValid: false,
     sourceStatusExpected: 14904, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available23', figure: 'panel', importLimitations: LIMITATIONS_23,
     participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID, 'hymt2-1.8b-q4km-default', 'plamo3-translate-0.8b-q4km', 'vrcls-server', 'k-exaone-2.5-reasoning-low', 'hymt3-7b-q8', 'hymt3-1.8b-q8-default', 'plamo3-translate-2b-q4km', GEMINI4_LIVE_ID],
+  },
+  {
+    directory: '2026-12-astra-integrated-25-system', runId: 'unified-25arm-astra-high-20261209-001',
+    expected: 16200, assessed: 16189, common: 637, historicalFailures: 18, unresolved: 11, benchmarkValid: false,
+    sourceStatusExpected: 16200, provenanceFile: 'assembly-provenance.json', comparison: 'integrated', textPrimary: 'available25', figure: 'panel', importLimitations: LIMITATIONS_25,
+    participantIds: ['gemma4-e4b-qat-q4', 'milmmt-4b-native', 'gemma-4-26b-openrouter', 'google-cloud-translate-basic', 'deepl-api', 'papago-web', 'deepseek-v4-flash-0731-openrouter', 'gemini35-live-translate-two-voice', 'hymt2-7b-q4xl', 'gpt6-luna-openrouter', 'qwen38-live-translate-two-voice', 'soniox-translate-two-voice', 'deepseek-v4.1-flash-openrouter', 'claude-haiku-5.5-openrouter', INDEX_ID, 'hymt2-1.8b-q4km-default', 'plamo3-translate-0.8b-q4km', 'vrcls-server', 'k-exaone-2.5-reasoning-low', 'hymt3-7b-q8', 'hymt3-1.8b-q8-default', 'plamo3-translate-2b-q4km', GEMINI4_LIVE_ID, 'inkling-2-mini-openrouter', 'muse-ember-1.1-free-openrouter-minimal'],
   },
   {
     directory: '2026-10-astra-fullstack-9-system', runId: 'fullstack-9arm-astra-high-20261008-001',

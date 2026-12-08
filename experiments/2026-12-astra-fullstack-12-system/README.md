@@ -46,7 +46,7 @@ Gemini Transcribe→Luna still has the lowest observed mean. Among all-in-one sy
 - **1,294 Gemini Live observations:** Gemini 3.5 648, Gemini 4 646, reused from `unified-23arm-astra-high-20261204-001`. Its failure history holds two attempt rows per unresolved Gemini 4 cell; the composition keeps the latest row per cell (`omittedEarlierFailureHistoryRows: 2`).
 - **Zero new provider calls or rejudgments during composition.**
 
-The all-in-one systems reuse the same saved translations and judgments as [Experiment 1](../2026-12-astra-integrated-23-system/), not independent replications. Here their means use the unfiltered common-641 set; Experiment 1 uses each speech system's own current-CER ≤ 5% subset.
+The all-in-one systems reuse the same saved translations and judgments as the [December 23-system snapshot](../2026-12-astra-integrated-23-system/), carried unchanged into the current [Experiment 1](../2026-12-astra-integrated-25-system/); they are not independent replications. Here their means use the unfiltered common-641 set; Experiment 1 uses each speech system's own current-CER ≤ 5% subset.
 
 ## Recognition, Timing, and Prompt Boundaries
 

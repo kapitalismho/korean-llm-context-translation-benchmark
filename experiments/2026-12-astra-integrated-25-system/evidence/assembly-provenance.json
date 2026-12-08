@@ -1,0 +1,207 @@
+{
+  "runId": "unified-25arm-astra-high-20261209-001",
+  "assemblyTool": "output/unified-25arm-astra-high-20261209-001/assemble.ts",
+  "assemblyToolSha256": "49c3320439aa28152c78a4e5cfb411f62e2218c45ad10daf8febf185f5d5ffd8",
+  "mode": "deterministic-offline-saved-score-append",
+  "newApiCallCount": 0,
+  "newTranslationCallCount": 0,
+  "newJudgeCallCount": 0,
+  "benchmarkValid": false,
+  "judgeBackend": "codex-oauth",
+  "judgeModelId": "gpt-6-astra-effort-high",
+  "judgePromptSetId": "gemba-mqm-context-v2-compact",
+  "judgeReasoningEffort": "high",
+  "baseRunId": "unified-23arm-astra-high-20261204-001",
+  "appendedParticipants": [
+    "inkling-2-mini-openrouter",
+    "muse-ember-1.1-free-openrouter-minimal"
+  ],
+  "additions": [
+    {
+      "participantId": "inkling-2-mini-openrouter",
+      "translationRunId": "exp1-inkling2mini-20261127-001",
+      "judgeRunId": "exp1-inkling2mini-astra-high-20261127-001",
+      "promptCondition": "Shared policy prompt (sha256 4a358267..., base fallback) as system message, serialized context+input as the user message. OpenRouter chat completions, model thinkingmachines/inkling-2-mini, reasoning {enabled: false}; temperature/top_p/max_tokens left at API defaults; default provider routing; translation concurrency 1."
+    },
+    {
+      "participantId": "muse-ember-1.1-free-openrouter-minimal",
+      "translationRunId": "exp1-muse-ember-1.1-free-20261209-001",
+      "judgeRunId": "exp1-muse-ember-1.1-free-astra-high-20261209-001",
+      "promptCondition": "Shared policy prompt (sha256 4a358267..., base fallback) as system message, serialized context+input as the user message. OpenRouter chat completions, model meta/muse-ember-1.1:free (free endpoint, provider Meta), reasoning {effort: \"minimal\"}: the endpoint rejects disabled reasoning, and minimal is the lowest accepted level (65,731 reasoning tokens over 648 calls, excluded from the output). temperature/top_p/max_tokens left at API defaults; translation concurrency 1. Free-tier HTTP 429 responses were retried (29 retries); measured latency covers the successful attempt only."
+    }
+  ],
+  "displayNameOverrides": [
+    {
+      "participantId": "muse-ember-1.1-free-openrouter-minimal",
+      "sourceDisplayName": "Muse Ember 1.1 free (OpenRouter, effort=minimal)",
+      "publishedDisplayName": "Muse Ember 1.1 (OpenRouter free, reasoning=minimal)"
+    }
+  ],
+  "carriedAudioCerReports": {
+    "sourceRunId": "unified-23arm-astra-high-20261204-001",
+    "files": [
+      "audio-current-cer-le5-astra-high.json",
+      "audio-current-cer-le5-cells.jsonl"
+    ],
+    "transformation": "Only the run ID string unified-23arm-astra-high-20261204-001 replaced by unified-25arm-astra-high-20261209-001; every speech cell's translation and saved Astra penalty verified identical."
+  },
+  "sourceArtifactHashesBefore": {
+    "unified-23arm-astra-high-20261204-001": {
+      "output/unified-23arm-astra-high-20261204-001/manifest.json": "fd8d3f4b5a3a19c161995c3cffa78e0021b41b06340eb2951b7e0a3a44ca29f2",
+      "output/unified-23arm-astra-high-20261204-001/translations.jsonl": "6b6631299d4c0670714dcda97cae1b03f54644266974a4fbae779ef9a54a381c",
+      "output/unified-23arm-astra-high-20261204-001/translation-failures.jsonl": "9167ab21402e8675efef5a849ddf0a40f0f97cfb05cc226aba6170c837847465",
+      "output/unified-23arm-astra-high-20261204-001/translation-metrics.jsonl": "f93965603186a021f5ddd4bb6c01d36749dc188c0d5771d1e93c372701eedfbd",
+      "output/unified-23arm-astra-high-20261204-001/translation-provider-details.jsonl": "8f999f1d4665bd215804f4fce5ae23db6848bb18585cd65f613d74befefe6cd4",
+      "output/unified-23arm-astra-high-20261204-001/judge-raw.jsonl": "c106e32f829235e64ae1b55f5ba152e475415773c4d03957d488edcae3a8ed97",
+      "output/unified-23arm-astra-high-20261204-001/judge-normalized.jsonl": "62cb102cbaf0200177709ce09a375ac4be5f0e787960b038abd5f7aa7bdaded7",
+      "output/unified-23arm-astra-high-20261204-001/judge-metrics.jsonl": "150603f6c7bca755cc977328ce6ca95b209a326cf9f22ae2288bccfc18d99fd2",
+      "output/unified-23arm-astra-high-20261204-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-23arm-astra-high-20261204-001/reports/run-status.json": "c4fdb76f9b07a22a8c901c551554a1e81e9e296b8475fc273ad96125ee784f41",
+      "output/unified-23arm-astra-high-20261204-001/reports/participant-prompt-modality-provenance.json": "3ebf4a395c775c80b626e460339c51625866e80463abfd5c86db4e7ca35fd6d3",
+      "output/unified-23arm-astra-high-20261204-001/reports/audio-current-cer-le5-astra-high.json": "7d252e63c6d5897b4eb6945b2b1edbcce6fbbd6c6684331b3f40dd1b2e21cd8f",
+      "output/unified-23arm-astra-high-20261204-001/reports/audio-current-cer-le5-cells.jsonl": "b59bf6f2479878ee63eed6a5656630cee9ef82b3640964afd56301ec44b3ecbe"
+    },
+    "exp1-inkling2mini-20261127-001": {
+      "output/exp1-inkling2mini-20261127-001/manifest.json": "a20022c5cff1441edbb4988c46d82ea9d419553d6332e637f76529b392e5f17d",
+      "output/exp1-inkling2mini-20261127-001/translations.jsonl": "db7ea9c91262bd3b9021ac6aa3df865b6d53aa74140a144767f8b18a298cdab6",
+      "output/exp1-inkling2mini-20261127-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/translation-metrics.jsonl": "3f447f439b01165096267827acc0cb789a76309c885c19eb224beaf36012c44d",
+      "output/exp1-inkling2mini-20261127-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/reports/run-status.json": "6402c2b5c3ffda6ec7c543da531b0f17b4dffbedbf1effa42b4c0a82c1f6a80e"
+    },
+    "exp1-inkling2mini-astra-high-20261127-001": {
+      "output/exp1-inkling2mini-astra-high-20261127-001/manifest.json": "b297a7edeaa14c2ab6bd1280fc792b01e14508375a159a37a4e6219d0a0a2c8a",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translations.jsonl": "ad2f17e0eb8666ad21a2c3d03f178b0f720f7262147e681b12376b1af8b8ab3b",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-raw.jsonl": "af9835e32f46d80fb695d51c58872441291c260e9ec2ee56a16439985ce172b6",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-normalized.jsonl": "fbf4c7a61810ef4ad1dbea2219ae78e63735c6c7025a22de2c256b46d61a1a92",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-metrics.jsonl": "7055c2eef00fba3e8f09a9ddd381187fa7a775f1851ca73e122047a8b73a8a72",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/reports/run-status.json": "6c4f43118e5e637c5890d570ca4d3daf5f9cd6aae5ee0b6e993da31fc2cf7c8d"
+    },
+    "exp1-muse-ember-1.1-free-20261209-001": {
+      "output/exp1-muse-ember-1.1-free-20261209-001/manifest.json": "557ad897183f349c6e8f02fbad348b1695d8d7b52ad5b334e89a8c4b3967cf67",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translations.jsonl": "d76f63d1cb369d975e461a5470c2ebfafd3b084ee689551bb50f0779d8d71dd8",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-metrics.jsonl": "15c95db02b3ec364611e7b1dc6716190e1d8a59bf1630d1d0b6c23f2eaee900c",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/reports/run-status.json": "43910401632cd8cb0c29382c5f2acb78020b20d7d0f7a519385242e0a7241620"
+    },
+    "exp1-muse-ember-1.1-free-astra-high-20261209-001": {
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/manifest.json": "869020b256c636c8c9967166b4338bdae6c8df90e195afdf25c459481e3f098d",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translations.jsonl": "b28a0b467bb2a34955a6f5f90bb4a35fa729f78b24dc40eaf60ff9e7d545c47b",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-raw.jsonl": "91bb4237d4fecfc71ce0326e6d96481bb2773cc5ee75e11c4f0e11150e04e19e",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-normalized.jsonl": "ab9ef8aa426b52947a693b9d85a1536d1cd900f57e971f80ef7838c3df149311",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-metrics.jsonl": "b36d6263c4d2b1c4ba5842c95c80034aef43eb0ff6d62e1ddc56f6da04152b8a",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/reports/run-status.json": "963fa0aff8212068da8c48f38db21ed4326aa2bbec7daa2bbadb19f6830d87af"
+    }
+  },
+  "sourceArtifactHashesAfter": {
+    "unified-23arm-astra-high-20261204-001": {
+      "output/unified-23arm-astra-high-20261204-001/manifest.json": "fd8d3f4b5a3a19c161995c3cffa78e0021b41b06340eb2951b7e0a3a44ca29f2",
+      "output/unified-23arm-astra-high-20261204-001/translations.jsonl": "6b6631299d4c0670714dcda97cae1b03f54644266974a4fbae779ef9a54a381c",
+      "output/unified-23arm-astra-high-20261204-001/translation-failures.jsonl": "9167ab21402e8675efef5a849ddf0a40f0f97cfb05cc226aba6170c837847465",
+      "output/unified-23arm-astra-high-20261204-001/translation-metrics.jsonl": "f93965603186a021f5ddd4bb6c01d36749dc188c0d5771d1e93c372701eedfbd",
+      "output/unified-23arm-astra-high-20261204-001/translation-provider-details.jsonl": "8f999f1d4665bd215804f4fce5ae23db6848bb18585cd65f613d74befefe6cd4",
+      "output/unified-23arm-astra-high-20261204-001/judge-raw.jsonl": "c106e32f829235e64ae1b55f5ba152e475415773c4d03957d488edcae3a8ed97",
+      "output/unified-23arm-astra-high-20261204-001/judge-normalized.jsonl": "62cb102cbaf0200177709ce09a375ac4be5f0e787960b038abd5f7aa7bdaded7",
+      "output/unified-23arm-astra-high-20261204-001/judge-metrics.jsonl": "150603f6c7bca755cc977328ce6ca95b209a326cf9f22ae2288bccfc18d99fd2",
+      "output/unified-23arm-astra-high-20261204-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/unified-23arm-astra-high-20261204-001/reports/run-status.json": "c4fdb76f9b07a22a8c901c551554a1e81e9e296b8475fc273ad96125ee784f41",
+      "output/unified-23arm-astra-high-20261204-001/reports/participant-prompt-modality-provenance.json": "3ebf4a395c775c80b626e460339c51625866e80463abfd5c86db4e7ca35fd6d3",
+      "output/unified-23arm-astra-high-20261204-001/reports/audio-current-cer-le5-astra-high.json": "7d252e63c6d5897b4eb6945b2b1edbcce6fbbd6c6684331b3f40dd1b2e21cd8f",
+      "output/unified-23arm-astra-high-20261204-001/reports/audio-current-cer-le5-cells.jsonl": "b59bf6f2479878ee63eed6a5656630cee9ef82b3640964afd56301ec44b3ecbe"
+    },
+    "exp1-inkling2mini-20261127-001": {
+      "output/exp1-inkling2mini-20261127-001/manifest.json": "a20022c5cff1441edbb4988c46d82ea9d419553d6332e637f76529b392e5f17d",
+      "output/exp1-inkling2mini-20261127-001/translations.jsonl": "db7ea9c91262bd3b9021ac6aa3df865b6d53aa74140a144767f8b18a298cdab6",
+      "output/exp1-inkling2mini-20261127-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/translation-metrics.jsonl": "3f447f439b01165096267827acc0cb789a76309c885c19eb224beaf36012c44d",
+      "output/exp1-inkling2mini-20261127-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-20261127-001/reports/run-status.json": "6402c2b5c3ffda6ec7c543da531b0f17b4dffbedbf1effa42b4c0a82c1f6a80e"
+    },
+    "exp1-inkling2mini-astra-high-20261127-001": {
+      "output/exp1-inkling2mini-astra-high-20261127-001/manifest.json": "b297a7edeaa14c2ab6bd1280fc792b01e14508375a159a37a4e6219d0a0a2c8a",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translations.jsonl": "ad2f17e0eb8666ad21a2c3d03f178b0f720f7262147e681b12376b1af8b8ab3b",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-raw.jsonl": "af9835e32f46d80fb695d51c58872441291c260e9ec2ee56a16439985ce172b6",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-normalized.jsonl": "fbf4c7a61810ef4ad1dbea2219ae78e63735c6c7025a22de2c256b46d61a1a92",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-metrics.jsonl": "7055c2eef00fba3e8f09a9ddd381187fa7a775f1851ca73e122047a8b73a8a72",
+      "output/exp1-inkling2mini-astra-high-20261127-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-inkling2mini-astra-high-20261127-001/reports/run-status.json": "6c4f43118e5e637c5890d570ca4d3daf5f9cd6aae5ee0b6e993da31fc2cf7c8d"
+    },
+    "exp1-muse-ember-1.1-free-20261209-001": {
+      "output/exp1-muse-ember-1.1-free-20261209-001/manifest.json": "557ad897183f349c6e8f02fbad348b1695d8d7b52ad5b334e89a8c4b3967cf67",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translations.jsonl": "d76f63d1cb369d975e461a5470c2ebfafd3b084ee689551bb50f0779d8d71dd8",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-metrics.jsonl": "15c95db02b3ec364611e7b1dc6716190e1d8a59bf1630d1d0b6c23f2eaee900c",
+      "output/exp1-muse-ember-1.1-free-20261209-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-raw.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-normalized.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-20261209-001/reports/run-status.json": "43910401632cd8cb0c29382c5f2acb78020b20d7d0f7a519385242e0a7241620"
+    },
+    "exp1-muse-ember-1.1-free-astra-high-20261209-001": {
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/manifest.json": "869020b256c636c8c9967166b4338bdae6c8df90e195afdf25c459481e3f098d",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translations.jsonl": "b28a0b467bb2a34955a6f5f90bb4a35fa729f78b24dc40eaf60ff9e7d545c47b",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/translation-provider-details.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-raw.jsonl": "91bb4237d4fecfc71ce0326e6d96481bb2773cc5ee75e11c4f0e11150e04e19e",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-normalized.jsonl": "ab9ef8aa426b52947a693b9d85a1536d1cd900f57e971f80ef7838c3df149311",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-metrics.jsonl": "b36d6263c4d2b1c4ba5842c95c80034aef43eb0ff6d62e1ddc56f6da04152b8a",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/judge-failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "output/exp1-muse-ember-1.1-free-astra-high-20261209-001/reports/run-status.json": "963fa0aff8212068da8c48f38db21ed4326aa2bbec7daa2bbadb19f6830d87af"
+    }
+  },
+  "sourceRunsUnchanged": true,
+  "retargetPolicy": "Only top-level stable_key and run_id equal to the immediate artifact source are retargeted. Translation provenance is stamped only when absent. Contents, raw judge text, scores and historical failures are preserved. Appended participant snapshots change only displayName where listed in displayNameOverrides.",
+  "genericReportFiles": [
+    "run-status.json",
+    "leaderboard.by-language.json",
+    "severity-breakdown.by-language.json",
+    "error-class-breakdown.by-language.json",
+    "failed-samples.by-language.json",
+    "summary-overall.penalty.json",
+    "summary-overall.penalty.common-cell.json",
+    "leaderboard.by-language.common-cell.json",
+    "leaderboard.by-context-expectation.common-cell.json",
+    "summary-overall.normalized.json",
+    "leaderboard.by-context-turn-count.json",
+    "leaderboard.by-speaker-mode.json",
+    "leaderboard.by-context-turn-count-and-speaker-mode.json",
+    "leaderboard.by-primary-phenomenon.json",
+    "leaderboard.by-context-expectation.json",
+    "context-behavior.counts.json",
+    "context-behavior.rates.json",
+    "cost-summary.json",
+    "cost-by-model.json",
+    "latency-by-participant.json",
+    "latency-summary.json",
+    "ranking-common-cell-summary.json",
+    "participant-prompt-modality-provenance.json",
+    "translation-failures.unresolved.json",
+    "audio-current-cer-le5-astra-high.json"
+  ]
+}

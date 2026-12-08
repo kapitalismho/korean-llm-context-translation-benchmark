@@ -1,4 +1,6 @@
-# Main Experiment 1 — Astra High 23-System Integrated Comparison
+# Historical Experiment 1 — December Astra High 23-System Integrated Comparison
+
+Superseded as the current Experiment 1 by the [December 25-system comparison](../2026-12-astra-integrated-25-system/), which carries all 23 systems unchanged and appends Muse Ember 1.1 and Inkling 2 Mini. This directory preserves the 23-system evidence and headline; it remains the quality source of [Experiment 2](../2026-12-astra-fullstack-12-system/) and [Experiment 3](../2026-12-gemini-live-translate-35-vs-4/), but it is not the current leaderboard.
 
 ## Setup
 

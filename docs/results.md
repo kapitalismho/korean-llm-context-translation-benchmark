@@ -2,7 +2,7 @@
 
 The current publications use saved **Astra-high** judgments:
 
-1. [Integrated 23-system comparison](../experiments/2026-12-astra-integrated-23-system/) — 19 text-input systems use **all of their own valid cells** (648 each; DeepL 644); four direct speech systems use **their own current-CER ≤ 5% successful subsets**. The headline has mixed denominators, not 23 matched participants.
+1. [Integrated 25-system comparison](../experiments/2026-12-astra-integrated-25-system/) — 21 text-input systems use **all of their own valid cells** (648 each; DeepL 644); four direct speech systems use **their own current-CER ≤ 5% successful subsets**. The headline has mixed denominators, not 25 matched participants.
 2. [12-system speech-input comparison](../experiments/2026-12-astra-fullstack-12-system/) — eight ASR→LLM cascades + four all-in-one speech systems, **641 matched successful cells** across all twelve, without a CER filter.
 3. [Gemini Live Translate 3.5 vs 4](../experiments/2026-12-gemini-live-translate-35-vs-4/) — paired quality on the December Gemini Live observations from Experiment 1, plus client-side source-text and translation-text arrival times.
 
@@ -10,48 +10,51 @@ The quality results use saved `gpt-6-astra-effort-high` judgments through `codex
 
 ## Experiment 1 — Integrated Comparison
 
-Saved run: `unified-23arm-astra-high-20261204-001`. It carries all 19 text systems and the Qwen and Soniox speech systems from the preserved [November 22-system snapshot](../experiments/2026-11-astra-integrated-22-system/). It replaces Gemini 3.5 Live with the December re-collection and appends Gemini 4 Live. The primary table sorts **mixed-condition means**, not one common cell set: each text system uses all of its own successfully judged cells, while each speech system uses its own current-CER ≤ 5% successful cells.
+Saved run: `unified-25arm-astra-high-20261209-001`. It adds two hosted text systems, Muse Ember 1.1 and Inkling 2 Mini, to the preserved [December 23-system snapshot](../experiments/2026-12-astra-integrated-23-system/). No existing translation or judgment changed. The primary table sorts **mixed-condition means**, not one common cell set: each text system uses all of its own successfully judged cells, while each speech system uses its own current-CER ≤ 5% successful cells.
 
 | Rank | System | Input | Primary mean | Scored n | Selection |
 | ---: | --- | --- | ---: | ---: | --- |
 | 1 | GPT-6 Luna | Text | 0.218 | 648 | Own valid cells |
 | 2 | DeepSeek V4.1 Flash · thinking disabled | Text | 0.471 | 648 | Own valid cells |
-| 3 | Gemma 4 26B A4B IT | Text | 0.634 | 648 | Own valid cells |
-| 4 | DeepSeek V4 Flash 0731 | Text | 0.738 | 648 | Own valid cells |
-| 5 | K-EXAONE 2.5 · official API, reasoning low | Text | 1.066 | 648 | Own valid cells |
-| 6 | Index-Translate-35B-A3B · official API, production prompt | Text | 1.103 | 648 | Own valid cells |
-| 7 | Claude Haiku 5.5 · thinking disabled | Text | 1.130 | 648 | Own valid cells |
-| 8 | Qwen 3.8 LiveTranslate Flash Realtime | Speech | 1.168 | 286 | Own current-CER ≤ 5% |
-| 9 | **Gemini 4 Live Translate** | Speech | 1.755 | 384 | Own current-CER ≤ 5% |
-| 10 | Gemma 4 E4B IT QAT · UD-Q4_K_XL | Text | 1.952 | 648 | Own valid cells |
-| 11 | Hy-MT3-7B · Q8_0 | Text | 1.980 | 648 | Own valid cells |
-| 12 | Hy-MT2-7B · UD-Q4_K_XL | Text | 2.011 | 648 | Own valid cells |
-| 13 | **Gemini 3.5 Live Translate Preview · December re-collection** | Speech | 2.280 | 264 | Own current-CER ≤ 5% |
-| 14 | PLaMo 3 Translate 2B · Q4_K_M | Text | 2.381 | 648 | Own valid cells |
-| 15 | VRCLS server translation | Text | 2.694 | 648 | Own valid cells |
-| 16 | Papago Web | Text | 2.844 | 648 | Own valid cells |
-| 17 | MiLMMT-46-4B v1.0 · X0 native | Text | 3.035 | 648 | Own valid cells |
-| 18 | Soniox STT-RT v5 · one-way translation | Speech | 3.501 | 357 | Own current-CER ≤ 5% |
-| 19 | PLaMo 3 Translate 0.8B · Q4_K_M | Text | 3.932 | 648 | Own valid cells |
-| 20 | DeepL API | Text | 3.974 | 644 | Own valid cells |
-| 21 | Hy-MT3-1.8B · Q8_0 · model-card default prompt | Text | 4.017 | 648 | Own valid cells |
-| 22 | Google Cloud Translation Basic | Text | 4.503 | 648 | Own valid cells |
-| 23 | Hy-MT2-1.8B · Q4_K_M · model-card default prompt | Text | 5.048 | 648 | Own valid cells |
+| 3 | **Muse Ember 1.1 (OpenRouter free, reasoning=minimal)** | Text | 0.591 | 648 | Own valid cells |
+| 4 | Gemma 4 26B A4B IT | Text | 0.634 | 648 | Own valid cells |
+| 5 | DeepSeek V4 Flash 0731 | Text | 0.738 | 648 | Own valid cells |
+| 6 | K-EXAONE 2.5 · official API, reasoning low | Text | 1.066 | 648 | Own valid cells |
+| 7 | Index-Translate-35B-A3B · official API, production prompt | Text | 1.103 | 648 | Own valid cells |
+| 8 | Claude Haiku 5.5 · thinking disabled | Text | 1.130 | 648 | Own valid cells |
+| 9 | Qwen 3.8 LiveTranslate Flash Realtime | Speech | 1.168 | 286 | Own current-CER ≤ 5% |
+| 10 | Gemini 4 Live Translate | Speech | 1.755 | 384 | Own current-CER ≤ 5% |
+| 11 | Gemma 4 E4B IT QAT · UD-Q4_K_XL | Text | 1.952 | 648 | Own valid cells |
+| 12 | Hy-MT3-7B · Q8_0 | Text | 1.980 | 648 | Own valid cells |
+| 13 | Hy-MT2-7B · UD-Q4_K_XL | Text | 2.011 | 648 | Own valid cells |
+| 14 | Gemini 3.5 Live Translate Preview · December re-collection | Speech | 2.280 | 264 | Own current-CER ≤ 5% |
+| 15 | PLaMo 3 Translate 2B · Q4_K_M | Text | 2.381 | 648 | Own valid cells |
+| 16 | VRCLS server translation | Text | 2.694 | 648 | Own valid cells |
+| 17 | **Inkling 2 Mini (OpenRouter, reasoning disabled)** | Text | 2.812 | 648 | Own valid cells |
+| 18 | Papago Web | Text | 2.844 | 648 | Own valid cells |
+| 19 | MiLMMT-46-4B v1.0 · X0 native | Text | 3.035 | 648 | Own valid cells |
+| 20 | Soniox STT-RT v5 · one-way translation | Speech | 3.501 | 357 | Own current-CER ≤ 5% |
+| 21 | PLaMo 3 Translate 0.8B · Q4_K_M | Text | 3.932 | 648 | Own valid cells |
+| 22 | DeepL API | Text | 3.974 | 644 | Own valid cells |
+| 23 | Hy-MT3-1.8B · Q8_0 · model-card default prompt | Text | 4.017 | 648 | Own valid cells |
+| 24 | Google Cloud Translation Basic | Text | 4.503 | 648 | Own valid cells |
+| 25 | Hy-MT2-1.8B · Q4_K_M · model-card default prompt | Text | 5.048 | 648 | Own valid cells |
 
-Bold rows changed relative to November. [Exact primary means and conditions](../experiments/2026-12-astra-integrated-23-system/reports/summary-overall.penalty.primary.json) · [selected participant-cell evidence](../experiments/2026-12-astra-integrated-23-system/reports/primary-selected-cells.jsonl) · [`primaryRanking` and coverage](../experiments/2026-12-astra-integrated-23-system/reports/ranking-summary.json), with `primaryIsMatchedComparison: false`. The [all-23 common-637 report](../experiments/2026-12-astra-integrated-23-system/reports/summary-overall.penalty.common-cell.json) and [all-valid means](../experiments/2026-12-astra-integrated-23-system/reports/summary-overall.penalty.json) are **unfiltered audit views**. The headline chart groups the primary rows by deployment type.
+Bold rows are new relative to the December 23-system snapshot. [Exact primary means and conditions](../experiments/2026-12-astra-integrated-25-system/reports/summary-overall.penalty.primary.json) · [selected participant-cell evidence](../experiments/2026-12-astra-integrated-25-system/reports/primary-selected-cells.jsonl) · [`primaryRanking` and coverage](../experiments/2026-12-astra-integrated-25-system/reports/ranking-summary.json), with `primaryIsMatchedComparison: false`. The [all-25 common-637 report](../experiments/2026-12-astra-integrated-25-system/reports/summary-overall.penalty.common-cell.json) and [all-valid means](../experiments/2026-12-astra-integrated-25-system/reports/summary-overall.penalty.json) are **unfiltered audit views**. The headline chart groups the primary rows by deployment type.
 
 ### Findings and Boundaries
 
-- Luna has the lowest penalty; DeepSeek V4.1 is second. K-EXAONE 2.5 (reasoning low, official API) ranks fifth, narrowly ahead of Index-Translate's production deployment and Haiku.
+- Luna has the lowest penalty, followed by DeepSeek V4.1 and Muse Ember 1.1. Muse also ranks third on the 637 cells shared by all 25 systems (0.579). K-EXAONE 2.5 (reasoning low, official API) ranks sixth, narrowly ahead of Index-Translate's production deployment and Haiku.
+- Both new systems used the shared translation policy and serialized context through OpenRouter. Muse ran on the free endpoint at `minimal` reasoning effort because the endpoint rejects disabled reasoning; Inkling ran with reasoning disabled. The judge marked missed required context on 3.2% of Muse's cells and 12.5% of Inkling's, and misused context on 0.9% and 0.5%, respectively. [Context-behavior rates](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/context-behavior.rates.json).
 - Among local text deployments, E4B QAT Q4 is lowest, followed closely by Hy-MT3-7B and Hy-MT2-7B. Hy-MT3-7B is on par with Hy-MT2-7B overall (1.980 vs 2.011): lower in Japanese and Chinese, higher in English.
 - PLaMo 3 Translate 2B (2.381) improves on PLaMo 3 Translate 0.8B (3.932) and has the lowest Japanese penalty of the seven text additions carried from November (1.745). Hy-MT3-1.8B (4.017) improves on Hy-MT2-1.8B (5.048) under the same context-blind model-card prompt.
-- VRCLS server translation (2.694, current utterance only) ranks just above Papago, the lowest-penalty conventional MT service in this setup. This is a Korean context-sensitive task, not an estimate of general translation quality. Gemma 4 26B is an OpenRouter deployment here, not a local 26B measurement.
-- Qwen has the lowest displayed mean among the four **separately selected** direct speech subsets, followed by Gemini 4 Live, which retains the most cells (384 of 648). Different subsets preclude a matched speech-only or controlled text-versus-speech claim; speech scores still include recognition effects. The [text-only report](../experiments/2026-12-astra-integrated-23-system/reports/text-only/) is a separate matched comparison on **644 common cells across the 19 text systems**.
-- This is a **deployment comparison with mixed prompt conditions**, not a controlled same-prompt architecture comparison. Hy-MT3-7B and Hy-MT2-7B use the shared policy prompt with serialized context; both Hy-MT 1.8B rows use the context-blind model-card prompt; PLaMo receives its PFML3 format with context turn texts; K-EXAONE uses the shared policy prompt with serialized context through the official API (reasoning low); VRCLS receives only the current utterance; Index-Translate uses the official hosted API with a frozen production prompt. [Historical text-addition conditions](../experiments/2026-11-astra-integrated-22-system/#added-systems-and-their-conditions) · [current prompt/modality evidence](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/participant-prompt-modality-provenance.json).
+- VRCLS server translation (2.694, current utterance only) and Inkling (2.812) both score below Papago (2.844), the lowest-penalty conventional MT service in this setup. This is a Korean context-sensitive task, not an estimate of general translation quality. Gemma 4 26B is an OpenRouter deployment here, not a local 26B measurement.
+- Qwen has the lowest displayed mean among the four **separately selected** direct speech subsets, followed by Gemini 4 Live, which retains the most cells (384 of 648). Different subsets preclude a matched speech-only or controlled text-versus-speech claim; speech scores still include recognition effects. On the **644 common cells across the 21 text systems**, the separate [text-only report](../experiments/2026-12-astra-integrated-25-system/reports/text-only/) places Luna (0.196), DeepSeek V4.1 (0.453), and Muse (0.573) first through third.
+- This is a **deployment comparison with mixed prompt conditions**, not a controlled same-prompt architecture comparison. Hy-MT3-7B and Hy-MT2-7B use the shared policy prompt with serialized context; both Hy-MT 1.8B rows use the context-blind model-card prompt; PLaMo receives its PFML3 format with context turn texts; K-EXAONE uses the shared policy prompt with serialized context through the official API (reasoning low); VRCLS receives only the current utterance; Index-Translate uses the official hosted API with a frozen production prompt. [Historical text-addition conditions](../experiments/2026-11-astra-integrated-22-system/#added-systems-and-their-conditions) · [current prompt/modality evidence](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/participant-prompt-modality-provenance.json).
 
 ### Coverage and Validity
 
-There are **14,893 successful translations and judgments / 14,904 expected cells**. `benchmarkValid: false` records the unresolved gaps; missing cells are excluded, not scored as zero.
+There are **16,189 successful translations and judgments / 16,200 expected cells**. `benchmarkValid: false` records the unresolved gaps; missing cells are excluded, not scored as zero.
 
 | Unresolved translations | Count |
 | --- | ---: |
@@ -60,16 +63,18 @@ There are **14,893 successful translations and judgments / 14,904 expected cells
 | Soniox | 5 |
 | **Total** | **11** |
 
-There are **zero judge failures and zero unjudged successful translations**. The eight October Gemini 3.5 Live gaps are not part of this grid because that row was replaced, not repaired. The two collections used [different client protocols](methodology.md#gemini-live-december-collection) and are not a replication. [Run status](../experiments/2026-12-astra-integrated-23-system/reports/run-status.json) · [unresolved failure evidence](../experiments/2026-12-astra-integrated-23-system/reports/translation-failures.unresolved.json).
+The failure journal has 18 historical translation-failure rows; only the 11 cells above remain unresolved. There are **zero judge failures and zero unjudged successful translations**. The eight October Gemini 3.5 Live gaps are not part of this grid because that row was replaced, not repaired. The two collections used [different client protocols](methodology.md#gemini-live-december-collection) and are not a replication. [Run status](../experiments/2026-12-astra-integrated-25-system/reports/run-status.json) · [unresolved failure evidence](../experiments/2026-12-astra-integrated-25-system/reports/translation-failures.unresolved.json).
 
-The primary contains **13,599 selected participant-cell observations**: 18 × 648 + 644 text observations plus 1,291 speech observations (286 Qwen, 384 Gemini 4, 264 Gemini 3.5, 357 Soniox). This is not a common-cell denominator. CER filtering does not repair the 11 failures or establish that excluded cells are random.
+The primary contains **14,895 selected participant-cell observations**: 20 × 648 + 644 text observations plus 1,291 speech observations (286 Qwen, 384 Gemini 4, 264 Gemini 3.5, 357 Soniox). This is not a common-cell denominator. CER filtering does not repair the 11 failures or establish that excluded cells are random.
 
 ### Conditional Target-Language Results
 
-The [primary language summary](../experiments/2026-12-astra-integrated-23-system/reports/leaderboard.by-language.primary.json) retains each system's `samples` and `condition`. It mixes the text rows' own-valid slices (216 per language; DeepL fewer) with each speech system's own current-CER ≤ 5% slices, shown below. It is **not a matched all-23 language comparison**.
+The [primary language summary](../experiments/2026-12-astra-integrated-25-system/reports/leaderboard.by-language.primary.json) retains each system's `samples` and `condition`. The table shows the two new text rows on all 216 cells per language and the four speech rows on their own current-CER ≤ 5% subsets. It is **not a matched all-25 language comparison**.
 
-| Direct speech system | English | Japanese | Simplified Chinese |
+| System | English | Japanese | Simplified Chinese |
 | --- | ---: | ---: | ---: |
+| **Muse Ember 1.1** | 0.569 (n=216) | 0.597 (n=216) | 0.606 (n=216) |
+| **Inkling 2 Mini** | 2.065 (n=216) | 3.181 (n=216) | 3.190 (n=216) |
 | Qwen 3.8 LiveTranslate | 1.326 (n=95) | 1.462 (n=93) | 0.735 (n=98) |
 | Gemini 4 Live Translate | 2.615 (n=122) | 1.047 (n=129) | 1.654 (n=133) |
 | Gemini 3.5 Live Translate · December | 3.478 (n=90) | 1.000 (n=86) | 2.307 (n=88) |
@@ -77,15 +82,15 @@ The [primary language summary](../experiments/2026-12-astra-integrated-23-system
 
 ### Unfiltered Matched Target-Language Audit
 
-These are **unfiltered audit slices of the all-23 637-cell intersection**, not language-level summaries of the headline:
+These are **unfiltered audit slices of the 637 cells shared by all 25 systems**, not language-level summaries of the headline:
 
 | Target | Matched cells | Lowest penalty | Second | Third |
 | --- | ---: | --- | --- | --- |
 | English | 213 | Luna 0.197 | DeepSeek V4.1 0.469 (tie) | Gemma 26B 0.469 (tie) |
-| Japanese | 212 | Luna 0.175 | DeepSeek V4.1 0.524 | Gemma 26B 0.656 |
+| Japanese | 212 | Luna 0.175 | DeepSeek V4.1 0.524 | Muse Ember 1.1 0.608 |
 | Simplified Chinese | 212 | Luna 0.222 | DeepSeek V4.1 0.377 | DeepSeek 0731 0.500 |
 
-[All systems by target language — unfiltered common-cell audit](../experiments/2026-12-astra-integrated-23-system/reports/leaderboard.by-language.common-cell.json). Saved reports retain context-use/ignore, context-turn-count, speaker-mode, phenomenon, and context-behavior slices under [source reports](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/).
+[All systems by target language — unfiltered common-cell audit](../experiments/2026-12-astra-integrated-25-system/reports/leaderboard.by-language.common-cell.json). Saved reports retain context-use/ignore, context-turn-count, speaker-mode, phenomenon, and context-behavior slices under [source reports](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/).
 
 ## Experiment 2 — 12 Speech-Input Systems
 
@@ -132,7 +137,7 @@ The preserved [October directory](../experiments/2026-10-astra-fullstack-9-syste
 
 ## Experiment 3 — Gemini Live Translate 3.5 vs 4
 
-The [paired study](../experiments/2026-12-gemini-live-translate-35-vs-4/) uses the two Gemini versions collected together in December under the same [client protocol](methodology.md#gemini-live-december-collection). It reuses Experiment 1's Astra judgments and analyzes text-arrival events from the same sessions; it adds no judgments.
+The [paired study](../experiments/2026-12-gemini-live-translate-35-vs-4/) uses the two Gemini versions collected together in December under the same [client protocol](methodology.md#gemini-live-december-collection). It reuses the [23-system snapshot](../experiments/2026-12-astra-integrated-23-system/)'s Astra judgments and analyzes text-arrival events from the same sessions; it adds no judgments.
 
 ### Paired Quality
 
@@ -168,7 +173,7 @@ Two Gemini 4 Japanese cells, `ctx1-dyadic-use-register_carryover-002` and `ctx3-
 
 **Experiment 1 uses four own-subset CER scores as its primary speech rows; Experiment 2 uses an unfiltered matched-641 MQM ranking.** Current-utterance CER ≤ 5% is an inclusive, trim-only Unicode-codepoint Levenshtein filter, applied without rounding, **not an ASR-free score**. It permits residual current errors, does not constrain prior-context CER, and changes sample difficulty. Unavailable recognition is excluded rather than assumed clean.
 
-The [December speech-cell report](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/audio-current-cer-le5-astra-high.json) audits each of the four independently selected subsets. The October integrated snapshot's [historical Astra CER comparison](../experiments/2026-10-astra-integrated-15-system/evidence/source-reports/audio-current-cer-le5-comparison.json) instead compares the original three systems on both their own subsets and the **105 cells clean and successfully judged across those three**:
+The [December speech-cell report](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/audio-current-cer-le5-astra-high.json) audits each of the four independently selected subsets. The October integrated snapshot's [historical Astra CER comparison](../experiments/2026-10-astra-integrated-15-system/evidence/source-reports/audio-current-cer-le5-comparison.json) instead compares the original three systems on both their own subsets and the **105 cells clean and successfully judged across those three**:
 
 | Historical October speech system | Own-CER ≤ 5% mean | Selected n | Shared three-speech clean mean, n=105 |
 | --- | ---: | ---: | ---: |
@@ -184,7 +189,7 @@ The **historical October** [nine-system diagnostic](../experiments/2026-10-astra
 
 ## Latency and Historical Usage
 
-The integrated [latency report](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/latency-summary.json) contains measured timing rows for **14,245 / 14,893** translations; 648 have no timing and are not imputed. Index-Translate's 648 measured request times have p50 **282 ms**, p95 **429 ms**, and mean **298 ms**. These are saved request-to-full-response observations, including network/service effects, not a provider's advertised latency, streaming TTFT, or hardware-only decode speed.
+The integrated [latency report](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/latency-summary.json) contains measured timing rows for **15,541 / 16,189** valid translations; 648 have no timing and are not imputed. Index-Translate's 648 measured request times have p50 **282 ms**, p95 **429 ms**, and mean **298 ms**. These are saved request-to-full-response observations, including network/service effects, not a provider's advertised latency, streaming TTFT, or hardware-only decode speed.
 
 Direct speech session times include realtime-paced context/current audio and session waits. Gemini Live's saved session time is not the text-arrival measurement in Experiment 3. The October [metric-capture summary](../experiments/2026-10-astra-fullstack-9-system/reports/metric-capture-summary.json) describes that source's saved request captures, not integrated pipeline timing.
 
@@ -210,6 +215,6 @@ Both policy and history change. The result is not a history-only causal estimate
 
 ## Earlier Publications and Cross-Experiment Comparisons
 
-The [November integrated 22-system](../experiments/2026-11-astra-integrated-22-system/) and [November 11-system speech-input](../experiments/2026-11-astra-fullstack-11-system/) publications retain their original evidence, reports, and charts. The [October integrated 15-system](../experiments/2026-10-astra-integrated-15-system/), [October speech-input](../experiments/2026-10-astra-fullstack-9-system/), [November nine-cascade source](../experiments/2026-11-astra-fullstack-9-system/), [September integrated](../experiments/2026-09-integrated-15-system/) and [nine-stack](../experiments/2026-09-fullstack/), [August high-judge](../experiments/2026-08-gemini35-live-10p-highjudge/) and [issue-1](../experiments/2026-08-issue1-milmmt-e4b-papago-deepseek-0731-archived/), and [April context-v2](../experiments/2026-04-gemini-context-v2-archived/) snapshots also remain preserved. September's nine-stack ranking uses **618 matched cells under its original Gemini judge**; the October speech-input and November 11-system snapshots each use **635**, with different rosters.
+The [December integrated 23-system](../experiments/2026-12-astra-integrated-23-system/), [November integrated 22-system](../experiments/2026-11-astra-integrated-22-system/), and [November 11-system speech-input](../experiments/2026-11-astra-fullstack-11-system/) publications retain their original evidence, reports, and charts. The [October integrated 15-system](../experiments/2026-10-astra-integrated-15-system/), [October speech-input](../experiments/2026-10-astra-fullstack-9-system/), [November nine-cascade source](../experiments/2026-11-astra-fullstack-9-system/), [September integrated](../experiments/2026-09-integrated-15-system/) and [nine-stack](../experiments/2026-09-fullstack/), [August high-judge](../experiments/2026-08-gemini35-live-10p-highjudge/) and [issue-1](../experiments/2026-08-issue1-milmmt-e4b-papago-deepseek-0731-archived/), and [April context-v2](../experiments/2026-04-gemini-context-v2-archived/) snapshots also remain preserved. September's nine-stack ranking uses **618 matched cells under its original Gemini judge**; the October speech-input and November 11-system snapshots each use **635**, with different rosters.
 
 The December comparisons, their preserved Astra sources, and the November 11-system publication pin runtime SHA256 `765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879`, not the historical root runtime `9ab9e98752155a83cda100fc121f1b952474c82c1a20607887d9eb774855d110`: source text/IDs agree, but the Astra revision removes relative-time metadata. [Dataset revision details](dataset.md). Judge, prompt, deployment, metadata, and cell-set changes prevent treating cross-publication score differences as model improvements. Reused translations and judgments are not independent replications.

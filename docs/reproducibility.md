@@ -2,13 +2,14 @@
 
 ## What This Repository Reproduces
 
-The December integrated and speech-input publications are **offline assemblies of saved translations and Astra-high judgments**, not fresh executions. This repository rebuilds five imported source snapshots, two composed speech-input publications, and the Gemini Live quality and text-arrival study:
+The December integrated and speech-input publications are **offline assemblies of saved translations and Astra-high judgments**, not fresh executions. This repository rebuilds six imported source snapshots, two composed speech-input publications, and the Gemini Live quality and text-arrival study:
 
 | Publication / source snapshot | Identity and role | Comparison |
 | --- | --- | --- |
-| [Experiment 1: December integrated 23 systems](../experiments/2026-12-astra-integrated-23-system/) | `unified-23arm-astra-high-20261204-001` — imported saved run | 19 text systems on own valid cells (648; DeepL 644); four speech systems on own-current-CER ≤ 5% subsets (Qwen 286, Gemini 4 384, Gemini 3.5 264, Soniox 357); 14,893 valid / 14,904 expected; 637 common audit cells |
+| [Experiment 1: December integrated 25 systems](../experiments/2026-12-astra-integrated-25-system/) | `unified-25arm-astra-high-20261209-001` — imported saved run | 21 text systems on own valid cells (648; DeepL 644); four speech systems on own-current-CER ≤ 5% subsets (Qwen 286, Gemini 4 384, Gemini 3.5 264, Soniox 357); 16,189 valid / 16,200 expected; 637 common audit cells |
 | [Experiment 2: December 12 speech-input systems](../experiments/2026-12-astra-fullstack-12-system/) | `fullstack-12arm-publication-20261204` — composed publication, **not an upstream run** | Eight cascades + four all-in-one; 641 matched cells without CER selection; 7,769 valid / 7,776 expected |
-| [Experiment 3: Gemini Live 3.5 vs 4](../experiments/2026-12-gemini-live-translate-35-vs-4/) | `gemini-live-35-vs-4-study-20261204` — imported study evidence and generated reports | Paired quality from December Experiment 1 and text-arrival timing from the transcript-event extract |
+| [Experiment 3: Gemini Live 3.5 vs 4](../experiments/2026-12-gemini-live-translate-35-vs-4/) | `gemini-live-35-vs-4-study-20261204` — imported study evidence and generated reports | Paired quality from the December 23-system snapshot and text-arrival timing from the transcript-event extract |
+| [Historical December integrated 23 systems](../experiments/2026-12-astra-integrated-23-system/) | `unified-23arm-astra-high-20261204-001` — imported snapshot; Gemini Live source for Experiments 2 and 3 | 19 text + four direct speech; 14,893 valid / 14,904 expected; 637 common audit cells |
 | [Historical November integrated 22 systems](../experiments/2026-11-astra-integrated-22-system/) | `unified-22arm-astra-high-20261125-001` — imported snapshot | 19 text + three direct speech; 14,239 valid / 14,256 expected; 631 common audit cells |
 | [Historical November 11 speech-input systems](../experiments/2026-11-astra-fullstack-11-system/) | `fullstack-11arm-publication-20261107` — preserved composition, **not an upstream run** | Eight cascades + three all-in-one; 635 matched cells without CER selection; 7,115 valid / 7,128 expected |
 | [Historical October integrated 15 systems](../experiments/2026-10-astra-integrated-15-system/) | `unified-15arm-astra-high-20261017-001` — imported snapshot | Mixed conditions: 12 text means on 631 cells; three speech systems on own-current-CER ≤ 5% subsets; 9,703 valid / 9,720 expected |
@@ -17,7 +18,7 @@ The December integrated and speech-input publications are **offline assemblies o
 
 The scripts import saved evidence, rebuild reports and charts, and verify hashes and recomputed summaries. They do **not** initialize translation/ASR/TTS providers, load local models, authenticate to a judge, or retry failures. Experiment 1 has **11** unresolved translations (DeepL 4, Soniox 5, Gemini 4 Live 2); Experiment 2 has **7** (Soniox 5, Gemini 4 Live 2). Both have zero judge failures and zero unjudged successful translations; `benchmarkValid: false` reflects the unresolved translation gaps.
 
-Experiment 2 selects eight cascades from the November nine-cascade source, **excluding Qwen3-ASR 0.6B → Gemma (`gemma26b-asr-qwen06`) only from the comparison**. It uses Qwen and Soniox direct from the October speech-input source and both Gemini Live rows from the December integrated run, as recorded in its [assembly provenance](../experiments/2026-12-astra-fullstack-12-system/assembly-provenance.json). There are **5,184** cascade judgments, **1,291** Qwen/Soniox judgments, and **1,294** Gemini Live judgments. All four direct systems share the observations used by Experiment 1, not independent replications. Experiment 2's **641 matched cells** are unfiltered, unlike Experiment 1's own-CER-conditioned speech subsets.
+Experiment 2 selects eight cascades from the November nine-cascade source, **excluding Qwen3-ASR 0.6B → Gemma (`gemma26b-asr-qwen06`) only from the comparison**. It uses Qwen and Soniox direct from the October speech-input source and both Gemini Live rows from the December 23-system snapshot, as recorded in its [assembly provenance](../experiments/2026-12-astra-fullstack-12-system/assembly-provenance.json). There are **5,184** cascade judgments, **1,291** Qwen/Soniox judgments, and **1,294** Gemini Live judgments. All four direct systems share the observations used by Experiment 1, not independent replications. Experiment 2's **641 matched cells** are unfiltered, unlike Experiment 1's own-CER-conditioned speech subsets.
 
 ## Rebuild from the Published Evidence
 
@@ -34,20 +35,20 @@ npm run experiments:rebuild
 npm run experiments:verify
 ```
 
-- **`experiments:rebuild`** verifies the five imported source snapshots' mappings and rebuilds their derived reports/charts, reconstructs the historical **11-system** and current **12-system** compositions, and recomputes the Gemini Live paired quality and text-timing reports and chart.
+- **`experiments:rebuild`** verifies the six imported source snapshots' mappings and rebuilds their derived reports/charts, reconstructs the historical **11-system** and current **12-system** compositions, and recomputes the Gemini Live paired quality and text-timing reports and chart.
 - **`experiments:verify`** checks the imported source/local hashes, pinned judge/dataset identities, composed selection and provenance, study inputs, and outputs recomputed from saved evidence. It is an offline evidence check, not proof that a fresh provider run will behave identically.
 
 Both commands operate on the current publication checkout by default. They also accept `--root <publication-root>` after `--` to select another publication tree. Keep saved evidence and input snapshots intact; derived reports are replaceable, source observations are not.
 
 ## Reimport from the Saved Collection Checkout
 
-When the saved `prompt-ab-tester` checkout is available, import the five source collections (October, November, and December integrated; October speech-input; November nine-cascade) and the separate Experiment 3 study evidence:
+When the saved `prompt-ab-tester` checkout is available, import the six source collections (the four integrated snapshots, the October speech-input source, and the November nine-cascade source) and the separate Experiment 3 study evidence:
 
 ```bash
 npm run experiments:import -- --source-root ../prompt-ab-tester
 ```
 
-The importer reads the five named source-run directories under `output/`, the exact source runtime revision, compact judge prompts, and referenced Index production inputs/assets. The November nine-cascade source also supplies its original `experiment-summary.json` and `assembly-provenance.json`, imported under `evidence/`. The pipeline derives both composed publications from their imported sources, with generated root manifests, root assembly provenance, and reports. There is no eleven- or twelve-arm upstream run to import. The separate study import reads saved December translation/judge manifests, translation failure history, collection timing reports, the transcript-event extract and its provenance, and the later diagnostic rerun evidence. Import does **not** invoke the source runner, translate, rejudge, regenerate audio, or modify the sibling checkout. Missing evidence is not authorization to recollect it or substitute another run.
+The importer reads the six named source-run directories under `output/`, the exact source runtime revision, compact judge prompts, and referenced Index production inputs/assets. The November nine-cascade source also supplies its original `experiment-summary.json` and `assembly-provenance.json`, imported under `evidence/`. The pipeline derives both composed publications from their imported sources, with generated root manifests, root assembly provenance, and reports. There is no eleven- or twelve-arm upstream run to import. The separate study import reads saved December translation/judge manifests, translation failure history, collection timing reports, the transcript-event extract and its provenance, and the later diagnostic rerun evidence. Import does **not** invoke the source runner, translate, rejudge, regenerate audio, or modify the sibling checkout. Missing evidence is not authorization to recollect it or substitute another run.
 
 `--source-root` is an import-only option. Import also accepts `--root <publication-root>`; rebuild/verify require only the publication tree. For example, an alternate collection location can be selected without copying its whole harness into this repository:
 
@@ -55,18 +56,25 @@ The importer reads the five named source-run directories under `output/`, the ex
 npm run experiments:import -- --source-root /path/to/prompt-ab-tester --root /path/to/publication
 ```
 
-Use the five saved collection runs named above, not the October twenty-system union (`unified-20arm-astra-high-20261008-001`), the earlier 14-system snapshot alone, the historical September Gemini-judged nine-stack collection, or the Index 2B/9B experiments. The October integrated source adds the saved Index 35B production arm to the 14-system snapshot; November carries those 15 systems and appends seven text systems; December carries the 19 text systems and the Qwen and Soniox speech rows, replaces Gemini 3.5 Live, and appends Gemini 4 Live. The November 22-system and 11-system directories remain preserved with their original evidence, reports, and charts.
+Use the six saved collection runs named above, not the October twenty-system union (`unified-20arm-astra-high-20261008-001`), the earlier 14-system snapshot alone, the historical September Gemini-judged nine-stack collection, or the Index 2B/9B experiments. The October integrated source added the saved Index 35B production arm to the 14-system snapshot; November added seven text systems. The December 23-system snapshot replaced Gemini 3.5 Live and added Gemini 4 Live. The current run carries all 23 rows and adds Muse and Inkling without rejudging.
+
+The [25-system assembly provenance](../experiments/2026-12-astra-integrated-25-system/evidence/assembly-provenance.json) identifies the saved runs behind the additions. Each contributed 648 translations and 648 successful Astra-high judgments:
+
+| Text system | Translation run | Judge run |
+| --- | --- | --- |
+| Muse Ember 1.1 | `exp1-muse-ember-1.1-free-20261209-001` | `exp1-muse-ember-1.1-free-astra-high-20261209-001` |
+| Inkling 2 Mini | `exp1-inkling2mini-20261127-001` | `exp1-inkling2mini-astra-high-20261127-001` |
 
 ## Artifact Map
 
-The five imported Astra source directories retain pinned inputs and saved evidence. The two composed directories separate their generated identities and provenance from selected records and reports; they do not relabel the upstream reports.
+The six imported Astra source directories retain pinned inputs and saved evidence. The two composed directories separate their generated identities and provenance from selected records and reports; they do not relabel the upstream reports.
 
 | Path within an experiment | Role |
 | --- | --- |
 | `README.md` | Setup, ranked results, coverage, and interpretation |
 | `manifest.json` | Imported source identity/configuration, with private paths sanitized as needed; composed 11-/12-system directories instead have a **generated publication identity and participant selection** |
 | `import-provenance.json` (source imports) | Source-to-publication mappings, source/local SHA256 values, and explicit transformations |
-| `evidence/assembly-provenance.json` (integrated sources) | Lineage for each saved assembly, including the December Gemini Live replacement/addition and its excluded empty-translation judgments |
+| `evidence/assembly-provenance.json` (integrated sources) | Lineage for each saved assembly, including the December Gemini Live replacement/addition and the later Muse and Inkling additions |
 | `assembly-provenance.json` (composed publication root) | **Generated publication assembly**, including selected source records, hashes, exclusion and reuse lineage; not an imported source report |
 | `inputs/runtime.json` | Exact pinned Astra source runtime bytes; do not substitute the root historical dataset |
 | `inputs/judge-prompts/gemba-mqm-context-v2-compact/` | Frozen compact prompt `manifest.json`, `system.md`, `user-template.md`, `few-shot-messages.json`, and `response-schema.json` |
@@ -82,7 +90,7 @@ The five imported Astra source directories retain pinned inputs and saved eviden
 | `evidence/new-cascades/`, `evidence/asr/` (November source) | Three-addition manifest/provenance and current Fun-ASR runtime/readiness, recognition summary, and collection status |
 | `reports/reused-cascade-observations.json` (November nine-cascade source) | Original payload-preservation check against all six historical cascades: 3,888 rows per translation, judgment, and metric artifact; current publication selects five of those six |
 | `reports/summary-overall.penalty.primary.json` (integrated only) | Headline means with `participant_id`, `participant_display_name`, `mean_penalty`, `samples`, and `condition`: November and December text on own valid cells (October: 631 matched cells); speech on own-current-CER ≤ 5% subsets |
-| `reports/primary-selected-cells.jsonl` (integrated only) | The December headline's **13,599** selected rows, including **1,291** speech observations with current reference/transcript and current/context CER |
+| `reports/primary-selected-cells.jsonl` (integrated only) | The current headline's **14,895** selected rows, including **1,291** speech observations with current reference/transcript and current/context CER |
 | `reports/leaderboard.by-language.primary.json` (integrated only) | Language slices of the mixed-condition primary selections, retaining each row's own `samples` and `condition`; not matched across all systems |
 | `reports/summary-overall.penalty.common-cell.json` | Integrated audits: 631 in October and November, 637 in December; October speech source: 635; November nine-cascade source: 648; composed primary rankings: **635** in November, **641** in December |
 | `reports/summary-overall.penalty.json` | Each system's unfiltered all-valid mean using its own successful coverage, separate from matched-cell scores |
@@ -92,11 +100,11 @@ The five imported Astra source directories retain pinned inputs and saved eviden
 | `assets/leaderboard.svg` | December integrated primary scores grouped by deployment type; December speech-input chart is an ASR × translation matrix of matched-641 means, with four all-in-one systems below |
 | `reports/leaderboard.available.svg` | Available-result chart, not a substitute primary denominator |
 
-The integrated snapshots retain Index production evidence under `evidence/index-production/` and a separately recomputed `reports/text-only/` view on **644 common text cells**. This is not the 631-cell headline text denominator of the October 15-system snapshot. Consult each import mapping for source-specific provider details and input assets.
+The integrated snapshots retain Index production evidence under `evidence/index-production/` and a separately recomputed `reports/text-only/` view. The current view compares **21 text systems on 644 common cells**. This is not the 631-cell headline text denominator of the October 15-system snapshot. Consult each import mapping for source-specific provider details and input assets.
 
 Source report names are retained, but **not every imported file is byte-identical to its private source**: absolute machine paths and private fields can require sanitization. Each `import-provenance.json` records source/local hashes and any transformation. The composed publications' root assembly provenance links back to the specific imported records instead of presenting them as new collections.
 
-In December the [full speech-cell report](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/audio-current-cer-le5-astra-high.json) covers **2,592** full-grid speech rows (648 per system), and the [selected speech export](../experiments/2026-12-astra-integrated-23-system/evidence/source-reports/audio-current-cer-le5-cells.jsonl) has **1,291** rows with reference and transcript. The Qwen and Soniox measurements and selected rows match the November snapshot. The October-only shared-clean comparison retains its original 15-system scope.
+The current [full speech-cell report](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/audio-current-cer-le5-astra-high.json) covers **2,592** full-grid speech rows (648 per system), and the [selected speech export](../experiments/2026-12-astra-integrated-25-system/evidence/source-reports/audio-current-cer-le5-cells.jsonl) has **1,291** rows with reference and transcript. The observations are carried from the December 23-system snapshot. Its Qwen and Soniox measurements and selected rows match the November snapshot. The October-only shared-clean comparison retains its original 15-system scope.
 
 Only the **historical October speech-input source** retains `fullstack-comparison.json`, `fullstack-current-cer-le5-comparison.json`, and `fullstack-current-cer-le5-cells.jsonl`, with that roster's all-nine and pairwise scopes. Its `reports/metric-capture-summary.json` describes saved request captures. The November nine-cascade `evidence/experiment-summary.json` separately reports Fun-ASR decode and MT request timing. Neither supports claiming integrated pipeline latency. Captured evidence does not imply that collection runtimes, model weights, or audio are bundled for fresh execution.
 
@@ -117,7 +125,7 @@ The [Gemini Live study](../experiments/2026-12-gemini-live-translate-35-vs-4/) a
 
 ## Dataset and Judge Identity Checks
 
-The five imported Astra source snapshots and both composed publications pin the following identity. Experiment 3 reuses the December integrated inputs and judgments for quality:
+The six imported Astra source snapshots and both composed publications pin the following identity. Experiment 3 reuses the December 23-system snapshot's inputs and judgments for quality:
 
 ```text
 dataset SHA256: 765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879
@@ -138,12 +146,12 @@ The manifest's shared translation-prompt name and judge/runtime fingerprints are
 
 The published evidence supports reconstructing the selection without the sibling source checkout, a model call, or trusting an aggregate mean:
 
-Use the [December 23-system directory](../experiments/2026-12-astra-integrated-23-system/).
+Use the [December 25-system directory](../experiments/2026-12-astra-integrated-25-system/).
 
-1. Read the pinned `inputs/runtime.json`, `manifest.json`, `evidence/translations.jsonl`, and `evidence/judge-normalized.jsonl`. Keep successful translations with `status: "ok"` Astra judgments; use source ID and target language to identify comparable cells and preserve participant IDs. For **each of the 19 text rows**, average that system's own successful cells (648; DeepL 644), without restricting to the all-23 637-cell intersection or the 644-cell text-only intersection.
+1. Read the pinned `inputs/runtime.json`, `manifest.json`, `evidence/translations.jsonl`, and `evidence/judge-normalized.jsonl`. Keep successful translations with `status: "ok"` Astra judgments; use source ID and target language to identify comparable cells and preserve participant IDs. For **each of the 21 text rows**, average that system's own successful cells (648; DeepL 644), without restricting to the all-25 637-cell intersection or the 644-cell text-only intersection.
 2. In `evidence/source-reports/audio-current-cer-le5-astra-high.json`, inspect each speech participant's full `cells` array (**648 each, 2,592 total**). Independently select rows with `translated: true`, `translationFailed: false`, `recognition: "available"`, `judgeStatus: "ok"`, and **unrounded `currentCer <= 0.05`**. Apply no `contextCer` condition or cross-system intersection. Join `stableKey` to the canonical records' `stable_key`.
 3. Cross-check the selected speech keys against `evidence/source-reports/audio-current-cer-le5-cells.jsonl`. Its **1,291** rows carry `current_reference`, `current_transcript`, `current_cer`, translation, and penalty. Match each reference to the canonical current text; trim reference and transcript, split into Unicode codepoints, compute Levenshtein distance, and divide by trimmed reference codepoint length. Apply no case, punctuation, internal-whitespace, or Unicode normalization and no rounding before threshold comparison. The selected export supports rechecking CER for retained rows, not fresh transcription.
-4. Average the canonical successful judgments' `summary.total_penalty` over each selected participant's keys; do not average precomputed language means. The speech means and counts, rounded to three decimals, are **Qwen 1.168 / 286**, **Gemini 4 1.755 / 384**, **Gemini 3.5 2.280 / 264**, and **Soniox 3.501 / 357**. Combine with the 19 text rows for **13,599 participant-cell observations**, not an all-23 matched comparison.
+4. Average the canonical successful judgments' `summary.total_penalty` over each selected participant's keys; do not average precomputed language means. The speech means and counts, rounded to three decimals, are **Qwen 1.168 / 286**, **Gemini 4 1.755 / 384**, **Gemini 3.5 2.280 / 264**, and **Soniox 3.501 / 357**. Combine with the 21 text rows for **14,895 participant-cell observations**, not an all-25 matched comparison.
 5. Compare those keys, per-cell penalties, means, and counts with `reports/primary-selected-cells.jsonl`, `reports/summary-overall.penalty.primary.json`, and `reports/ranking-summary.json.primaryRanking`. The summary conditions are `own-available-successful` for text and `own-current-cer-le5-successful` for speech (the October snapshot used `unfiltered-all-system-common-631` for its 12 text rows). `primarySelection` records the scope, total selected observations, and evidence report; `primaryIsMatchedComparison` is **false**. Per-language reconstruction uses these same selected keys and the row-specific denominators in `leaderboard.by-language.primary.json`, not the old common-631 language report.
 
 A context-CER threshold would implement a different condition. The October shared-clean intersection does not describe December's four direct speech systems.
@@ -164,7 +172,7 @@ The extract is imported evidence: rebuilding the study does not rerun the extrac
 
 ## Reading Regenerated Results Correctly
 
-- **Experiment 1:** the 19 text rows use own valid cells (648; DeepL 644) and the four speech rows use own current-CER ≤ 5% successful subsets. The unfiltered common-637 ranking is an audit view, not the headline. Residual current errors and unconstrained context CER prevent interpreting the speech subsets as ASR-free quality.
+- **Experiment 1:** the 21 text rows use own valid cells (648; DeepL 644) and the four speech rows use own current-CER ≤ 5% successful subsets. The unfiltered common-637 ranking is an audit view, not the headline. Residual current errors and unconstrained context CER prevent interpreting the speech subsets as ASR-free quality.
 - **Experiment 2:** eight cascades and four all-in-one systems use the same **641** successful keys without a CER filter. Differences from the historical 11-system matched cascade means come from the changed intersection, not new cascade observations.
 - **Experiment 3:** the paired quality views use matching cells from both December Gemini Live systems, excluding the two unresolved Gemini 4 Japanese cells. Its text-arrival timing uses client-received transcription fragments, not whole-session wall time or a server-side processing clock.
 - **Historical source diagnostics:** the October shared-clean reports and November Fun-ASR recognition summary remain scoped to their own rosters and inputs. In particular, the October speech source's **50 current-clean / 5 current-and-context-clean** cells do not describe the December comparisons.
@@ -186,7 +194,7 @@ npm run release:public
 npm run release:verify
 ```
 
-The release builder copies the allowlisted publication tree under `output/public-release/`. Verification reads the packaged tree's own five imports, both composed publications, and the Gemini Live study; it checks their derived artifacts against recomputation, requires the published source/historical artifacts, and scans for private paths and credential-like content. It does not consult the sibling collection checkout or make model calls.
+The release builder copies the allowlisted publication tree under `output/public-release/`. Verification reads the packaged tree's own six imports, both composed publications, and the Gemini Live study; it checks their derived artifacts against recomputation, requires the published source/historical artifacts, and scans for private paths and credential-like content. It does not consult the sibling collection checkout or make model calls.
 
 The historical August 12-arm collection retains `run-state.json`, not a `fork-prepared.json` artifact; the separate archived issue-1 fork retains its original fork-preparation evidence.
 
@@ -196,6 +204,7 @@ The [historical context study](../experiments/2026-08-gemini35-live-10p-highjudg
 
 Older collection/reproduction details remain with their original snapshots:
 
+- [Historical December integrated 23-system comparison](../experiments/2026-12-astra-integrated-23-system/) — preserves the 19 text + four speech roster and the Gemini Live source evidence used in Experiments 2 and 3
 - [Historical November integrated 22-system comparison](../experiments/2026-11-astra-integrated-22-system/) — preserves the 19 text + three speech roster and the October Gemini 3.5 Live collection
 - [Historical November 11-system speech-input publication](../experiments/2026-11-astra-fullstack-11-system/) — preserves the eight cascade + three all-in-one composition and its matched-635 ranking
 - [Historical October integrated 15-system comparison](../experiments/2026-10-astra-integrated-15-system/) — 12 text + three speech systems, headline text on 631 cells; all 15 systems were carried into the November roster

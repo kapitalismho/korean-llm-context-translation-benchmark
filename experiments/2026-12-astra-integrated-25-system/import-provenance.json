@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "runId": "unified-25arm-astra-high-20261209-001",
+  "mode": "offline-saved-artifact-publication",
+  "files": [
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/assembly-provenance.json",
+      "local": "evidence/assembly-provenance.json",
+      "sourceSha256": "a538a48835453f8b879a3551feaf7992a9c531b93bcc58cdf5d57d53ab66ae53",
+      "localSha256": "a538a48835453f8b879a3551feaf7992a9c531b93bcc58cdf5d57d53ab66ae53",
+      "sourceBytes": 20460,
+      "localBytes": 20460,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/chinese-simplified-to-english.md",
+      "sourceSha256": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e",
+      "localSha256": "4c3a25669f6253678fb2ad9aaa4205d79a2a158a122a12c1e6db94fb5bdf227e",
+      "sourceBytes": 443,
+      "localBytes": 443,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/chinese-simplified-to-japanese.md",
+      "sourceSha256": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd",
+      "localSha256": "a030eabf9c9393980e427af9b0bc92f3d175817575b89419f41ce361baa4a3cd",
+      "sourceBytes": 381,
+      "localBytes": 381,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/chinese-simplified-to-korean.md",
+      "sourceSha256": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284",
+      "localSha256": "4b86961abc24f1eb4fac5e5fb4d227c39ab535b875043731a5f7e105f6616284",
+      "sourceBytes": 442,
+      "localBytes": 442,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/english-to-chinese-simplified.md",
+      "sourceSha256": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3",
+      "localSha256": "4d1d20cb1f14bdfd07dbf14243e5396ecee14c570d038d30117e3693b98422d3",
+      "sourceBytes": 423,
+      "localBytes": 423,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-japanese.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/english-to-japanese.md",
+      "sourceSha256": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262",
+      "localSha256": "9fbfd4ccfcdea6434ddd80dec8dfb4b4401e0d6bebd6dde5e8c1ff87578e0262",
+      "sourceBytes": 382,
+      "localBytes": 382,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/english-to-korean.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/english-to-korean.md",
+      "sourceSha256": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74",
+      "localSha256": "a01e36440da8a345485ea1a31203190845f1d4983892b69ed41f2328caf90d74",
+      "sourceBytes": 362,
+      "localBytes": 362,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/fallback.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/fallback.md",
+      "sourceSha256": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d",
+      "localSha256": "dbae686625e54c5e487399072e26888d4ce80cd7b80e734681e891e00112e36d",
+      "sourceBytes": 349,
+      "localBytes": 349,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/japanese-to-chinese-simplified.md",
+      "sourceSha256": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183",
+      "localSha256": "aacd21e07066c4a7130a3bd90bbe970030373c8db0c083e8430cb3d7f91b5183",
+      "sourceBytes": 423,
+      "localBytes": 423,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-english.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/japanese-to-english.md",
+      "sourceSha256": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead",
+      "localSha256": "52db3cd10b5a2553d2bd509ef8e952ac985cea84e0f3537b1ff878706c1beead",
+      "sourceBytes": 452,
+      "localBytes": 452,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/japanese-to-korean.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/japanese-to-korean.md",
+      "sourceSha256": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9",
+      "localSha256": "17664a4749725bd78e52ebb770d5cc98f291b7965a6e85cf4bb4ff41bc0236b9",
+      "sourceBytes": 488,
+      "localBytes": 488,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/korean-to-chinese-simplified.md",
+      "sourceSha256": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e",
+      "localSha256": "59bfc46815a695ac5958de643b408e3895c20c65452b4a847d630fe1c2ff7a9e",
+      "sourceBytes": 436,
+      "localBytes": 436,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-english.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/korean-to-english.md",
+      "sourceSha256": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570",
+      "localSha256": "b59f28b8465cbdc830eab7bb8f75d600c28a37c6a38a8bcee299dada61cab570",
+      "sourceBytes": 429,
+      "localBytes": 429,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-examples/language-pair/korean-to-japanese.md",
+      "local": "evidence/index-production/prompts/prompt-examples/language-pair/korean-to-japanese.md",
+      "sourceSha256": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f",
+      "localSha256": "acbee20cdc8016c6b9b8964f858a6b72b4e1a941a422d463cb9ae29ebebf758f",
+      "sourceBytes": 479,
+      "localBytes": 479,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/chinese.md",
+      "local": "evidence/index-production/prompts/prompt-rules/target-language/chinese.md",
+      "sourceSha256": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd",
+      "localSha256": "e57ba79cf2af95f4525db92246e9d24b3eac1848b2efcf27d104cca5a2689bbd",
+      "sourceBytes": 100,
+      "localBytes": 100,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/english.md",
+      "local": "evidence/index-production/prompts/prompt-rules/target-language/english.md",
+      "sourceSha256": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b",
+      "localSha256": "ff078da6149d1bd963bee0344e3bb17ab4fbfc7cb14b430ad036d74ef38c3b8b",
+      "sourceBytes": 147,
+      "localBytes": 147,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/japanese.md",
+      "local": "evidence/index-production/prompts/prompt-rules/target-language/japanese.md",
+      "sourceSha256": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186",
+      "localSha256": "47d9b965329b60d165db4656893cf2b0973d027e3a3196435b83928d3497d186",
+      "sourceBytes": 199,
+      "localBytes": 199,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/prompt-rules/target-language/korean.md",
+      "local": "evidence/index-production/prompts/prompt-rules/target-language/korean.md",
+      "sourceSha256": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c",
+      "localSha256": "934e5afdc95e91fc835303dbb2527f75da0d14ce78d37033795afc1c21d53c2c",
+      "sourceBytes": 205,
+      "localBytes": 205,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt_luna.md",
+      "local": "evidence/index-production/prompts/translation_prompt_luna.md",
+      "sourceSha256": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c",
+      "localSha256": "b16ce9adc225d45a178b215a0c4e2c480858d1d5785e75e7040a9100ec26c43c",
+      "sourceBytes": 5770,
+      "localBytes": 5770,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/prompts/translation_prompt.md",
+      "local": "evidence/index-production/prompts/translation_prompt.md",
+      "sourceSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+      "localSha256": "db009e1bda9f8d8a70b1dc0a7eb8dd8ea6a2f3d8a9bb26ffb6b9b645fda754ad",
+      "sourceBytes": 3013,
+      "localBytes": 3013,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/provenance.json",
+      "local": "evidence/index-production/provenance.json",
+      "sourceSha256": "2ed67262c688e6d9966b8f418e67661f3c29fdf0285162324061a0d479401396",
+      "localSha256": "8aef8dc2639cf45c072819634594c3bace749ee1b19e2c1eb3409783e21a0563",
+      "sourceBytes": 9735,
+      "localBytes": 8639,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/index-translate-35b-production-prepare-20261017-001/requests.jsonl",
+      "local": "evidence/index-production/requests.jsonl",
+      "sourceSha256": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+      "localSha256": "49c326115258ed60ada9c9fd54cdd222ddd274ad46230fb965280c668876b3df",
+      "sourceBytes": 3127089,
+      "localBytes": 3127089,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/judge-failures.jsonl",
+      "local": "evidence/judge-failures.jsonl",
+      "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "localSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceBytes": 0,
+      "localBytes": 0,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/judge-metrics.jsonl",
+      "local": "evidence/judge-metrics.jsonl",
+      "sourceSha256": "6690d5a84ff0ac3cc5515bc3e01291cacd626fc63227c9f80b48308672a3bab2",
+      "localSha256": "6690d5a84ff0ac3cc5515bc3e01291cacd626fc63227c9f80b48308672a3bab2",
+      "sourceBytes": 5304841,
+      "localBytes": 5304841,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/judge-normalized.jsonl",
+      "local": "evidence/judge-normalized.jsonl",
+      "sourceSha256": "d9edecec6019d88c16c903733416c753c51d5eeec5b27b7675e46e3b8729eb5d",
+      "localSha256": "d9edecec6019d88c16c903733416c753c51d5eeec5b27b7675e46e3b8729eb5d",
+      "sourceBytes": 14773398,
+      "localBytes": 14773398,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/judge-raw.jsonl",
+      "local": "evidence/judge-raw.jsonl",
+      "sourceSha256": "b59988c7d5a5f60fad197a02dc2061bc14db5368e0e6948447a0e65cca5b2573",
+      "localSha256": "b59988c7d5a5f60fad197a02dc2061bc14db5368e0e6948447a0e65cca5b2573",
+      "sourceBytes": 6876080,
+      "localBytes": 6876080,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/audio-current-cer-le5-astra-high.json",
+      "local": "evidence/source-reports/audio-current-cer-le5-astra-high.json",
+      "sourceSha256": "1080545e361c9b91a1960d49bacfd778abd39208881b7c1a41dfbc609b2f5b2c",
+      "localSha256": "1080545e361c9b91a1960d49bacfd778abd39208881b7c1a41dfbc609b2f5b2c",
+      "sourceBytes": 1780746,
+      "localBytes": 1780746,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/audio-current-cer-le5-cells.jsonl",
+      "local": "evidence/source-reports/audio-current-cer-le5-cells.jsonl",
+      "sourceSha256": "dc496817992bec8ac21959e3a126e475d8aea7d71d89a8e9b364715715e91804",
+      "localSha256": "dc496817992bec8ac21959e3a126e475d8aea7d71d89a8e9b364715715e91804",
+      "sourceBytes": 1416969,
+      "localBytes": 1416969,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/context-behavior.counts.json",
+      "local": "evidence/source-reports/context-behavior.counts.json",
+      "sourceSha256": "437c026e90d9e25e1aefd6927436a3385ca8bcb6d0f593b7c3c05847825919fc",
+      "localSha256": "437c026e90d9e25e1aefd6927436a3385ca8bcb6d0f593b7c3c05847825919fc",
+      "sourceBytes": 4544,
+      "localBytes": 4544,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/context-behavior.rates.json",
+      "local": "evidence/source-reports/context-behavior.rates.json",
+      "sourceSha256": "71f05017e56fc3c20fe26c53e605cec829d35fb1965456ca347992c8bd50eab4",
+      "localSha256": "71f05017e56fc3c20fe26c53e605cec829d35fb1965456ca347992c8bd50eab4",
+      "sourceBytes": 3502,
+      "localBytes": 3502,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/cost-by-model.json",
+      "local": "evidence/source-reports/cost-by-model.json",
+      "sourceSha256": "50243846491cf4d7b405f2f69cbedfbbe6fc6bd122dd072c05eb96d618a022ee",
+      "localSha256": "50243846491cf4d7b405f2f69cbedfbbe6fc6bd122dd072c05eb96d618a022ee",
+      "sourceBytes": 2343,
+      "localBytes": 2343,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/cost-summary.json",
+      "local": "evidence/source-reports/cost-summary.json",
+      "sourceSha256": "eceeadb201c3a6bf021f9afc1b80ee788c0e430f9c2b669b4f4bc6f60078d4bf",
+      "localSha256": "eceeadb201c3a6bf021f9afc1b80ee788c0e430f9c2b669b4f4bc6f60078d4bf",
+      "sourceBytes": 2850,
+      "localBytes": 2850,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/error-class-breakdown.by-language.json",
+      "local": "evidence/source-reports/error-class-breakdown.by-language.json",
+      "sourceSha256": "341ca82105b1990752bce71f45c82d344cca89ba063941aaf26ecb5c90db27c0",
+      "localSha256": "341ca82105b1990752bce71f45c82d344cca89ba063941aaf26ecb5c90db27c0",
+      "sourceBytes": 23815,
+      "localBytes": 23815,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/failed-samples.by-language.json",
+      "local": "evidence/source-reports/failed-samples.by-language.json",
+      "sourceSha256": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "localSha256": "6821b9f93fd2ee185a87f03907d5d69ce30de884621878c2d42e1f05264f88da",
+      "sourceBytes": 44,
+      "localBytes": 44,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/latency-by-participant.json",
+      "local": "evidence/source-reports/latency-by-participant.json",
+      "sourceSha256": "da6f4eb93356dd6af20d6b35e318a2124530245f9774e6072b2ff975228efa57",
+      "localSha256": "da6f4eb93356dd6af20d6b35e318a2124530245f9774e6072b2ff975228efa57",
+      "sourceBytes": 59518,
+      "localBytes": 59518,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/latency-summary.json",
+      "local": "evidence/source-reports/latency-summary.json",
+      "sourceSha256": "cb6bdb87ef55ed93edcb5ebf0d517752dd0ea02c21ce9b1c7e0e6bd2b272bb0d",
+      "localSha256": "cb6bdb87ef55ed93edcb5ebf0d517752dd0ea02c21ce9b1c7e0e6bd2b272bb0d",
+      "sourceBytes": 67501,
+      "localBytes": 67501,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-context-expectation.common-cell.json",
+      "local": "evidence/source-reports/leaderboard.by-context-expectation.common-cell.json",
+      "sourceSha256": "b71582fe4b82ccf3c7d83a8d36178b59200342afa1606eb21d11840118cce8be",
+      "localSha256": "b71582fe4b82ccf3c7d83a8d36178b59200342afa1606eb21d11840118cce8be",
+      "sourceBytes": 10044,
+      "localBytes": 10044,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-context-expectation.json",
+      "local": "evidence/source-reports/leaderboard.by-context-expectation.json",
+      "sourceSha256": "ec2beec84d7d359b23731b560a52f00f3685d2d62e9c3fc9320040f9ac15bc27",
+      "localSha256": "ec2beec84d7d359b23731b560a52f00f3685d2d62e9c3fc9320040f9ac15bc27",
+      "sourceBytes": 11395,
+      "localBytes": 11395,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-context-turn-count-and-speaker-mode.json",
+      "local": "evidence/source-reports/leaderboard.by-context-turn-count-and-speaker-mode.json",
+      "sourceSha256": "20ad117469db7f267197560242d9da97ebb240315618beaa66925b5e8d323bd5",
+      "localSha256": "20ad117469db7f267197560242d9da97ebb240315618beaa66925b5e8d323bd5",
+      "sourceBytes": 34177,
+      "localBytes": 34177,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-context-turn-count.json",
+      "local": "evidence/source-reports/leaderboard.by-context-turn-count.json",
+      "sourceSha256": "f7effb2a3a5a642e3f7e7edc10a0528ab75cefb0ccbfbd353c5eb65d32beac19",
+      "localSha256": "f7effb2a3a5a642e3f7e7edc10a0528ab75cefb0ccbfbd353c5eb65d32beac19",
+      "sourceBytes": 17109,
+      "localBytes": 17109,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-language.common-cell.json",
+      "local": "evidence/source-reports/leaderboard.by-language.common-cell.json",
+      "sourceSha256": "2de18570be613d6a0144a3504c8c01c1c65aad67044d4379ac15c5678f7eddea",
+      "localSha256": "2de18570be613d6a0144a3504c8c01c1c65aad67044d4379ac15c5678f7eddea",
+      "sourceBytes": 15057,
+      "localBytes": 15057,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-language.json",
+      "local": "evidence/source-reports/leaderboard.by-language.json",
+      "sourceSha256": "c6b3903e08cd03af3f0dddd3d87764e5bd4c6b5f03d7fb6f77a17c6ad74e433a",
+      "localSha256": "c6b3903e08cd03af3f0dddd3d87764e5bd4c6b5f03d7fb6f77a17c6ad74e433a",
+      "sourceBytes": 52026,
+      "localBytes": 52026,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-primary-phenomenon.json",
+      "local": "evidence/source-reports/leaderboard.by-primary-phenomenon.json",
+      "sourceSha256": "897938f16b143d0b9e96af432af39ca106c2d6b50809ff0a7c86a95090815623",
+      "localSha256": "897938f16b143d0b9e96af432af39ca106c2d6b50809ff0a7c86a95090815623",
+      "sourceBytes": 56751,
+      "localBytes": 56751,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/leaderboard.by-speaker-mode.json",
+      "local": "evidence/source-reports/leaderboard.by-speaker-mode.json",
+      "sourceSha256": "2d5898ced1da14355b551efac906686d729e970d5941f30a8288bb44afe70fc0",
+      "localSha256": "2d5898ced1da14355b551efac906686d729e970d5941f30a8288bb44afe70fc0",
+      "sourceBytes": 11408,
+      "localBytes": 11408,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/participant-prompt-modality-provenance.json",
+      "local": "evidence/source-reports/participant-prompt-modality-provenance.json",
+      "sourceSha256": "69a8f0d7c354e1208a0254c714ab6e685903a0cb6e9dbdd0b78a02508ff167f1",
+      "localSha256": "d325c6a4bdffe5dbf7b41e1976b67b2e1bba8634f2bb06a2d1ae8cbe86b51e3a",
+      "sourceBytes": 47137,
+      "localBytes": 46051,
+      "transformation": "sanitized-json"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/ranking-common-cell-summary.json",
+      "local": "evidence/source-reports/ranking-common-cell-summary.json",
+      "sourceSha256": "cd873e5759f524422708d58e917c3bbd7781f8f82f1c96b68a251b8fdda809bd",
+      "localSha256": "cd873e5759f524422708d58e917c3bbd7781f8f82f1c96b68a251b8fdda809bd",
+      "sourceBytes": 36423,
+      "localBytes": 36423,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/run-status.json",
+      "local": "evidence/source-reports/run-status.json",
+      "sourceSha256": "64fefd608d0ee35182eb19b7022a592c6cb541ca90e64fdc0bce380da39b1c2a",
+      "localSha256": "64fefd608d0ee35182eb19b7022a592c6cb541ca90e64fdc0bce380da39b1c2a",
+      "sourceBytes": 7310,
+      "localBytes": 7310,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/severity-breakdown.by-language.json",
+      "local": "evidence/source-reports/severity-breakdown.by-language.json",
+      "sourceSha256": "cef6ddae568ace4c29d6f6d200c5163ea1594b96af32605dd984ec975d14b0ba",
+      "localSha256": "cef6ddae568ace4c29d6f6d200c5163ea1594b96af32605dd984ec975d14b0ba",
+      "sourceBytes": 7528,
+      "localBytes": 7528,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/summary-overall.normalized.json",
+      "local": "evidence/source-reports/summary-overall.normalized.json",
+      "sourceSha256": "e926c307a24ee0fa75c18e86b7ac1dbfd8c4e61af5e0b0258c471d34012079d4",
+      "localSha256": "e926c307a24ee0fa75c18e86b7ac1dbfd8c4e61af5e0b0258c471d34012079d4",
+      "sourceBytes": 4644,
+      "localBytes": 4644,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/summary-overall.penalty.common-cell.json",
+      "local": "evidence/source-reports/summary-overall.penalty.common-cell.json",
+      "sourceSha256": "fc092e9aedef43e74fb9bcf08f3b75d1ebb9f4c71f3594cfe90519ea58afd6ff",
+      "localSha256": "fc092e9aedef43e74fb9bcf08f3b75d1ebb9f4c71f3594cfe90519ea58afd6ff",
+      "sourceBytes": 4718,
+      "localBytes": 4718,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/summary-overall.penalty.json",
+      "local": "evidence/source-reports/summary-overall.penalty.json",
+      "sourceSha256": "d8563463f8da5bd62f99e76e3a93efadd707f29a233aef13ab4d225b169da731",
+      "localSha256": "d8563463f8da5bd62f99e76e3a93efadd707f29a233aef13ab4d225b169da731",
+      "sourceBytes": 4217,
+      "localBytes": 4217,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/reports/translation-failures.unresolved.json",
+      "local": "evidence/source-reports/translation-failures.unresolved.json",
+      "sourceSha256": "fa7d45befb1c2de1ce82e97ddd157fd6d1ce1ff4eea9200f3fdb0e8e4c288c1e",
+      "localSha256": "fa7d45befb1c2de1ce82e97ddd157fd6d1ce1ff4eea9200f3fdb0e8e4c288c1e",
+      "sourceBytes": 29477,
+      "localBytes": 29477,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/translation-failures.jsonl",
+      "local": "evidence/translation-failures.jsonl",
+      "sourceSha256": "8df0edd252610fc7974fda73fefd6ab61620da02fc69dc0086721d32e6ccd375",
+      "localSha256": "8df0edd252610fc7974fda73fefd6ab61620da02fc69dc0086721d32e6ccd375",
+      "sourceBytes": 54634,
+      "localBytes": 54634,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/translation-metrics.jsonl",
+      "local": "evidence/translation-metrics.jsonl",
+      "sourceSha256": "62fe2e4e215835ed05fb04046f22c8340716694b4b6cd61ba5dc594e91628128",
+      "localSha256": "62fe2e4e215835ed05fb04046f22c8340716694b4b6cd61ba5dc594e91628128",
+      "sourceBytes": 5160935,
+      "localBytes": 5160935,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/translations.jsonl",
+      "local": "evidence/translations.jsonl",
+      "sourceSha256": "f9cfb5bcb3e17d34d198c39c7f71fd49d13e35e890edaa67d6e53565336e50a6",
+      "localSha256": "f9cfb5bcb3e17d34d198c39c7f71fd49d13e35e890edaa67d6e53565336e50a6",
+      "sourceBytes": 16209821,
+      "localBytes": 16209821,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/few-shot-messages.json",
+      "sourceSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+      "localSha256": "e89fd95aba72872ab3ce65dbac0af9a732429bbf2de37f2e907498f393c9d272",
+      "sourceBytes": 1170,
+      "localBytes": 1170,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/manifest.json",
+      "sourceSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+      "localSha256": "563c70b08bea3188448faf0986257ff2adb7f869e536654c2a7018822f433644",
+      "sourceBytes": 702,
+      "localBytes": 702,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/response-schema.json",
+      "sourceSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+      "localSha256": "7a0e4fadd269d0ce6554054ecf13860b551b3afaeb78baf25812a30017313752",
+      "sourceBytes": 1391,
+      "localBytes": 1391,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/system.md",
+      "sourceSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+      "localSha256": "117bdbb900d5210f90f0ae03dd41a8722101198278aba2c435004e4ec0ea67c6",
+      "sourceBytes": 1726,
+      "localBytes": 1726,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+      "local": "inputs/judge-prompts/gemba-mqm-context-v2-compact/user-template.md",
+      "sourceSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+      "localSha256": "709560682a478ff34646aa68bbcb35d0afe5d45198f88096f428e06d241295d2",
+      "sourceBytes": 1340,
+      "localBytes": 1340,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/prompts/gemini-live-translate-no-prompt.md",
+      "local": "inputs/prompts/gemini-live-translate-no-prompt.md",
+      "sourceSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+      "localSha256": "5a09205600873301e73109bf92299e9528c2364194a5c2f6f52f8a3200013e08",
+      "sourceBytes": 207,
+      "localBytes": 207,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/prompts/hymt2-default-translation.md",
+      "local": "inputs/prompts/hymt2-default-translation.md",
+      "sourceSha256": "b2ae3fd4da7ecbd8602eb60bbb0c3351ac2b4453fe9df34d48f55f33f88b3c94",
+      "localSha256": "b2ae3fd4da7ecbd8602eb60bbb0c3351ac2b4453fe9df34d48f55f33f88b3c94",
+      "sourceBytes": 157,
+      "localBytes": 157,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/prompts/milmmt-x0-native.md",
+      "local": "inputs/prompts/milmmt-x0-native.md",
+      "sourceSha256": "280b0ad35df1a53f4107d1d9402b896370c87fe407f7aea145ca193a0464e829",
+      "localSha256": "280b0ad35df1a53f4107d1d9402b896370c87fe407f7aea145ca193a0464e829",
+      "sourceBytes": 99,
+      "localBytes": 99,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/prompts/puripuly-translation-latest.md",
+      "local": "inputs/prompts/puripuly-translation-latest.md",
+      "sourceSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "localSha256": "4a358267c36bd929a3b2de1c70a2b3d1a3419dc56d6f50bb3b5786a49712fcb4",
+      "sourceBytes": 2779,
+      "localBytes": 2779,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "data/datasets/gemba-mqm-context-v1/runtime.json",
+      "local": "inputs/runtime.json",
+      "sourceSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "localSha256": "765b89dc08b4edba4d29362224bb34bdd9e70856d904fb9f7c4e2ccb623e8879",
+      "sourceBytes": 189052,
+      "localBytes": 189052,
+      "transformation": "byte-identical"
+    },
+    {
+      "source": "output/unified-25arm-astra-high-20261209-001/manifest.json",
+      "local": "manifest.json",
+      "sourceSha256": "f442a959ac77d6b4bcc0cee73ee29e499bede56a8c309dbc626ef10615e4845c",
+      "localSha256": "c7032d155558fb21f9a3fd2043c37564c1e7c7609b9264c47eda410129251e11",
+      "sourceBytes": 24754,
+      "localBytes": 23888,
+      "transformation": "sanitized-json"
+    }
+  ],
+  "exclusions": [
+    "Provider raw payloads and translation-provider-details.jsonl",
+    "Console logs, launch scripts, OAuth/credentials, local server URLs and project/region identifiers",
+    "Source harness and model/ASR/TTS binaries or audio waveforms"
+  ],
+  "limitations": [
+    "Exact source bytes are retained except explicitly mapped sanitized JSON/JSONL. Original source hashes for transformed files cannot be independently reconstructed without the private source; local hashes remain verifiable.",
+    "Source input-fingerprint/lineage hashes are historical claims, not a claim that every upstream run is bundled.",
+    "Rebuild recomputes saved MQM summaries/intersections, not translation, model judgment, ASR inference, or fresh end-to-end latency.",
+    "The 23 systems of the preserved 23-system snapshot (unified-23arm-astra-high-20261204-001) are carried without rejudging. Inkling 2 Mini and Muse Ember 1.1 are appended from separate translation-only runs plus Astra high rejudge-from-run judgments (648 status-ok judgments each, no judge or translation failures).",
+    "Muse Ember 1.1 ran on the OpenRouter free endpoint (meta/muse-ember-1.1:free) at reasoning effort minimal; the endpoint rejects disabled reasoning. Its published display name states both conditions; the source participant snapshot differs only in displayName (evidence/assembly-provenance.json displayNameOverrides).",
+    "Speech CER inputs are carried from the 23-system snapshot with only the run identity retargeted; the four direct-speech translations and judgments are identical to that snapshot."
+  ]
+}
