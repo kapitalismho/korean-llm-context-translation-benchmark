@@ -1,7 +1,6 @@
 Creative Commons Attribution 4.0 International Public License
 
-The dataset files under data/datasets/ and the public report artifacts under
-reports/ are licensed under the Creative Commons Attribution 4.0 International
+The dataset files under data/datasets/ and the results under experiments/ are licensed under the Creative Commons Attribution 4.0 International
 license, also known as CC BY 4.0.
 
 SPDX-License-Identifier: CC-BY-4.0

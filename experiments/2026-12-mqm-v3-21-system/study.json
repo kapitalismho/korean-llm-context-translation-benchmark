@@ -1,0 +1,300 @@
+{
+  "dataset": "gemba-mqm-context-v1",
+  "judge": {
+    "model": "claude-opus-5-6",
+    "effort": "high"
+  },
+  "scoringRun": "mqm-v3-three-draw-20261227-002",
+  "languages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "systems": [
+    {
+      "id": "gpt6-luna-openai",
+      "name": "GPT-6 Luna",
+      "kind": "cloud",
+      "model": "gpt-6-luna, OpenAI API, reasoning effort none",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "kind": "cloud",
+      "model": "deepseek-v4.1-flash-1017, OpenRouter (DeepInfra fp8), thinking off",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "muse-ember-1.1-openrouter-minimal",
+      "name": "Muse Ember 1.1",
+      "kind": "cloud",
+      "model": "muse-ember-1.1, OpenRouter, reasoning effort minimal",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "ember-latency-20261226-001",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B",
+      "kind": "cloud",
+      "model": "gemma-4-26b-a4b-it, OpenRouter (DeepInfra fp8)",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "kind": "cloud",
+      "model": "deepseek-v4.1-flash-1214, OpenRouter (DeepInfra fp8), thinking off",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "muse-glimmer-1.5-openrouter-low",
+      "name": "Muse Glimmer 1.5",
+      "kind": "cloud",
+      "model": "muse-glimmer-1.5, OpenRouter, reasoning effort low",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-paid-r2-20261226",
+        "three-draw-paid-r3-20261226"
+      ]
+    },
+    {
+      "id": "index-translate-9b-free-api",
+      "name": "Index-Translate 9B",
+      "kind": "cloud",
+      "model": "Index-Translate-9B, official free API, temperature 0",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-index9b-r1-20261227",
+        "three-draw-index9b-r2-20261227",
+        "three-draw-index9b-r3-20261227"
+      ]
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B",
+      "kind": "cloud",
+      "model": "Index-Translate-35B-A3B, official free API, temperature 0",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-hosted-r1-20261226",
+        "three-draw-index-r2-20261226",
+        "three-draw-index-r3-20261226"
+      ]
+    },
+    {
+      "id": "gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL",
+      "kind": "local",
+      "model": "gemma-4-E4B-it-qat-UD-Q4_K_XL, llama.cpp",
+      "context": "text",
+      "prompt": "inputs/prompts/shared.md",
+      "runs": [
+        "three-draw-gemma4-e4b-r1-20261226",
+        "three-draw-gemma4-e4b-r2-20261226",
+        "three-draw-gemma4-e4b-r3-20261226"
+      ]
+    },
+    {
+      "id": "qwen38-live-translate-two-voice",
+      "name": "Qwen 3.8 Live",
+      "kind": "speech",
+      "model": "qwen3.8-livetranslate-flash-realtime",
+      "context": "speech",
+      "prompt": "Target language only",
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    },
+    {
+      "id": "hymt3-7b-q8-default",
+      "name": "HY-MT3 7B Q8_0",
+      "kind": "local",
+      "model": "Hy-MT3-7B-Q8_0, llama.cpp, model-card sampling",
+      "context": "none",
+      "prompt": "inputs/prompts/hy-mt3.md",
+      "runs": [
+        "three-draw-hymt3-7b-r1-20261226",
+        "three-draw-hymt3-7b-r2-20261226",
+        "three-draw-hymt3-7b-r3-20261226"
+      ]
+    },
+    {
+      "id": "plamo3-translate-2b-q4km",
+      "name": "PLaMo 3 2B Q4_K_M",
+      "kind": "local",
+      "model": "plamo-3-translate-2b-Q4_K_M, llama.cpp, temperature 0",
+      "context": "text",
+      "prompt": "The model's own format",
+      "runs": [
+        "three-draw-plamo3-2b-r1-20261226",
+        "three-draw-plamo3-2b-r2-20261226",
+        "three-draw-plamo3-2b-r3-20261226"
+      ]
+    },
+    {
+      "id": "gemini4-live-translate-puripuly-both",
+      "name": "Gemini 4 Live",
+      "kind": "speech",
+      "model": "gemini-4-live-translate",
+      "context": "speech",
+      "prompt": "One line naming the two languages",
+      "runs": [
+        "three-draw-gemini4-both-r1-20261227",
+        "three-draw-gemini4-both-r2-20261227",
+        "three-draw-gemini4-both-r3-20261227"
+      ]
+    },
+    {
+      "id": "papago-web",
+      "name": "Papago",
+      "kind": "service",
+      "model": "Papago web",
+      "context": "none",
+      "prompt": null,
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    },
+    {
+      "id": "vrcls-server",
+      "name": "VRCLS",
+      "kind": "service",
+      "model": "VRCLS developer server",
+      "context": "none",
+      "prompt": null,
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    },
+    {
+      "id": "gemini35-live-translate-two-voice",
+      "name": "Gemini 3.5 Live",
+      "kind": "speech",
+      "model": "gemini-3.5-live-translate-preview",
+      "context": "speech",
+      "prompt": "Target language only",
+      "runs": [
+        "three-draw-gemini-two-voice-r1-20261226-scored",
+        "three-draw-gemini-two-voice-r2-20261226-scored",
+        "three-draw-gemini-two-voice-r3-20261226-scored"
+      ]
+    },
+    {
+      "id": "deepl-api",
+      "name": "DeepL",
+      "kind": "service",
+      "model": "DeepL API",
+      "context": "text",
+      "prompt": null,
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    },
+    {
+      "id": "plamo3-translate-0.8b-q4km",
+      "name": "PLaMo 3 0.8B Q4_K_M",
+      "kind": "local",
+      "model": "plamo-3-translate-0.8b-Q4_K_M, llama.cpp, temperature 0",
+      "context": "text",
+      "prompt": "The model's own format",
+      "runs": [
+        "three-draw-plamo3-0.8b-r1-20261226",
+        "three-draw-plamo3-0.8b-r2-20261226",
+        "three-draw-plamo3-0.8b-r3-20261226"
+      ]
+    },
+    {
+      "id": "hymt3-1.8b-q8-default",
+      "name": "HY-MT3 1.8B Q8_0",
+      "kind": "local",
+      "model": "Hy-MT3-1.8B-Q8_0, llama.cpp, model-card sampling",
+      "context": "none",
+      "prompt": "inputs/prompts/hy-mt3.md",
+      "runs": [
+        "three-draw-hymt3-1.8b-r1-20261226",
+        "three-draw-hymt3-1.8b-r2-20261226",
+        "three-draw-hymt3-1.8b-r3-20261226"
+      ]
+    },
+    {
+      "id": "soniox-translate-two-voice",
+      "name": "Soniox",
+      "kind": "speech",
+      "model": "stt-rt-v5 one-way translation",
+      "context": "speech",
+      "prompt": "Language settings only",
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    },
+    {
+      "id": "google-cloud-translate-basic",
+      "name": "Google Translate",
+      "kind": "service",
+      "model": "Google Cloud Translation Basic",
+      "context": "none",
+      "prompt": null,
+      "runs": [
+        "unified-20arm-puripuly1222-20261222-001"
+      ]
+    }
+  ],
+  "plannedComparisons": [
+    [
+      "gpt6-luna-openai",
+      "deepseek-v4.1-flash-1017-openrouter"
+    ],
+    [
+      "deepseek-v4.1-flash-1017-openrouter",
+      "deepseek-v4.1-flash-1214-openrouter"
+    ],
+    [
+      "muse-ember-1.1-openrouter-minimal",
+      "gemma-4-26b-openrouter"
+    ]
+  ],
+  "otherComparisons": [
+    [
+      "index-translate-9b-free-api",
+      "index-translate-35b-a3b-free-api"
+    ],
+    [
+      "qwen38-live-translate-two-voice",
+      "gemini4-live-translate-puripuly-both"
+    ]
+  ]
+}

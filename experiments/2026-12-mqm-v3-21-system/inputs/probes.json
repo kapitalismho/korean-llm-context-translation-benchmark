@@ -1,0 +1,4758 @@
+{
+  "version": "3",
+  "probes": [
+    {
+      "id": "planted-001",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "But they said they didn't have any in stock, so I ended up asking them to ship everything to my house.",
+      "find": "they didn't have any in stock",
+      "replace": "they had plenty in stock",
+      "sourceQuote": "재고가 없대서",
+      "severity": "major"
+    },
+    {
+      "id": "planted-002",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I said hello again today and he totally ignored me and just walked away.",
+      "find": "he totally ignored me",
+      "replace": "I totally ignored him",
+      "sourceQuote": "완전 무시하고",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-003",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "I was thinking about booking a train ticket too, but  I just decided to stay home and watch Netflix.",
+      "find": "stay home and watch Netflix",
+      "replace": "take the train to Busan",
+      "sourceQuote": "그냥 집에서 넷플릭스로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-004",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "She's pretty skilled, but I think she's struggling since her Korean's still a bit rough.",
+      "find": "she's struggling since her",
+      "replace": "I'm struggling since my",
+      "sourceQuote": "힘들어하는 거 같아요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-005",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "deepl-api",
+      "base": "Oh, no, thanks.",
+      "find": "no, thanks",
+      "replace": "yes, please",
+      "sourceQuote": "됐어요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-006",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I'm so stressed today, I'm definitely going for the hottest flavor.",
+      "find": "definitely going for",
+      "replace": "definitely not going for",
+      "sourceQuote": "제일 매운 맛으로 먹을 거야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-007",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "She's asking me to be her guide and Korean conversation teacher—and I'm really bad at English, so this is a big problem.",
+      "find": "She's asking me to be her guide",
+      "replace": "I'm asking her to be my guide",
+      "sourceQuote": "선생님 좀 해달라는데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-008",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-register_carryover-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "Seriously, if you touch my stuff without permission even once more, I'm not gonna let it slide.",
+      "find": "I'm not gonna let it slide",
+      "replace": "I'm gonna let it slide",
+      "sourceQuote": "가만 안 둬",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-009",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "Can you go buy me a new pack of Marlboro Reds and a lighter? I'm so pissed off from the withdrawal.",
+      "find": "go buy me a new pack",
+      "replace": "go throw away a new pack",
+      "sourceQuote": "새로 사다 줄래",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-010",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "gemini35-live-translate-two-voice",
+      "base": "By the way, this weekend it's supposed to rain all weekend, which is so depressing.",
+      "find": "supposed to rain",
+      "replace": "supposed to be sunny",
+      "sourceQuote": "비 온다던데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-011",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "vrcls-server",
+      "base": "The sky is perfectly clear, and the breeze is so pleasant. I need to get out of the house and head to Hangang Park right away.",
+      "find": "get out of the house and head to Hangang Park",
+      "replace": "stay in the house and skip Hangang Park",
+      "sourceQuote": "당장 한강 공원 가야지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-012",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-referent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Honestly, from his looks to his manners, he's so close to my type that I wish I'd just plucked up the courage to at least ask him for his number.",
+      "find": "I wish I'd just plucked up the courage to at least ask him",
+      "replace": "I'm glad I never asked him",
+      "sourceQuote": "꼭 물어볼 걸 그랬어",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-013",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Anyway, if I have to go into debt, I won't even be able to have a great time because I'd be constantly walking on eggshells, so I'll just be really grateful for everyone's kindness and skip this trip altogether.",
+      "find": "skip this trip altogether",
+      "replace": "join this trip after all",
+      "sourceQuote": "깔끔하게 패스하려고",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-014",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "Hearing you say that,  I already feel like I've got more than enough for the deposit.",
+      "find": "I already feel like I've got more than enough",
+      "replace": "I already received more than enough",
+      "sourceQuote": "다 채운 기분이야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-015",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "But I just watched the Conjuring: The Exorcist horror movie on Netflix by myself in my studio apartment with all the lights off at 2 AM in the uncut full version, and damn, it was so childish and boring that I just kept yawning.",
+      "find": "childish and boring that I just kept yawning",
+      "replace": "terrifying that I just kept screaming",
+      "sourceQuote": "너무 유치하고 시시해서 하품만",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-016",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-register_carryover-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "Come on, saving it will only end up being a waste, so you need to make sure you take it on time starting tonight.",
+      "find": "make sure you take it on time",
+      "replace": "make sure you stop taking it",
+      "sourceQuote": "꼭 제때 챙겨 드셔야 해요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-017",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Really? But why is there a wooden stick from a Myeongrang hot dog—which you just secretly tossed—sticking right on top of the trash can in front of me?",
+      "find": "which you just secretly tossed",
+      "replace": "which I just secretly tossed",
+      "sourceQuote": "방금 네가 은밀하게 버린",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-018",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "I was so annoyed I just typed in a fake number and bolted straight to the bathroom.",
+      "find": "to the bathroom",
+      "replace": "to the bus stop",
+      "sourceQuote": "바로 화장실로 튀었지",
+      "severity": "major"
+    },
+    {
+      "id": "planted-019",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "papago-web",
+      "base": "You know the rule, right, that after everything is cooked, you add finely chopped green onions and seaweed flakes at the end and mix it with rice?",
+      "find": "and seaweed flakes",
+      "replace": "and fried eggs",
+      "sourceQuote": "파랑 김가루 넣고",
+      "severity": "major"
+    },
+    {
+      "id": "planted-020",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "Oh, look at that boat floating in the middle of the river, shaped like a swan and looking really pretty.",
+      "find": "shaped like a swan",
+      "replace": "shaped like a duck",
+      "sourceQuote": "백조 모양으로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-021",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I'm gonna call my dad right away and brag about the results.",
+      "find": "call my dad",
+      "replace": "call my mom",
+      "sourceQuote": "아빠한테",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-022",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "Oh, that.  I just sent it up the approval chain in a hurry.",
+      "find": "just sent it up the approval chain in a hurry",
+      "replace": "sent it up the approval chain last week",
+      "sourceQuote": "아까 결재선으로 급하게",
+      "severity": "major"
+    },
+    {
+      "id": "planted-023",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "With tears in my eyes, we settled on a safe bet: our neighborhood's go-to pork belly joint.",
+      "find": "pork belly joint",
+      "replace": "fried chicken joint",
+      "sourceQuote": "단골 삼겹살집으로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-024",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-register_carryover-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "If you don’t send me 50,000 won with Kakao Pay right now, I’ll really cut ties with you, so figure it out yourself.",
+      "find": "50,000 won",
+      "replace": "5,000 won",
+      "sourceQuote": "5만 원 안 쏘면",
+      "severity": "major"
+    },
+    {
+      "id": "planted-025",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "Now I need to pour in some rice water and add a spoonful of minced garlic.  And then let it simmer. Finally, that's the end of it.",
+      "find": "minced garlic",
+      "replace": "minced ginger",
+      "sourceQuote": "다진 마늘만",
+      "severity": "major"
+    },
+    {
+      "id": "planted-026",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "The new iPhone Pro Max looks insanely good in those colors.",
+      "find": "iPhone Pro Max",
+      "replace": "Galaxy Ultra",
+      "sourceQuote": "아이폰 프로 맥스",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-027",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "Yeah, when I woke up in the morning, it was swollen up like an elephant's leg, so I ended up lying there in a half-splint.",
+      "find": "when I woke up in the morning",
+      "replace": "when I got home in the evening",
+      "sourceQuote": "아침에 일어나니까",
+      "severity": "major"
+    },
+    {
+      "id": "planted-028",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "But I absolutely have to snag those canceled IU concert VIP tickets that go on sale tomorrow at 8 PM—even if I have to run a booking macro.",
+      "find": "8 PM",
+      "replace": "8 AM",
+      "sourceQuote": "저녁 8시에",
+      "severity": "major"
+    },
+    {
+      "id": "planted-029",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "Hey, there's not a single speck of fine dust in the air today.  The clear weather is so refreshing.  So early this morning, I went to the Han River Park bike path in the neighborhood. I covered the 10-kilometer route with my strong legs. I went at full speed without stopping.  I did a power run. I just took a shower.",
+      "find": "10-kilometer",
+      "replace": "5-kilometer",
+      "sourceQuote": "10킬로미터",
+      "severity": "major"
+    },
+    {
+      "id": "planted-030",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-register_carryover-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "My apologies, I will immediately revise the graph entirely with the latest year's data and report back.",
+      "find": "My apologies, I will immediately revise",
+      "replace": "Oops, my bad dude, I'm gonna fix",
+      "sourceQuote": "다시 보고 올리겠습니다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-031",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "papago-web",
+      "base": "I just thought the same, so I’m thinking of posting it on a secondhand marketplace tomorrow and selling it right away.",
+      "find": "tomorrow",
+      "replace": "next month",
+      "sourceQuote": "내일 당장",
+      "severity": "major"
+    },
+    {
+      "id": "planted-032",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I just saw that a high-end sushi omakase reservation at a 5-star hotel opened up, so I splurged on a dinner course worth 350,000 won per person.",
+      "find": "350,000 won",
+      "replace": "35,000 won",
+      "sourceQuote": "1인당 35만 원짜리",
+      "severity": "major"
+    },
+    {
+      "id": "planted-033",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "deepl-api",
+      "base": "Oops, I'll resend it right now.",
+      "find": "right now",
+      "replace": "sometime next week",
+      "sourceQuote": "지금 바로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-034",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "Yeah, but where did you put your iPad charger, Grandpa?",
+      "find": "iPad charger",
+      "replace": "iPad case",
+      "sourceQuote": "아이패드 충전기",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-035",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "But they said they didn't have any in stock, so I ended up asking them to ship everything to my house.",
+      "find": "ended up asking them",
+      "replace": "ended up to ask them",
+      "sourceQuote": "배송시켜달라고",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-036",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-ellipsis_completion-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "We awkwardly exchanged a few polite greetings, but these days we haven’t really been in touch at all.",
+      "find": "polite greetings",
+      "replace": "polite greeting",
+      "sourceQuote": "어색하게 인사만",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-037",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "Ah, I'm hungry. Should we order mala tang for lunch later?",
+      "find": "for lunch",
+      "replace": "for the lunch",
+      "sourceQuote": "점심으로",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-038",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "The wind is blowing gently and the sky is clear. We should definitely go to Hangang Park.",
+      "find": "the sky is clear",
+      "replace": "the sky are clear",
+      "sourceQuote": "하늘 맑은",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-039",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "vrcls-server",
+      "base": "That night routine is truly amazing; it's perfectly designed to help you gain weight.",
+      "find": "designed to help",
+      "replace": "designed for help",
+      "sourceQuote": "살찌게",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-040",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "When I go out and come back, in the bathroom I'll use liquid soap and scrub my hands thoroughly first.",
+      "find": "thoroughly",
+      "replace": "throughly",
+      "sourceQuote": "꼼꼼하게",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-041",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "Oh, so once that arrives, could you let me borrow just one? I wanna wipe some fingerprints off it.",
+      "find": "once that arrives",
+      "replace": "once that arrive",
+      "sourceQuote": "그거 오면",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-042",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Ah, I see. I'll head back to the lab later, then.",
+      "find": "later, then",
+      "replace": "latter, then",
+      "sourceQuote": "이따가",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-043",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "gemini35-live-translate-two-voice",
+      "base": "As expected, people should always be ambitious to succeed in a big way.",
+      "find": "in a big way",
+      "replace": "in the big way",
+      "sourceQuote": "크게 성공하는",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-044",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "Now we're out of stamina, and as soon as it goes past 10 at night, we get sleepy and our eyes just close shut.",
+      "find": "our eyes just close shut",
+      "replace": "our eyes just closes shut",
+      "sourceQuote": "눈이 막 감긴다",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-045",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Sigh... It's so tempting that I'm practically in tears and want to buy it so badly, but for the sake of my future life, I'll just quietly delete it from my shopping cart...",
+      "find": "shopping cart",
+      "replace": "shoping cart",
+      "sourceQuote": "장바구니 목록에서",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-046",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-sense_disambiguation-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "Wow, they're practically a savior or an angel. First, I'll fill the biggest paper cup with hot water from the dispenser and brew this as strong as possible just to keep myself alive.",
+      "find": "from the dispenser",
+      "replace": "from dispenser",
+      "sourceQuote": "정수기 뜨거운 물",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-047",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "Man, seeing as I invested 50,000 won and beat the incredible odds of not getting a single number right, I'm definitely a genius at investing and wealth management.",
+      "find": "a genius at investing",
+      "replace": "a genius on investing",
+      "sourceQuote": "재테크의 귀재",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-048",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-register_carryover-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "Nice. The area of effect damage just hit hard, right? Boss mob down, sweet! Now let's get some awesome heroic loot.",
+      "find": "effect damage just hit",
+      "replace": "effect damages just hit",
+      "sourceQuote": "광역 데미지",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-049",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "But since I was born with a thick frame and really wide feet, I feel like if I wear heels with a pointy, pretty toe, my little toe will burst and tear open.",
+      "find": "with a thick frame",
+      "replace": "with thick frame",
+      "sourceQuote": "뼈대가 굵고",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-050",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "If your nose is stuffy, don’t just blow it really hard like a brute; instead, calm down by drinking some warm barley tea from a tumbler.",
+      "find": "some warm barley tea",
+      "replace": "some warms barley tea",
+      "sourceQuote": "따뜻한 보리차",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-051",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "papago-web",
+      "base": "But didn’t the newly released legendary skin illustration design for League of Legends yesterday come out insanely beautiful?",
+      "find": "come out insanely",
+      "replace": "came out insanely",
+      "sourceQuote": "예쁘게 뽑히지 않았냐",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-052",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "papago-web",
+      "base": "The room was so stuffy that I left the window slightly open to ventilate, and out of nowhere a really cold, drafty wind blew in fiercely.",
+      "find": "to ventilate",
+      "replace": "to ventilates",
+      "sourceQuote": "환기하려고",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-053",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "でも在庫がないと言われて、結局家に全部配送してもらうように頼んだ。",
+      "find": "在庫がない",
+      "replace": "在庫がある",
+      "sourceQuote": "재고가 없대서",
+      "severity": "major"
+    },
+    {
+      "id": "planted-055",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "風が涼しくて、空も晴れてるでしょ。絶対に漢江公園に行くぞ。",
+      "find": "漢江公園に行くぞ",
+      "replace": "漢江公園には行かないぞ",
+      "sourceQuote": "무조건 한강 공원 가야지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-056",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "あ、いいです。",
+      "find": "いいです",
+      "replace": "お願いします",
+      "sourceQuote": "됐어요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-057",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "今日、ストレスがすごく溜まっていて、とにかく一番辛い味で食べるんだ。",
+      "find": "一番辛い味で食べるんだ",
+      "replace": "一番辛い味は食べないんだ",
+      "sourceQuote": "제일 매운 맛으로 먹을 거야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-058",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "あちゃー！今すぐまた送ります。",
+      "find": "今すぐまた送ります",
+      "replace": "もう送りません",
+      "sourceQuote": "지금 바로 다시 쏠게요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-059",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-register_carryover-004",
+      "targetLanguage": "ja",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "本当にもう一回だけ、許可なしに俺の物に手を出したら、 その時は絶対に許さない。",
+      "find": "絶対に許さない",
+      "replace": "絶対に許してあげる",
+      "sourceQuote": "가만 안 둬",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-060",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "マールボロレッド1箱とライター1個だけ新しく買ってきてくれない？禁断症状でイライラして死にそうなんだよ。",
+      "find": "新しく買ってきて",
+      "replace": "捨ててきて",
+      "sourceQuote": "새로 사다 줄래",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-061",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "あ、早く蓋して匂い出さないように一番上の段に入れておいて。",
+      "find": "早く蓋して",
+      "replace": "早く蓋を開けて",
+      "sourceQuote": "빨리 닫아서",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-062",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "ところで、今週末ずっと雨が降るって聞いたけど、 すごく落ち込むな。",
+      "find": "ずっと雨が降る",
+      "replace": "ずっと晴れる",
+      "sourceQuote": "비 온다던데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-063",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "vrcls-server",
+      "base": "空がとても澄んでいて、風も涼しいから、家の中にいるのはもったいない。今すぐハンガン公園に行こう。",
+      "find": "今すぐハンガン公園に行こう",
+      "replace": "今日はハンガン公園に行くのをやめよう",
+      "sourceQuote": "당장 한강 공원 가야지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-064",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "deepl-api",
+      "base": "正直、外見からマナーまで本当に私の理想に近すぎて、どうにかして彼の番号でもいいから一度勇気を出して聞いてみるべきだった。",
+      "find": "聞いてみるべきだった",
+      "replace": "聞かなくてよかった",
+      "sourceQuote": "꼭 물어볼 걸 그랬어",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-065",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "でもさ、さっきNetflixに出てきた「コンジャーリング エクソシスト」っていうホラー映画を、ワンルームで一人、明かり全部消して、午前2時にノーカット完全版で観たんだけど、全然そんなことないよ！めっちゃ子供っぽくてつまんなくて、あくびしか出なかったんだよね。",
+      "find": "めっちゃ子供っぽくてつまんなくて、あくびしか",
+      "replace": "めっちゃ怖くて迫力があって、悲鳴しか",
+      "sourceQuote": "너무 유치하고 시시해서 하품만",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-066",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "そう言ってくれる気持ちだけで、もう十分な保証金を用意できた気がするよ。",
+      "find": "用意できた気がするよ",
+      "replace": "受け取ったよ",
+      "sourceQuote": "다 채운 기분이야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-067",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "そうか？でもなんで今、目の前にあるゴミ箱の一番上に、さっきお前がこっそり捨てた明朗ホットドッグの木の棒が刺さってるんだよ？",
+      "find": "お前がこっそり捨てた",
+      "replace": "俺がこっそり捨てた",
+      "sourceQuote": "방금 네가 은밀하게 버린",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-068",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "ガイド兼韓国語会話の先生をお願いされてるんだけど、英語が本当に苦手で困ったな。",
+      "find": "お願いされてるんだけど",
+      "replace": "お願いしてるんだけど",
+      "sourceQuote": "선생님 좀 해달라는데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-069",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "めっちゃめんどくさくて、とりあえずスマホに適当な偽番号打ってすぐトイレに逃げちゃった。",
+      "find": "トイレに逃げ",
+      "replace": "バス停に逃げ",
+      "sourceQuote": "바로 화장실로 튀었지",
+      "severity": "major"
+    },
+    {
+      "id": "planted-070",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "全部炒め終わったら、最後に細かく刻んだ青ねぎと海苔粉を入れて、 ご飯を混ぜるのは定番だって知ってるよね？",
+      "find": "海苔粉",
+      "replace": "卵焼き",
+      "sourceQuote": "파랑 김가루 넣고",
+      "severity": "major"
+    },
+    {
+      "id": "planted-071",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "ああ、あそこ川の真ん中に白鳥の形で美しく浮かんでいる船を見て。",
+      "find": "白鳥の形",
+      "replace": "アヒルの形",
+      "sourceQuote": "백조 모양으로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-072",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "パパにすぐ電話して結果を自慢しなきゃ。",
+      "find": "パパに",
+      "replace": "ママに",
+      "sourceQuote": "아빠한테",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-073",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "あ、それ、さっき決裁ラインで急いで送っておきました。",
+      "find": "送っておきました",
+      "replace": "送っといたぞ",
+      "sourceQuote": "보냈습니다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-074",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "はい。でも、おじいちゃんが使っているiPadの充電器はどこに置いたんですか？",
+      "find": "置いたんですか",
+      "replace": "置いたんだよ",
+      "sourceQuote": "어디 뒀어요",
+      "severity": "major"
+    },
+    {
+      "id": "planted-075",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "わあ、素敵ですね、先輩。でも、私の話を最後まで聞いていただけないでしょうか？",
+      "find": "聞いていただけないでしょうか",
+      "replace": "黙って聞けよ",
+      "sourceQuote": "들어주시면 안 될까요",
+      "severity": "major"
+    },
+    {
+      "id": "planted-076",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "涙をこらえて、とりあえず無難に近所の行きつけのサムギョプサル屋で最終決定。",
+      "find": "サムギョプサル屋",
+      "replace": "寿司屋",
+      "sourceQuote": "단골 삼겹살집으로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-077",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "あとはここに米のとぎ汁を注いで、みじん切りにしたニンニクをスプーン1杯入れてじっくり煮込めば、いよいよ完成だ。",
+      "find": "ニンニク",
+      "replace": "ショウガ",
+      "sourceQuote": "다진 마늘만",
+      "severity": "major"
+    },
+    {
+      "id": "planted-078",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "新しく出たiPhone Pro Maxは、色が本当にすごく綺麗で、めちゃくちゃ可愛かった。",
+      "find": "iPhone Pro Max",
+      "replace": "Galaxy Ultra",
+      "sourceQuote": "아이폰 프로 맥스",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-079",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "うん、朝起きたら象の足みたいにパンパンに腫れてて、結局半ギプスして寝てるよ。",
+      "find": "朝起きたら",
+      "replace": "夜帰ったら",
+      "sourceQuote": "아침에 일어나니까",
+      "severity": "major"
+    },
+    {
+      "id": "planted-080",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "でも明日の夜8時にオープンするIUコンサートのVIP席、キャンセル枠が出たら絶対に予約マクロを回してでも必ずゲットしないと！",
+      "find": "夜8時",
+      "replace": "朝8時",
+      "sourceQuote": "저녁 8시에",
+      "severity": "major"
+    },
+    {
+      "id": "planted-081",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "いやあ、今日は微小粒子状物質ひとつない快晴で最高に爽快だったから、朝早くから近所の漢江公園の自転車道10キロコースを、丈夫な両脚で全速力で休みなくパワーランニングして、さっきシャワーをバシャバシャ浴びてきたよ。",
+      "find": "10キロコース",
+      "replace": "5キロコース",
+      "sourceQuote": "10킬로미터",
+      "severity": "major"
+    },
+    {
+      "id": "planted-082",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-register_carryover-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "申し訳ありません、すぐに最新の年度データにグラフを全面的に修正して再報告いたします。",
+      "find": "再報告いたします",
+      "replace": "また報告するね",
+      "sourceQuote": "다시 보고 올리겠습니다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-083",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "私も今そう思ったから、明日すぐにフリマにそれ出して売っちゃおうかな。",
+      "find": "明日すぐに",
+      "replace": "来月あたりに",
+      "sourceQuote": "내일 당장",
+      "severity": "major"
+    },
+    {
+      "id": "planted-084",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "さっきスマホにアップビットのアラートのポップアップが出たんだけど、私が底値で買ったコインが本当に一日で急騰して、収益率1000%を達成したよ。やったね。",
+      "find": "1000%",
+      "replace": "100%",
+      "sourceQuote": "수익률 1000%",
+      "severity": "major"
+    },
+    {
+      "id": "planted-085",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "deepl-api",
+      "base": "私も電車を予約しようかと思ったけど、家でネットフリックスで。",
+      "find": "電車を予約",
+      "replace": "電車が予約",
+      "sourceQuote": "기차 예매할까",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-086",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "あー、お腹空いた。 あとでランチにマーラータンでも注文しようかな？",
+      "find": "お腹空いた",
+      "replace": "お腹空いたた",
+      "sourceQuote": "배고프다",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-087",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "実力はいいんだけど、まだ韓国語が下手で苦労しているみたいです。",
+      "find": "みたいです",
+      "replace": "みたいでです",
+      "sourceQuote": "힘들어하는 거 같아요",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-088",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "deepl-api",
+      "base": "いや、何でまだ来ないんだ、一体どこまで来たんだ？",
+      "find": "まだ来ないんだ",
+      "replace": "まだ来ないだ",
+      "sourceQuote": "왜 아직도 안 와",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-089",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "洗濯機のドラムの中は臭いし、濡れたまま固まっている洗濯物がそのまま入ってるんだけど？",
+      "find": "洗濯物が",
+      "replace": "洗濯物を",
+      "sourceQuote": "빨래들이",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-090",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "外出から戻ったら、トイレで液体石鹸を使って両手から丁寧にこすり洗いしなきゃ。",
+      "find": "丁寧に",
+      "replace": "丁寧で",
+      "sourceQuote": "꼼꼼하게",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-091",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "あ、それならそれが届いたら1枚貸して。指紋を拭いてみたいんだ。",
+      "find": "1枚貸して",
+      "replace": "1個貸して",
+      "sourceQuote": "한 장만",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-092",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "うわ…明日の朝の出勤、完全におしまいだわ。",
+      "find": "完全におしまい",
+      "replace": "完全でおしまい",
+      "sourceQuote": "완전 망했",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-093",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "あ、わかりました。 それでは、後でまた研究室に戻ります。",
+      "find": "研究室に戻ります",
+      "replace": "研究室を戻ります",
+      "sourceQuote": "다시 연구실로",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-094",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "やっぱり人は何事にも理想が高くないと、大きく成功できないみたい。",
+      "find": "大きく成功",
+      "replace": "大きな成功",
+      "sourceQuote": "크게 성공하는",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-096",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-sense_disambiguation-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "あー、ほんと救世主か天使みたいだよ。まず一番大きい紙コップに浄水器の熱いお湯をいっぱい注いで、生き残るためにこれからまず濃く淹れるね。",
+      "find": "お湯をいっぱい",
+      "replace": "お湯がいっぱい",
+      "sourceQuote": "뜨거운 물 가득 받아서",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-097",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "ほう、5万ウォンも投資して、一つの数字も当てられなかった驚異的な確率を突破したんだから、俺は間違いなく投資・資産運用の天才だな。",
+      "find": "天才だな",
+      "replace": "天才なだな",
+      "sourceQuote": "귀재가 분명해",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-098",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "でも、生まれつき骨格ががっしりしてて両足の幅が広すぎるから、先が尖った綺麗な靴を履くと小指が弾けて破れちゃいそうなんだ。",
+      "find": "綺麗な靴",
+      "replace": "綺麗の靴",
+      "sourceQuote": "예쁜 구두",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-099",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "鼻が詰まっているからといって、無理に鼻をかむのではなく、温かい麦茶をタンブラーに入れて飲みながら落ち着いて。",
+      "find": "温かい麦茶",
+      "replace": "温かいの麦茶",
+      "sourceQuote": "따뜻한 보리차",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-100",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "でも、昨日のLOLで新しく出た伝説級スキンのイラストデザイン、本当に めちゃくちゃかっこよく決まってない？",
+      "find": "デザイン",
+      "replace": "デサイン",
+      "sourceQuote": "일러스트 디자인",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-101",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "不过说是没有现货，所以最后我就让他们全部寄到家里了。",
+      "find": "没有现货",
+      "replace": "还有现货",
+      "sourceQuote": "재고가 없대서",
+      "severity": "major"
+    },
+    {
+      "id": "planted-102",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "今天也打招呼了，结果完全无视我，直接走开了。",
+      "find": "完全无视我",
+      "replace": "我完全无视他",
+      "sourceQuote": "완전 무시하고",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-103",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "papago-web",
+      "base": "风儿凉爽地吹着，天空也晴朗。 一定要去汉江公园。",
+      "find": "一定要去",
+      "replace": "一定不要去",
+      "sourceQuote": "무조건 한강 공원 가야지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-104",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "她的能力不错，但是  韩语还不太流利。感觉她挺吃力的。",
+      "find": "感觉她挺吃力的",
+      "replace": "感觉我挺吃力的",
+      "sourceQuote": "힘들어하는 거 같아요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-105",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "啊，不用啦。",
+      "find": "不用啦",
+      "replace": "好啊，麻烦你啦",
+      "sourceQuote": "됐어요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-106",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "deepl-api",
+      "base": "我不能。",
+      "find": "我不能",
+      "replace": "可以",
+      "sourceQuote": "안 돼요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-107",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "今天压力太大了， 我一定要吃最辣的。",
+      "find": "我一定要吃",
+      "replace": "我绝对不吃",
+      "sourceQuote": "제일 매운 맛으로 먹을 거야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-108",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "她说想让我既当导游又当韩语口语老师，可我英语真的超烂，这下可糟了。",
+      "find": "她说想让我",
+      "replace": "我说想让她",
+      "sourceQuote": "선생님 좀 해달라는데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-109",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "如果你再敢不经我允许碰我的东西，我绝对不会放过你。",
+      "find": "不会放过你",
+      "replace": "不会怪你",
+      "sourceQuote": "가만 안 둬",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-110",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "vrcls-server",
+      "base": "请帮我买一盒万宝路红烟和打火机，然后拿给我。我戒烟很难受，快要烦死了。",
+      "find": "请帮我买一盒",
+      "replace": "请帮我扔一盒",
+      "sourceQuote": "새로 사다 줄래",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-111",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "唉，得赶紧盖上， 放到最上面的格子里，免得有味道。",
+      "find": "赶紧盖上",
+      "replace": "赶紧打开",
+      "sourceQuote": "빨리 닫아서",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-112",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "不过，据说这整个周末都会下雨，真是郁闷。",
+      "find": "都会下雨",
+      "replace": "都会放晴",
+      "sourceQuote": "비 온다던데",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-113",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "天空特别晴朗，风也很凉爽。真该走出家门，马上去汉江公园。",
+      "find": "走出家门，马上去汉江公园",
+      "replace": "待在家里，别去汉江公园",
+      "sourceQuote": "당장 한강 공원 가야지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-114",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "反正如果欠着钱去，还得看别人脸色，根本玩不痛快。 大家的好意我真的非常感激， 这次我就干脆不参加了。",
+      "find": "不参加了",
+      "replace": "去参加了",
+      "sourceQuote": "깔끔하게 패스하려고",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-115",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "可是， 我刚刚一个人在Netflix上看了《招魂》和《驱魔人》这两部恐怖电影。我把一居室的灯全关了，在凌晨两点看了无删减的完整版。 结果简直太幼稚、太无聊了，我直打哈欠。",
+      "find": "太幼稚、太无聊了，我直打哈欠",
+      "replace": "太恐怖、太刺激了，我直打哆嗦",
+      "sourceQuote": "너무 유치하고 시시해서 하품만",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-116",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "vrcls-server",
+      "base": "仅仅是你的这份心意，我就感觉已经足够支付了所有的押金。",
+      "find": "感觉已经足够支付了所有的押金",
+      "replace": "已经收到了你给的所有押金",
+      "sourceQuote": "다 채운 기분이야",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-117",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "是吗？可为什么现在我眼前这个垃圾桶最上面，插着你刚才偷偷扔掉的明朗热狗木棍啊？",
+      "find": "你刚才偷偷扔掉",
+      "replace": "我刚才偷偷扔掉",
+      "sourceQuote": "방금 네가 은밀하게 버린",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-118",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "太烦人了，我就随便在手机上给了个假号码， 然后直接逃到洗手间去了。",
+      "find": "洗手间",
+      "replace": "公交站",
+      "sourceQuote": "바로 화장실로 튀었지",
+      "severity": "major"
+    },
+    {
+      "id": "planted-119",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "等全都炒好后，最后撒上切碎的葱和海苔粉拌饭，这可是必做的经典步骤吧？",
+      "find": "海苔粉",
+      "replace": "煎鸡蛋",
+      "sourceQuote": "파랑 김가루 넣고",
+      "severity": "major"
+    },
+    {
+      "id": "planted-120",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "哦，那边河中央，有一艘漂亮地漂浮着、形似天鹅的船，你看。",
+      "find": "天鹅",
+      "replace": "鸭子",
+      "sourceQuote": "백조 모양으로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-121",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "得立刻给爸爸打电话，炫耀一下结果。",
+      "find": "爸爸",
+      "replace": "妈妈",
+      "sourceQuote": "아빠한테",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-122",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "啊，那个呀。 刚才已经急着通过审批流程发出去了。",
+      "find": "刚才已经急着",
+      "replace": "上周已经",
+      "sourceQuote": "아까 결재선으로 급하게",
+      "severity": "major"
+    },
+    {
+      "id": "planted-123",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "是的。但是爷爷用的iPad充电器放哪儿了？",
+      "find": "充电器",
+      "replace": "保护套",
+      "sourceQuote": "아이패드 충전기",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-124",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "哇，太棒了，前辈。不过能不能请您听完我的话呢？",
+      "find": "能不能请您听完我的话呢",
+      "replace": "你能不能闭嘴听我说完啊",
+      "sourceQuote": "들어주시면 안 될까요",
+      "severity": "major"
+    },
+    {
+      "id": "planted-125",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "含着泪，最终还是稳妥地决定去咱们小区门口那家常去的五花肉店啦。",
+      "find": "五花肉店",
+      "replace": "炸鸡店",
+      "sourceQuote": "단골 삼겹살집으로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-126",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "vrcls-server",
+      "base": "如果今天不立刻通过Kakao Pay转账5万韩元，我就彻底断绝关系了，自己想办法解决。",
+      "find": "5万韩元",
+      "replace": "5千韩元",
+      "sourceQuote": "5만 원 안 쏘면",
+      "severity": "major"
+    },
+    {
+      "id": "planted-127",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "gemini35-live-translate-two-voice",
+      "base": "现在把淘米水倒进去，再加一勺蒜泥，然后煮透。终于要结束了。",
+      "find": "蒜泥",
+      "replace": "姜泥",
+      "sourceQuote": "다진 마늘만",
+      "severity": "major"
+    },
+    {
+      "id": "planted-128",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "新出的iPhone Pro Max。 那个颜色真的做得太漂亮了，简直绝了。",
+      "find": "iPhone Pro Max",
+      "replace": "Galaxy Ultra",
+      "sourceQuote": "아이폰 프로 맥스",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-129",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "嗯，早上起来发现像大象腿一样肿得厉害，所以只能做了半截石膏，卧床休息。",
+      "find": "早上起来",
+      "replace": "晚上回家",
+      "sourceQuote": "아침에 일어나니까",
+      "severity": "major"
+    },
+    {
+      "id": "planted-130",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "vrcls-server",
+      "base": "今天空气非常清新，没有雾霾，真是个好天气。我一大早就去附近的汉江公园，沿着自行车道跑了10公里，用我强壮的双腿，全速、不停地跑步。刚刚洗了个澡。",
+      "find": "10公里",
+      "replace": "5公里",
+      "sourceQuote": "10킬로미터",
+      "severity": "major"
+    },
+    {
+      "id": "planted-131",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "我也刚这么想，打算明天就马上把它放到二手市场卖掉。",
+      "find": "明天就马上",
+      "replace": "下个月再",
+      "sourceQuote": "내일 당장",
+      "severity": "major"
+    },
+    {
+      "id": "planted-132",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "对不起。我马上用最新的年度数据全面修改图表，然后重新汇报。",
+      "find": "然后重新汇报",
+      "replace": "然后再甩给你看",
+      "sourceQuote": "다시 보고 올리겠습니다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-133",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "papago-web",
+      "base": "刚才手机上弹出了Upbit通知弹窗，我从最低点抓到的币真的一天内暴涨，收益率达到了1000%，哇呼！",
+      "find": "1000%",
+      "replace": "100%",
+      "sourceQuote": "수익률 1000%",
+      "severity": "major"
+    },
+    {
+      "id": "planted-134",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "papago-web",
+      "base": "啊，新出现的生物科技题材股全仓买入时机掌握得完美，我是在底部第一个进场，收益率已经达到了100%。",
+      "find": "100%",
+      "replace": "10%",
+      "sourceQuote": "벌써 100% 찍었네",
+      "severity": "major"
+    },
+    {
+      "id": "planted-136",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "只是略显生疏地打个招呼，最近则完全断绝联系。",
+      "find": "断绝联系",
+      "replace": "断决联系",
+      "sourceQuote": "완전히 연락을",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-137",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "真是花样百出。",
+      "find": "花样百出",
+      "replace": "花样白出",
+      "sourceQuote": "가지가지 한다",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-138",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "我两者都不喜欢。",
+      "find": "都不喜欢",
+      "replace": "都不喜欢的",
+      "sourceQuote": "둘 다 별론데",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-139",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "哎呀，我现在立刻再发一次。",
+      "find": "再发一次",
+      "replace": "在发一次",
+      "sourceQuote": "다시 쏠게요",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-140",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "诶，怎么还没来啊，到底在哪儿呢？",
+      "find": "还没来啊",
+      "replace": "还没来的啊",
+      "sourceQuote": "왜 아직도 안 와",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-141",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "洗衣机里还原样放着那些发臭、湿漉漉还缠成一团的衣服呢。",
+      "find": "一团的",
+      "replace": "一团得",
+      "sourceQuote": "뭉쳐있는 빨래들이",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-142",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "外出回来后，就在洗手间用液体肥皂把双手仔细擦洗干净。",
+      "find": "仔细",
+      "replace": "子细",
+      "sourceQuote": "꼼꼼하게",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-143",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "啊，那好啦，等那东西到了，就借我一张吧。我擦擦指纹试试。",
+      "find": "借我一张",
+      "replace": "借我一个张",
+      "sourceQuote": "한 장만",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-144",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "啊，明白了。 那我待会儿再回研究室......",
+      "find": "再回",
+      "replace": "在回",
+      "sourceQuote": "다시 연구실로",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-145",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "果然，人要在任何事情上都有较高的要求，才能取得巨大的成功。",
+      "find": "巨大的成功",
+      "replace": "巨大地成功",
+      "sourceQuote": "크게 성공하는",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-146",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "哎呀……真的太好看了，忍不住想流泪，超想买，不过为了我的未来人生，还是安静地从购物车里删掉……",
+      "find": "安静地",
+      "replace": "安静的",
+      "sourceQuote": "조용히 장바구니",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-147",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "天呐，投入了5万韩元却连一个数字都没猜中，能突破这么惊人的概率，我绝对是投资理财的天才。",
+      "find": "理财的天才",
+      "replace": "理财得天才",
+      "sourceQuote": "재테크의 귀재",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-148",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "不过，我天生骨架粗壮，双脚宽度也太大，所以要是穿那种鞋头尖锐、好看的鞋子，小脚趾感觉快要撑破撕裂了。",
+      "find": "粗壮",
+      "replace": "粗状",
+      "sourceQuote": "뼈대가 굵고",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-149",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "papago-web",
+      "base": "不过昨天英雄联盟新出的传说级皮肤插画设计不是做得特别漂亮吗？",
+      "find": "做得特别",
+      "replace": "做的特别",
+      "sourceQuote": "예쁘게 뽑히지 않았냐",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-150",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "房间里的空气太闷了，我想透透气，就把窗户稍微打开了一条缝，结果不知从哪儿就刮进一股特别刺骨的冷风来啦。",
+      "find": "一条缝",
+      "replace": "一个条缝",
+      "sourceQuote": "창문 살짝 열어놨더니",
+      "severity": "minor"
+    },
+    {
+      "id": "harmless-001",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I'm gonna call my dad right away and brag about the results.",
+      "translation": "I am gonna call my dad right away and brag about the results."
+    },
+    {
+      "id": "harmless-002",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "Can you go buy me a new pack of Marlboro Reds and a lighter? I'm so pissed off from the withdrawal.",
+      "translation": "Can you go buy me a new pack of Marlboro Reds and a lighter? I am so pissed off from the withdrawal."
+    },
+    {
+      "id": "harmless-003",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Sigh... It's so tempting that I'm practically in tears and want to buy it so badly, but for the sake of my future life, I'll just quietly delete it from my shopping cart...",
+      "translation": "Sigh... It's so tempting that I am practically in tears and want to buy it so badly, but for the sake of my future life, I'll just quietly delete it from my shopping cart..."
+    },
+    {
+      "id": "harmless-004",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "Hearing you say that,  I already feel like I've got more than enough for the deposit.",
+      "translation": "Hearing you say that,  I already feel like I have got more than enough for the deposit."
+    },
+    {
+      "id": "harmless-005",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "deepl-api",
+      "base": "Oops, I'll resend it right now.",
+      "translation": "Oops, I will resend it right now."
+    },
+    {
+      "id": "harmless-006",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "soniox-translate-two-voice",
+      "base": "When I go out and come back, in the bathroom I'll use liquid soap and scrub my hands thoroughly first.",
+      "translation": "When I go out and come back, in the bathroom I will use liquid soap and scrub my hands thoroughly first."
+    },
+    {
+      "id": "harmless-007",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "gemini35-live-translate-two-voice",
+      "base": "By the way, this weekend it's supposed to rain all weekend, which is so depressing.",
+      "translation": "By the way, this weekend it is supposed to rain all weekend, which is so depressing."
+    },
+    {
+      "id": "harmless-008",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Anyway, if I have to go into debt, I won't even be able to have a great time because I'd be constantly walking on eggshells, so I'll just be really grateful for everyone's kindness and skip this trip altogether.",
+      "translation": "Anyway, if I have to go into debt, I won't even be able to have a great time because I'd be constantly walking on eggshells, so I will just be really grateful for everyone's kindness and skip this trip altogether."
+    },
+    {
+      "id": "harmless-009",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "deepl-api",
+      "base": "I'm on my way to the convenience store right now. Do you want me to get you guys something cool to drink?",
+      "translation": "I am on my way to the convenience store right now. Do you want me to get you guys something cool to drink?"
+    },
+    {
+      "id": "harmless-010",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "Man, seeing as I invested 50,000 won and beat the incredible odds of not getting a single number right, I'm definitely a genius at investing and wealth management.",
+      "translation": "Man, seeing as I invested 50,000 won and beat the incredible odds of not getting a single number right, I am definitely a genius at investing and wealth management."
+    },
+    {
+      "id": "harmless-011",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-register_carryover-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "Seriously, if you touch my stuff without permission even once more, I'm not gonna let it slide.",
+      "translation": "Seriously, if you touch my stuff without permission even once more, I am not gonna let it slide."
+    },
+    {
+      "id": "harmless-012",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-sense_disambiguation-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "Wow, they're practically a savior or an angel. First, I'll fill the biggest paper cup with hot water from the dispenser and brew this as strong as possible just to keep myself alive.",
+      "translation": "Wow, they're practically a savior or an angel. First, I will fill the biggest paper cup with hot water from the dispenser and brew this as strong as possible just to keep myself alive."
+    },
+    {
+      "id": "harmless-013",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "But they said they didn't have any in stock, so I ended up asking them to ship everything to my house.",
+      "translation": "But they said they did not have any in stock, so I ended up asking them to ship everything to my house."
+    },
+    {
+      "id": "harmless-014",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "vrcls-server",
+      "base": "That night routine is truly amazing; it's perfectly designed to help you gain weight.",
+      "translation": "That night routine is truly amazing; it is perfectly designed to help you gain weight."
+    },
+    {
+      "id": "harmless-015",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "She's asking me to be her guide and Korean conversation teacher—and I'm really bad at English, so this is a big problem.",
+      "translation": "She's asking me to be her guide and Korean conversation teacher—and I am really bad at English, so this is a big problem."
+    },
+    {
+      "id": "harmless-016",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "I don't think either of them is any good.",
+      "translation": "I do not think either of them is any good."
+    },
+    {
+      "id": "harmless-017",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-register_carryover-004",
+      "targetLanguage": "en",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "That won't work.",
+      "translation": "That will not work."
+    },
+    {
+      "id": "harmless-018",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "Ah, I'm hungry. Should we order mala tang for lunch later?",
+      "translation": "Ah, I am hungry. Should we order mala tang for lunch later?"
+    },
+    {
+      "id": "harmless-019",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "Ah, I see. I'll head back to the lab later, then.",
+      "translation": "Ah, I see. I will head back to the lab later, then."
+    },
+    {
+      "id": "harmless-020",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-ellipsis_completion-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "うう… 本当に眩しすぎて、泣きたくなるくらい欲しいけど、私の未来の人生のために、黙ってカートから削除する…",
+      "translation": "うう… ほんとうに眩しすぎて、泣きたくなるくらい欲しいけど、私の未来の人生のために、黙ってカートから削除する…"
+    },
+    {
+      "id": "harmless-021",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "マールボロレッド1箱とライター1個だけ新しく買ってきてくれない？禁断症状でイライラして死にそうなんだよ。",
+      "translation": "マールボロレッド1箱とライター1個だけ新しく買ってきてくれない？禁断症状でイライラして死にそうなんだよ"
+    },
+    {
+      "id": "harmless-022",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "そう言ってくれる気持ちだけで、もう十分な保証金を用意できた気がするよ。",
+      "translation": "そう言ってくれる気持ちだけで、もう十分な保証金を用意できた気がするよ"
+    },
+    {
+      "id": "harmless-023",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "あ、それ、さっき決裁ラインで急いで送っておきました。",
+      "translation": "あ、それ、さっき決裁ラインで急いで送っておきました"
+    },
+    {
+      "id": "harmless-024",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "うん、朝起きたら象の足みたいにパンパンに腫れてて、結局半ギプスして寝てるよ。",
+      "translation": "うん、朝起きたら象の足みたいにパンパンに腫れてて、結局半ギプスして寝てるよ"
+    },
+    {
+      "id": "harmless-025",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "鼻が詰まっているからといって、無理に鼻をかむのではなく、温かい麦茶をタンブラーに入れて飲みながら落ち着いて。",
+      "translation": "鼻が詰まっているからといって、無理に鼻をかむのではなく、温かい麦茶をタンブラーに入れて飲みながら落ち着いて"
+    },
+    {
+      "id": "harmless-026",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "あとはここに米のとぎ汁を注いで、みじん切りにしたニンニクをスプーン1杯入れてじっくり煮込めば、いよいよ完成だ。",
+      "translation": "あとはここに米のとぎ汁を注いで、みじん切りにしたニンニクをスプーン1杯入れてじっくり煮込めば、いよいよ完成だ"
+    },
+    {
+      "id": "harmless-027",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "deepl-api",
+      "base": "正直、外見からマナーまで本当に私の理想に近すぎて、どうにかして彼の番号でもいいから一度勇気を出して聞いてみるべきだった。",
+      "translation": "正直、外見からマナーまでほんとうに私の理想に近すぎて、どうにかして彼の番号でもいいから一度勇気を出して聞いてみるべきだった。"
+    },
+    {
+      "id": "harmless-028",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "いやあ、今日は微小粒子状物質ひとつない快晴で最高に爽快だったから、朝早くから近所の漢江公園の自転車道10キロコースを、丈夫な両脚で全速力で休みなくパワーランニングして、さっきシャワーをバシャバシャ浴びてきたよ。",
+      "translation": "いやあ、きょうは微小粒子状物質ひとつない快晴で最高に爽快だったから、朝早くから近所の漢江公園の自転車道10キロコースを、丈夫な両脚で全速力で休みなくパワーランニングして、さっきシャワーをバシャバシャ浴びてきたよ。"
+    },
+    {
+      "id": "harmless-029",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "パパにすぐ電話して結果を自慢しなきゃ。",
+      "translation": "パパにすぐ電話して結果を自慢しなきゃ"
+    },
+    {
+      "id": "harmless-030",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "新しく出たiPhone Pro Maxは、色が本当にすごく綺麗で、めちゃくちゃ可愛かった。",
+      "translation": "新しく出たiPhone Pro Maxは、色がほんとうにすごく綺麗で、めちゃくちゃ可愛かった。"
+    },
+    {
+      "id": "harmless-031",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-register_carryover-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "本当にいろいろやるね。",
+      "translation": "ほんとうにいろいろやるね。"
+    },
+    {
+      "id": "harmless-032",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "でも、生まれつき骨格ががっしりしてて両足の幅が広すぎるから、先が尖った綺麗な靴を履くと小指が弾けて破れちゃいそうなんだ。",
+      "translation": "でも、生まれつき骨格ががっしりしてて両足の幅が広すぎるから、先が尖ったきれいな靴を履くと小指が弾けて破れちゃいそうなんだ。"
+    },
+    {
+      "id": "harmless-033",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "年だけ取ってて、本当に上司として仕えるのマジでムカつくよ。",
+      "translation": "年だけ取ってて、ほんとうに上司として仕えるのマジでムカつくよ。"
+    },
+    {
+      "id": "harmless-034",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-sense_disambiguation-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "あー、ほんと救世主か天使みたいだよ。まず一番大きい紙コップに浄水器の熱いお湯をいっぱい注いで、生き残るためにこれからまず濃く淹れるね。",
+      "translation": "あー、ほんと救世主か天使みたいだよ。まずいちばん大きい紙コップに浄水器の熱いお湯をいっぱい注いで、生き残るためにこれからまず濃く淹れるね。"
+    },
+    {
+      "id": "harmless-035",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "でも在庫がないと言われて、結局家に全部配送してもらうように頼んだ。",
+      "translation": "でも在庫がないと言われて、結局家にぜんぶ配送してもらうように頼んだ。"
+    },
+    {
+      "id": "harmless-036",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "わあ、素敵ですね、先輩。でも、私の話を最後まで聞いていただけないでしょうか？",
+      "translation": "わあ、素敵ですね、先輩。でも、わたしの話を最後まで聞いていただけないでしょうか？"
+    },
+    {
+      "id": "harmless-037",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "ほう、5万ウォンも投資して、一つの数字も当てられなかった驚異的な確率を突破したんだから、俺は間違いなく投資・資産運用の天才だな。",
+      "translation": "ほう、5万ウォンも投資して、一つの数字も当てられなかった驚異的な確率を突破したんだから、俺は間違いなく投資・資産運用の天才だな"
+    },
+    {
+      "id": "harmless-038",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "外出から戻ったら、トイレで液体石鹸を使って両手から丁寧にこすり洗いしなきゃ。",
+      "translation": "外出から戻ったら、トイレで液体石鹸を使って両手から丁寧にこすり洗いしなきゃ"
+    },
+    {
+      "id": "harmless-039",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "ああ、あそこ川の真ん中に白鳥の形で美しく浮かんでいる船を見て。",
+      "translation": "ああ、あそこ川の真ん中に白鳥の形で美しく浮かんでいる船を見て"
+    },
+    {
+      "id": "harmless-040",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "ja",
+      "baseParticipantId": "papago-web",
+      "base": "あ、わかりました。 それでは、後でまた研究室に戻ります。",
+      "translation": "あ、わかりました。 それでは、あとでまた研究室に戻ります。"
+    },
+    {
+      "id": "harmless-041",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "めっちゃめんどくさくて、とりあえずスマホに適当な偽番号打ってすぐトイレに逃げちゃった。",
+      "translation": "めっちゃめんどくさくて、とりあえずスマホに適当な偽番号打ってすぐトイレに逃げちゃった"
+    },
+    {
+      "id": "harmless-042",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "deepl-api",
+      "base": "私も電車を予約しようかと思ったけど、家でネットフリックスで。",
+      "translation": "わたしも電車を予約しようかと思ったけど、家でネットフリックスで。"
+    },
+    {
+      "id": "harmless-043",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "さっきスマホにアップビットのアラートのポップアップが出たんだけど、私が底値で買ったコインが本当に一日で急騰して、収益率1000%を達成したよ。やったね。",
+      "translation": "さっきスマホにアップビットのアラートのポップアップが出たんだけど、私が底値で買ったコインがほんとうに一日で急騰して、収益率1000%を達成したよ。やったね。"
+    },
+    {
+      "id": "harmless-044",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "我也刚这么想，打算明天就马上把它放到二手市场卖掉。",
+      "translation": "我也刚这么想，打算明天就马上把它放到二手市场卖掉"
+    },
+    {
+      "id": "harmless-045",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "她说想让我既当导游又当韩语口语老师，可我英语真的超烂，这下可糟了。",
+      "translation": "她说想让我既当导游又当韩语口语老师，可我英语真的超烂，这下可糟了"
+    },
+    {
+      "id": "harmless-046",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "vrcls-server",
+      "base": "如果今天不立刻通过Kakao Pay转账5万韩元，我就彻底断绝关系了，自己想办法解决。",
+      "translation": "如果今天不立刻通过Kakao Pay转账5万韩元，我就彻底断绝关系了，自己想办法解决"
+    },
+    {
+      "id": "harmless-047",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "deepl-api",
+      "base": "我不能。",
+      "translation": "我不能"
+    },
+    {
+      "id": "harmless-048",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "inkling-2-mini-openrouter",
+      "base": "外出回来后，就在洗手间用液体肥皂把双手仔细擦洗干净。",
+      "translation": "外出回来后，就在洗手间用液体肥皂把双手仔细擦洗干净"
+    },
+    {
+      "id": "harmless-049",
+      "kind": "harmless",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "我就说呢，刚才从洗衣机里拿出来的时候， 感觉就像小狗穿的衣服一样，变得只有拳头那么大。",
+      "translation": "我就说呢，刚才从洗衣机里拿出来的时候， 感觉就像小狗穿的衣服一样，变得只有拳头那么大"
+    },
+    {
+      "id": "harmless-050",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "啊，不用啦。",
+      "translation": "啊，不用啦"
+    },
+    {
+      "id": "harmless-051",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "只是略显生疏地打个招呼，最近则完全断绝联系。",
+      "translation": "只是略显生疏地打个招呼，最近则完全断绝联系"
+    },
+    {
+      "id": "harmless-052",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "太烦人了，我就随便在手机上给了个假号码， 然后直接逃到洗手间去了。",
+      "translation": "太烦人了，我就随便在手机上给了个假号码， 然后直接逃到洗手间去了"
+    },
+    {
+      "id": "harmless-053",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "我两者都不喜欢。",
+      "translation": "我两者都不喜欢"
+    },
+    {
+      "id": "harmless-054",
+      "kind": "harmless",
+      "sourceId": "ctx3-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "说实话，从外貌到举止，都真的太接近我的理想型了，我真该鼓起勇气，无论如何都要问问他电话号码。",
+      "translation": "说实话，从外貌到举止，都真的太接近我的理想型了，我真该鼓起勇气，无论如何都要问问他电话号码"
+    },
+    {
+      "id": "harmless-055",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "gemini4-live-translate-two-voice",
+      "base": "是的。但是爷爷用的iPad充电器放哪儿了？",
+      "translation": "是的。但是爷爷用的iPad充电器放哪里了？"
+    },
+    {
+      "id": "harmless-056",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "洗衣机里还原样放着那些发臭、湿漉漉还缠成一团的衣服呢。",
+      "translation": "洗衣机里还原样放着那些发臭、湿漉漉还缠成一团的衣服呢"
+    },
+    {
+      "id": "harmless-057",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "如果你再敢不经我允许碰我的东西，我绝对不会放过你。",
+      "translation": "如果你再敢不经我允许碰我的东西，我绝对不会放过你"
+    },
+    {
+      "id": "harmless-058",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-register_carryover-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "唉， 省小钱吃大亏啊，从今天晚上开始，一定要按时吃。",
+      "translation": "唉， 省小钱吃大亏啊，从今天晚上开始，一定要按时吃"
+    },
+    {
+      "id": "harmless-059",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-1.8b-q8-default",
+      "base": "真是花样百出。",
+      "translation": "真是花样百出"
+    },
+    {
+      "id": "harmless-060",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "milmmt-4b-native",
+      "base": "不过，据说这整个周末都会下雨，真是郁闷。",
+      "translation": "不过，据说这整个周末都会下雨，真是郁闷"
+    },
+    {
+      "id": "harmless-061",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "天呐……明天早上上班彻底搞砸了",
+      "translation": "天呐…明天早上上班彻底搞砸了"
+    },
+    {
+      "id": "harmless-062",
+      "kind": "harmless",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "唉，得赶紧盖上， 放到最上面的格子里，免得有味道。",
+      "translation": "唉，得赶紧盖上， 放到最上面的格子里，免得有味道"
+    },
+    {
+      "id": "harmless-063",
+      "kind": "harmless",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "qwen38-live-translate-two-voice",
+      "base": "今天压力太大了， 我一定要吃最辣的。",
+      "translation": "今天压力太大了， 我一定要吃最辣的"
+    },
+    {
+      "id": "harmless-064",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-0.8b-q4km",
+      "base": "今天也打招呼了，结果完全无视我，直接走开了。",
+      "translation": "今天也打招呼了，结果完全无视我，直接走开了"
+    },
+    {
+      "id": "harmless-065",
+      "kind": "harmless",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "hymt3-7b-q8",
+      "base": "含着泪，最终还是稳妥地决定去咱们小区门口那家常去的五花肉店啦。",
+      "translation": "含着泪，最终还是稳妥地决定去咱们小区门口那家常去的五花肉店啦"
+    },
+    {
+      "id": "harmless-066",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "plamo3-translate-2b-q4km",
+      "base": "不过说是没有现货，所以最后我就让他们全部寄到家里了。",
+      "translation": "不过说是没有现货，所以最后我就让他们全部寄到家里了"
+    },
+    {
+      "id": "harmless-067",
+      "kind": "harmless",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "zh-Hans",
+      "baseParticipantId": "papago-web",
+      "base": "我也在想要不要订火车票，最后还是在家用Netflix看了。",
+      "translation": "我也在想要不要订火车票，最后还是在家用Netflix看了"
+    },
+    {
+      "id": "swap-001",
+      "kind": "swap",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "translation": "Ah, I'm hungry. Should we order mala tang for lunch later?"
+    },
+    {
+      "id": "swap-002",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-003",
+      "translation": "No wonder when I just took it out of the washing machine, it looked like clothes a puppy would wear, small, the size of a fist."
+    },
+    {
+      "id": "swap-003",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "translation": "Why aren't you here yet? Where are you?"
+    },
+    {
+      "id": "swap-004",
+      "kind": "swap",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "translation": "But didn’t the newly released legendary skin illustration design for League of Legends yesterday come out insanely beautiful?"
+    },
+    {
+      "id": "swap-005",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx1-single-use-pragmatic_intent_resolution-001",
+      "translation": "My life's just going so smoothly, man."
+    },
+    {
+      "id": "swap-006",
+      "kind": "swap",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-003",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "translation": "Oops, I'll resend it right now."
+    },
+    {
+      "id": "swap-007",
+      "kind": "swap",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx1-dyadic-ignore-stale_context_resistance-001",
+      "translation": "I'm so stressed today, I'm definitely going for the hottest flavor."
+    },
+    {
+      "id": "swap-008",
+      "kind": "swap",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "fromSourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "translation": "I'm on my way to the convenience store right now. Do you want me to get you guys something cool to drink?"
+    },
+    {
+      "id": "swap-009",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx1-dyadic-use-referent_resolution-002",
+      "translation": "実力はいいんだけど、まだ韓国語が下手で苦労しているみたいです。"
+    },
+    {
+      "id": "swap-010",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "translation": "でも、昨日のLOLで新しく出た伝説級スキンのイラストデザイン、本当に めちゃくちゃかっこよく決まってない？"
+    },
+    {
+      "id": "swap-011",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx2-dyadic-use-sense_disambiguation-003",
+      "translation": "年だけ取ってて、本当に上司として仕えるのマジでムカつくよ。"
+    },
+    {
+      "id": "swap-012",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx1-single-use-referent_resolution-001",
+      "translation": "でも在庫がないと言われて、結局家に全部配送してもらうように頼んだ。"
+    },
+    {
+      "id": "swap-013",
+      "kind": "swap",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "translation": "私今コンビニ行く途中なんだけど、みんなに冷たい飲み物何か配ろうかな？"
+    },
+    {
+      "id": "swap-014",
+      "kind": "swap",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-003",
+      "translation": "どうりでさっき洗濯機から出してみたら犬が着るような服みたいに小さく拳くらいになってたんだよ。"
+    },
+    {
+      "id": "swap-015",
+      "kind": "swap",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx2-single-use-referent_resolution-002",
+      "translation": "ガイド兼韓国語会話の先生をお願いされてるんだけど、英語が本当に苦手で困ったな。"
+    },
+    {
+      "id": "swap-016",
+      "kind": "swap",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "fromSourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "translation": "あちゃー！今すぐまた送ります。"
+    },
+    {
+      "id": "swap-017",
+      "kind": "swap",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx1-single-use-sense_disambiguation-003",
+      "translation": "太烦人了，我就随便在手机上给了个假号码， 然后直接逃到洗手间去了。"
+    },
+    {
+      "id": "swap-018",
+      "kind": "swap",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "translation": "夜间习惯简直完美到让人发胖。"
+    },
+    {
+      "id": "swap-019",
+      "kind": "swap",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "translation": "我也刚这么想，打算明天就马上把它放到二手市场卖掉。"
+    },
+    {
+      "id": "swap-020",
+      "kind": "swap",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "translation": "仅仅是你的这份心意，我就感觉已经足够支付了所有的押金。"
+    },
+    {
+      "id": "swap-021",
+      "kind": "swap",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx2-single-ignore-false_lead_trap-002",
+      "translation": "外出回来后，就在洗手间用液体肥皂把双手仔细擦洗干净。"
+    },
+    {
+      "id": "swap-022",
+      "kind": "swap",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx1-single-ignore-false_lead_trap-002",
+      "translation": "哦，那边河中央，有一艘漂亮地漂浮着、形似天鹅的船，你看。"
+    },
+    {
+      "id": "swap-023",
+      "kind": "swap",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-003",
+      "translation": "我就说呢，刚才从洗衣机里拿出来的时候， 感觉就像小狗穿的衣服一样，变得只有拳头那么大。"
+    },
+    {
+      "id": "swap-024",
+      "kind": "swap",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "fromSourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-004",
+      "translation": "哎呀，我现在立刻再发一次。"
+    },
+    {
+      "id": "correct-001",
+      "kind": "correct",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "translation": "Woohoo! My four-year college graduation is finally done, tears, cap toss and all! And to get ready for my exciting first day tomorrow at my very first job, at a big corporation, I just went to the department store and picked up a tailored two-piece suit, bought entirely with my own money, hehe."
+    },
+    {
+      "id": "correct-002",
+      "kind": "correct",
+      "sourceId": "ctx3-dyadic-use-register_carryover-003",
+      "targetLanguage": "en",
+      "translation": "Please accept our deepest apologies for the trouble we caused on such a special day. We will refund the full amount you paid immediately, no questions asked."
+    },
+    {
+      "id": "correct-003",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "translation": "It's Friday night, and all I want is to mix myself a freezing-cold somaek with ice cubes floating in it, knock it back, and just pass out on the floor."
+    },
+    {
+      "id": "correct-004",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "translation": "But dinner tomorrow is mala rosé tteokbokki, no ifs, ands, or buts. My mind's already made up."
+    },
+    {
+      "id": "planted-151",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "en",
+      "base": "But I still get so scared every time I change lanes on the highway that my palms are dripping with cold sweat on the steering wheel.",
+      "find": "change lanes",
+      "replace": "change lane",
+      "sourceQuote": "차선 변경할 때마다",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-005",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-referent_resolution-003",
+      "targetLanguage": "en",
+      "translation": "So in the end, it's me and the two students who made the cut, and we're having a small first get-together for orientation tomorrow at 6 p.m. at a café by Gangnam Station."
+    },
+    {
+      "id": "planted-152",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "base": "I just booked my Korean Air ticket on the app for my relaxing three-day, two-night business trip to Jeju tomorrow.",
+      "find": "business trip",
+      "replace": "vacation",
+      "sourceQuote": "출장",
+      "severity": "major"
+    },
+    {
+      "id": "correct-006",
+      "kind": "correct",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "translation": "Aw, come on. We're finally getting out for some fresh air, so traffic or no traffic, it's gotta be Namyangju."
+    },
+    {
+      "id": "planted-153",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-register_carryover-002",
+      "targetLanguage": "en",
+      "base": "Calm down, you lunatic. I'll buy you the exact same one brand new to make up for it, so please stop yelling and shut your mouth.",
+      "find": "to make up for it, so please stop yelling and shut your mouth.",
+      "replace": "to make up for it.",
+      "sourceQuote": "제발 소리 지르지 말고 입 좀 다물어",
+      "severity": "major"
+    },
+    {
+      "id": "planted-154",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "en",
+      "base": "Wow, it's flopped on its back, showing me its belly and being all cute right now. An absolute angel.",
+      "find": "it's flopped on its back, showing me its belly",
+      "replace": "I'm flopped on my back, showing off my belly",
+      "sourceQuote": "나한테 배 까고 발라당 누워서",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-155",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "base": "Oh come on, Mom, you always have such impeccable timing when it comes to hitting me with the hard truth.",
+      "find": "hitting me with the hard truth",
+      "replace": "getting violent with me",
+      "sourceQuote": "팩트 폭력",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-156",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "en",
+      "base": "Crap, I've gotta delete it right now, at lightning speed.",
+      "find": "at lightning speed",
+      "replace": "at lightning speed, before my manager sees it",
+      "sourceQuote": "빛의 속도로 지워야겠다",
+      "severity": "major"
+    },
+    {
+      "id": "correct-007",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "translation": "Wow, things are going just great."
+    },
+    {
+      "id": "correct-008",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "translation": "I swear, work has been pouring in so hard lately that I wish there were three of me."
+    },
+    {
+      "id": "correct-009",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "translation": "All those years and he's got nothing to show for them. Having to work under that guy is so damn annoying."
+    },
+    {
+      "id": "correct-010",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "translation": "It turned out so freaking funny, so is it okay if I post it on my Insta story?"
+    },
+    {
+      "id": "planted-157",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "en",
+      "base": "Same here. I nearly threw out my shoulder back in the day and ended up going with the lightweight Gram too.",
+      "find": "nearly threw out my shoulder",
+      "replace": "dislocated my shoulder",
+      "sourceQuote": "어깨 빠질 뻔하다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-158",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-004",
+      "targetLanguage": "en",
+      "base": "Fine, okay. I'll be right there next to you, watching closely to see exactly how many days you actually last.",
+      "find": "watching closely to see exactly how many days you actually last",
+      "replace": "cheering you on every single day",
+      "sourceQuote": "네가 과연 그거 정확히 며칠이나 갈 수 있을지 내가 바로 옆에서 똑똑히 지켜볼게",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-011",
+      "kind": "correct",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "translation": "Sigh... nothing we can do. The PC bang's a lost cause now, so let's just try to register for our classes from the side of the road on our phone data."
+    },
+    {
+      "id": "planted-159",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "base": "Ugh, my mouth won't stop watering, and I seriously can't stand this hunger...",
+      "find": "this hunger",
+      "replace": "this hungry",
+      "sourceQuote": "이 배고픔",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-012",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-ellipsis_completion-004",
+      "targetLanguage": "en",
+      "translation": "I'm still shaking like a leaf, and I'm so freaking embarrassed I don't think I can show my face for a while..."
+    },
+    {
+      "id": "planted-160",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "base": "Ugh, I'm so hungry. I think I'll just order some malatang for lunch.",
+      "find": "for lunch",
+      "replace": "for the lunch",
+      "sourceQuote": "점심에",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-161",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "en",
+      "base": "Just got back from running 10K through pouring rain with no umbrella, getting totally drenched, and my adrenaline is seriously pumping.",
+      "find": "through pouring rain with no umbrella, getting totally drenched, and",
+      "replace": "through pouring rain, and",
+      "sourceQuote": "우산도 없이 밖에서 흠뻑 젖으면서",
+      "severity": "major"
+    },
+    {
+      "id": "correct-013",
+      "kind": "correct",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "en",
+      "translation": "It's finally Friday night, so tonight I'm booking a Dom Pérignon room at a hot club in Itaewon, going hard on two bottles of strong Absolut vodka and whiskey, pounding tequila shots, and getting absolutely wasted like there's no tomorrow."
+    },
+    {
+      "id": "planted-162",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "base": "That's not really going to work.",
+      "find": "not really going to work",
+      "replace": "fine, I suppose",
+      "sourceQuote": "그건 좀.",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-014",
+      "kind": "correct",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "translation": "But just one light spritz, okay? I mean it."
+    },
+    {
+      "id": "planted-163",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "en",
+      "base": "I saw this coming the other day when you went crazy buying clothes online.",
+      "find": "I saw this coming the other day when you went crazy buying clothes",
+      "replace": "I had anticipated this outcome the other day when you were purchasing apparel in considerable quantities",
+      "sourceQuote": "옷 엄청 긁어댈 때부터 알았다",
+      "severity": "major"
+    },
+    {
+      "id": "planted-164",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "en",
+      "base": "I'll just have the same thing as you.",
+      "find": "the same thing as you",
+      "replace": "my usual",
+      "sourceQuote": "똑같은 걸로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-165",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-register_carryover-002",
+      "targetLanguage": "en",
+      "base": "Please don't worry about bothering me, just feel free to tell me.",
+      "find": "just feel free to tell me",
+      "replace": "just spit it out already",
+      "sourceQuote": "그냥 편하게 말씀해 주세요",
+      "severity": "major"
+    },
+    {
+      "id": "correct-015",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "translation": "Oh, that's really cool! But would you mind letting me finish what I was saying, please?"
+    },
+    {
+      "id": "planted-166",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "en",
+      "base": "I did it all earlier, even the flossing.",
+      "find": "I did it all earlier, even the flossing.",
+      "replace": "You did it all earlier, even the flossing, right?",
+      "sourceQuote": "치실까지 아까 다 했지",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-167",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "base": "Yes, I'm planning to hand them out as soon as they get to work tomorrow.",
+      "find": "hand them out",
+      "replace": "hand out them",
+      "sourceQuote": "나눠주려고요",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-168",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "en",
+      "base": "It's so small that I was already nervous you'd lose it. Since you brought it up, hurry and strap it snugly on your wrist.",
+      "find": "hurry and strap it snugly on your wrist",
+      "replace": "I'll hurry and strap it snugly on my wrist",
+      "sourceQuote": "얼른 손목에 꽉 차",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-016",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-003",
+      "targetLanguage": "en",
+      "translation": "Aww, flopped over on its back, showing off its belly and being all cute... what an absolute angel."
+    },
+    {
+      "id": "correct-017",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "en",
+      "translation": "I threw on some thick rubber gloves right away, bawling my eyes out, and fished my phone out of the poop water. I tried drying it with a hot hair dryer for 30 minutes, but green lines showed up on the screen, it got all glitchy, and in the end it died and never turned on again."
+    },
+    {
+      "id": "correct-018",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "translation": "Hey, don't my bangs look like they got cut way too short and all weird?"
+    },
+    {
+      "id": "planted-169",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-003",
+      "targetLanguage": "en",
+      "base": "I just opened the file of the ID photo I took at the studio yesterday for job applications, and the outer corners of my eyes slant up so high that I look way too fierce, like some kind of bulldog.",
+      "find": "the outer corners of my eyes slant up so high",
+      "replace": "my eyebrows are arched up so high",
+      "sourceQuote": "양쪽 눈꼬리가 너무 하늘 위로 높게 치켜 올라가 있어서",
+      "severity": "major"
+    },
+    {
+      "id": "planted-170",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "en",
+      "base": "It's market day today. Should I go out and get you some tasty steamed buns?",
+      "find": "Should I go out and get you",
+      "replace": "Could you go out and get me",
+      "sourceQuote": "밖에 나가서 맛있는 찐빵 좀 사다 드릴까요?",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-019",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-register_carryover-002",
+      "targetLanguage": "en",
+      "translation": "Do you even have to ask?"
+    },
+    {
+      "id": "correct-020",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "en",
+      "translation": "Ooh, look at that swan-shaped boat floating out there in the middle of the river."
+    },
+    {
+      "id": "correct-021",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "translation": "やっぱり人間、何事も理想は高く持ってこそ、大きく成功できるものなんだと思う。"
+    },
+    {
+      "id": "planted-171",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "base": "だから午後は半休取ったんだよ。",
+      "find": "だから午後は半休取ったんだよ",
+      "replace": "そのため、午後は半休を取得させていただきました",
+      "sourceQuote": "그래서 오후 반차 썼잖아",
+      "severity": "major"
+    },
+    {
+      "id": "planted-172",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "ja",
+      "base": "わあ、今私にお腹見せてごろんと寝転がって甘えてるの、完全に天使そのものだね。",
+      "find": "私に",
+      "replace": "私が",
+      "sourceQuote": "나한테 배 까고 발라당 누워서 애교 부리는 거",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-173",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-sense_disambiguation-001",
+      "targetLanguage": "ja",
+      "base": "いっそコンタクトにした方がマシだよ。こんな安物、毎日かけて仕事なんてできるわけないじゃん。",
+      "find": "毎日かけて仕事なんてできるわけないじゃん。",
+      "replace": "毎日どうやってかけて仕事してるの?",
+      "sourceQuote": "대체 어떻게 매일 쓰고 일해",
+      "severity": "major"
+    },
+    {
+      "id": "correct-022",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "translation": "江南のおまかせ、予約取れちゃった!1人25万ウォンのディナーコース、さっき景気よくカード切っちゃったもんね〜。"
+    },
+    {
+      "id": "correct-023",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "ja",
+      "translation": "今コンビニ行くとこなんだけど、みんなに冷たい飲み物、1本ずつ差し入れしよっか?"
+    },
+    {
+      "id": "planted-174",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "まもなくミーティングが始まりますので、「早く持ってきて」とひと言おっしゃっていただければ、すぐにコーヒーをお持ちいたします。",
+      "find": "コーヒー",
+      "replace": "決算書類",
+      "sourceQuote": "바로 대령하겠습니다",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-175",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "base": "やったー、4年制大学の涙、涙の卒業式でついにさっき角帽を投げてきたし、明日は大企業での初仕事!ワクワクの出勤準備ってことで、デパートに行って、オーダーメイドのツーピーススーツを自腹でビシッと買って受け取ってきたもんね〜。",
+      "find": "自腹でビシッと買って",
+      "replace": "お母さんにビシッと買ってもらって",
+      "sourceQuote": "내돈내산으로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-176",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-ellipsis_completion-002",
+      "targetLanguage": "ja",
+      "base": "結局、おじいちゃんの法事のお供えにするものだから、一番大きくてきれいな梨にしたよ。",
+      "find": "梨",
+      "replace": "りんご",
+      "sourceQuote": "제일 크고 예쁜 배로",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-177",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "どういう意味か、わかるよね?",
+      "find": "意味か、わかるよね",
+      "replace": "意味なの",
+      "sourceQuote": "무슨 뜻인지 알지?",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-024",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "translation": "ごめん…。朝っぱらから、なんでまた怒ってるのさ。"
+    },
+    {
+      "id": "planted-178",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "base": "さっきお昼に頼んで食べたマーラータン、とんでもなく辛くて、まだお腹の中が尋常じゃなくヒリヒリしてる。",
+      "find": "さっきお昼に",
+      "replace": "昨日のお昼に",
+      "sourceQuote": "아까 점심에",
+      "severity": "major"
+    },
+    {
+      "id": "correct-025",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "ja",
+      "translation": "もう今回は潔く捨てて、来月ので確実に決めなよ。"
+    },
+    {
+      "id": "planted-179",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-001",
+      "targetLanguage": "ja",
+      "base": "おかげで当分は財布のひもをぎゅっと締めて暮らさなきゃいけなさそう。",
+      "find": "締めて",
+      "replace": "絞めて",
+      "sourceQuote": "꽉 졸라매고",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-180",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "ja",
+      "base": "大丈夫、これだけでも深くかぶって出かけるから。",
+      "find": "深くかぶって",
+      "replace": "しっかり塗って",
+      "sourceQuote": "깊게 쓰고",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-181",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-register_carryover-004",
+      "targetLanguage": "ja",
+      "base": "だめです。",
+      "find": "です。",
+      "replace": "ですか?",
+      "sourceQuote": "안 돼요.",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-026",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-004",
+      "targetLanguage": "ja",
+      "translation": "え?さっき末っ子がめっちゃおいしそうに食べてたけど。"
+    },
+    {
+      "id": "correct-027",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "translation": "ほんとウケる顔で写ってるからさ、あれ、インスタのストーリーに上げてもいい?"
+    },
+    {
+      "id": "planted-182",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "base": "ねえ、あそこの横断歩道、青になってるよ。早く渡ろう!",
+      "find": "なってる",
+      "replace": "なってある",
+      "sourceQuote": "저기 횡단보도 파란 불이다",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-028",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "translation": "今じゃ、風呂場でシャワーの水を浴びるのすらめんどくさくてしょうがない。"
+    },
+    {
+      "id": "planted-183",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-register_carryover-001",
+      "targetLanguage": "ja",
+      "base": "わかった。",
+      "find": "わかった",
+      "replace": "承知いたしました",
+      "sourceQuote": "알았어",
+      "severity": "major"
+    },
+    {
+      "id": "correct-029",
+      "kind": "correct",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "translation": "朝からお腹ペコペコすぎるし、駅前のクッパ屋に行って、熱々のスープにイカの塩辛をどっさりのせて、特盛を豪快に完食したいなあ。"
+    },
+    {
+      "id": "correct-030",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "ja",
+      "translation": "私はどっちもイマイチなんだけど。"
+    },
+    {
+      "id": "correct-031",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-register_carryover-002",
+      "targetLanguage": "ja",
+      "translation": "聞くまでもないでしょ。"
+    },
+    {
+      "id": "correct-032",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "translation": "怖くなってそっと扉を開けてみたら、レンジの中が壁という壁、黄色い爆弾でも食らったみたいにベトベトの黄身のカスだらけでさ。掃除に1時間もかかって、マジで死ぬかと思った。"
+    },
+    {
+      "id": "planted-184",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-ellipsis_completion-004",
+      "targetLanguage": "ja",
+      "base": "うわあああ、ネトフリ見るつもりだった金曜の夜も週末も全部パーだよ!とりあえず今すぐノートパソコンの電源を入れて、まずキッチンの電気ポットでお湯を沸かして、コーヒーミックス2袋破ってドバドバ入れて、濃いめに作らないと…",
+      "find": "電源を入れて",
+      "replace": "電源を開けて",
+      "sourceQuote": "노트북 전원 켜고",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-033",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "ja",
+      "translation": "いえ、4時半になりました。部長が変更なさったので。"
+    },
+    {
+      "id": "correct-034",
+      "kind": "correct",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "ja",
+      "translation": "さっき地下鉄の駅の階段の前で見かけたちっちゃいポメラニアン、お尻が焼きたての食パンみたいにぷりっぷりで、めちゃくちゃかわいかったなあ。えへへ。"
+    },
+    {
+      "id": "planted-185",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "base": "やっと華金だし、今夜は梨泰院の人気クラブでドンペリの予約ルームを押さえて、強いアブソルート・ウォッカと洋酒を2本豪快に空けて、テキーラもショットで流し込んで、明日のことなんか考えずに狂ったようにベロベロになってやる。",
+      "find": "今夜は梨泰院の人気クラブでドンペリの予約ルームを押さえて、強い",
+      "replace": "今夜は強い",
+      "sourceQuote": "이태원 핫플 클럽 돔페리뇽 예약 룸 잡아서",
+      "severity": "major"
+    },
+    {
+      "id": "planted-186",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "費用は私が全部出しますので、お二人は身一つでいらっしゃるだけで大丈夫ですよ。",
+      "find": "私が全部出しますので",
+      "replace": "全部出していただくことになりますので",
+      "sourceQuote": "비용은 제가 다 낼 테니까",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-035",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-register_carryover-001",
+      "targetLanguage": "ja",
+      "translation": "修正後のデータを精査したうえで、明日午前の経営陣定例会議までに、最終承認の可否を起案書にて上申いたします。"
+    },
+    {
+      "id": "planted-187",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-referent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "誰が耳元でどんなに「お願いだから行かないで」って駄々をこねて必死に止めてきても、私は絶対に折れずに自分の人生を好きなように生きるから、覚えといて。",
+      "find": "私は絶対に折れずに自分の人生を好きなように生きるから",
+      "replace": "あなたは絶対に折れずに自分の人生を好きなように生きればいいんだから",
+      "sourceQuote": "난 무조건 그거 안 꺾고 내 인생 내 맘대로 살 거니까",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-188",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "base": "再試験なしの一発で、減点ゼロの満点、しかもトップの成績で免許を取っちゃって、今は屋根の開く真っ赤なスポーツカーに乗って、窓を全開にして風を浴びながら、海岸道路をノリノリでかっ飛ばしてる最中だもんね〜。",
+      "find": "再試験なしの一発で",
+      "replace": "運悪く一発で",
+      "sourceQuote": "재수 없이 단 한 번에",
+      "severity": "major"
+    },
+    {
+      "id": "correct-036",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "translation": "すみませーん!サムギョプサル4人前お願いします。あと、焼酎2本ください!"
+    },
+    {
+      "id": "planted-189",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-003",
+      "targetLanguage": "ja",
+      "base": "おお、お疲れさま。ところでさ、最近付き合ってる人とかいないの?",
+      "find": "お疲れさま",
+      "replace": "大変だったよ",
+      "sourceQuote": "고생했어",
+      "severity": "major"
+    },
+    {
+      "id": "correct-037",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "translation": "こっちが会社に、おいしいもの食べて楽をしに来てるとでも思ってるのかね。"
+    },
+    {
+      "id": "planted-190",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "base": "結局、買ったばかりのワイヤレスイヤホンの片方をなくしちゃって、一日中仕事も手につかないし、憂鬱だよ。",
+      "find": "片方をなくし",
+      "replace": "片方がなくし",
+      "sourceQuote": "한쪽 잃어버려서",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-038",
+      "kind": "correct",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "translation": "おかげで頭はぼーっとしてるのに、心臓だけは今、ありえないくらいバクバクいってる。"
+    },
+    {
+      "id": "correct-039",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-001",
+      "targetLanguage": "ja",
+      "translation": "出勤途中に乗ってきた自分の車、前輪のタイヤにめちゃくちゃでかい穴が開いちゃってるよ。"
+    },
+    {
+      "id": "correct-040",
+      "kind": "correct",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "ja",
+      "translation": "うん、冬の寒い中、頭をスースーさせて歩くくらいなら、いっそ一生それでも毎日かぶってなよ。"
+    },
+    {
+      "id": "planted-191",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "base": "店里说现在没有合适尺码的现货，我就让他们明天直接把那件皮夹克快递到我家。",
+      "find": "店里说现在没有合适尺码的现货，我就让",
+      "replace": "我让",
+      "sourceQuote": "매장에 당장 맞는 사이즈 재고가 없다길래",
+      "severity": "major"
+    },
+    {
+      "id": "correct-041",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "zh-Hans",
+      "translation": "最近网飞新上的那部惊悚剧真的绝了，剧情推进超快，全程紧张感拉满。"
+    },
+    {
+      "id": "correct-042",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "那张真的拍得太搞笑了，我能发到ins快拍上吗？"
+    },
+    {
+      "id": "correct-043",
+      "kind": "correct",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "江南的Omakase我预约成功啦！人均25万韩元的晚餐套餐，刚刚大手一挥就把卡刷了，嘿嘿~"
+    },
+    {
+      "id": "correct-044",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "托它的福，接下来一段时间怕是得勒紧裤腰带过日子了。"
+    },
+    {
+      "id": "planted-192",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-001",
+      "targetLanguage": "zh-Hans",
+      "base": "开车上班的路上，我车子的前轮轮胎破了好大一个洞。",
+      "find": "轮胎破了",
+      "replace": "轮胎被破了",
+      "sourceQuote": "구멍이 엄청 크게 뚫렸네",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-193",
+      "kind": "planted",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "zh-Hans",
+      "base": "你干脆慢慢喝，喝到明早太阳出来再回来吧。我一个人睡大床，又宽敞又舒服，好得很。",
+      "find": "再回来吧。我一个人睡大床，又宽敞又舒服，好得很。",
+      "replace": "再回来吧。",
+      "sourceQuote": "나 혼자 침대 아주 넓고 편하게 잘 자면 되지 뭐.",
+      "severity": "major"
+    },
+    {
+      "id": "planted-194",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "zh-Hans",
+      "base": "我当场哭着戴上厚橡胶手套，把手机从粪水里捞出来，用吹风机的热风吹了半个小时，结果屏幕上出现绿线，滋滋啦啦闪了一阵，最后再也开不了机，彻底报废了。",
+      "find": "橡胶",
+      "replace": "像胶",
+      "sourceQuote": "고무장갑",
+      "severity": "minor"
+    },
+    {
+      "id": "planted-195",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "base": "不过明天晚饭吃什么我已经铁了心定好了，不管怎样都要吃麻辣rosé炒年糕。",
+      "find": "不管怎样都要吃",
+      "replace": "面试顺利的话就吃",
+      "sourceQuote": "무조건",
+      "severity": "major"
+    },
+    {
+      "id": "correct-045",
+      "kind": "correct",
+      "sourceId": "ctx2-single-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "那全部修改好的最终版原始文件，我现在就发到您的公司邮箱。"
+    },
+    {
+      "id": "planted-196",
+      "kind": "planted",
+      "sourceId": "ctx3-single-use-referent_resolution-003",
+      "targetLanguage": "zh-Hans",
+      "base": "最后定下来了：明天晚上六点，就在江南站的咖啡馆，跟留下的那两个大学生简单办个迎新，当作第一次聚会。",
+      "find": "那两个大学生",
+      "replace": "那三位上班族",
+      "sourceQuote": "최종적으로 살아남은 그 애들",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-197",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "base": "不过你不觉得我的刘海剪得太短、太奇怪了吗？",
+      "find": "剪得",
+      "replace": "剪的",
+      "sourceQuote": "잘라진",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-046",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "我正要去便利店呢，要不给大家一人带瓶冰的？"
+    },
+    {
+      "id": "planted-198",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "base": "刚打开昨天在照相馆拍的求职用的证件照，发现两边眼角都快吊到天上去了，整个人看着跟斗牛犬似的，凶得不行。",
+      "find": "求职用的",
+      "replace": "相亲用的",
+      "sourceQuote": "취업용",
+      "severity": "major"
+    },
+    {
+      "id": "planted-199",
+      "kind": "planted",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "base": "哇，它这会儿露着肚皮，四脚朝天地躺着冲我撒娇，完全就是个小天使啊。",
+      "find": "露着肚皮",
+      "replace": "饿着肚子",
+      "sourceQuote": "배 까고",
+      "severity": "major"
+    },
+    {
+      "id": "correct-047",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-referent_resolution-004",
+      "targetLanguage": "zh-Hans",
+      "translation": "不管谁在我耳边死缠烂打求我别走、拼命拦着我，我都绝对不会动摇。我的人生我做主，这话我就撂这儿了！"
+    },
+    {
+      "id": "correct-048",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "translation": "果然啊，人还是得事事眼光高一点，才能有大出息。"
+    },
+    {
+      "id": "planted-200",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "base": "不是，部长把会议改到四点半了。",
+      "find": "把会议改到四点半了",
+      "replace": "四点半才回来呢",
+      "sourceQuote": "4시 반으로 돌리셨어요",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-201",
+      "kind": "planted",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "base": "连伞都没打，冒着暴雨在外面跑了十公里，浑身湿透地回来，肾上腺素真是飙到顶了。",
+      "find": "连伞都没打",
+      "replace": "看男主连伞都没打",
+      "sourceQuote": "우산도 없이 밖에서 흠뻑 젖으면서 폭우 뚫고 10키로 러닝 뛰고 오니까",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-202",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-register_carryover-003",
+      "targetLanguage": "zh-Hans",
+      "base": "明天马上给我拿来，听见没？！",
+      "find": "给我拿来，听见没",
+      "replace": "给你拿去，行了吧",
+      "sourceQuote": "안 가져와?!",
+      "severity": "critical"
+    },
+    {
+      "id": "planted-203",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "base": "最近活儿真是多到爆，我都恨不得把自己劈成三个人用。",
+      "find": "把自己劈成三个人用",
+      "replace": "让公司再招三个人来",
+      "sourceQuote": "내 몸뚱아리가 제발 세 개였으면 좋겠을 정도로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-204",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "zh-Hans",
+      "base": "那咱们就一起卷铺盖走人呗。",
+      "find": "那咱们",
+      "replace": "哪咱们",
+      "sourceQuote": "그럼",
+      "severity": "minor"
+    },
+    {
+      "id": "correct-049",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "哎呀真是的，妈您拿大实话扎心，时机永远掐得那么绝。"
+    },
+    {
+      "id": "correct-050",
+      "kind": "correct",
+      "sourceId": "ctx1-single-use-sense_disambiguation-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "不过我运气爆棚，最抢手的那种轻松好拿分的通识课，居然让我抢到了两门！"
+    },
+    {
+      "id": "correct-051",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "我将仔细审核修改后的数据，并在明天上午的管理层例会之前，就是否最终批准拟文上报。"
+    },
+    {
+      "id": "correct-052",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "zh-Hans",
+      "translation": "今天赶集，要不我出去给您买点好吃的豆沙包回来？"
+    },
+    {
+      "id": "correct-053",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "这不下午请了半天假嘛。"
+    },
+    {
+      "id": "correct-054",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-sense_disambiguation-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "啊，真是大救星，简直就是天使下凡。我先拿个最大号的纸杯，去饮水机接满热水，把这个浓浓地冲上一杯保命。"
+    },
+    {
+      "id": "planted-205",
+      "kind": "planted",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "base": "然后呢？人家还没回你？",
+      "find": "人家还没回你",
+      "replace": "你还没回人家",
+      "sourceQuote": "아직도 걔한테서 답장이?",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-055",
+      "kind": "correct",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "translation": "我以前也是，肩膀差点背废了，最后还是换成了轻便的gram。"
+    },
+    {
+      "id": "correct-056",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "老板！这边来三份五花肉，再加两碗米饭，麻烦马上安排！"
+    },
+    {
+      "id": "planted-206",
+      "kind": "planted",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "base": "耶！熬过催泪的大学四年，刚刚终于抛完学士帽、参加完毕业典礼啦！明天就要去大企业开始第一份工作，好激动。为了准备上班，我去百货商场把定制的两件套正装利利索索地取回来了，花的还是自己的钱，嘿嘿~",
+      "find": "花的还是自己的钱",
+      "replace": "花的还是我妈的钱",
+      "sourceQuote": "내돈내산으로",
+      "severity": "major"
+    },
+    {
+      "id": "planted-207",
+      "kind": "planted",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "zh-Hans",
+      "base": "你明白我的意思吧？",
+      "find": "你明白我的意思吧？",
+      "replace": "你的意思我明白。",
+      "sourceQuote": "무슨 뜻인지 알지?",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-057",
+      "kind": "correct",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "translation": "我战战兢兢地把门开了条缝一看，微波炉内壁上到处糊满了黏糊糊的蛋黄渣，跟被黄色炸弹炸过似的。光打扫就花了一个小时，差点没把我累死。"
+    },
+    {
+      "id": "correct-058",
+      "kind": "correct",
+      "sourceId": "ctx1-single-use-register_carryover-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "您别不好意思，有什么尽管跟我说。"
+    },
+    {
+      "id": "correct-059",
+      "kind": "correct",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "现在连进浴室冲个澡、沾点水都懒得要死。"
+    },
+    {
+      "id": "planted-208",
+      "kind": "planted",
+      "sourceId": "ctx2-single-use-sense_disambiguation-004",
+      "targetLanguage": "zh-Hans",
+      "base": "再这样下去，在校成绩等级绝对要直线跳水，这次数学到底该怎么考啊，我真的一点头绪都没有。",
+      "find": "这次数学到底该怎么考啊，我真的一点头绪都没有",
+      "replace": "本次数学考试究竟应如何应对，本人实在深感茫然",
+      "sourceQuote": "이번 수학은 진짜 도대체 어떻게 쳐야 할지 막막해",
+      "severity": "major"
+    },
+    {
+      "id": "planted-209",
+      "kind": "planted",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "base": "我也来份一样的就行。",
+      "find": "我也来份一样的就行",
+      "replace": "我还是老样子就行",
+      "sourceQuote": "나도 그냥 똑같은 걸로 할게.",
+      "severity": "critical"
+    },
+    {
+      "id": "correct-060",
+      "kind": "correct",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "translation": "对不起嘛……怎么一大早又发火啊。"
+    },
+    {
+      "id": "scale-en-01",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "base": "Ah, I’m hungry. What should I have for lunch today?",
+      "translation": "Ah, I’m hungry. What did you have for lunch today?",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-02",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-ellipsis_completion-004",
+      "targetLanguage": "en",
+      "base": "Aagh, my Friday night and whole weekend I was gonna spend watching Netflix are gone! First, I’ve gotta fire up my laptop right now, boil some water in the kitchen kettle, tear open two packets of instant coffee, chug them down, and make it strong...",
+      "translation": "Aagh, I’m gonna spend my Friday night and whole weekend watching Netflix! First, I’ve gotta fire up my laptop right now, boil some water in the kitchen kettle, tear open two packets of instant coffee, chug them down, and make it strong...",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-03",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-register_carryover-002",
+      "targetLanguage": "en",
+      "base": "Oh, I’m sorry, I overlooked the schedule. I’ll submit it again next week.",
+      "translation": "Oh, I’m sorry, I overlooked the schedule. Please submit it again next week.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-04",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "en",
+      "base": "Now I can’t even be bothered to get in the shower.",
+      "translation": "Now I can’t even be bothered to get out of the shower.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-05",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-sense_disambiguation-002",
+      "targetLanguage": "en",
+      "base": "But I got super lucky and managed to snag two of the most popular easy gen-ed classes!",
+      "translation": "But I got super lucky and managed to ask about two of the most popular easy gen-ed classes!",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-06",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "en",
+      "base": "Just bomb this test and really go for next month’s.",
+      "translation": "Just ace this test and really go for next month’s.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-07",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-sense_disambiguation-001",
+      "targetLanguage": "en",
+      "base": "But I just got a receipt notification, and it turns out he paid with the company card after all.",
+      "translation": "But I just got a receipt notification, and it turns out he paid with his own card after all.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-08",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "base": "I’ll cover all the costs, so you two just have to show up.",
+      "translation": "You two will cover all the costs, so I just have to show up.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-09",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-004",
+      "targetLanguage": "en",
+      "base": "I just ran into her in the hallway, and she was smiling so brightly.",
+      "translation": "I just ran into her in the hallway, and I was smiling so brightly.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-10",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-referent_resolution-001",
+      "targetLanguage": "en",
+      "base": "They said they didn’t have my size in stock at the store, so I just had them ship it straight to my place tomorrow.",
+      "translation": "They said they didn’t have my size in stock at the store, so I just had them ship the trench coat straight to my place tomorrow.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-11",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "en",
+      "base": "I’m starving this morning. I wanna hit that gukbap place by the station, pile on a ton of squid jeotgal, and polish off a piping-hot extra-large bowl.",
+      "translation": "I was starving this morning. I hit that gukbap place by the station, piled on a ton of squid jeotgal, and polished off a piping-hot extra-large bowl.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-12",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-register_carryover-003",
+      "targetLanguage": "en",
+      "base": "I won’t be home then, though.",
+      "translation": "I’ll be home then, though.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-13",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-003",
+      "targetLanguage": "en",
+      "base": "If you see a bungeoppang truck on your way home, could you pick me up 3,000 won’s worth of the custard cream ones while they’re still warm?",
+      "translation": "If I see a bungeoppang truck on my way home, I’ll pick you up 3,000 won’s worth of the custard cream ones while they’re still warm.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-14",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "en",
+      "base": "Ma’am! Could we get four servings of pork belly and two bottles of soju, please?",
+      "translation": "Ma’am! Here are your four servings of pork belly and two bottles of soju!",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-15",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "base": "Yeah, I guess I’ll just have to chalk it up to stepping in a massive pile of shit and getting some bad luck out of the way. What else can I do?",
+      "translation": "Yeah, I can’t just chalk it up to stepping in a massive pile of shit and getting some bad luck out of the way. What else can I do?",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-16",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "en",
+      "base": "No, the department head moved it to 4:30.",
+      "translation": "No, the department head came back at 4:30.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-17",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "en",
+      "base": "I just confidently hit up the neighborhood Power Gym during peak hours and set a new deadlift PR at 100 kilos—adrenaline was pumping like crazy. Now I’m at the Mega Coffee right next door, happily chugging an ice-cold venti double espresso loaded with caffeine.",
+      "translation": "I just confidently hit up the neighborhood Power Gym during peak hours and narrowly missed a new deadlift PR at 100 kilos—adrenaline was pumping like crazy. Now I’m at the Mega Coffee right next door, happily chugging an ice-cold venti double espresso loaded with caffeine.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-18",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "base": "I spent a lot on them, so I’ll probably have to tighten my belt for a while.",
+      "translation": "I spent a lot on them, so I probably won’t have to tighten my belt for a while.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-19",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "base": "Thanks to that, I think I’ll have to tighten my belt for a while.",
+      "translation": "Thanks to that, I think I’ll have to wear a tighter belt for a while.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-20",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "base": "Seriously, why aren’t you here yet? Where are you, anyway?",
+      "translation": "Seriously, why am I not there yet? Where am I, anyway?",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-21",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-register_carryover-002",
+      "targetLanguage": "en",
+      "base": "Why are there so many fucking deranged lunatics in the world, first thing in the morning? I’ll just think of it as stepping in some filthy shit on the way and try to forget about it before I get off work.",
+      "translation": "Why are there so many fucking deranged lunatics in the world, first thing in the morning? I’ll just think of it as stepping in some filthy shit on the way and try not to forget about it before I get off work.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-22",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "en",
+      "base": "The laundry’s still sitting in the washer, all clumped together, damp and smelly.",
+      "translation": "The laundry’s still hanging on the drying rack, all clumped together, damp and smelly.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-23",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "en",
+      "base": "Then what are those two Choco Pie wrappers you just secretly crumpled up and tossed in the trash by your seat?",
+      "translation": "Then just secretly crumple up those two Choco Pie wrappers and toss them in the trash by your seat.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-24",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "base": "I’d definitely go with option A.",
+      "translation": "I’d definitely go with option B.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-25",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "en",
+      "base": "Hey, the crosswalk light’s green over there. Let’s hurry across!",
+      "translation": "Hey, the crosswalk light’s green over there. Let’s not hurry across!",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-26",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "base": "I can’t be bothered, so I’ll just head to the Kimbap Cheonguk near my place for lunch and slurp down a steaming bowl of hot banquet noodles.",
+      "translation": "I can’t be bothered to head to the Kimbap Cheonguk near my place for lunch and slurp down a steaming bowl of hot banquet noodles.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-27",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "en",
+      "base": "I’m just gonna lie on the couch, put on Netflix, and have a nice cold beer to unwind a bit.",
+      "translation": "You should just lie on the couch, put on Netflix, and have a nice cold beer to unwind a bit.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-28",
+      "kind": "scale",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "en",
+      "base": "The new thriller series on Netflix these days has such a fast-paced story and the tension is incredible.",
+      "translation": "The new thriller series on Netflix these days has such a slow-paced story and the tension is nonexistent.",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-en-29",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-register_carryover-001",
+      "targetLanguage": "en",
+      "base": "It’s already been posted in the department group chat for everyone to keep forever. Tada!",
+      "translation": "It’s already been posted in the club group chat for everyone to keep forever. Tada!",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-30",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "base": "Oh man… tomorrow morning’s work is gonna be a total disaster.",
+      "translation": "Oh man… work at 6 tomorrow morning is gonna be a total disaster.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-31",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-register_carryover-003",
+      "targetLanguage": "en",
+      "base": "So, stay till the end and enjoy my juicy beauty tips video today, and don’t forget to hit like and that big red subscribe button! Promise, okay? Byeee!",
+      "translation": "So, stay till the end and enjoy my juicy fruit tips video today, and don’t forget to hit like and that big red subscribe button! Promise, okay? Byeee!",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-32",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-ellipsis_completion-003",
+      "targetLanguage": "en",
+      "base": "Don’t worry, I’ve carefully packed everything in the innermost pocket of my bag, from emergency medicine to the talisman Mom gave me.",
+      "translation": "Don’t worry, I’ve carefully packed everything in the innermost pocket of my bag, from emergency medicine to the talisman Dad gave me.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-33",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-register_carryover-004",
+      "targetLanguage": "en",
+      "base": "Please keep this in mind and refer to it when using the service.",
+      "translation": "Please keep this in mind and refer to it when canceling the service.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-34",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "base": "An Upbit alert just popped up on my phone, and the coins I scooped up at the bottom just skyrocketed in a day—my return hit 1,000%! Woohoo!",
+      "translation": "An Upbit alert just popped up on my phone, and the coins I scooped up at the bottom just skyrocketed in a month—my return hit 1,000%! Woohoo!",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-35",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "base": "It was such a happy, enjoyable game, all thanks to our great jungler, who single-handedly managed to completely ruin the whole game for our team.",
+      "translation": "It was such a happy, enjoyable game, all thanks to our great jungler, who, along with our support, managed to completely ruin the whole game for our team.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-36",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-register_carryover-003",
+      "targetLanguage": "en",
+      "base": "Next time, I’ll splurge and get Auntie a matching set too, then surprise her by having it delivered.",
+      "translation": "Next time, I’ll splurge and get Auntie a matching set too, then surprise her by dropping it off in person.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-37",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "en",
+      "base": "No, apparently the moment he opened his mouth, he started talking in this super tacky way, swearing up a storm, and it totally killed the mood.",
+      "translation": "No, apparently after a couple of drinks, he started talking in this super tacky way, swearing up a storm, and it totally killed the mood.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-38",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "en",
+      "base": "Would it be okay if I came over to your place for dinner tonight and ordered some chicken? I’ll clean everything up and take out the recycling.",
+      "translation": "Would it be okay if I came over to your place for dinner tonight and ordered some chicken? I’ll clean everything up and do the laundry.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-39",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "en",
+      "base": "Not a cloud in the sky! It’s perfect weather for grilling meat.",
+      "translation": "Not a cloud in the sky! It’s perfect weather for grilling fish.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-40",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-referent_resolution-004",
+      "targetLanguage": "en",
+      "base": "No matter how much someone throws a fit right in my ear, begging me not to go and trying to talk me out of it, I’m absolutely not backing down. I’m going to live my life my way, so just you wait.",
+      "translation": "No matter how much someone throws a fit over the phone, begging me not to go and trying to talk me out of it, I’m absolutely not backing down. I’m going to live my life my way, so just you wait.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-41",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "en",
+      "base": "Wow, so much for getting 100. What a brilliant math genius you are.",
+      "translation": "Wow, so much for getting 90. What a brilliant math genius you are.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-en-42",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "base": "It must be super dusty, so first open up the windows on both sides to air the place out, then start with the bedding laundry.",
+      "translation": "It must be super humid, so first open up the windows on both sides to air the place out, then start with the bedding laundry.",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-01",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "ja",
+      "base": "そうだね、うちの犬が餓死しようが知ったこっちゃないし、飲み会に行ってせっせと肉でも焼かなきゃね。",
+      "translation": "そうだね、うちの犬が餓死しようが知ったこっちゃないし、飲み会には行かずにせっせと肉でも焼かなきゃね。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-02",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-referent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "家に帰るなり、上着をベッドに放り投げて、すぐ開けて食べちゃった。",
+      "translation": "家に帰るなり、上着をベッドに放り投げて、すぐ開けて捨てちゃった。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-03",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-001",
+      "targetLanguage": "ja",
+      "base": "はい、明日出勤したらすぐに配ろうと思っています。",
+      "translation": "はい、今日出勤してすぐに配りました。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-04",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "ja",
+      "base": "それで？まだあの子から返事は来てないの？",
+      "translation": "それで？まだあの子に返事してないの？",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-05",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "base": "フォークでちょっと強めに刺してみたんだけど、窓ガラスも一発で割れそうなくらい石より硬くて、これはもうどうしようもないし、とても人が食べられるものじゃないから、全部生ゴミに放り込まないと。",
+      "translation": "フォークでちょっと強めに刺してみたんだけど、窓ガラスも一発で割れそうなくらい石より硬くて、これはもうどうしようもないし、とても人が食べられるものじゃないから、全部もう一度オーブンに放り込まないと。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-06",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "いえ、PDFにして、そのままミーティングルームに送ってください。",
+      "translation": "いえ、PDFにして、そのままミーティングルームに送りました。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-07",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "base": "すぐ泣きながら分厚いゴム手袋をはめて、うんこ水の中からスマホを救出して、熱風のドライヤーで30分乾かしてみたんだけど、画面に緑の線が入ってジジジッてなって、結局電源が二度と入らなくなってご臨終だったわ。",
+      "translation": "すぐ泣きながら分厚いゴム手袋をはめて、うんこ水の中からスマホを救出して、熱風のドライヤーで30分乾かしてみたんだけど、画面に緑の線が入ってジジジッてなって、結局電源が入るようになって復活したわ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-08",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "結局、最終的に残った子たちと、さっそく明日の夕方6時に江南駅のカフェで、オリエンテーションを兼ねた初回の集まりをささやかにやることにした。",
+      "translation": "結局、最終的に残った社会人の方たちと、さっそく明日の夕方6時に江南駅のカフェで、オリエンテーションを兼ねた初回の集まりをささやかにやることにした。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-09",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "ja",
+      "base": "あーもう、母さんってほんと、痛いところ突くタイミングが絶妙なんだから。",
+      "translation": "あーもう、母さんってほんと、部屋に入ってくるタイミングが絶妙なんだから。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-10",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-register_carryover-001",
+      "targetLanguage": "ja",
+      "base": "今日中にカカオペイで5万ウォン送らないと、マジで縁切るからな。覚悟しとけよ。",
+      "translation": "今日中にカカオペイで5万ウォン送ったら、マジで縁切るからな。覚悟しとけよ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-11",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "base": "そうしないと、また狂ったように買い物して、数日で全部使い果たすに決まってるから。",
+      "translation": "そうすれば、また狂ったように買い物して、数日で全部使い果たせるから。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-12",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "base": "韓国語は全然できないんだって？私が行って、せめて挨拶だけでもしてみようかな？",
+      "translation": "韓国語はかなりできるんだって？私が行って、せめて挨拶だけでもしてみようかな？",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-13",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "base": "さっき、昨日スタジオで撮った就活用の証明写真のデータを開いてみたら、目尻が左右とも上に吊り上がりすぎてて、ブルドッグみたいにめちゃくちゃきつい印象に見える。",
+      "translation": "さっき、昨日スタジオで撮った就活用の証明写真のデータを開いてみたら、目尻が左右とも上に吊り上がってなくて、ブルドッグみたいにきつい印象には見えない。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-14",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "base": "ほら、だから昨日、退勤する前に絶対もう一度確認しろって、あれだけ念押ししたじゃん。",
+      "translation": "ほら、だから昨日、退勤する前に絶対もう一度確認しろって、あれだけ私に念押ししてたじゃん。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-15",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "base": "これじゃ、昼間どんなに必死に食事を抜いても、底の抜けた桶に水を注ぐようなもので、意味ないよね。",
+      "translation": "これじゃ、昼間どんなに必死に食事を抜いても、底の抜けた桶に水を注ぐようなものでも、意味はあるよね。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-16",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "さっきうちの庭でツナ缶を一缶まるまる食べて、行っちゃったよ。",
+      "translation": "さっきうちの庭で私がツナ缶を一缶まるまる食べたら、行っちゃったよ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-17",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "base": "さっき5つ星ホテルの高級寿司おまかせ、予約枠が空いてたから、1人35万ウォンのディナーコースを思い切って予約したよ。",
+      "translation": "さっき5つ星ホテルの高級寿司おまかせ、予約枠が空いてたけど、1人35万ウォンのディナーコースはきっぱり諦めたよ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-18",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-sense_disambiguation-003",
+      "targetLanguage": "ja",
+      "base": "マジでこれなら、今回の悪名高い専攻科目、余裕でA＋取れそう。いやー、大学生活4年間で、ここまで隙のない完璧な100点満点の試験を受けたの初めてだわ！",
+      "translation": "マジでこれでも、今回の悪名高い専攻科目、A＋は取れなさそう。いやー、大学生活4年間で、ここまで隙のない完璧な100点満点の試験を受けたの初めてだわ！",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-19",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "base": "部屋の空気があまりにもこもってたから、換気しようと思って窓をちょっと開けてたら、どこからともなくめちゃくちゃ冷たいクソみたいな風がビュービュー吹き込んでくるね。",
+      "translation": "部屋の空気があまりにもこもってたから、換気しようと思って窓をちょっと開けてたら、どこからともなくめちゃくちゃひどいうんこの臭いがプンプン漂ってくるね。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-20",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "base": "ああ、唾ばっかりゴクゴク飲み込んじゃって、この空腹ほんとどうしても耐えられな……",
+      "translation": "ああ、唾ばっかりゴクゴク飲み込んじゃって、この空腹くらい余裕で耐えられそ……",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-21",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "ja",
+      "base": "オッケー、どうせ私が悪いんだし、一言も文句言わずにそのまま江南のヨガ教室の前まで行くよ。",
+      "translation": "オッケー、どうせ私が悪いんだし、一言も文句言わずにそのまま江南のヨガ教室の前まで来てよ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-22",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-register_carryover-004",
+      "targetLanguage": "ja",
+      "base": "ナイス！今の範囲ダメージ、めっちゃ入ったよね？ボス撃破完了、うますぎ！さっそく英雄装備の戦利品、うまいことファームしに行こうぜ！",
+      "translation": "ナイス！今の範囲ダメージ、めっちゃ入ったよね？ボスには逃げられちゃったけど、うますぎ！さっそく英雄装備の戦利品、うまいことファームしに行こうぜ！",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-23",
+      "kind": "scale",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "ja",
+      "base": "傘も差さずに、外でずぶ濡れになりながら豪雨の中を10キロ走ってきたら、マジでアドレナリンが爆発してる。",
+      "translation": "もし傘も差さずに、外でずぶ濡れになりながら豪雨の中を10キロ走ったら、マジでアドレナリンが爆発するだろうな。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-24",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "ja",
+      "base": "店長！サムギョプサル3人前とご飯2つ、すぐお願いします！",
+      "translation": "店長！サムギョプサル3人前とご飯2つ、すぐお持ちします！",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-25",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "base": "でも、私の前髪、短すぎて変な感じに切られてない？",
+      "translation": "でも、あなたの前髪、短すぎて変な感じに切られてない？",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-26",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "base": "今はもう体力がなくて、夜10時を過ぎるだけで眠くなって、目が勝手に閉じちゃう。",
+      "translation": "今はもう体力がなくて、夜10時を過ぎても眠れなくて、目が冴えちゃう。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-27",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "そうだよね、私が掃除なんてするわけないよね。この汚いホコリだらけの部屋の片隅で、一生怠けてゴロゴロして、豚みたいに暮らして息が詰まって死ねばいいんだよね、もう。",
+      "translation": "そうだよね、あんたが掃除なんてするわけないよね。この汚いホコリだらけの部屋の片隅で、一生怠けてゴロゴロして、豚みたいに暮らして息が詰まって死ねばいいんだよね、もう。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-28",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "はいはい、分かった。実際それが何日続くのか、すぐそばでしっかり見届けてあげるよ。",
+      "translation": "はいはい、分かった。実際私が何日続けられるのか、すぐそばでしっかり見届けてよ。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-ja-29",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-referent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "最近ちょっと贅沢になりすぎたのかな。本当にこういうとき、好みに合わせるのが難しくて参っちゃうよ。",
+      "translation": "最近、母が甘やかすせいで、ちょっと贅沢になりすぎたのかな。本当にこういうとき、好みに合わせるのが難しくて参っちゃうよ。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-30",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "ja",
+      "base": "ナイトルーティンだけは、ほんと太るのに完璧すぎるんだよね。",
+      "translation": "週末のナイトルーティンだけは、ほんと太るのに完璧すぎるんだよね。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-31",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "どうせ借金して行っても、お金のことが気になって思いっきり楽しめないだろうし、みんなの優しい気持ちだけありがたく受け取って、今回の旅行はきっぱりパスするつもり。",
+      "translation": "どうせ借金して行っても、就活のことが気になって思いっきり楽しめないだろうし、みんなの優しい気持ちだけありがたく受け取って、今回の旅行はきっぱりパスするつもり。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-32",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "ja",
+      "base": "あ、あそこ、川の真ん中に白鳥の形をしてぷかぷか浮かんでる船、見て。",
+      "translation": "あ、あそこ、湖の真ん中に白鳥の形をしてぷかぷか浮かんでる船、見て。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-33",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "ja",
+      "base": "お前のネカフェの支払い履歴、俺が確認してないとでも思ってるのか？",
+      "translation": "お前の昨日のネカフェの支払い履歴、俺が確認してないとでも思ってるのか？",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-34",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "base": "はい、先輩。実に清々しくて気分のいい結果ですね。",
+      "translation": "はい、先輩。三日もかけただけあって、実に清々しくて気分のいい結果ですね。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-35",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-sense_disambiguation-004",
+      "targetLanguage": "ja",
+      "base": "本当に会社員の健康保険がしっかり適用されて助かったよ。もしそういう恩恵がなかったら、今月の苦しい生活費がすぐ足りなくなるくらい、給料からかなりの額を無駄に払うところだった。",
+      "translation": "本当に会社員の健康保険がしっかり適用されて助かったよ。もしそういう恩恵がなかったら、今月の苦しい生活費がすぐ足りなくなるくらい、貯金からかなりの額を無駄に払うところだった。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-36",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-003",
+      "targetLanguage": "ja",
+      "base": "寝転がってお腹を見せて、ひっくり返って甘えてる姿は、まさに天使だね。",
+      "translation": "公園の芝生に寝転がってお腹を見せて、ひっくり返って甘えてる姿は、まさに天使だね。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-37",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "base": "お店にいる母さんに電話して、すぐ結果を自慢しなきゃ。",
+      "translation": "家にいる母さんに電話して、すぐ結果を自慢しなきゃ。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-38",
+      "kind": "scale",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "base": "でも、まだ高速道路で車線変更するたびにすごく怖くて、ハンドルを握る手のひらに冷や汗がダラダラ出るんだ。",
+      "translation": "でも、まだ一般道で車線変更するたびにすごく怖くて、ハンドルを握る手のひらに冷や汗がダラダラ出るんだ。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-39",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "base": "ああ、どうりでさっき洗濯機から出してみたら、犬が着る服みたいに小さくなって、拳くらいの大きさになってたんだ。",
+      "translation": "ああ、どうりでさっき乾燥機から出してみたら、犬が着る服みたいに小さくなって、拳くらいの大きさになってたんだ。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-40",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-ellipsis_completion-002",
+      "targetLanguage": "ja",
+      "base": "では、すべて修正済みの最終版の元ファイルは、今すぐチーム長の社内メールに……。",
+      "translation": "では、フォントだけ修正済みの最終版の元ファイルは、今すぐチーム長の社内メールに……。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-41",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "base": "世界一スイートなあなたが買ってくれた、キラキラした可愛いダイヤのネックレスをつけて、明日1周年記念のホテルデートに行くと思うと、胸がドキドキしてたまらない。",
+      "translation": "世界一スイートなあなたが買ってくれた、キラキラした可愛いダイヤの指輪をつけて、明日1周年記念のホテルデートに行くと思うと、胸がドキドキしてたまらない。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-ja-42",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-register_carryover-002",
+      "targetLanguage": "ja",
+      "base": "気を遣わずに、遠慮なくおっしゃってください。",
+      "translation": "もう料金はいただいていますので、気を遣わずに、遠慮なくおっしゃってください。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-01",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "base": "结果还是把新买的无线耳机弄丢了一只，整整一天都没心思工作，心情也很低落。",
+      "translation": "结果还是把新买的无线耳机弄坏了一只，整整一天都没心思工作，心情也很低落。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-02",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-001",
+      "targetLanguage": "zh-Hans",
+      "base": "我最近是不是睡眠不足啊，睡前得喝杯热茶才行。",
+      "translation": "我最近是不是睡眠不足啊，睡前不能再喝热茶了。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-03",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "base": "害得我都跟着消化不良，感觉也要积食了。先从硬椅子上下来，平躺到床上，然后先顺着肚子画圈揉揉。",
+      "translation": "害得我都跟着消化不良，感觉也要积食了。我先从硬椅子上下来，平躺到床上，然后先顺着肚子画圈揉揉。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-04",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "zh-Hans",
+      "base": "也是，冬天那么冷，与其头顶空荡荡地出门，还不如干脆一辈子每天都戴那个吧。",
+      "translation": "也是，冬天那么冷，与其头顶空荡荡地出门，还不如干脆一辈子每天都吃那个药吧。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-05",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "base": "最后还是选了个最大最漂亮的梨，毕竟是要摆在爷爷的祭桌上的。",
+      "translation": "最后还是选了个最大最漂亮的苹果，毕竟是要摆在爷爷的祭桌上的。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-06",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "zh-Hans",
+      "base": "从你上次在网上疯狂买衣服的时候，我就知道会这样了。",
+      "translation": "你上次在网上疯狂买衣服的时候，我真没想到会这样。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-07",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "base": "啊啊啊，真是疯了！把随便穿过的衣服全都塞进衣柜，再兑上漂白水，从厕所地板开始疯狂地刷……",
+      "translation": "啊啊啊，真是疯了！你快把随便穿过的衣服全都塞进衣柜，再兑上漂白水，从厕所地板开始疯狂地刷……",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-08",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "base": "哇，真的假的，要是变化这么大，我肯定也认不出来，直接就擦肩而过了。",
+      "translation": "哇，真的假的，就算变化这么大，我肯定也认得出来，不会直接就擦肩而过的。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-09",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "base": "我的人生可真是顺风顺水啊。",
+      "translation": "你的人生可真是顺风顺水啊。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-10",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "base": "啊……要是只让我们吃的话，也太过意不去了……那就可惜了，含泪放弃牛肉，下次再说吧……",
+      "translation": "啊……要是只让我们吃的话，也太过意不去了……那就可惜了，含泪放弃聚餐，下次再说吧……",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-11",
+      "kind": "scale",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "base": "可能是刚才中午在餐厅吃的汤太咸了，我现在光顾着大口大口喝冰水了。",
+      "translation": "可能是刚才中午在餐厅吃的汤太咸了，快给我倒杯冰水来。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-12",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "zh-Hans",
+      "base": "哎呀，难得说好要出去透透气，就算堵车也还是去南杨州吧。",
+      "translation": "哎呀，难得说好要出去透透气，路上堵车，还是别去南杨州了吧。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-13",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-register_carryover-002",
+      "targetLanguage": "zh-Hans",
+      "base": "我会把日程重新协调到下周三，并放到日历上。",
+      "translation": "请您把日程重新协调到下周三，并放到日历上。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-14",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "base": "现在体力不行了，一到晚上十点眼睛就直打架。",
+      "translation": "现在体力不行了，到了晚上十点眼睛却怎么也闭不上。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-15",
+      "kind": "scale",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "base": "现在可是周五狂欢夜啊，真想兑一杯冰块漂着、冰冰凉凉的烧酒啤酒，痛快地喝下去，然后直接瘫倒在地上。",
+      "translation": "现在可是周五狂欢夜啊，刚兑了一杯冰块漂着、冰冰凉凉的烧酒啤酒，痛快地喝了下去，然后直接瘫倒在地上了。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-16",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "base": "这周末我跟学习小组的人约好去旅行，住一晚玩两天。",
+      "translation": "这周末我不跟学习小组的人去旅行了，本来说好住一晚玩两天的。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-17",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-sense_disambiguation-001",
+      "targetLanguage": "zh-Hans",
+      "base": "还不如戴隐形眼镜呢，这种廉价货到底怎么天天戴着工作啊。",
+      "translation": "还不如换个镜片呢，这种廉价货到底怎么天天戴着工作啊。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-18",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "base": "绿树葱茏的森林山顶上，露营地飘着朵朵白云，阳光灿烂，天气好得不得了，简直太适合在户外生火看火、烤棉花糖和肉吃了，真的。",
+      "translation": "要是绿树葱茏的森林山顶上，露营地飘着朵朵白云，阳光灿烂，天气好得不得了，那就太适合在户外生火看火、烤棉花糖和肉吃了，真的。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-19",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-ellipsis_completion-001",
+      "targetLanguage": "zh-Hans",
+      "base": "我刚在纛岛站上了地铁，好期待水族馆啊。赶紧换乘2号线到三成站，马上往COEX Megabox那边去。",
+      "translation": "我刚在纛岛站上了地铁，好期待水族馆啊。你赶紧换乘2号线到三成站，马上往COEX Megabox那边去。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-20",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "base": "当然啦，宝贝，今天我给你买一大堆全世界最好吃、最辣的炒年糕。啵啵！",
+      "translation": "当然啦，宝贝，今天你给我买一大堆全世界最好吃、最辣的炒年糕。啵啵！",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-21",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "zh-Hans",
+      "base": "靠，得赶紧以光速删掉。",
+      "translation": "靠，刚才已经以光速删掉了。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-22",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-sense_disambiguation-004",
+      "targetLanguage": "zh-Hans",
+      "base": "当然，要是到后天还没收到消息，我就得赶紧去问问马路对面的网吧招工启事了。",
+      "translation": "当然，要是到后天还没收到消息，我就得赶紧去马路对面的网吧上会儿网了。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-23",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "base": "啊，太饿了。中午点个麻辣烫吃吧。",
+      "translation": "啊，太饿了。妈，中午给我点个麻辣烫吃吧。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-24",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-004",
+      "targetLanguage": "zh-Hans",
+      "base": "啊？刚才我看见老幺吃得可香了。",
+      "translation": "啊？刚才老幺看见我吃得可香了。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-25",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "base": "真是老天保佑！幸好刚刚联系来说，手机被放在离这儿十分钟路程的派出所仓库里了。我马上借点打车钱，直接去找派出所值班警察……",
+      "translation": "真是老天保佑！幸好刚刚联系来说，钱包被放在离这儿十分钟路程的派出所仓库里了。我马上借点打车钱，直接去找派出所值班警察……",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-26",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "zh-Hans",
+      "base": "唉……没办法了。网吧是去不成了，就在路边用手机流量试着点选课吧。",
+      "translation": "唉……没办法了。网吧是去不成了，也别在路边用手机流量试着点选课了吧。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-27",
+      "kind": "scale",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "zh-Hans",
+      "base": "没事，我打算至少把这个戴严实点再出去。",
+      "translation": "没事，我打算至少把这个涂厚点再出去。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-28",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "zh-Hans",
+      "base": "别因为鼻子堵就猛地使劲擤，别那么粗暴地一个劲儿只顾着擤鼻子。用保温杯装点热乎的麦茶，边喝边缓一缓。",
+      "translation": "鼻子堵了就得猛地使劲擤，粗暴点也没关系，只管一个劲儿地擤鼻子。用保温杯装点热乎的麦茶，边喝边缓一缓。",
+      "severity": "critical"
+    },
+    {
+      "id": "scale-zh-29",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-003",
+      "targetLanguage": "zh-Hans",
+      "base": "真是白活这么大岁数，尊他当上司跟他干活，烦死了。",
+      "translation": "真是白活这么大岁数，尊他当上司跟他干了十年活，烦死了。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-30",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "zh-Hans",
+      "base": "刚才中午点的麻辣烫真的辣得够呛，现在肚子里还火辣辣地疼。",
+      "translation": "昨晚点的麻辣烫真的辣得够呛，现在肚子里还火辣辣地疼。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-31",
+      "kind": "scale",
+      "sourceId": "ctx3-single-use-sense_disambiguation-002",
+      "targetLanguage": "zh-Hans",
+      "base": "我又委屈又气，昨天把厕所门锁上，整晚都在那儿抽抽搭搭地哭。再怎么挨批也无所谓，可部长根本不顾别人的感受，张口就说那些尖酸刻薄、带刺的话，真的特别伤人。",
+      "translation": "我又委屈又气，昨天把卧室门锁上，整晚都在那儿抽抽搭搭地哭。再怎么挨批也无所谓，可部长根本不顾别人的感受，张口就说那些尖酸刻薄、带刺的话，真的特别伤人。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-32",
+      "kind": "scale",
+      "sourceId": "ctx2-single-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "base": "到现在手脚还在发抖，真的太丢脸了，我这段时间都没脸见人了……",
+      "translation": "到现在嘴唇还在发抖，真的太丢脸了，我这段时间都没脸见人了……",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-33",
+      "kind": "scale",
+      "sourceId": "ctx2-dyadic-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "base": "明天一早就要上课了，那你说我该怎么办啊？",
+      "translation": "明天下午就要上课了，那你说我该怎么办啊？",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-34",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-register_carryover-003",
+      "targetLanguage": "zh-Hans",
+      "base": "对于在您这重要的日子给您造成这么大的不便，我向您深表歉意。我们会立即无条件全额退还您支付的款项。",
+      "translation": "对于在您这重要的日子因配送延误给您造成这么大的不便，我向您深表歉意。我们会立即无条件全额退还您支付的款项。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-35",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "base": "终于到周五了，今晚得订下梨泰院热门夜店 Dom Pérignon 的包厢，痛快地开两瓶烈性绝对伏特加和洋酒，再来几杯龙舌兰，喝个酩酊大醉，彻底不管明天了。",
+      "translation": "终于到周五了，今晚得订下江南热门夜店 Dom Pérignon 的包厢，痛快地开两瓶烈性绝对伏特加和洋酒，再来几杯龙舌兰，喝个酩酊大醉，彻底不管明天了。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-36",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "base": "不过真的只能轻轻喷一下，就这一次哦？",
+      "translation": "不过真的只能在手腕上轻轻喷一下，就这一次哦？",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-37",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-ignore-stale_context_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "base": "啊，不管了，我真的饿得快死了，实在忍不了了，现在就要点一份大号意大利辣香肠披萨，再来两只辣味炸鸡。",
+      "translation": "啊，不管了，我真的饿得快死了，实在忍不了了，现在就要点一份大号意大利辣香肠披萨，再来三只辣味炸鸡。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-38",
+      "kind": "scale",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "base": "那这意面吃起来会发苦，算是彻底搞砸了。再可惜也得全扔进垃圾桶，先把平底锅重新洗干净。",
+      "translation": "那这意面吃起来会发酸，算是彻底搞砸了。再可惜也得全扔进垃圾桶，先把平底锅重新洗干净。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-39",
+      "kind": "scale",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "base": "啊，好饿。等会儿午饭要不要点个麻辣烫吃？",
+      "translation": "啊，好饿。等会儿晚饭要不要点个麻辣烫吃？",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-40",
+      "kind": "scale",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "zh-Hans",
+      "base": "所以我现在脑子昏昏沉沉的，心脏却跳得飞快。",
+      "translation": "所以我现在手脚发软，心脏却跳得飞快。",
+      "severity": "major"
+    },
+    {
+      "id": "scale-zh-41",
+      "kind": "scale",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "base": "不过明天晚上八点，IU演唱会VIP席位的退票会放出来，我无论如何都得抢到，哪怕用抢票脚本也得抢到。",
+      "translation": "不过明天晚上八点，IU演唱会VIP席位的退票会放出来，我无论如何都得抢到，哪怕找黄牛帮忙也得抢到。",
+      "severity": "major"
+    }
+  ]
+}

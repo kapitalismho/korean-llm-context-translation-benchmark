@@ -1,6 +1,5 @@
 import { readFileSync } from 'node:fs';
 
-import type { BenchmarkTestCase } from './llm-client.js';
 import {
   CONTEXT_EXPECTATIONS,
   CONTEXT_TURN_COUNTS,
@@ -65,10 +64,6 @@ function assertUniqueContextSampleIds(samples: readonly ContextRuntimeSample[]):
 
     seen.add(sample.sampleId);
   }
-}
-
-export function isContextRuntimeSample(value: BenchmarkTestCase): value is ContextRuntimeSample {
-  return 'sampleId' in value && 'contextTurnCount' in value && 'contextTurns' in value;
 }
 
 export function assertContextRuntimeSample(value: unknown): asserts value is ContextRuntimeSample {
