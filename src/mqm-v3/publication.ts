@@ -4,7 +4,7 @@ import * as path from 'node:path';
 import type { ContextRuntimeSample } from '../context-benchmark-types.js';
 import { loadContextRuntimeDataset } from '../context-dataset.js';
 import { characterErrorRate } from './cer.js';
-import { checkProblems, loadAnswerKey, type Problem, type TargetLanguageCode } from './contract.js';
+import { checkProblems, loadAnswerKey, type AnswerKey, type Problem, type TargetLanguageCode } from './contract.js';
 import { loadProbes, pointsAtPlantedError, probeTranslation, type Probe } from './probes.js';
 import { compareSystems, scoreProblems, testPlanned, type CellScore, type Observation, type PlannedComparison, type SystemComparison } from './score.js';
 
@@ -34,14 +34,15 @@ export interface Study {
   otherComparisons: Array<[string, string]>;
 }
 
-interface TranslationRow { system: string; draw: number; message: string; language: TargetLanguageCode; translation: string }
+export interface TranslationRow { system: string; draw: number; message: string; language: TargetLanguageCode; translation: string }
 /** What a speech system understood of the message. */
 interface RecognitionRow { system: string; draw: number; message: string; language: TargetLanguageCode; heard: string }
-interface JudgmentRow { message: string; language: TargetLanguageCode; translation: string; problems: Problem[] }
+export interface JudgmentRow { message: string; language: TargetLanguageCode; translation: string; problems: Problem[] }
 
 export interface Publication {
   study: Study;
   samples: ReadonlyMap<string, ContextRuntimeSample>;
+  answerKey: AnswerKey;
   probes: Probe[];
   translations: TranslationRow[];
   /** By message, language and translation text: the same text is judged once. */
@@ -102,8 +103,22 @@ const drawKeyOf = (row: { system: string; draw: number; message: string; languag
 const mean = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
 const share = (values: readonly boolean[]) => mean(values.map(Number));
 
-function readJsonl<T>(filePath: string): T[] {
+export function readJsonl<T>(filePath: string): T[] {
   return fs.readFileSync(filePath, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line) as T);
+}
+
+/** By message, language and translation text. */
+export function scoreJudgments(rows: readonly JudgmentRow[], { samples, answerKey }: Pick<Publication, 'samples' | 'answerKey'>): Map<string, CellScore> {
+  const scores = new Map<string, CellScore>();
+  for (const { message, language, translation, problems } of rows) {
+    const sample = samples.get(message);
+    if (!sample) throw new Error(`Judgment of an unknown message: ${message}`);
+    const key = keyOf(message, language, translation);
+    if (scores.has(key)) throw new Error(`Translation judged twice: ${key}`);
+    const pointIds = (answerKey.get(message)?.points ?? []).map((point) => point.id);
+    scores.set(key, scoreProblems(checkProblems(problems, { source: sample.currentSource.sourceText, pointIds, translation })));
+  }
+  return scores;
 }
 
 export function loadPublication(dir: string): Publication {
@@ -112,21 +127,13 @@ export function loadPublication(dir: string): Publication {
   const sampleList = loadContextRuntimeDataset(path.join(inputs, 'runtime.json'));
   const samples = new Map(sampleList.map((sample) => [sample.sampleId, sample]));
   const answerKey = loadAnswerKey(path.join(inputs, 'answer-key.json'), sampleList);
-  const scores = new Map<string, CellScore>();
-  for (const { message, language, translation, problems } of readJsonl<JudgmentRow>(path.join(dir, 'evidence/judgments.jsonl'))) {
-    const sample = samples.get(message);
-    if (!sample) throw new Error(`Judgment of an unknown message: ${message}`);
-    const key = keyOf(message, language, translation);
-    if (scores.has(key)) throw new Error(`Translation judged twice: ${key}`);
-    const pointIds = (answerKey.get(message)?.points ?? []).map((point) => point.id);
-    scores.set(key, scoreProblems(checkProblems(problems, { source: sample.currentSource.sourceText, pointIds, translation })));
-  }
   return {
     study,
     samples,
+    answerKey,
     probes: loadProbes(path.join(inputs, 'probes.json'), samples),
     translations: readJsonl<TranslationRow>(path.join(dir, 'evidence/translations.jsonl')),
-    scores,
+    scores: scoreJudgments(readJsonl<JudgmentRow>(path.join(dir, 'evidence/judgments.jsonl')), { samples, answerKey }),
     recognitionErrors: new Map(readJsonl<RecognitionRow>(path.join(dir, 'evidence/recognition.jsonl')).map((row) => [
       drawKeyOf(row),
       characterErrorRate((samples.get(row.message) as ContextRuntimeSample).currentSource.sourceText, row.heard),
@@ -175,9 +182,19 @@ function checkJudge({ probes, samples, scores }: Publication): JudgeChecks {
   };
 }
 
-interface ScoredDraw { row: TranslationRow; score: CellScore }
+export interface ScoredDraw { row: TranslationRow; score: CellScore }
 
-function observe(draws: readonly ScoredDraw[]): Observation[] {
+/** Every translation with its score; an empty one counts as critical. */
+export function scoreDraws(translations: readonly TranslationRow[], scores: ReadonlyMap<string, CellScore>): ScoredDraw[] {
+  return translations.map((row) => {
+    const score = row.translation.trim() ? scores.get(keyOf(row.message, row.language, row.translation)) : EMPTY_TRANSLATION;
+    if (!score) throw new Error(`Translation was not judged: ${row.system} ${row.message} ${row.language}`);
+    return { row, score };
+  });
+}
+
+/** One value per system, message and language: the mean over its draws. */
+export function observe(draws: readonly ScoredDraw[]): Observation[] {
   const groups = new Map<string, ScoredDraw[]>();
   for (const draw of draws) {
     const key = `${draw.row.system}\n${itemOf(draw)}`;
@@ -204,11 +221,7 @@ function sharedItems(observations: readonly Observation[], ids: readonly string[
 
 export function computeResults(publication: Publication): Results {
   const { study, translations, scores, recognitionErrors } = publication;
-  const all = translations.map((row): ScoredDraw => {
-    const score = row.translation.trim() ? scores.get(keyOf(row.message, row.language, row.translation)) : EMPTY_TRANSLATION;
-    if (!score) throw new Error(`Translation was not judged: ${row.system} ${row.message} ${row.language}`);
-    return { row, score };
-  });
+  const all = scoreDraws(translations, scores);
   const listens = new Set(study.systems.filter((system) => system.kind === 'speech').map((system) => system.id));
   const heardWell = ({ row }: ScoredDraw) => {
     const error = recognitionErrors.get(drawKeyOf(row));

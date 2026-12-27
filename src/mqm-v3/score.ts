@@ -44,6 +44,22 @@ export interface PlannedComparison {
   different: boolean;
 }
 
+/** A weighted sum of system means, such as A - B or (A - B) - (C - D). Negative when the first is better. */
+export interface Contrast {
+  name: string;
+  weights: Record<string, number>;
+}
+
+export interface ContrastResult {
+  name: string;
+  difference: number;
+  ciLow: number;
+  ciHigh: number;
+  /** Two-sided, adjusted for the number of contrasts tested together (Holm). */
+  adjustedP: number;
+  different: boolean;
+}
+
 /** Two-sided p value of a standard normal z (Abramowitz and Stegun 26.2.17, error below 1.5e-7). */
 function twoSidedP(z: number): number {
   const x = Math.abs(z);
@@ -72,6 +88,51 @@ function quantile(sorted: Float64Array, share: number): number {
   return sorted[low] + (sorted[Math.ceil(position)] - sorted[low]) * (position - low);
 }
 
+/** Fixed seed: the same scores must always give the same results. */
+function randomIndexes(length: number): () => number {
+  let state = 0x6d716d33;
+  return () => {
+    state = (state + 0x6d2b79f5) | 0;
+    let value = Math.imul(state ^ (state >>> 15), 1 | state);
+    value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
+    return Math.floor((((value ^ (value >>> 14)) >>> 0) / 4294967296) * length);
+  };
+}
+
+/** Tests contrasts fixed in advance, with the resampling of compareSystems. Every system must have every item. */
+export function testContrasts(observations: readonly Observation[], contrasts: readonly Contrast[], iterations = 2000): ContrastResult[] {
+  const sourceIds = [...new Set(observations.map((row) => row.sourceId))];
+  const items = new Set(observations.map((row) => row.item)).size;
+  const tested = contrasts.map(({ name, weights }) => {
+    const perSource = new Map(sourceIds.map((id) => [id, 0]));
+    const counts = new Map(Object.keys(weights).map((id) => [id, 0]));
+    for (const { participantId, sourceId, penalty } of observations) {
+      const count = counts.get(participantId);
+      if (count === undefined) continue;
+      counts.set(participantId, count + 1);
+      perSource.set(sourceId, (perSource.get(sourceId) as number) + weights[participantId] * penalty);
+    }
+    const incomplete = [...counts].find(([, count]) => count !== items);
+    if (incomplete) throw new Error(`${incomplete[0]} has ${incomplete[1]} of ${items} items`);
+    const sums = Float64Array.from(sourceIds, (id) => perSource.get(id) as number);
+    const nextIndex = randomIndexes(sourceIds.length);
+    const samples = Float64Array.from({ length: iterations }, () => {
+      let total = 0;
+      for (let draw = 0; draw < sums.length; draw += 1) total += sums[nextIndex()];
+      return total / items;
+    }).sort();
+    const average = samples.reduce((total, value) => total + value, 0) / iterations;
+    const deviation = Math.sqrt(samples.reduce((total, value) => total + (value - average) ** 2, 0) / iterations);
+    const difference = sums.reduce((total, value) => total + value, 0) / items;
+    return { name, difference, ciLow: quantile(samples, 0.025), ciHigh: quantile(samples, 0.975), p: twoSidedP(difference / deviation) };
+  }).sort((a, b) => a.p - b.p);
+  let adjustedP = 0;
+  return tested.map(({ p, ...result }, index) => {
+    adjustedP = Math.max(adjustedP, Math.min(1, p * (tested.length - index)));
+    return { ...result, adjustedP, different: adjustedP < 0.05 };
+  });
+}
+
 /**
  * The mean of every system over its own items; pass only shared items to compare like with like. Bootstrap over source
  * messages, because one message contributes three correlated languages.
@@ -96,14 +157,7 @@ export function compareSystems(
   const items = counts.map((perSource) => perSource.reduce((total, value) => total + value, 0));
   if (items.includes(0)) throw new Error('A compared system has no scored message');
 
-  // Fixed seed: the same scores must always give the same tiers.
-  let state = 0x6d716d33;
-  const nextIndex = () => {
-    state = (state + 0x6d2b79f5) | 0;
-    let value = Math.imul(state ^ (state >>> 15), 1 | state);
-    value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
-    return Math.floor((((value ^ (value >>> 14)) >>> 0) / 4294967296) * sourceIds.length);
-  };
+  const nextIndex = randomIndexes(sourceIds.length);
   const samples = participantIds.map(() => new Float64Array(iterations));
   for (let iteration = 0; iteration < iterations; iteration += 1) {
     const count = new Float64Array(participantIds.length);

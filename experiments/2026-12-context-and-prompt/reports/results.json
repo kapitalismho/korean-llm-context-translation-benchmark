@@ -1,0 +1,737 @@
+{
+  "systems": [
+    {
+      "id": "app-short/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6157407407407403,
+      "ciLow": 0.4454475308641973,
+      "ciHigh": 0.8287808641975305,
+      "languageMeans": {
+        "en": 0.6296296296296293,
+        "ja": 0.5910493827160492,
+        "zh-Hans": 0.626543209876543
+      },
+      "expectationMeans": {
+        "use": 0.5648148148148149,
+        "ignore": 0.7175925925925924
+      },
+      "criticalShare": 0.00977366255144033,
+      "cleanShare": 0.8173868312757202
+    },
+    {
+      "id": "app-turns-only/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6548353909465017,
+      "ciLow": 0.4907021604938271,
+      "ciHigh": 0.8493184156378599,
+      "languageMeans": {
+        "en": 0.6111111111111114,
+        "ja": 0.9691358024691359,
+        "zh-Hans": 0.38425925925925947
+      },
+      "expectationMeans": {
+        "use": 0.5995370370370369,
+        "ignore": 0.7654320987654321
+      },
+      "criticalShare": 0.00823045267489712,
+      "cleanShare": 0.7803497942386831
+    },
+    {
+      "id": "full-turns/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6646090534979424,
+      "ciLow": 0.49279835390946497,
+      "ciHigh": 0.8822145061728396,
+      "languageMeans": {
+        "en": 0.625,
+        "ja": 0.9212962962962966,
+        "zh-Hans": 0.4475308641975307
+      },
+      "expectationMeans": {
+        "use": 0.6682098765432097,
+        "ignore": 0.6574074074074076
+      },
+      "criticalShare": 0.00874485596707819,
+      "cleanShare": 0.7844650205761317
+    },
+    {
+      "id": "short-turns/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6826131687242798,
+      "ciLow": 0.5087191358024687,
+      "ciHigh": 0.8729938271604936,
+      "languageMeans": {
+        "en": 0.7407407407407409,
+        "ja": 0.8904320987654321,
+        "zh-Hans": 0.41666666666666674
+      },
+      "expectationMeans": {
+        "use": 0.6134259259259258,
+        "ignore": 0.8209876543209877
+      },
+      "criticalShare": 0.00720164609053498,
+      "cleanShare": 0.7448559670781894
+    },
+    {
+      "id": "app-full/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6872427983539093,
+      "ciLow": 0.4861111111111112,
+      "ciHigh": 0.9233796296296295,
+      "languageMeans": {
+        "en": 0.6527777777777778,
+        "ja": 0.9367283950617283,
+        "zh-Hans": 0.47222222222222193
+      },
+      "expectationMeans": {
+        "use": 0.6257716049382718,
+        "ignore": 0.8101851851851852
+      },
+      "criticalShare": 0.010802469135802469,
+      "cleanShare": 0.7854938271604939
+    },
+    {
+      "id": "app-short/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6877572016460908,
+      "ciLow": 0.5102752057613168,
+      "ciHigh": 0.885815329218107,
+      "languageMeans": {
+        "en": 0.6373456790123455,
+        "ja": 0.9675925925925926,
+        "zh-Hans": 0.45833333333333326
+      },
+      "expectationMeans": {
+        "use": 0.570987654320988,
+        "ignore": 0.9212962962962968
+      },
+      "criticalShare": 0.00720164609053498,
+      "cleanShare": 0.7294238683127572
+    },
+    {
+      "id": "short-turns/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.7350823045267487,
+      "ciLow": 0.526710390946502,
+      "ciHigh": 1.0097736625514406,
+      "languageMeans": {
+        "en": 0.7592592592592591,
+        "ja": 0.7407407407407406,
+        "zh-Hans": 0.705246913580247
+      },
+      "expectationMeans": {
+        "use": 0.7152777777777778,
+        "ignore": 0.7746913580246914
+      },
+      "criticalShare": 0.01131687242798354,
+      "cleanShare": 0.8024691358024691
+    },
+    {
+      "id": "app-full/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.7366255144032924,
+      "ciLow": 0.4963220164609053,
+      "ciHigh": 1.0411651234567902,
+      "languageMeans": {
+        "en": 0.7114197530864198,
+        "ja": 0.7052469135802475,
+        "zh-Hans": 0.7932098765432097
+      },
+      "expectationMeans": {
+        "use": 0.5987654320987652,
+        "ignore": 1.0123456790123457
+      },
+      "criticalShare": 0.01286008230452675,
+      "cleanShare": 0.8240740740740741
+    },
+    {
+      "id": "app-turns-only/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.787551440329218,
+      "ciLow": 0.5570859053497941,
+      "ciHigh": 1.0884902263374485,
+      "languageMeans": {
+        "en": 0.8626543209876542,
+        "ja": 0.7685185185185188,
+        "zh-Hans": 0.7314814814814817
+      },
+      "expectationMeans": {
+        "use": 0.6790123456790121,
+        "ignore": 1.0046296296296298
+      },
+      "criticalShare": 0.011831275720164609,
+      "cleanShare": 0.8112139917695473
+    },
+    {
+      "id": "full-turns/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.7890946502057613,
+      "ciLow": 0.5411136831275721,
+      "ciHigh": 1.0993312757201645,
+      "languageMeans": {
+        "en": 0.7438271604938272,
+        "ja": 0.8271604938271607,
+        "zh-Hans": 0.7962962962962962
+      },
+      "expectationMeans": {
+        "use": 0.7060185185185185,
+        "ignore": 0.9552469135802469
+      },
+      "criticalShare": 0.01440329218106996,
+      "cleanShare": 0.8204732510288066
+    },
+    {
+      "id": "app-short/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.2479423868312765,
+      "ciLow": 0.8996913580246917,
+      "ciHigh": 1.6610082304526745,
+      "languageMeans": {
+        "en": 1.2222222222222223,
+        "ja": 1.634259259259259,
+        "zh-Hans": 0.8873456790123457
+      },
+      "expectationMeans": {
+        "use": 1.2353395061728394,
+        "ignore": 1.2731481481481486
+      },
+      "criticalShare": 0.01903292181069959,
+      "cleanShare": 0.7098765432098766
+    },
+    {
+      "id": "short-none/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.2885802469135803,
+      "ciLow": 0.8810828189300411,
+      "ciHigh": 1.737139917695473,
+      "languageMeans": {
+        "en": 1.632716049382716,
+        "ja": 1.0308641975308641,
+        "zh-Hans": 1.2021604938271608
+      },
+      "expectationMeans": {
+        "use": 1.6535493827160506,
+        "ignore": 0.5586419753086421
+      },
+      "criticalShare": 0.027777777777777776,
+      "cleanShare": 0.7335390946502057
+    },
+    {
+      "id": "short-turns/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.3461934156378605,
+      "ciLow": 0.9623456790123456,
+      "ciHigh": 1.7901234567901239,
+      "languageMeans": {
+        "en": 1.2993827160493825,
+        "ja": 1.8317901234567908,
+        "zh-Hans": 0.9074074074074076
+      },
+      "expectationMeans": {
+        "use": 1.4212962962962963,
+        "ignore": 1.1959876543209875
+      },
+      "criticalShare": 0.023662551440329218,
+      "cleanShare": 0.7103909465020576
+    },
+    {
+      "id": "short-none/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.5298353909465023,
+      "ciLow": 1.1768904320987659,
+      "ciHigh": 1.9481610082304512,
+      "languageMeans": {
+        "en": 2.3888888888888897,
+        "ja": 1.2299382716049378,
+        "zh-Hans": 0.9706790123456792
+      },
+      "expectationMeans": {
+        "use": 1.8649691358024696,
+        "ignore": 0.8595679012345679
+      },
+      "criticalShare": 0.029835390946502057,
+      "cleanShare": 0.6373456790123457
+    },
+    {
+      "id": "full-none/deepseek-v4.1-flash-1017-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.53858024691358,
+      "ciLow": 1.142991255144033,
+      "ciHigh": 1.9789223251028822,
+      "languageMeans": {
+        "en": 2.200617283950617,
+        "ja": 1.098765432098766,
+        "zh-Hans": 1.3163580246913582
+      },
+      "expectationMeans": {
+        "use": 1.9814814814814825,
+        "ignore": 0.6527777777777777
+      },
+      "criticalShare": 0.033950617283950615,
+      "cleanShare": 0.6867283950617284
+    },
+    {
+      "id": "full-none/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.6219135802469136,
+      "ciLow": 1.1512088477366256,
+      "ciHigh": 2.1548482510288065,
+      "languageMeans": {
+        "en": 2.237654320987654,
+        "ja": 1.1805555555555556,
+        "zh-Hans": 1.4475308641975313
+      },
+      "expectationMeans": {
+        "use": 2.0601851851851865,
+        "ignore": 0.7453703703703705
+      },
+      "criticalShare": 0.03806584362139918,
+      "cleanShare": 0.7309670781893004
+    },
+    {
+      "id": "app-full/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.6697530864197534,
+      "ciLow": 1.2543852880658437,
+      "ciHigh": 2.144560185185185,
+      "languageMeans": {
+        "en": 1.6157407407407414,
+        "ja": 2.114197530864197,
+        "zh-Hans": 1.2793209876543206
+      },
+      "expectationMeans": {
+        "use": 1.65354938271605,
+        "ignore": 1.7021604938271604
+      },
+      "criticalShare": 0.029835390946502057,
+      "cleanShare": 0.6831275720164609
+    },
+    {
+      "id": "app-short/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.9933127572016451,
+      "ciLow": 1.6208204732510287,
+      "ciHigh": 2.4300540123456784,
+      "languageMeans": {
+        "en": 1.8163580246913582,
+        "ja": 1.9861111111111114,
+        "zh-Hans": 2.177469135802468
+      },
+      "expectationMeans": {
+        "use": 2.1010802469135803,
+        "ignore": 1.7777777777777783
+      },
+      "criticalShare": 0.025205761316872428,
+      "cleanShare": 0.5318930041152263
+    },
+    {
+      "id": "full-turns/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.1090534979423854,
+      "ciLow": 1.650167181069959,
+      "ciHigh": 2.600321502057612,
+      "languageMeans": {
+        "en": 2.9768518518518516,
+        "ja": 2.0154320987654324,
+        "zh-Hans": 1.3348765432098764
+      },
+      "expectationMeans": {
+        "use": 1.9891975308641974,
+        "ignore": 2.348765432098765
+      },
+      "criticalShare": 0.047839506172839504,
+      "cleanShare": 0.6929012345679012
+    },
+    {
+      "id": "app-turns-only/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.1090534979423854,
+      "ciLow": 1.650167181069959,
+      "ciHigh": 2.600321502057612,
+      "languageMeans": {
+        "en": 2.9768518518518516,
+        "ja": 2.0154320987654324,
+        "zh-Hans": 1.3348765432098764
+      },
+      "expectationMeans": {
+        "use": 1.9891975308641974,
+        "ignore": 2.348765432098765
+      },
+      "criticalShare": 0.047839506172839504,
+      "cleanShare": 0.6929012345679012
+    },
+    {
+      "id": "short-turns/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.1275720164609053,
+      "ciLow": 1.7458719135802458,
+      "ciHigh": 2.5597736625514407,
+      "languageMeans": {
+        "en": 1.885802469135803,
+        "ja": 2.137345679012345,
+        "zh-Hans": 2.359567901234568
+      },
+      "expectationMeans": {
+        "use": 2.2692901234567917,
+        "ignore": 1.8441358024691366
+      },
+      "criticalShare": 0.026748971193415638,
+      "cleanShare": 0.5185185185185185
+    },
+    {
+      "id": "app-turns-only/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.257201646090535,
+      "ciLow": 1.8543595679012344,
+      "ciHigh": 2.7063400205761323,
+      "languageMeans": {
+        "en": 2.078703703703703,
+        "ja": 2.2947530864197523,
+        "zh-Hans": 2.398148148148146
+      },
+      "expectationMeans": {
+        "use": 2.3595679012345694,
+        "ignore": 2.0524691358024687
+      },
+      "criticalShare": 0.030349794238683128,
+      "cleanShare": 0.5241769547325102
+    },
+    {
+      "id": "app-full/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.2767489711934172,
+      "ciLow": 1.8343106995884768,
+      "ciHigh": 2.794753086419752,
+      "languageMeans": {
+        "en": 1.8163580246913578,
+        "ja": 2.467592592592593,
+        "zh-Hans": 2.5462962962962967
+      },
+      "expectationMeans": {
+        "use": 2.3549382716049396,
+        "ignore": 2.1203703703703702
+      },
+      "criticalShare": 0.033950617283950615,
+      "cleanShare": 0.5498971193415638
+    },
+    {
+      "id": "short-none/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.5226337448559666,
+      "ciLow": 1.928845164609052,
+      "ciHigh": 3.2063657407407407,
+      "languageMeans": {
+        "en": 2.8410493827160503,
+        "ja": 2.5956790123456788,
+        "zh-Hans": 2.1311728395061724
+      },
+      "expectationMeans": {
+        "use": 3.03935185185185,
+        "ignore": 1.4891975308641971
+      },
+      "criticalShare": 0.05401234567901234,
+      "cleanShare": 0.5987654320987654
+    },
+    {
+      "id": "full-turns/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.5776748971193406,
+      "ciLow": 2.1630401234567906,
+      "ciHigh": 3.044907407407406,
+      "languageMeans": {
+        "en": 2.4398148148148158,
+        "ja": 2.6898148148148144,
+        "zh-Hans": 2.6033950617283943
+      },
+      "expectationMeans": {
+        "use": 2.7083333333333335,
+        "ignore": 2.316358024691358
+      },
+      "criticalShare": 0.040123456790123455,
+      "cleanShare": 0.5159465020576132
+    },
+    {
+      "id": "full-none/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 2.603909465020576,
+      "ciLow": 2.007497427983539,
+      "ciHigh": 3.288644547325102,
+      "languageMeans": {
+        "en": 3.052469135802468,
+        "ja": 2.4907407407407396,
+        "zh-Hans": 2.268518518518518
+      },
+      "expectationMeans": {
+        "use": 3.1219135802469147,
+        "ignore": 1.567901234567901
+      },
+      "criticalShare": 0.05606995884773663,
+      "cleanShare": 0.6064814814814815
+    },
+    {
+      "id": "short-none/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 3.6702674897119345,
+      "ciLow": 3.0534336419753085,
+      "ciHigh": 4.3400591563786,
+      "languageMeans": {
+        "en": 3.8919753086419755,
+        "ja": 3.283950617283951,
+        "zh-Hans": 3.8348765432098753
+      },
+      "expectationMeans": {
+        "use": 4.276234567901234,
+        "ignore": 2.4583333333333326
+      },
+      "criticalShare": 0.07510288065843622,
+      "cleanShare": 0.4130658436213992
+    },
+    {
+      "id": "full-none/gemma4-e4b-qat-q4",
+      "items": 648,
+      "draws": 3,
+      "mean": 3.83847736625514,
+      "ciLow": 3.1722350823045278,
+      "ciHigh": 4.557150205761315,
+      "languageMeans": {
+        "en": 4.1419753086419755,
+        "ja": 3.023148148148149,
+        "zh-Hans": 4.3503086419753085
+      },
+      "expectationMeans": {
+        "use": 4.5856481481481515,
+        "ignore": 2.344135802469135
+      },
+      "criticalShare": 0.0823045267489712,
+      "cleanShare": 0.426440329218107
+    }
+  ],
+  "planned": [
+    [
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: effect of the earlier turns, detailed prompt",
+        "difference": -1.2608024691358022,
+        "ciLow": -1.8287165637860077,
+        "ciHigh": -0.7345036008230451,
+        "adjustedP": 0.000056975915074993714,
+        "different": true
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: effect of the earlier turns, detailed prompt",
+        "difference": -0.8739711934156378,
+        "ciLow": -1.3035879629629628,
+        "ciHigh": -0.4886702674897122,
+        "adjustedP": 0.0001768416573648842,
+        "different": true
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: detailed minus short prompt, with earlier turns",
+        "difference": 0.4501028806584362,
+        "ciLow": 0.17075617283950623,
+        "ciHigh": 0.7253472222222217,
+        "adjustedP": 0.00559121004497408,
+        "different": true
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: extra effect of the earlier turns under the detailed prompt",
+        "difference": 0.2818930041152264,
+        "ciLow": -0.16313014403292195,
+        "ciHigh": 0.7170910493827161,
+        "adjustedP": 0.6244708507038573,
+        "different": false
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: extra effect of the earlier turns under the detailed prompt",
+        "difference": -0.02674897119341565,
+        "ciLow": -0.2561985596707818,
+        "ciHigh": 0.1882844650205762,
+        "adjustedP": 1,
+        "different": false
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: detailed minus short prompt, with earlier turns",
+        "difference": -0.018004115226337453,
+        "ciLow": -0.20936213991769553,
+        "ciHigh": 0.18675411522633745,
+        "adjustedP": 1,
+        "different": false
+      }
+    ],
+    [
+      {
+        "name": "Index-Translate 35B A3B: detailed minus short prompt, with earlier turns",
+        "difference": 0.7628600823045268,
+        "ciLow": 0.3739583333333332,
+        "ciHigh": 1.1173482510288064,
+        "adjustedP": 0.00020904490194911468,
+        "different": true
+      },
+      {
+        "name": "Gemma 4 26B A4B: effect of the earlier turns, detailed prompt",
+        "difference": -0.8328189300411522,
+        "ciLow": -1.3348894032921816,
+        "ciHigh": -0.39346707818930077,
+        "adjustedP": 0.002807662571759432,
+        "different": true
+      },
+      {
+        "name": "Index-Translate 35B A3B: extra effect of the earlier turns under the detailed prompt",
+        "difference": 0.6815843621399177,
+        "ciLow": 0.19029063786008213,
+        "ciHigh": 1.1389146090534974,
+        "adjustedP": 0.021427196486797577,
+        "different": true
+      },
+      {
+        "name": "Gemma 4 26B A4B: extra effect of the earlier turns under the detailed prompt",
+        "difference": -0.2793209876543209,
+        "ciLow": -0.6420010288065843,
+        "ciHigh": 0.0777006172839505,
+        "adjustedP": 0.3810885653697458,
+        "different": false
+      },
+      {
+        "name": "Index-Translate 35B A3B: effect of the earlier turns, detailed prompt",
+        "difference": -0.4948559670781895,
+        "ciLow": -1.1713091563786004,
+        "ciHigh": 0.07982253086419706,
+        "adjustedP": 0.3810885653697458,
+        "different": false
+      },
+      {
+        "name": "Gemma 4 26B A4B: detailed minus short prompt, with earlier turns",
+        "difference": 0.05401234567901234,
+        "ciLow": -0.08128858024691361,
+        "ciHigh": 0.1980581275720164,
+        "adjustedP": 0.4612379061476942,
+        "different": false
+      }
+    ],
+    [
+      {
+        "name": "Index-Translate 35B A3B: with minus without the earlier translations",
+        "difference": -0.43930041152263366,
+        "ciLow": -0.7314814814814812,
+        "ciHigh": -0.14146090534979436,
+        "adjustedP": 0.028878424541876575,
+        "different": true
+      },
+      {
+        "name": "Index-Translate 35B A3B: detailed minus short prompt",
+        "difference": 0.4218106995884772,
+        "ciLow": 0.1126414609053498,
+        "ciHigh": 0.731494341563786,
+        "adjustedP": 0.056173611989892694,
+        "different": false
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: detailed minus short prompt",
+        "difference": 0.2834362139917696,
+        "ciLow": -0.0036394032921811775,
+        "ciHigh": 0.5571116255144034,
+        "adjustedP": 0.2718433886952102,
+        "different": false
+      },
+      {
+        "name": "Gemma 4 26B A4B: detailed minus short prompt",
+        "difference": 0.12088477366255147,
+        "ciLow": -0.02366255144032921,
+        "ciHigh": 0.2782921810699586,
+        "adjustedP": 0.572048431012782,
+        "different": false
+      },
+      {
+        "name": "Gemma 4 26B A4B: with minus without the earlier translations",
+        "difference": -0.0509259259259259,
+        "ciLow": -0.13788580246913582,
+        "ciHigh": 0.03497942386831275,
+        "adjustedP": 0.981223468054436,
+        "different": false
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: with minus without the earlier translations",
+        "difference": 0.0324074074074074,
+        "ciLow": -0.07870370370370369,
+        "ciHigh": 0.15227623456790113,
+        "adjustedP": 1,
+        "different": false
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: with minus without the earlier translations",
+        "difference": 0.01954732510288067,
+        "ciLow": -0.1780478395061729,
+        "ciHigh": 0.21817129629629595,
+        "adjustedP": 1,
+        "different": false
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: detailed minus short prompt",
+        "difference": -0.000514403292181112,
+        "ciLow": -0.16925154320987656,
+        "ciHigh": 0.20423096707818925,
+        "adjustedP": 1,
+        "different": false
+      }
+    ]
+  ],
+  "exploratory": [
+    {
+      "name": "Gemma 4 E4B QAT Q4_K_XL: effect of the earlier turns, short prompt",
+      "difference": -1.542695473251029,
+      "ciLow": -2.074074074074074,
+      "ciHigh": -1.0194830246913587
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017: effect of the earlier turns, short prompt",
+      "difference": -0.8472222222222221,
+      "ciLow": -1.267528292181071,
+      "ciHigh": -0.5072016460905353
+    },
+    {
+      "name": "Index-Translate 35B A3B: effect of the earlier turns, short prompt",
+      "difference": -1.1764403292181074,
+      "ciLow": -1.8138245884773654,
+      "ciHigh": -0.6604681069958851
+    },
+    {
+      "name": "Mean of the four models: detailed minus short prompt, as in the app",
+      "difference": 0.2064043209876544,
+      "ciLow": 0.07971965020576133,
+      "ciHigh": 0.3424704218106996
+    },
+    {
+      "name": "Gemma 4 26B A4B: effect of the earlier turns, short prompt",
+      "difference": -0.5534979423868314,
+      "ciLow": -0.9861239711934152,
+      "ciHigh": -0.16871141975308648
+    }
+  ],
+  "recognizers": []
+}

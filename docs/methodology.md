@@ -1,6 +1,6 @@
 # Method
 
-How the [current ranking](../experiments/2026-12-mqm-v3-21-system/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed.
+How the [current ranking](../experiments/2026-12-mqm-v3-21-system/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The experiments [from speech to translation](../experiments/2026-12-speech-to-translation/) and on [earlier turns and prompt](../experiments/2026-12-context-and-prompt/) use the same messages, answer key and judge; [what differs](#the-other-two-experiments) is described below.
 
 - [Messages](#messages)
 - [Translation](#translation)
@@ -8,6 +8,7 @@ How the [current ranking](../experiments/2026-12-mqm-v3-21-system/) was made: wh
 - [Judging](#judging)
 - [Checking the judge](#checking-the-judge)
 - [Scores and ranks](#scores-and-ranks)
+- [The other two experiments](#the-other-two-experiments)
 - [Limits](#limits)
 
 ## Messages
@@ -47,7 +48,7 @@ Six systems are hard to run again, so one earlier translation was used. They are
 </input>
 ```
 
-The app also shows the model its own translations of the earlier turns when they are ready. The benchmark does not, so its scores are not those of the app. The app also uses a separate prompt for GPT-6 Luna and a temperature of 0.6 for the models it calls through OpenRouter and for Gemma 4 E4B.
+The app also shows the model its own translations of the earlier turns when they are ready. The benchmark does not, so its scores are not those of the app. The app also uses a separate prompt for GPT-6 Luna and a temperature of 0.6 for the models it calls through OpenRouter and for Gemma 4 E4B. [Another experiment](../experiments/2026-12-context-and-prompt/#part-2-as-the-app-does-it) translates the way the app does.
 
 The other systems were used the way they are meant to be:
 
@@ -156,6 +157,30 @@ The judge had to pass all but the last check before it judged the systems. [Resu
 5. **Planned comparisons:** some pairs of systems were chosen for testing before their scores were known. Their p values are corrected for testing several pairs (Holm). All other comparisons are descriptive.
 
 The intervals cover the choice of messages and the luck of single translations. They do not cover errors that the judge makes consistently.
+
+## The other two experiments
+
+Both score all 648 pairs of message and language, without the recognition limit. Their translations were judged in runs of their own, with the same instructions and hidden test items. Judgments of the ranking were reused for identical translations. Intervals and p values are computed as above.
+
+### Speech recognizer and LLM
+
+- **Recognition:** five recognizers transcribed the [same audio](#speech), each turn separately and once. They ran with the speech recognition code of PuriPuly.
+- **Translation:** four LLMs received the recognized message and the recognized earlier turns, with the prompt and settings of the ranking. Each translated every message three times.
+- **Difference to the direct models:** those heard the whole conversation in one stream, and Qwen and Soniox translated it only once.
+
+### Earlier turns and prompt
+
+The first part compares the prompt of the ranking with a [short one](../experiments/2026-12-context-and-prompt/inputs/prompts/short.md), with and without the earlier turns. Without them, the `<context>` block is left out.
+
+In the second part, the code of PuriPuly builds the requests. The app translates the conversation turn by turn and adds its translation to each earlier turn of the user:
+
+```text
+<context>
+- [self] "어제 오프라인 매장 가서 여름용 샌들이랑 슬리퍼 샀어." => "I went to an offline store yesterday and bought summer sandals and slippers."
+</context>
+```
+
+Every model received its own translations. The [experiment page](../experiments/2026-12-context-and-prompt/#setup) lists the settings and the two differences to the app.
 
 ## Limits
 

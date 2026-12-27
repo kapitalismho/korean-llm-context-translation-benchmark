@@ -2,11 +2,12 @@
 
 [한국어](README.ko.md)
 
-How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems and counts the errors.
+How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems and counts the errors. Two more experiments test speech input and the effect of context and prompt.
 
 - **GPT-6 Luna is the most accurate system**, overall and in all three languages.
 - **The six general-purpose cloud LLMs take the first six places.** The best translation service, Papago, has more than three times the penalty of the last of them.
-- **Speech translation is behind.** Even on the messages it heard well, the best system that listens reaches 1.71, against 0.20 for the best system that reads.
+- **For speech, a recognizer with a good LLM beats a model that translates speech directly.** The best pair has a penalty of 0.72, the best direct model 2.69.
+- **The earlier turns help much more than a detailed prompt.** They cut the penalty of four models by 19% to 57%. A detailed prompt was not better than a few lines of instructions.
 
 ## Ranking
 
@@ -46,7 +47,71 @@ Mean penalty per translation; lower is better. Rank is a 95% range: **where rang
 
 Compare systems within a language, not languages with each other. **[Full results](experiments/2026-12-mqm-v3-21-system/)**
 
+## From speech to translation
+
+What if the user speaks instead of typing? Five speech recognizers were combined with four LLMs and compared with models that translate speech directly. Here every message counts, so mishearing costs points too. Mean penalty; lower is better.
+
+<!-- table:pipelines-en -->
+| Speech recognizer | GPT-6 Luna | DeepSeek V4.1 Flash 1017 | Gemma 4 26B A4B | Index-Translate 35B A3B |
+| --- | ---: | ---: | ---: | ---: |
+| *None: reads the exact text* | *0.20* | *0.66* | *0.79* | *2.11* |
+| Gemini Transcribe Live 1 | 0.72 | 1.62 | 1.47 | 2.90 |
+| Cohere Transcribe 2 2B Q6_K | 0.94 | 1.54 | 1.64 | 3.12 |
+| Soniox v6 | 1.16 | 1.69 | 1.77 | 3.28 |
+| Deepgram Nova 3 | 1.19 | 1.81 | 2.05 | 3.42 |
+| Cohere Transcribe 2 Nano Q8_0 | 2.09 | 2.27 | 2.41 | 4.49 |
+<!-- /table -->
+
+<!-- table:end-to-end-en -->
+| One model from speech to translation | Penalty |
+| --- | ---: |
+| Qwen 3.8 Live † | 2.69 |
+| Gemini 4 Live | 3.72 |
+| Gemini 3.5 Live | 4.85 |
+| Soniox † | 7.09 |
+<!-- /table -->
+
+- **With GPT-6 Luna, DeepSeek or Gemma 4 26B, every recognizer beats the best direct model.** With Index-Translate, none does.
+- **The choice of LLM matters more than the choice of recognizer.**
+- **A recognizer on your own GPU is close to the best cloud one.** With GPT-6 Luna, no difference between Cohere 2B and Gemini Transcribe was shown.
+
+**[Full results](experiments/2026-12-speech-to-translation/)**
+
+## Earlier turns and prompt
+
+Four models translated the same messages with and without the earlier turns, with a short and a detailed prompt. The detailed one is the prompt of the ranking, from the chat translation app PuriPuly. Mean penalty; lower is better.
+
+<!-- table:turns-en -->
+| Model | Short prompt, message alone | Short prompt, earlier turns | Detailed prompt, message alone | Detailed prompt, earlier turns |
+| --- | ---: | ---: | ---: | ---: |
+| DeepSeek V4.1 Flash 1017 | 1.53 | 0.68 | 1.54 | 0.66 |
+| Gemma 4 26B A4B | 1.29 | 0.74 | 1.62 | 0.79 |
+| Index-Translate 35B A3B | 2.52 | 1.35 | 2.60 | 2.11 |
+| Gemma 4 E4B QAT Q4_K_XL | 3.67 | 2.13 | 3.84 | 2.58 |
+<!-- /table -->
+
+- **The earlier turns help every model.** The gain comes from the messages that cannot be understood without them.
+- **The detailed prompt brings no measurable gain.** With the earlier turns, it is worse than the short one for Index-Translate and Gemma 4 E4B.
+
+The app also shows the model its own translations of the user's earlier turns. This was tested with the app's own code and settings, so compare these numbers only with each other:
+
+<!-- table:app-en -->
+| Model | As in the app | Short prompt instead | Without the earlier translations |
+| --- | ---: | ---: | ---: |
+| DeepSeek V4.1 Flash 1017 | 0.69 | 0.69 | 0.65 |
+| Gemma 4 26B A4B | 0.74 | 0.62 | 0.79 |
+| Index-Translate 35B A3B | 1.67 | 1.25 | 2.11 |
+| Gemma 4 E4B QAT Q4_K_XL | 2.28 | 1.99 | 2.26 |
+<!-- /table -->
+
+- **The earlier translations help Index-Translate**; for the others, no effect was shown.
+- **The short prompt again does as well or better**, but the differences for single models are too small to be certain. Consistency over a long chat was not tested.
+
+**[Full results](experiments/2026-12-context-and-prompt/)**
+
 ## How it works
+
+This describes the ranking. The two other experiments use the same messages, answer key and judge.
 
 1. **Messages.** Each of the 216 messages follows one to three earlier turns. In 144 of them, the earlier turns are needed to understand the message; in 72, they mislead. [Dataset](docs/dataset.md)
 2. **Translation.** Systems that accept earlier turns receive them. General-purpose LLMs and Index-Translate share one prompt.
@@ -59,31 +124,24 @@ Compare systems within a language, not languages with each other. **[Full result
 
 - **No human has checked the scores.** One model judges everything, and no native speaker has reviewed what the answer key accepts in Japanese and Chinese.
 - **Small gaps mean little.** Changing only spelling or punctuation changed the verdict in 9% of test cases, by one point each.
-- **Speech systems are ranked on fewer messages**, 44% to 68% of the pairs, and each on its own selection. The speech is synthetic.
+- **In the ranking, speech systems are compared on fewer messages**, 44% to 68% of the pairs, and each on its own selection. The speech is synthetic in all experiments.
 
 An earlier ranking by a different judge, GPT-6 Astra, put the 18 systems in both rankings in nearly the same order (rank correlation 0.99).
-
-## Next
-
-| Experiment | Question | Status |
-| --- | --- | --- |
-| Speech to translation | Which is most accurate from speech to translation: a speech recognizer with an LLM, or one model that does both? Mishearing counts. | In progress |
-| Effect of context and prompt | How much do the earlier turns help, and how much does a detailed prompt? | In progress |
-
-Earlier versions of both are among the [previous experiments](experiments/README.md). Their scores come from other judges and cannot be compared with the ranking above.
 
 ## Details
 
 | Page | Content |
 | --- | --- |
-| [Full results](experiments/2026-12-mqm-v3-21-system/) | Error rates, intervals, tested comparisons, setups and all data |
+| [Ranking](experiments/2026-12-mqm-v3-21-system/) | Error rates, intervals, tested comparisons, setups and all data |
+| [From speech to translation](experiments/2026-12-speech-to-translation/) | All 28 setups, recognition errors, tested comparisons and all data |
+| [Earlier turns and prompt](experiments/2026-12-context-and-prompt/) | All conditions, tested comparisons and all data |
 | [Method](docs/methodology.md) | Prompts, settings, speech, judging, checks of the judge, statistics and limits |
 | [Dataset](docs/dataset.md) | How the messages are built, and where they are |
 | [Previous experiments](experiments/README.md) | Earlier rankings, speech pipelines and context effect |
 
 ## Check the numbers
 
-Every translation and judgment is published. This recomputes the ranking without any API key:
+Every translation and judgment is published. This recomputes all results without any API key:
 
 ```bash
 npm ci

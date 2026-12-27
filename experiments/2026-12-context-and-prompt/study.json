@@ -1,0 +1,513 @@
+{
+  "question": "How much do the earlier turns help, and how much does a detailed prompt?",
+  "inputs": "../2026-12-mqm-v3-21-system",
+  "scoringRuns": {
+    "benchmark-1": "mqm-v3-context-20261227-001",
+    "benchmark-2": "mqm-v3-context-more-20261227-001",
+    "app": "mqm-v3-context-app-20261227-001"
+  },
+  "translators": [
+    {
+      "id": "deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017"
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B"
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B"
+    },
+    {
+      "id": "gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL"
+    }
+  ],
+  "conditions": [
+    {
+      "id": "short-none",
+      "name": "Short prompt, no earlier turns"
+    },
+    {
+      "id": "short-turns",
+      "name": "Short prompt, earlier turns"
+    },
+    {
+      "id": "full-none",
+      "name": "Detailed prompt, no earlier turns"
+    },
+    {
+      "id": "full-turns",
+      "name": "Detailed prompt, earlier turns"
+    },
+    {
+      "id": "app-full",
+      "name": "As in the app"
+    },
+    {
+      "id": "app-short",
+      "name": "As in the app, short prompt"
+    },
+    {
+      "id": "app-turns-only",
+      "name": "As in the app, no earlier translations"
+    }
+  ],
+  "systems": [
+    {
+      "id": "short-none/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: Short prompt, no earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-plain-nohistory-ds1017-r1-20261227",
+        "context-plain-nohistory-ds1017-r2-20261227",
+        "context-plain-nohistory-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-none/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: Short prompt, no earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-plain-nohistory-gemma26b-r1-20261227",
+        "context-plain-nohistory-gemma26b-r2-20261227",
+        "context-plain-nohistory-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-none/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: Short prompt, no earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-plain-nohistory-index-r1-20261227",
+        "context-plain-nohistory-index-r2-20261227",
+        "context-plain-nohistory-index-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-none/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: Short prompt, no earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-plain-nohistory-e4b-r1-20261227",
+        "context-plain-nohistory-e4b-r2-20261227",
+        "context-plain-nohistory-e4b-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-turns/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: Short prompt, earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-plain-history-ds1017-r1-20261227",
+        "context-plain-history-ds1017-r2-20261227",
+        "context-plain-history-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-turns/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: Short prompt, earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-plain-history-gemma26b-r1-20261227",
+        "context-plain-history-gemma26b-r2-20261227",
+        "context-plain-history-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-turns/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: Short prompt, earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-plain-history-index-r1-20261227",
+        "context-plain-history-index-r2-20261227",
+        "context-plain-history-index-r3-20261227"
+      ]
+    },
+    {
+      "id": "short-turns/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: Short prompt, earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-plain-history-e4b-r1-20261227",
+        "context-plain-history-e4b-r2-20261227",
+        "context-plain-history-e4b-r3-20261227"
+      ]
+    },
+    {
+      "id": "full-none/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: Detailed prompt, no earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-puripuly-nohistory-ds1017-r1-20261227",
+        "context-puripuly-nohistory-ds1017-r2-20261227",
+        "context-puripuly-nohistory-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "full-none/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: Detailed prompt, no earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-puripuly-nohistory-gemma26b-r1-20261227",
+        "context-puripuly-nohistory-gemma26b-r2-20261227",
+        "context-puripuly-nohistory-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "full-none/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: Detailed prompt, no earlier turns",
+      "judged": "benchmark-2",
+      "runs": [
+        "context-puripuly-nohistory-index-r1-20261227",
+        "context-puripuly-nohistory-index-r2-20261227",
+        "context-puripuly-nohistory-index-r3-20261227"
+      ]
+    },
+    {
+      "id": "full-none/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: Detailed prompt, no earlier turns",
+      "judged": "benchmark-1",
+      "runs": [
+        "context-puripuly-nohistory-e4b-r1-20261227",
+        "context-puripuly-nohistory-e4b-r2-20261227",
+        "context-puripuly-nohistory-e4b-r3-20261227"
+      ]
+    },
+    {
+      "id": "full-turns/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: Detailed prompt, earlier turns",
+      "published": "deepseek-v4.1-flash-1017-openrouter"
+    },
+    {
+      "id": "full-turns/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: Detailed prompt, earlier turns",
+      "published": "gemma-4-26b-openrouter"
+    },
+    {
+      "id": "full-turns/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: Detailed prompt, earlier turns",
+      "published": "index-translate-35b-a3b-free-api"
+    },
+    {
+      "id": "full-turns/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: Detailed prompt, earlier turns",
+      "published": "gemma4-e4b-qat-q4"
+    },
+    {
+      "id": "app-full/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: As in the app",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-app-ds1017-r1-20261227",
+        "puripuly-app-app-ds1017-r2-20261227",
+        "puripuly-app-app-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-full/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: As in the app",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-app-gemma26b-r1-20261227",
+        "puripuly-app-app-gemma26b-r2-20261227",
+        "puripuly-app-app-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-full/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: As in the app",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-app-index-r1-20261227",
+        "puripuly-app-app-index-r2-20261227",
+        "puripuly-app-app-index-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-full/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: As in the app",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-app-e4b-r1-20261227",
+        "puripuly-app-app-e4b-r2-20261227",
+        "puripuly-app-app-e4b-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-short/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: As in the app, short prompt",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-short-ds1017-r1-20261227",
+        "puripuly-app-short-ds1017-r2-20261227",
+        "puripuly-app-short-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-short/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: As in the app, short prompt",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-short-gemma26b-r1-20261227",
+        "puripuly-app-short-gemma26b-r2-20261227",
+        "puripuly-app-short-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-short/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: As in the app, short prompt",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-short-index-r1-20261227",
+        "puripuly-app-short-index-r2-20261227",
+        "puripuly-app-short-index-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-short/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: As in the app, short prompt",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-short-e4b-r1-20261227",
+        "puripuly-app-short-e4b-r2-20261227",
+        "puripuly-app-short-e4b-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-turns-only/deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017: As in the app, no earlier translations",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-source-only-ds1017-r1-20261227",
+        "puripuly-app-source-only-ds1017-r2-20261227",
+        "puripuly-app-source-only-ds1017-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-turns-only/gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B: As in the app, no earlier translations",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-source-only-gemma26b-r1-20261227",
+        "puripuly-app-source-only-gemma26b-r2-20261227",
+        "puripuly-app-source-only-gemma26b-r3-20261227"
+      ]
+    },
+    {
+      "id": "app-turns-only/index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B: As in the app, no earlier translations",
+      "published": "index-translate-35b-a3b-free-api"
+    },
+    {
+      "id": "app-turns-only/gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL: As in the app, no earlier translations",
+      "judged": "app",
+      "runs": [
+        "puripuly-app-source-only-e4b-r1-20261227",
+        "puripuly-app-source-only-e4b-r2-20261227",
+        "puripuly-app-source-only-e4b-r3-20261227"
+      ]
+    }
+  ],
+  "planned": [
+    [
+      {
+        "name": "DeepSeek V4.1 Flash 1017: effect of the earlier turns, detailed prompt",
+        "weights": {
+          "full-turns/deepseek-v4.1-flash-1017-openrouter": 1,
+          "full-none/deepseek-v4.1-flash-1017-openrouter": -1
+        }
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: detailed minus short prompt, with earlier turns",
+        "weights": {
+          "full-turns/deepseek-v4.1-flash-1017-openrouter": 1,
+          "short-turns/deepseek-v4.1-flash-1017-openrouter": -1
+        }
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: extra effect of the earlier turns under the detailed prompt",
+        "weights": {
+          "full-turns/deepseek-v4.1-flash-1017-openrouter": 1,
+          "full-none/deepseek-v4.1-flash-1017-openrouter": -1,
+          "short-turns/deepseek-v4.1-flash-1017-openrouter": -1,
+          "short-none/deepseek-v4.1-flash-1017-openrouter": 1
+        }
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: effect of the earlier turns, detailed prompt",
+        "weights": {
+          "full-turns/gemma4-e4b-qat-q4": 1,
+          "full-none/gemma4-e4b-qat-q4": -1
+        }
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: detailed minus short prompt, with earlier turns",
+        "weights": {
+          "full-turns/gemma4-e4b-qat-q4": 1,
+          "short-turns/gemma4-e4b-qat-q4": -1
+        }
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: extra effect of the earlier turns under the detailed prompt",
+        "weights": {
+          "full-turns/gemma4-e4b-qat-q4": 1,
+          "full-none/gemma4-e4b-qat-q4": -1,
+          "short-turns/gemma4-e4b-qat-q4": -1,
+          "short-none/gemma4-e4b-qat-q4": 1
+        }
+      }
+    ],
+    [
+      {
+        "name": "Gemma 4 26B A4B: effect of the earlier turns, detailed prompt",
+        "weights": {
+          "full-turns/gemma-4-26b-openrouter": 1,
+          "full-none/gemma-4-26b-openrouter": -1
+        }
+      },
+      {
+        "name": "Gemma 4 26B A4B: detailed minus short prompt, with earlier turns",
+        "weights": {
+          "full-turns/gemma-4-26b-openrouter": 1,
+          "short-turns/gemma-4-26b-openrouter": -1
+        }
+      },
+      {
+        "name": "Gemma 4 26B A4B: extra effect of the earlier turns under the detailed prompt",
+        "weights": {
+          "full-turns/gemma-4-26b-openrouter": 1,
+          "full-none/gemma-4-26b-openrouter": -1,
+          "short-turns/gemma-4-26b-openrouter": -1,
+          "short-none/gemma-4-26b-openrouter": 1
+        }
+      },
+      {
+        "name": "Index-Translate 35B A3B: effect of the earlier turns, detailed prompt",
+        "weights": {
+          "full-turns/index-translate-35b-a3b-free-api": 1,
+          "full-none/index-translate-35b-a3b-free-api": -1
+        }
+      },
+      {
+        "name": "Index-Translate 35B A3B: detailed minus short prompt, with earlier turns",
+        "weights": {
+          "full-turns/index-translate-35b-a3b-free-api": 1,
+          "short-turns/index-translate-35b-a3b-free-api": -1
+        }
+      },
+      {
+        "name": "Index-Translate 35B A3B: extra effect of the earlier turns under the detailed prompt",
+        "weights": {
+          "full-turns/index-translate-35b-a3b-free-api": 1,
+          "full-none/index-translate-35b-a3b-free-api": -1,
+          "short-turns/index-translate-35b-a3b-free-api": -1,
+          "short-none/index-translate-35b-a3b-free-api": 1
+        }
+      }
+    ],
+    [
+      {
+        "name": "DeepSeek V4.1 Flash 1017: detailed minus short prompt",
+        "weights": {
+          "app-full/deepseek-v4.1-flash-1017-openrouter": 1,
+          "app-short/deepseek-v4.1-flash-1017-openrouter": -1
+        }
+      },
+      {
+        "name": "DeepSeek V4.1 Flash 1017: with minus without the earlier translations",
+        "weights": {
+          "app-full/deepseek-v4.1-flash-1017-openrouter": 1,
+          "app-turns-only/deepseek-v4.1-flash-1017-openrouter": -1
+        }
+      },
+      {
+        "name": "Gemma 4 26B A4B: detailed minus short prompt",
+        "weights": {
+          "app-full/gemma-4-26b-openrouter": 1,
+          "app-short/gemma-4-26b-openrouter": -1
+        }
+      },
+      {
+        "name": "Gemma 4 26B A4B: with minus without the earlier translations",
+        "weights": {
+          "app-full/gemma-4-26b-openrouter": 1,
+          "app-turns-only/gemma-4-26b-openrouter": -1
+        }
+      },
+      {
+        "name": "Index-Translate 35B A3B: detailed minus short prompt",
+        "weights": {
+          "app-full/index-translate-35b-a3b-free-api": 1,
+          "app-short/index-translate-35b-a3b-free-api": -1
+        }
+      },
+      {
+        "name": "Index-Translate 35B A3B: with minus without the earlier translations",
+        "weights": {
+          "app-full/index-translate-35b-a3b-free-api": 1,
+          "app-turns-only/index-translate-35b-a3b-free-api": -1
+        }
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: detailed minus short prompt",
+        "weights": {
+          "app-full/gemma4-e4b-qat-q4": 1,
+          "app-short/gemma4-e4b-qat-q4": -1
+        }
+      },
+      {
+        "name": "Gemma 4 E4B QAT Q4_K_XL: with minus without the earlier translations",
+        "weights": {
+          "app-full/gemma4-e4b-qat-q4": 1,
+          "app-turns-only/gemma4-e4b-qat-q4": -1
+        }
+      }
+    ]
+  ],
+  "exploratory": [
+    {
+      "name": "Mean of the four models: detailed minus short prompt, as in the app",
+      "weights": {
+        "app-full/deepseek-v4.1-flash-1017-openrouter": 0.25,
+        "app-full/gemma-4-26b-openrouter": 0.25,
+        "app-full/index-translate-35b-a3b-free-api": 0.25,
+        "app-full/gemma4-e4b-qat-q4": 0.25,
+        "app-short/deepseek-v4.1-flash-1017-openrouter": -0.25,
+        "app-short/gemma-4-26b-openrouter": -0.25,
+        "app-short/index-translate-35b-a3b-free-api": -0.25,
+        "app-short/gemma4-e4b-qat-q4": -0.25
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017: effect of the earlier turns, short prompt",
+      "weights": {
+        "short-turns/deepseek-v4.1-flash-1017-openrouter": 1,
+        "short-none/deepseek-v4.1-flash-1017-openrouter": -1
+      }
+    },
+    {
+      "name": "Gemma 4 26B A4B: effect of the earlier turns, short prompt",
+      "weights": {
+        "short-turns/gemma-4-26b-openrouter": 1,
+        "short-none/gemma-4-26b-openrouter": -1
+      }
+    },
+    {
+      "name": "Index-Translate 35B A3B: effect of the earlier turns, short prompt",
+      "weights": {
+        "short-turns/index-translate-35b-a3b-free-api": 1,
+        "short-none/index-translate-35b-a3b-free-api": -1
+      }
+    },
+    {
+      "name": "Gemma 4 E4B QAT Q4_K_XL: effect of the earlier turns, short prompt",
+      "weights": {
+        "short-turns/gemma4-e4b-qat-q4": 1,
+        "short-none/gemma4-e4b-qat-q4": -1
+      }
+    }
+  ]
+}

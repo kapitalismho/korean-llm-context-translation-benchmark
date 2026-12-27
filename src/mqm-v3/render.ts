@@ -1,23 +1,23 @@
 import type { Results, Study, StudySystem, SystemKind, SystemResult } from './publication.js';
 
-type Locale = 'en' | 'ko';
+export type Locale = 'en' | 'ko';
 
 const KIND_LABELS: Record<Locale, Record<SystemKind, string>> = {
   en: { cloud: 'Cloud model', local: 'Local model', service: 'Translation service', speech: 'Speech translation' },
   ko: { cloud: '클라우드 모델', local: '로컬 모델', service: '번역 서비스', speech: '음성 번역' },
 };
 const CONTEXT_LABELS: Record<StudySystem['context'], string> = { text: 'Text', speech: 'Speech', none: 'None' };
-const LANGUAGE_LABELS: Record<Locale, Record<string, string>> = {
+export const LANGUAGE_LABELS: Record<Locale, Record<string, string>> = {
   en: { en: 'EN', ja: 'JA', 'zh-Hans': 'ZH' },
   ko: { en: '영어', ja: '일본어', 'zh-Hans': '중국어' },
 };
 
-const score = (value: number) => value.toFixed(2);
-const percent = (value: number | null) => value === null ? '–' : `${(100 * value).toFixed(1)}%`;
+export const score = (value: number) => value.toFixed(2);
+export const percent = (value: number | null, digits = 1) => value === null ? '–' : `${(100 * value).toFixed(digits)}%`;
 const range = (low: number, high: number) => low === high ? String(low) : `${low}–${high}`;
 
 /** Columns whose heading starts with ">" are right-aligned. */
-function table(headings: readonly string[], rows: ReadonlyArray<readonly string[]>): string {
+export function table(headings: readonly string[], rows: ReadonlyArray<readonly string[]>): string {
   return [
     `| ${headings.map((heading) => heading.replace(/^>/, '')).join(' | ')} |`,
     `| ${headings.map((heading) => heading.startsWith('>') ? '---:' : '---').join(' | ')} |`,
