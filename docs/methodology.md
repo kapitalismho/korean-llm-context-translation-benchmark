@@ -138,12 +138,12 @@ The message in the box above has two meaning points: the speaker ended up asking
 ### Procedure
 
 - **Judge:** Claude Opus 5.6 at high effort. None of the ranked systems comes from its maker.
-- **Blind:** the judge sees the conversation, the answer key entry and the translation, but not which system wrote it. Identical translations are judged once and share the result.
+- **Blind:** the judge sees the conversation, the answer key entry and the translation, but not which system wrote it. Within one round of judging, identical translations are judged once and share the result.
 - **Decks:** translations are dealt into decks of about 48, with languages and systems spread evenly. A deck never holds two translations of the same message. Each deck goes to a new session of the judge without tools or memory.
 - **Hidden test items:** every deck has six translations with a known verdict. Three contain a planted error, one belongs to another message, and two are correct. If the judge gets any of them wrong, the whole deck is thrown away and judged again.
 - **Unusable answers:** a judgment that quotes words that are not in the translation is rejected and requested again.
 
-Each translation was judged once, by one model, in December 2026.
+Each translation was judged by one model in December 2026, without a second opinion. The ranking combines two rounds: the nine models with the detailed prompt were judged on December 30, the other twelve systems on December 27. Of the 2,009 translations that occur in both rounds, 39 have a different penalty. If both rounds shared one judgment, the penalties of four systems would change by less than 0.002 points, and the order would stay the same.
 
 ## Judging naturalness
 
@@ -180,7 +180,7 @@ The intervals cover the choice of messages and the luck of single translations. 
 
 ## The other experiments
 
-Both use the prompt, the requests and the judge of the ranking. Translations that the experiments share were judged once.
+Both use the prompt, the requests and the judge of the ranking. Where they repeat a translation of the nine models, it has the same penalty as in the ranking.
 
 ### From speech to translation
 
