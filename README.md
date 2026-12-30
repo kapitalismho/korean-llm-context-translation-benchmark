@@ -2,18 +2,13 @@
 
 [한국어](README.ko.md)
 
-How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems, counts the errors and rates how natural the result sounds. Two more experiments test speech input and the effect of the prompt.
-
-- **GPT-6 Luna is the most accurate system**, overall and in all three languages. It also has the highest rating for natural wording, just ahead of Gemma 4 26B.
-- **The nine models that follow a detailed prompt take the first nine places.** The best translation service, Papago, has twice the penalty of the last of them.
-- **For speech, a recognizer with a good language model beats a model that translates speech directly.** The best pair has a penalty of 0.54, the best direct model 2.58.
-- **A detailed prompt makes the translations sound more natural.** Compared with a few lines of instructions, no difference in overall accuracy was shown.
+How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems, counts the errors and rates how natural the result sounds. Three more experiments test speech input, the effect of the prompt and the effect of the earlier messages.
 
 ## Ranking
 
 ![Mean penalty of 21 systems with 95% intervals; lower is better](experiments/2026-12-30-ranking/assets/ranking.svg)
 
-**Penalty** is the mean per translation; lower is better. **Natural** rates the wording alone from 1 to 5; higher is better. The rank depends on the penalty only and is a 95% range: **where ranges overlap, the order is not certain.**
+**Penalty** is the mean per translation; lower is better. **Natural** rates the wording alone from 1 to 5; higher is better. The rank depends on the penalty only and is a 95% range.
 
 <!-- table:ranking-en -->
 | Rank | System | Type | **Penalty** | EN | JA | ZH | Natural |
@@ -71,12 +66,7 @@ What if the user speaks instead of typing? Five speech recognizers were combined
 | Soniox † | 6.98 |
 <!-- /table -->
 
-- **With GPT-6 Luna, DeepSeek or Gemma 4 26B, every recognizer beats the best direct model.** With Index-Translate, three of the five do.
-- **The choice of language model matters more than the choice of recognizer.**
-- **A recognizer on your own GPU keeps up with the best cloud one.** No difference between Cohere 2B and Gemini Transcribe was shown.
-- **Without a GPU, TinyASR is an option.** Its mean penalty is 0.29 points higher than that of Cohere 2B, but this difference is not certain.
-
-The scores of the direct models differ slightly from the ranking, because four broken recordings were replaced. The speech is clean and synthetic, so a noisy call may give another order. **[Full results](experiments/2026-12-30-speech-to-translation/)**
+**[Full results](experiments/2026-12-30-speech-to-translation/)**
 
 ## A detailed prompt against a few lines
 
@@ -91,13 +81,22 @@ The nine models at the top of the ranking use a detailed prompt from the chat tr
 | Gemma 4 E4B QAT Q4_K_XL | 3.62 | 3.89 | 3.32 | 3.57 |
 <!-- /table -->
 
-- **The detailed prompt sounds more natural** with all four models and in all three languages.
-- **No difference in overall accuracy was shown.** 73% of the translations are free of errors with either prompt.
-- **In Japanese, it causes more politeness errors**, mostly with Index-Translate and Gemma 4 E4B.
-
 **[Full results](experiments/2026-12-30-prompt-comparison/)**
 
-The conversation itself helps too. In a [separate experiment](experiments/2026-12-context-and-prompt/) with an older version of the prompt, the penalty of four models was 19% to 57% lower with the earlier turns than without them.
+## With and without the earlier turns
+
+How much better do translations get when the model also sees the earlier turns? The same four models translated the same 144 messages with the detailed prompt, once from the message alone and once with the earlier turns. Naturalness was rated anew with both translations side by side, so it differs slightly from the table above.
+
+<!-- table:earlier-turns-en -->
+| Model | Penalty: message alone | Penalty: with earlier turns | Natural: message alone | Natural: with earlier turns |
+| --- | ---: | ---: | ---: | ---: |
+| DeepSeek V4.1 Flash 1214 | 4.99 | 0.99 | 3.78 | 4.23 |
+| Gemma 4 26B A4B | 3.65 | 1.19 | 4.19 | 4.48 |
+| Index-Translate 35B A3B | 6.77 | 2.51 | 3.74 | 4.14 |
+| Gemma 4 E4B QAT Q4_K_XL | 6.77 | 3.89 | 3.28 | 3.63 |
+<!-- /table -->
+
+**[Full results](experiments/2026-12-31-earlier-turns/)**
 
 ## How it works
 
@@ -122,6 +121,7 @@ The conversation itself helps too. In a [separate experiment](experiments/2026-1
 | [Ranking](experiments/2026-12-30-ranking/) | Error rates, intervals, the second set of messages, tested comparisons, setups and all data |
 | [From speech to translation](experiments/2026-12-30-speech-to-translation/) | All 28 setups, recognition errors, tested comparisons and all data |
 | [Prompt](experiments/2026-12-30-prompt-comparison/) | Accuracy and naturalness by language and model, and all data |
+| [Earlier turns](experiments/2026-12-31-earlier-turns/) | Accuracy and naturalness by language, model and kind of message, and all data |
 | [Method](docs/methodology.md) | Prompts, settings, speech, judging, checks of the judge, statistics and limits |
 | [Dataset](docs/dataset.md) | How the messages are built, and where they are |
 | [All experiments](experiments/README.md) | Also the older ones |

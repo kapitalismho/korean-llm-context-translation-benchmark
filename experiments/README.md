@@ -1,12 +1,13 @@
 # Experiments
 
-All three use the same 216 messages, answer key and judge.
+All four use the same 216 messages, answer key and judge.
 
 | Experiment | Question |
 | --- | --- |
 | [Translation quality of 21 systems](2026-12-30-ranking/) | Which system translates most accurately, and how natural does it sound? |
 | [From speech to translation](2026-12-30-speech-to-translation/) | A speech recognizer with a language model, or one model that does both? |
 | [A detailed prompt against a few lines](2026-12-30-prompt-comparison/) | Is a detailed prompt better than a short instruction? |
+| [With and without the earlier turns](2026-12-31-earlier-turns/) | How much do the earlier turns help? |
 
 ## Older experiments
 
@@ -16,7 +17,7 @@ The first round used the same messages, answer key and judge, but an older promp
 | --- | --- |
 | December 27, 2026 | [21 systems](2026-12-mqm-v3-21-system/) |
 | December 27, 2026 | [From speech to translation](2026-12-speech-to-translation/) |
-| December 27, 2026 | [Earlier turns and prompt](2026-12-context-and-prompt/): the only experiment that measures how much the earlier turns help |
+| December 27, 2026 | [Earlier turns and prompt](2026-12-context-and-prompt/) |
 
 The ones before that use other judges, prompts and scoring rules, so their scores cannot be compared with the current ones. They are kept, with their data, code and documentation, under the tag [`archive-2026-12`](https://github.com/kapitalismho/korean-llm-context-translation-benchmark/tree/archive-2026-12).
 

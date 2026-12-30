@@ -1,6 +1,6 @@
 # Method
 
-How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other two experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/) and [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/), build on it. [What differs](#the-other-experiments) is described below.
+How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other three experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/), [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/) and [with and without the earlier turns](../experiments/2026-12-31-earlier-turns/), build on it. [What differs](#the-other-experiments) is described below.
 
 - [Messages](#messages)
 - [Translation](#translation)
@@ -180,7 +180,7 @@ The intervals cover the choice of messages and the luck of single translations. 
 
 ## The other experiments
 
-Both use the prompt, the requests and the judge of the ranking. Where they repeat a translation of the nine models, it has the same penalty as in the ranking.
+All three use the prompt, the requests and the judge of the ranking. Where they repeat a translation of the nine models, it has the same penalty as in the ranking.
 
 ### From speech to translation
 
@@ -196,6 +196,13 @@ Both use the prompt, the requests and the judge of the ranking. Where they repea
 - **Naturalness, main result:** the judge sees both translations of one message without knowing which prompt wrote which, and says which one sounds more natural, clearly or slightly, or neither. [Instructions](../experiments/2026-12-30-prompt-comparison/inputs/pair-prompt.md). A tenth of the pairs was judged a second time in the opposite order.
 - **Naturalness, ratings:** as in the ranking, but added later and only for the second set. Both judges rated all of them. Ratings of the two experiments cannot be compared, because the translations beside them differ.
 - **Intervals:** the models and languages of one message are averaged first, and the messages are resampled 10,000 times.
+
+### With and without the earlier turns
+
+- **Requests:** without the earlier turns, the `<context>` block is left out, as in the app when a conversation begins. The prompt and all settings stay the same. The translations with the earlier turns are those of the ranking.
+- **Accuracy:** as in the ranking. The new translations were judged one day later, so the judge took its [test](#checking-the-judge) again.
+- **Naturalness:** as in the ranking, for both sets of messages. The translations of one message by the four models, with and without the earlier turns, stand side by side. So those of the ranking were rated again, and these ratings cannot be compared with those of the other experiments.
+- **Intervals:** as in the prompt comparison.
 
 ## Limits
 
@@ -225,4 +232,4 @@ Naturalness was not measured, and speech systems were scored differently: a tran
 
 ### Earlier turns and prompt
 
-[This experiment](../experiments/2026-12-context-and-prompt/) compares the older prompt with a [short one](../experiments/2026-12-context-and-prompt/inputs/prompts/short.md), with and without the earlier turns. Without them, the `<context>` block is left out. In its second part, the code of PuriPuly builds the requests as described [above](#prompt-and-earlier-turns). It is the only experiment that measures how much the earlier turns help.
+[This experiment](../experiments/2026-12-context-and-prompt/) compares the older prompt with a [short one](../experiments/2026-12-context-and-prompt/inputs/prompts/short.md), with and without the earlier turns. Without them, the `<context>` block is left out. In its second part, the code of PuriPuly builds the requests as described [above](#prompt-and-earlier-turns).

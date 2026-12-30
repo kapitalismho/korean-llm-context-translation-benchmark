@@ -39,7 +39,7 @@ interface Item {
 
 export interface Estimate { mean: number; ciLow: number; ciHigh: number }
 export interface GroupResult { group: string; penalty: Estimate; preference: Estimate }
-interface ErrorProfile {
+export interface ErrorProfile {
   /** Errors per 100 translations. */
   critical: number;
   major: number;
@@ -77,10 +77,10 @@ const RESAMPLES = 10_000;
 /** Endings of polite Korean speech. */
 const POLITE_ENDING = /(요|니다|니까|죠)[\s.?!~…]*$/u;
 
-const mean = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
+export const mean = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
 const share = (values: readonly boolean[]) => mean(values.map(Number));
 const byPrompt = <T>(valueOf: (prompt: Prompt) => T) => Object.fromEntries(PROMPTS.map((prompt) => [prompt, valueOf(prompt)])) as Record<Prompt, T>;
-const penaltyOf = (draws: readonly ScoredDraw[]) => mean(draws.map(({ score }) => score.penalty));
+export const penaltyOf = (draws: readonly ScoredDraw[]) => mean(draws.map(({ score }) => score.penalty));
 const first = (draws: readonly ScoredDraw[]) => {
   const draw = draws.find(({ row }) => row.draw === 1);
   if (!draw) throw new Error('A translation has no first draw');
@@ -90,7 +90,7 @@ const textOf = ({ row }: ScoredDraw) => keyOf(row.message, row.language, row.tra
 const isSerious = ({ score }: ScoredDraw) => score.critical + score.major > 0;
 
 /** Messages are the unit: the models and languages of one message are averaged first, then messages are drawn again. */
-function estimate(rows: ReadonlyArray<{ message: string; value: number }>): Estimate {
+export function estimate(rows: ReadonlyArray<{ message: string; value: number }>): Estimate {
   const values = [...groupBy(rows, (row) => row.message).values()].map((own) => mean(own.map((row) => row.value)));
   let state = 20261230;
   const means = Float64Array.from({ length: RESAMPLES }, () => {
@@ -106,7 +106,7 @@ function estimate(rows: ReadonlyArray<{ message: string; value: number }>): Esti
   return { mean: mean(values), ciLow: means[Math.floor(0.025 * RESAMPLES)], ciHigh: means[Math.ceil(0.975 * RESAMPLES) - 1] };
 }
 
-function errorProfile(draws: readonly ScoredDraw[]): ErrorProfile {
+export function errorProfile(draws: readonly ScoredDraw[]): ErrorProfile {
   const per100 = (severity: 'critical' | 'major' | 'minor') => 100 * mean(draws.map(({ score }) => score[severity]));
   return {
     critical: per100('critical'),

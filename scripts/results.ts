@@ -7,11 +7,13 @@ import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { computeAppRanking } from '../src/mqm-v3/app-ranking.js';
+import { computeEarlierTurns } from '../src/mqm-v3/earlier-turns.js';
 import { computeFollowUp } from '../src/mqm-v3/follow-up.js';
 import { computePromptComparison } from '../src/mqm-v3/prompt-comparison.js';
 import { computeResults, loadPublication } from '../src/mqm-v3/publication.js';
 import { rankingRows, renderRankingSvg, renderTables } from '../src/mqm-v3/render.js';
 import { appRankingRows, renderAppRankingTables } from '../src/mqm-v3/render-app-ranking.js';
+import { renderEarlierTurnsTables } from '../src/mqm-v3/render-earlier-turns.js';
 import { renderContextTables, renderSpeechTables } from '../src/mqm-v3/render-follow-up.js';
 import { renderPromptTables } from '../src/mqm-v3/render-prompt-comparison.js';
 
@@ -43,9 +45,11 @@ const context = computeFollowUp(contextDir, first);
 const rankingDir = experiment('2026-12-30-ranking');
 const speechDir = experiment('2026-12-30-speech-to-translation');
 const promptDir = experiment('2026-12-30-prompt-comparison');
+const earlierTurnsDir = experiment('2026-12-31-earlier-turns');
 const ranking = computeAppRanking(rankingDir, first);
 const speech = computeFollowUp(speechDir, ranking.base);
 const prompt = computePromptComparison(promptDir, ranking);
+const earlierTurns = computeEarlierTurns(earlierTurnsDir, ranking);
 
 const pages: Array<{ dir: string; results: object; tables: Tables }> = [
   { dir: firstDir, results: firstResults, tables: renderTables(first.study, firstResults) },
@@ -54,10 +58,11 @@ const pages: Array<{ dir: string; results: object; tables: Tables }> = [
   { dir: rankingDir, results: ranking.results, tables: renderAppRankingTables(ranking) },
   { dir: speechDir, results: speech.results, tables: renderSpeechTables(speech) },
   { dir: promptDir, results: prompt.results, tables: renderPromptTables(prompt) },
+  { dir: earlierTurnsDir, results: earlierTurns.results, tables: renderEarlierTurnsTables(earlierTurns) },
 ];
 const tablesOf = (dir: string): Tables => pages.find((page) => page.dir === dir)?.tables ?? {};
 /** The main pages show the current experiments. */
-const mainTables: Tables = { ...tablesOf(promptDir), ...tablesOf(speechDir), ...tablesOf(rankingDir) };
+const mainTables: Tables = { ...tablesOf(earlierTurnsDir), ...tablesOf(promptDir), ...tablesOf(speechDir), ...tablesOf(rankingDir) };
 
 const files = new Map([
   ...pages.flatMap(({ dir, results, tables }) => {
@@ -79,7 +84,7 @@ if (process.argv.includes('--check')) {
     console.error(`Different from the published judgments: ${stale.map(([filePath]) => path.relative(root, filePath)).join(', ')}`);
     process.exit(1);
   }
-  const judgments = [first.scores.size, ...[firstSpeech, context, ranking, speech, prompt].map((part) => part.judgments)].reduce((sum, count) => sum + count, 0);
+  const judgments = [first.scores.size, ...[firstSpeech, context, ranking, speech, prompt, earlierTurns].map((part) => part.judgments)].reduce((sum, count) => sum + count, 0);
   console.log(`All numbers match the ${judgments} published judgments.`);
 } else {
   for (const [filePath, content] of files) {

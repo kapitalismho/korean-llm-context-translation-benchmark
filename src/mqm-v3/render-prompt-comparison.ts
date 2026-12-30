@@ -1,15 +1,22 @@
-import type { Estimate, MessageSet, PromptComparison } from './prompt-comparison.js';
+import type { ErrorProfile, Estimate, MessageSet, PromptComparison } from './prompt-comparison.js';
 import { interval } from './render-follow-up.js';
 import { percent, score, signed, table, type Locale } from './render.js';
 
 const plus = (value: number) => `${value > 0 && signed(value) !== '0.00' ? '+' : ''}${signed(value)}`;
-const withInterval = (estimate: Estimate) => `${plus(estimate.mean)} (${interval(estimate)})`;
+export const withInterval = (estimate: Estimate) => `${plus(estimate.mean)} (${interval(estimate)})`;
 const points = ({ mean, ciLow, ciHigh }: Estimate) => {
   const [middle, low, high] = [mean, ciLow, ciHigh].map((value) => `${value > 0 ? '+' : ''}${(100 * value).toFixed(1)}`);
   return `${middle} (${low} to ${high})`;
 };
-const GROUP_LABELS: Record<string, string> = { all: '**All**', en: 'English', ja: 'Japanese', 'zh-Hans': 'Chinese' };
+export const GROUP_LABELS: Record<string, string> = { all: '**All**', en: 'English', ja: 'Japanese', 'zh-Hans': 'Chinese' };
 const JUDGE_NAMES: Record<string, string> = { 'claude-opus-5-6': 'Claude Opus 5.6', 'gpt-6.3-astra': 'GPT-6 Astra' };
+
+export const errorRows = (first: ErrorProfile, second: ErrorProfile): string[][] => [
+  ...([['Critical errors', 'critical'], ['Errors of 5 points', 'major'], ['Errors of 1 point', 'minor']] as const)
+    .map(([name, key]) => [name, first[key].toFixed(1), second[key].toFixed(1)]),
+  ['Translations with an error of 5 points or more', (100 * first.seriousShare).toFixed(1), (100 * second.seriousShare).toFixed(1)],
+  ['Translations without any error', (100 * first.cleanShare).toFixed(1), (100 * second.cleanShare).toFixed(1)],
+];
 
 export function renderPromptTables({ study, results }: PromptComparison): Record<string, string> {
   const names = new Map(study.models.map(({ id, name }) => [id, name]));
@@ -29,18 +36,10 @@ export function renderPromptTables({ study, results }: PromptComparison): Record
     ['', '>Penalty', '>Which sounds more natural'],
     results.differences[set].map(({ group, penalty, preference }) => [label(group), withInterval(penalty), withInterval(preference)]),
   );
-  const errors = (set: MessageSet) => {
-    const { short, detailed } = results.errors[set];
-    return table(
-      ['Per 100 translations', '>Short prompt', '>Detailed prompt'],
-      [
-        ...([['Critical errors', 'critical'], ['Errors of 5 points', 'major'], ['Errors of 1 point', 'minor']] as const)
-          .map(([name, key]) => [name, short[key].toFixed(1), detailed[key].toFixed(1)]),
-        ['Translations with an error of 5 points or more', (100 * short.seriousShare).toFixed(1), (100 * detailed.seriousShare).toFixed(1)],
-        ['Translations without any error', (100 * short.cleanShare).toFixed(1), (100 * detailed.cleanShare).toFixed(1)],
-      ],
-    );
-  };
+  const errors = (set: MessageSet) => table(
+    ['Per 100 translations', '>Short prompt', '>Detailed prompt'],
+    errorRows(results.errors[set].short, results.errors[set].detailed),
+  );
   const { politeness, checks } = results;
   return {
     'prompt-en': overview('en'),
