@@ -99,27 +99,42 @@ function randomIndexes(length: number): () => number {
   };
 }
 
-/** Tests contrasts fixed in advance, with the resampling of compareSystems. Every system must have every item. */
+/** The items for which every one of the systems has a score. */
+export function sharedItems(observations: readonly Observation[], ids: readonly string[]): Set<string> {
+  const counts = new Map<string, number>();
+  for (const { participantId, item } of observations) if (ids.includes(participantId)) counts.set(item, (counts.get(item) ?? 0) + 1);
+  return new Set([...counts].filter(([, count]) => count === ids.length).map(([item]) => item));
+}
+
+/** Tests contrasts fixed in advance, with the resampling of compareSystems, on the items that all systems of a contrast have. */
 export function testContrasts(observations: readonly Observation[], contrasts: readonly Contrast[], iterations = 2000): ContrastResult[] {
-  const sourceIds = [...new Set(observations.map((row) => row.sourceId))];
-  const items = new Set(observations.map((row) => row.item)).size;
+  const allSourceIds = [...new Set(observations.map((row) => row.sourceId))];
   const tested = contrasts.map(({ name, weights }) => {
-    const perSource = new Map(sourceIds.map((id) => [id, 0]));
-    const counts = new Map(Object.keys(weights).map((id) => [id, 0]));
-    for (const { participantId, sourceId, penalty } of observations) {
-      const count = counts.get(participantId);
-      if (count === undefined) continue;
-      counts.set(participantId, count + 1);
-      perSource.set(sourceId, (perSource.get(sourceId) as number) + weights[participantId] * penalty);
+    const ids = Object.keys(weights);
+    const shared = sharedItems(observations, ids);
+    if (shared.size === 0) throw new Error(`No item has a score for every system of: ${name}`);
+    const perSource = new Map<string, { sum: number; items: Set<string> }>();
+    for (const { participantId, sourceId, item, penalty } of observations) {
+      if (!(participantId in weights) || !shared.has(item)) continue;
+      const source = perSource.get(sourceId) ?? { sum: 0, items: new Set() };
+      source.sum += weights[participantId] * penalty;
+      source.items.add(item);
+      perSource.set(sourceId, source);
     }
-    const incomplete = [...counts].find(([, count]) => count !== items);
-    if (incomplete) throw new Error(`${incomplete[0]} has ${incomplete[1]} of ${items} items`);
-    const sums = Float64Array.from(sourceIds, (id) => perSource.get(id) as number);
-    const nextIndex = randomIndexes(sourceIds.length);
+    const sources = allSourceIds.flatMap((id) => perSource.get(id) ?? []);
+    const sums = Float64Array.from(sources, ({ sum }) => sum);
+    const counts = Float64Array.from(sources, ({ items }) => items.size);
+    const items = shared.size;
+    const nextIndex = randomIndexes(sources.length);
     const samples = Float64Array.from({ length: iterations }, () => {
       let total = 0;
-      for (let draw = 0; draw < sums.length; draw += 1) total += sums[nextIndex()];
-      return total / items;
+      let count = 0;
+      for (let draw = 0; draw < sums.length; draw += 1) {
+        const source = nextIndex();
+        total += sums[source];
+        count += counts[source];
+      }
+      return total / count;
     }).sort();
     const average = samples.reduce((total, value) => total + value, 0) / iterations;
     const deviation = Math.sqrt(samples.reduce((total, value) => total + (value - average) ** 2, 0) / iterations);

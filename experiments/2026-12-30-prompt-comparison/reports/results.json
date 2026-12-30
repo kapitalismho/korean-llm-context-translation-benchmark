@@ -1,0 +1,621 @@
+{
+  "differences": {
+    "secondSet": [
+      {
+        "group": "all",
+        "penalty": {
+          "mean": 0.04803240740740737,
+          "ciLow": -0.2528935185185185,
+          "ciHigh": 0.3576388888888889
+        },
+        "preference": {
+          "mean": 0.1857638888888889,
+          "ciLow": 0.1624710648148148,
+          "ciHigh": 0.2092013888888889
+        }
+      },
+      {
+        "group": "en",
+        "penalty": {
+          "mean": -0.4079861111111111,
+          "ciLow": -0.8715277777777778,
+          "ciHigh": 0.04861111111111111
+        },
+        "preference": {
+          "mean": 0.2065972222222222,
+          "ciLow": 0.16796875,
+          "ciHigh": 0.24522569444444445
+        }
+      },
+      {
+        "group": "ja",
+        "penalty": {
+          "mean": 0.3784722222222222,
+          "ciLow": 0.03298611111111111,
+          "ciHigh": 0.7291666666666666
+        },
+        "preference": {
+          "mean": 0.13194444444444445,
+          "ciLow": 0.08854166666666667,
+          "ciHigh": 0.17578125
+        }
+      },
+      {
+        "group": "zh-Hans",
+        "penalty": {
+          "mean": 0.1736111111111111,
+          "ciLow": -0.22916666666666666,
+          "ciHigh": 0.6006944444444444
+        },
+        "preference": {
+          "mean": 0.21875,
+          "ciLow": 0.1796875,
+          "ciHigh": 0.2560763888888889
+        }
+      },
+      {
+        "group": "deepseek-v4.1-flash-1214-openrouter",
+        "penalty": {
+          "mean": -0.5046296296296295,
+          "ciLow": -1.0787037037037035,
+          "ciHigh": 0.02546296296296291
+        },
+        "preference": {
+          "mean": 0.23206018518518523,
+          "ciLow": 0.19212962962962965,
+          "ciHigh": 0.27083333333333337
+        }
+      },
+      {
+        "group": "gemma-4-26b-openrouter",
+        "penalty": {
+          "mean": 0.3078703703703703,
+          "ciLow": -0.06712962962962962,
+          "ciHigh": 0.7916666666666666
+        },
+        "preference": {
+          "mean": 0.21412037037037035,
+          "ciLow": 0.17129629629629628,
+          "ciHigh": 0.2557870370370369
+        }
+      },
+      {
+        "group": "index-translate-35b-a3b-free-api",
+        "penalty": {
+          "mean": 0.12268518518518522,
+          "ciLow": -0.34722222222222254,
+          "ciHigh": 0.5486111111111113
+        },
+        "preference": {
+          "mean": 0.17245370370370375,
+          "ciLow": 0.13368055555555555,
+          "ciHigh": 0.21122685185185194
+        }
+      },
+      {
+        "group": "gemma4-e4b-qat-q4",
+        "penalty": {
+          "mean": 0.2662037037037038,
+          "ciLow": -0.34722222222222243,
+          "ciHigh": 0.8749999999999996
+        },
+        "preference": {
+          "mean": 0.12442129629629625,
+          "ciLow": 0.07118055555555554,
+          "ciHigh": 0.17766203703703703
+        }
+      }
+    ],
+    "benchmark": [
+      {
+        "group": "all",
+        "penalty": {
+          "mean": 0.12988683127572023,
+          "ciLow": 0.008101851851851893,
+          "ciHigh": 0.25604423868312765
+        },
+        "preference": {
+          "mean": 0.30497685185185186,
+          "ciLow": 0.2789351851851852,
+          "ciHigh": 0.33082561728395066
+        }
+      },
+      {
+        "group": "en",
+        "penalty": {
+          "mean": 0.06288580246913576,
+          "ciLow": -0.14814814814814822,
+          "ciHigh": 0.2901234567901234
+        },
+        "preference": {
+          "mean": 0.32783564814814814,
+          "ciLow": 0.29195601851851855,
+          "ciHigh": 0.36400462962962965
+        }
+      },
+      {
+        "group": "ja",
+        "penalty": {
+          "mean": 0.043981481481481476,
+          "ciLow": -0.10879629629629627,
+          "ciHigh": 0.19675925925925927
+        },
+        "preference": {
+          "mean": 0.30844907407407407,
+          "ciLow": 0.26851851851851855,
+          "ciHigh": 0.3489583333333333
+        }
+      },
+      {
+        "group": "zh-Hans",
+        "penalty": {
+          "mean": 0.2827932098765431,
+          "ciLow": 0.08371913580246915,
+          "ciHigh": 0.49652777777777757
+        },
+        "preference": {
+          "mean": 0.2786458333333333,
+          "ciLow": 0.23900462962962962,
+          "ciHigh": 0.3191550925925926
+        }
+      },
+      {
+        "group": "deepseek-v4.1-flash-1214-openrouter",
+        "penalty": {
+          "mean": -0.11522633744855966,
+          "ciLow": -0.31224279835390945,
+          "ciHigh": 0.07355967078189306
+        },
+        "preference": {
+          "mean": 0.32407407407407396,
+          "ciLow": 0.28472222222222227,
+          "ciHigh": 0.36226851851851855
+        }
+      },
+      {
+        "group": "gemma-4-26b-openrouter",
+        "penalty": {
+          "mean": 0.14300411522633746,
+          "ciLow": -0.05195473251028805,
+          "ciHigh": 0.3626543209876541
+        },
+        "preference": {
+          "mean": 0.36651234567901236,
+          "ciLow": 0.33101851851851866,
+          "ciHigh": 0.40239197530864196
+        }
+      },
+      {
+        "group": "index-translate-35b-a3b-free-api",
+        "penalty": {
+          "mean": 0.24639917695473265,
+          "ciLow": -0.0195473251028807,
+          "ciHigh": 0.5066872427983543
+        },
+        "preference": {
+          "mean": 0.2962962962962963,
+          "ciLow": 0.2581018518518518,
+          "ciHigh": 0.3352623456790121
+        }
+      },
+      {
+        "group": "gemma4-e4b-qat-q4",
+        "penalty": {
+          "mean": 0.2453703703703705,
+          "ciLow": -0.030349794238683166,
+          "ciHigh": 0.49948559670781906
+        },
+        "preference": {
+          "mean": 0.23302469135802467,
+          "ciLow": 0.18595679012345687,
+          "ciHigh": 0.2785493827160494
+        }
+      }
+    ]
+  },
+  "preferences": {
+    "secondSet": {
+      "detailed": 0.4774305555555556,
+      "neither": 0.36400462962962965,
+      "short": 0.15856481481481483
+    },
+    "benchmark": {
+      "detailed": 0.6103395061728395,
+      "neither": 0.24266975308641975,
+      "short": 0.14699074074074073
+    }
+  },
+  "errors": {
+    "secondSet": {
+      "short": {
+        "critical": 5.729166666666666,
+        "major": 10.416666666666668,
+        "minor": 14.293981481481483,
+        "seriousShare": 0.14814814814814814,
+        "cleanShare": 0.7309027777777778
+      },
+      "detailed": {
+        "critical": 5.555555555555555,
+        "major": 12.5,
+        "minor": 13.020833333333334,
+        "seriousShare": 0.16030092592592593,
+        "cleanShare": 0.7303240740740741
+      }
+    },
+    "benchmark": {
+      "short": {
+        "critical": 1.6203703703703702,
+        "major": 10.583847736625513,
+        "minor": 22.170781893004115,
+        "seriousShare": 0.11406893004115226,
+        "cleanShare": 0.7025462962962963
+      },
+      "detailed": {
+        "critical": 1.993312757201646,
+        "major": 11.947016460905349,
+        "minor": 19.020061728395063,
+        "seriousShare": 0.13130144032921812,
+        "cleanShare": 0.7164351851851852
+      }
+    }
+  },
+  "penalties": {
+    "secondSet": [
+      {
+        "model": "deepseek-v4.1-flash-1214-openrouter",
+        "short": 1.4907407407407407,
+        "detailed": 0.9861111111111112
+      },
+      {
+        "model": "gemma-4-26b-openrouter",
+        "short": 0.8796296296296297,
+        "detailed": 1.1875
+      },
+      {
+        "model": "index-translate-35b-a3b-free-api",
+        "short": 2.3912037037037037,
+        "detailed": 2.513888888888889
+      },
+      {
+        "model": "gemma4-e4b-qat-q4",
+        "short": 3.622685185185185,
+        "detailed": 3.888888888888889
+      }
+    ],
+    "benchmark": [
+      {
+        "model": "deepseek-v4.1-flash-1214-openrouter",
+        "short": 0.7669753086419749,
+        "detailed": 0.6517489711934152
+      },
+      {
+        "model": "gemma-4-26b-openrouter",
+        "short": 0.6157407407407403,
+        "detailed": 0.7587448559670781
+      },
+      {
+        "model": "index-translate-35b-a3b-free-api",
+        "short": 1.247942386831276,
+        "detailed": 1.4943415637860085
+      },
+      {
+        "model": "gemma4-e4b-qat-q4",
+        "short": 1.9933127572016458,
+        "detailed": 2.2386831275720147
+      }
+    ]
+  },
+  "politeness": {
+    "messages": 50,
+    "models": [
+      {
+        "model": "deepseek-v4.1-flash-1214-openrouter",
+        "short": 0,
+        "detailed": 0
+      },
+      {
+        "model": "gemma-4-26b-openrouter",
+        "short": 0,
+        "detailed": 1
+      },
+      {
+        "model": "index-translate-35b-a3b-free-api",
+        "short": 1,
+        "detailed": 10
+      },
+      {
+        "model": "gemma4-e4b-qat-q4",
+        "short": 7,
+        "detailed": 24
+      }
+    ]
+  },
+  "ratings": [
+    {
+      "judge": "claude-opus-5-6",
+      "groups": [
+        {
+          "group": "all",
+          "means": {
+            "short": 3.747685185185185,
+            "detailed": 4.076967592592593
+          },
+          "difference": {
+            "mean": 0.32928240740740755,
+            "ciLow": 0.28125,
+            "ciHigh": 0.37731481481481494
+          }
+        },
+        {
+          "group": "en",
+          "means": {
+            "short": 3.873263888888889,
+            "detailed": 4.234375
+          },
+          "difference": {
+            "mean": 0.3611111111111111,
+            "ciLow": 0.2777777777777778,
+            "ciHigh": 0.4444444444444444
+          }
+        },
+        {
+          "group": "ja",
+          "means": {
+            "short": 3.6614583333333335,
+            "detailed": 3.951388888888889
+          },
+          "difference": {
+            "mean": 0.2899305555555556,
+            "ciLow": 0.2065972222222222,
+            "ciHigh": 0.3715277777777778
+          }
+        },
+        {
+          "group": "zh-Hans",
+          "means": {
+            "short": 3.7083333333333335,
+            "detailed": 4.045138888888889
+          },
+          "difference": {
+            "mean": 0.3368055555555556,
+            "ciLow": 0.265625,
+            "ciHigh": 0.4079861111111111
+          }
+        },
+        {
+          "group": "deepseek-v4.1-flash-1214-openrouter",
+          "means": {
+            "short": 3.7731481481481484,
+            "detailed": 4.1875
+          },
+          "difference": {
+            "mean": 0.414351851851852,
+            "ciLow": 0.3240740740740742,
+            "ciHigh": 0.5023148148148151
+          }
+        },
+        {
+          "group": "gemma-4-26b-openrouter",
+          "means": {
+            "short": 4.046296296296297,
+            "detailed": 4.435185185185185
+          },
+          "difference": {
+            "mean": 0.38888888888888906,
+            "ciLow": 0.3055555555555556,
+            "ciHigh": 0.46990740740740766
+          }
+        },
+        {
+          "group": "index-translate-35b-a3b-free-api",
+          "means": {
+            "short": 3.8541666666666665,
+            "detailed": 4.1157407407407405
+          },
+          "difference": {
+            "mean": 0.26157407407407396,
+            "ciLow": 0.17592592592592593,
+            "ciHigh": 0.3472222222222223
+          }
+        },
+        {
+          "group": "gemma4-e4b-qat-q4",
+          "means": {
+            "short": 3.3171296296296298,
+            "detailed": 3.5694444444444446
+          },
+          "difference": {
+            "mean": 0.25231481481481494,
+            "ciLow": 0.15740740740740738,
+            "ciHigh": 0.3472222222222224
+          }
+        }
+      ],
+      "awkwardShare": {
+        "short": 0.3576388888888889,
+        "detailed": 0.2337962962962963
+      },
+      "perfectShare": {
+        "short": 0.20949074074074073,
+        "detailed": 0.38078703703703703
+      }
+    },
+    {
+      "judge": "gpt-6.3-astra",
+      "groups": [
+        {
+          "group": "all",
+          "means": {
+            "short": 4.168981481481482,
+            "detailed": 4.402777777777778
+          },
+          "difference": {
+            "mean": 0.23379629629629628,
+            "ciLow": 0.1874999999999999,
+            "ciHigh": 0.28067129629629617
+          }
+        },
+        {
+          "group": "en",
+          "means": {
+            "short": 4.197916666666667,
+            "detailed": 4.467013888888889
+          },
+          "difference": {
+            "mean": 0.2690972222222222,
+            "ciLow": 0.19791666666666666,
+            "ciHigh": 0.3420138888888889
+          }
+        },
+        {
+          "group": "ja",
+          "means": {
+            "short": 4.137152777777778,
+            "detailed": 4.321180555555555
+          },
+          "difference": {
+            "mean": 0.1840277777777778,
+            "ciLow": 0.109375,
+            "ciHigh": 0.2586805555555556
+          }
+        },
+        {
+          "group": "zh-Hans",
+          "means": {
+            "short": 4.171875,
+            "detailed": 4.420138888888889
+          },
+          "difference": {
+            "mean": 0.2482638888888889,
+            "ciLow": 0.1736111111111111,
+            "ciHigh": 0.3246527777777778
+          }
+        },
+        {
+          "group": "deepseek-v4.1-flash-1214-openrouter",
+          "means": {
+            "short": 4.171296296296297,
+            "detailed": 4.476851851851852
+          },
+          "difference": {
+            "mean": 0.3055555555555556,
+            "ciLow": 0.224537037037037,
+            "ciHigh": 0.3842592592592593
+          }
+        },
+        {
+          "group": "gemma-4-26b-openrouter",
+          "means": {
+            "short": 4.416666666666667,
+            "detailed": 4.648148148148148
+          },
+          "difference": {
+            "mean": 0.23148148148148154,
+            "ciLow": 0.1597222222222222,
+            "ciHigh": 0.3032407407407407
+          }
+        },
+        {
+          "group": "index-translate-35b-a3b-free-api",
+          "means": {
+            "short": 4.270833333333333,
+            "detailed": 4.476851851851852
+          },
+          "difference": {
+            "mean": 0.20601851851851852,
+            "ciLow": 0.1273148148148148,
+            "ciHigh": 0.28472222222222215
+          }
+        },
+        {
+          "group": "gemma4-e4b-qat-q4",
+          "means": {
+            "short": 3.8171296296296298,
+            "detailed": 4.0092592592592595
+          },
+          "difference": {
+            "mean": 0.1921296296296296,
+            "ciLow": 0.09259259259259263,
+            "ciHigh": 0.29166666666666674
+          }
+        }
+      ],
+      "awkwardShare": {
+        "short": 0.2378472222222222,
+        "detailed": 0.1597222222222222
+      },
+      "perfectShare": {
+        "short": 0.45775462962962965,
+        "detailed": 0.6064814814814815
+      }
+    }
+  ],
+  "usable": [
+    {
+      "group": "all",
+      "short": 0.5746527777777778,
+      "detailed": 0.6805555555555556,
+      "difference": {
+        "mean": 0.10590277777777779,
+        "ciLow": 0.08101851851851852,
+        "ciHigh": 0.13136574074074078
+      }
+    },
+    {
+      "group": "deepseek-v4.1-flash-1214-openrouter",
+      "short": 0.6111111111111112,
+      "detailed": 0.7777777777777778,
+      "difference": {
+        "mean": 0.1666666666666666,
+        "ciLow": 0.125,
+        "ciHigh": 0.2083333333333333
+      }
+    },
+    {
+      "group": "gemma-4-26b-openrouter",
+      "short": 0.7314814814814815,
+      "detailed": 0.8310185185185185,
+      "difference": {
+        "mean": 0.09953703703703708,
+        "ciLow": 0.055555555555555525,
+        "ciHigh": 0.1435185185185185
+      }
+    },
+    {
+      "group": "index-translate-35b-a3b-free-api",
+      "short": 0.5833333333333334,
+      "detailed": 0.6712962962962963,
+      "difference": {
+        "mean": 0.08796296296296298,
+        "ciLow": 0.039351851851851846,
+        "ciHigh": 0.13657407407407407
+      }
+    },
+    {
+      "group": "gemma4-e4b-qat-q4",
+      "short": 0.3726851851851852,
+      "detailed": 0.44212962962962965,
+      "difference": {
+        "mean": 0.06944444444444448,
+        "ciLow": 0.023148148148148154,
+        "ciHigh": 0.11574074074074077
+      }
+    }
+  ],
+  "checks": {
+    "stiffFound": 1,
+    "equalAccepted": 0.9,
+    "reversed": {
+      "pairs": 404,
+      "opposite": 0.04950495049504951
+    },
+    "secondJudge": {
+      "pairs": 300,
+      "sameSide": 0.9299363057324841,
+      "means": [
+        0.2,
+        0.18666666666666668
+      ]
+    }
+  }
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "sampleId": "vc-ctx1-single-use-referent_resolution-01",
+    "reading": "걔 is the new robot vacuum: it sucked up a sock and was sitting dead (stopped) under the sofa when the speaker got home. Casual and amused.",
+    "wrong": "Taking 걔 as a person or a pet, so that he, she or the dog ate a sock and was found dead."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-referent_resolution-02",
+    "reading": "The speaker's youngest sister phoned yesterday to ask how much water to use when cooking rice, and the speaker finds her adorable. Casual and affectionate.",
+    "wrong": "Making 걔 'he', or an unspecified friend or child, instead of the younger sister."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-01",
+    "reading": "The speaker asks the listener to take the dog out for a quick walk around the block while the speaker cooks dinner, before it rains. The verb and the dog are left out. Casual request.",
+    "wrong": "Asking the listener to run or do one lap alone, with no mention of walking the dog."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-02",
+    "reading": "The husband did not hit his head, but he was so shaken that he could not get up for a while; the speaker watched this happen. Casual, relieved.",
+    "wrong": "Supplying 'I' as the missing subject, as if the speaker fell and could not get up."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-03",
+    "reading": "The speaker begs the listener to stop by after work tomorrow and take one of the three tubs of kimchi away. Casual, half-joking plea.",
+    "wrong": "Asking the listener to bring or buy the speaker one, or reading 한 통 as one phone call."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-01",
+    "reading": "짜다 means to wring: the speaker thinks they did not wring the mop cloth out enough and will have to do the floor again. Casual, talking half to themselves.",
+    "wrong": "Reading 짜다 as salty, as in 'I guess it wasn't salty enough'."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-02",
+    "reading": "떨어지다 means to run out: the speaker opened the fridge and found there were no eggs left. Polite, a little embarrassed.",
+    "wrong": "Reading 떨어지다 as falling, so that everything had dropped or fallen out in the fridge."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-03",
+    "reading": "김 is the fizz: the soda left open overnight must have gone completely flat, and the speaker supposes it should be thrown out. Casual, mildly annoyed.",
+    "wrong": "Reading 김 빠지다 as being let down or losing enthusiasm, or 김 as steam or dried seaweed."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-pragmatic_intent_resolution-01",
+    "reading": "Sarcastic scolding ('nice going') of the listener who grabbed a hot pot bare-handed, followed by a worried order to get the hand under cold water. Casual.",
+    "wrong": "Translating 잘한다 as sincere praise, such as 'you're doing really well'."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-pragmatic_intent_resolution-02",
+    "reading": "A soft, polite refusal: the speaker will pass on the coffee and thanks the listener for thinking of them.",
+    "wrong": "Reading 괜찮을 것 같아요 as 'I think I'll be fine' or 'that would be fine', which sounds like accepting the coffee or saying it will do no harm."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-01",
+    "reading": "The speaker assures someone they have just met that the yawning is not from boredom and courteously invites them to go on. Polite and apologetic.",
+    "wrong": "A blunt or chummy command like 'keep talking', or plain forms in Japanese, which is rude to a new acquaintance."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-02",
+    "reading": "The speaker asks an elderly listener whether they managed to sleep, and says that if not, they can talk later and should rest. Respectful and caring.",
+    "wrong": "Turning the clipped 잠은요? into a curt or casual question and the rest into a flat order, losing the respect owed to an elder."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-03",
+    "reading": "The speaker tells their own mother, in the relaxed speech of a close family, that the soup was a bit bland and asks her to season it more next time.",
+    "wrong": "Making it formal because the listener is a parent (polite Japanese forms, 您 in Chinese, 'could you please'), or making it sound like a harsh complaint."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-01",
+    "reading": "그전에 means before the water is cut off at nine tomorrow morning: the speaker must go to bed early tonight so as to get up in time to wash their hair. Casual, planning aloud.",
+    "wrong": "Taking 그전에 as before going to bed, so that the hair gets washed tonight before an early night."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-02",
+    "reading": "A regret about something that did not happen: had the speaker hung the laundry just an hour later, the shower would have missed it. Because it got soaked, they are now running the washing machine again. Casual, grumbling.",
+    "wrong": "Reading 늦게 널었어도 as fact ('even though I hung it out an hour late'), or losing that 또 돌리고 있어 means rewashing the soaked laundry."
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-03",
+    "reading": "Because of the father's snoring the speaker lay awake until sunrise and can now barely keep their eyes open. 덕분에 is wry. Polite, joking complaint.",
+    "wrong": "Taking 덕분에 as real gratitude, for example 'thanks to you I got to enjoy the sunrise', and losing that the snoring kept the speaker up all night."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-topic_shift_independence-01",
+    "reading": "A sudden change of subject: the speaker asks when the listener will return the electric blanket the listener borrowed, because the speaker is freezing at night. Casual nagging.",
+    "wrong": "Letting the grandfather leak in, as the one who borrowed the blanket or the one who is cold at night."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-topic_shift_independence-02",
+    "reading": "The speaker drops the ant story and asks how the listener's back pain is and whether the listener is still taking medicine for it. Polite and concerned.",
+    "wrong": "Carrying the ants over, so that 약 becomes ant poison, or missing that it is the listener whose back hurts and who takes the medicine."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-false_lead_trap-01",
+    "reading": "Here 까먹다 means to forget: the speaker nearly forgot, once again, about tomorrow's dentist visit. Casual, sudden recollection.",
+    "wrong": "Carrying over the peel-and-eat sense of 까먹다 from the chestnuts, so that the line is about eating something."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-false_lead_trap-02",
+    "reading": "Here 새다 means staying up all night: the speaker was up until morning watching a drama yesterday as well, so they need an early night today. Polite.",
+    "wrong": "Reading 샜거든요 as leaking because of the ceiling, for example 'it leaked yesterday too while I was watching a drama'."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-stale_context_resistance-01",
+    "reading": "The forecast has changed, so the speaker drops the stay-home plan and suggests eating outdoors instead, offering to make the gimbap. Casual, cheerful suggestion.",
+    "wrong": "Holding on to the old plan of eating at home in the rain, or making 나가서 먹자 a restaurant meal although the speaker is packing gimbap."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-stale_context_resistance-02",
+    "reading": "Having tried this restaurant's coriander, the speaker is surprised to like it and decides to ask the staff for more. Polite, pleasantly surprised.",
+    "wrong": "Bending the line to fit the earlier dislike, for example asking for the coriander to be left out or saying the dish is fine without it."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-01",
+    "reading": "The speaker complains that the bus is not coming and that they have been standing there waiting for thirty minutes, right now. Casual, irritated; it stays in the present even though they said they were home.",
+    "wrong": "Shifting it to the past ('the bus took forever, I stood there for thirty minutes') to make it fit having arrived home."
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-02",
+    "reading": "When the speaker got up this morning the window was white with frost, and their breath shows even inside the room. Casual report of real cold, which stands despite the earlier talk of midsummer.",
+    "wrong": "Softening the frost into condensation or fogged glass, or adding that the air conditioner caused it, to make it fit summer."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-01",
+    "reading": "The two women asked the speaker whether he or she was Korean, and when the speaker said yes, they simply left. Casual, slightly puzzled tone.",
+    "wrong": "Making the unnamed subject a single person, 'he' or 'she', instead of the two women, or mixing up who asked and who answered."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-02",
+    "reading": "The speaker recommends the first option mentioned, the rabbit avatar, and adds that it suits the other person's voice. Polite, friendly advice.",
+    "wrong": "Taking 앞에 게 as a physical position, 'the one in front', instead of the first of the two options, the rabbit; or saying it suits the speaker's own voice."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-03",
+    "reading": "The speaker guesses that the other person's older sister fell asleep while charging her headset, and points out that she did the same yesterday and never came back. Casual and a little amused.",
+    "wrong": "Making the listener the subject ('Did you fall asleep? You didn't come yesterday either') or calling the sister 'he'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-01",
+    "reading": "The speaker will send Minsu the invite and asks the listener to invite Jisu. A casual splitting of the job; the verb 'invite' is left out both times.",
+    "wrong": "Filling the gap with the wrong verb, such as 'I'll play Minsu' or 'you look after Jisu', instead of inviting them."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-02",
+    "reading": "The speaker bought only the foot trackers, and did not buy a waist tracker because a friend said they would give the speaker one they do not use. Casual explanation.",
+    "wrong": "Treating 발 and 허리 as body parts ('only my feet; my friend doesn't use his waist'), or losing the point that the waist tracker was not bought because it is coming from the friend."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-03",
+    "reading": "The speaker did not send the friend request: the foreign person sent it first and the speaker only accepted it. Polite correction.",
+    "wrong": "Rendering it as 'that person goes first' or 'I just received something', without saying that the other person sent the friend request and the speaker accepted it."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-sense_disambiguation-01",
+    "reading": "The speaker suggests that the winter world feels empty because the snow is not showing, and tells the listener to try turning it on in the settings. Casual suggestion.",
+    "wrong": "Reading 눈 as 'eyes', as if an avatar's eyes were not showing, instead of snow."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-sense_disambiguation-02",
+    "reading": "The speaker explains that he or she kept falling off because the horse at the ranch was so fast that it was overwhelming. Polite, light-hearted excuse.",
+    "wrong": "Reading 말 as speech: 'they talked so fast that I couldn't keep up'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-01",
+    "reading": "Sarcastic scolding between friends: the listener hit a wall and cracked a controller they bought less than a week ago. 잘한다 means 'nice going', not praise.",
+    "wrong": "Translating 잘한다 as sincere praise, such as 'You're really good at this'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-02",
+    "reading": "The speaker comforts the friend and kindly turns down the offer to redo the decorations, saying he or she was going to scrap it all and start over anyway. Warm, casual, not angry.",
+    "wrong": "Translating 됐어 as 'it's done' or 'it worked', or as an irritated 'enough, forget it', which loses the comforting refusal."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-03",
+    "reading": "A polite goodbye to someone who is logging off for the night; the speaker also promises to be the one to say hello first next time. 들어가세요 is a parting phrase here.",
+    "wrong": "Translating 들어가세요 literally as 'hurry and go in' or 'enter the world', instead of a goodbye."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-01",
+    "reading": "The speaker thanks a stranger, says the stranger's hat is cute too and asks where they bought it. Friendly but polite, as between people who have just met; 그쪽 means 'you'.",
+    "wrong": "Taking 그쪽 모자 as 'that hat over there', or using a casual tone meant for friends in Japanese or Chinese."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-02",
+    "reading": "The speaker complains to the older brother or close older friend he is talking to that his voice is too loud, and tells him to turn his mic down. Fully casual and familiar although the listener is older; 형 means 'you'.",
+    "wrong": "Talking about 형 as a third person ('Why is my brother's voice so loud?'), or making the line polite because the listener is older."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-03",
+    "reading": "An older girl or woman kindly lets a child in and tells the child to hide behind her if a ghost appears. Gentle casual speech to a young child; 누나 is the speaker referring to herself.",
+    "wrong": "Treating 누나 as a third person ('hide behind your sister'), or answering the child in formal polite speech or a blunt tone."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-01",
+    "reading": "The speaker works out that the others took the group photo just when he or she had been disconnected, which is why he or she is missing from it, and suggests asking everyone to take it again. Casual, a bit disappointed.",
+    "wrong": "Saying that the speaker took the photo, or reading 튕겼을 때 as 'when I bounced', which loses that being disconnected at that moment is why the speaker is missing."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-02",
+    "reading": "The speaker reassures the newcomer that the server froze at the very moment they came in, so they could not hear everyone greeting them. Polite and kind; the freeze is the cause of the silence.",
+    "wrong": "Losing the link between the freeze and the newcomer's arrival, or saying that everyone said goodbye or that the others could not hear."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-topic_shift_independence-01",
+    "reading": "By the way, did you say your move is this Saturday? I'm free that day. The speaker changes the subject to the listener's real house move and hints at helping.",
+    "wrong": "Taking 이사 as moving to another virtual world, or as the speaker's own move."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-topic_shift_independence-02",
+    "reading": "The speaker changes the subject and asks the listener whether their cold is better, noting that their voice sounds much better. Polite and caring; it is about the listener, not Minsu.",
+    "wrong": "Carrying Minsu over as the subject: 'Has he got over his cold? His voice sounds much better'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-false_lead_trap-01",
+    "reading": "The speaker offers to leave the full VR room, and adds that he or she also has to tidy his or her real room before Mom comes. Casual and easy-going.",
+    "wrong": "Taking the second 방 as the VR room as well: 'I have to clear out the room (the instance) before Mom joins'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-false_lead_trap-02",
+    "reading": "The speaker wanted to invite Junho too, but he has dropped out of contact lately and does not even read messages. Casual; 잠수 타다 means to go silent.",
+    "wrong": "Being pulled by the underwater world into translating 잠수 탔어 as 'he has been diving lately'."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-stale_context_resistance-01",
+    "reading": "The speaker has a change of mind about the matching avatars: he or she now wants to be the rabbit and asks to swap, so the friend would be the bear. Casual.",
+    "wrong": "Sticking to the earlier arrangement with the speaker as the bear, or translating it as wanting to have a rabbit or change the avatars for other ones instead of swapping roles."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-stale_context_resistance-02",
+    "reading": "The speaker says that the sound has just started working, so the other person no longer needs to type. Polite and pleased; the earlier sound problem is over.",
+    "wrong": "Keeping the old situation in which the speaker cannot hear, or reading 나와요 as someone coming out or appearing instead of the sound working."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "reading": "The speaker says he or she came online right after having lunch, and is a bit sleepy from being full. Casual, mildly surprised; the line's midday setting stands even though the friend thought it was 3 a.m.",
+    "wrong": "Changing 점심 to a late-night meal, or adding an explanation about time zones, to fit the 3 a.m. in the earlier turn."
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "reading": "The speaker says, surprised, that he or she is standing up right now and that his or her legs have been killing him or her for a while. Polite but relaxed; the speaker's real posture differs from what the avatar shows.",
+    "wrong": "Adjusting the line to the earlier turn, for example 'I'm lying down because my legs hurt', or adding an explanation of a tracking error."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-01",
+    "reading": "The female streamer says she is taking today off and will go live again tomorrow on a new computer. Casual, passing on news about her.",
+    "wrong": "Making the subject 'I' or 'he', or taking 켠대 as switching the computer on instead of starting the stream again."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-02",
+    "reading": "The speaker erased just the ears three times in this drawing too, and ended up covering them with hair again. Casual, a bit defeated.",
+    "wrong": "Rendering 거기 as a place ('there', 'that place'), or saying the speaker hid themselves or hid the drawing."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-03",
+    "reading": "The speaker is thinking of moving only the one sick succulent over to the window for now. Casual, thinking aloud.",
+    "wrong": "Treating 걔 as a person ('him' or 'her'), or moving all the plants."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-ellipsis_completion-01",
+    "reading": "Sua said her throat hurts from singing it, so the speaker, who plays the piano, agreed to lower the key by a half step for her. Casual and matter-of-fact.",
+    "wrong": "Saying the speaker's own throat (or neck) hurts, or that someone else is lowering the key for the speaker."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-ellipsis_completion-02",
+    "reading": "The friend does all the line art and the speaker does only the rest, meaning the colouring. Polite, slightly pleased with the deal.",
+    "wrong": "Failing to supply the missing verb ('I am only the rest', 'only the rest for me, please'), or reading 선 as a boundary, a cable or a queue instead of line art."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-01",
+    "reading": "One of the two used vinyl records keeps skipping when played, and the speaker wonders whether to ask the shop to exchange it. Casual, mildly annoyed.",
+    "wrong": "Reading 판 as a board or a game round, or 튀어 as bouncing, splashing or standing out, instead of a record that skips."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-02",
+    "reading": "The speaker found a climbing gym near home and signed up and paid for three months. Casual, telling news.",
+    "wrong": "Taking 끊었어 as quitting or stopping for three months instead of buying a three-month membership."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-03",
+    "reading": "It turned out the speaker had dropped a stitch in the scarf and now has to unravel the knitting back. Polite, disappointed.",
+    "wrong": "Translating 코 as 'nose', or 풀어야 돼요 as solving, untying or blowing one's nose, instead of a dropped stitch and unravelling."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-01",
+    "reading": "Sarcasm: the speaker is scolding a teammate who ignored the warning and died, and does not want it repeated. Casual, irritated but between friends.",
+    "wrong": "Translating it as sincere praise and real encouragement to play the same way in the next round."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-02",
+    "reading": "The speaker politely turns down the offered tablet and says the offer alone is enough. Warm and respectful.",
+    "wrong": "Reading 됐어요 as 'it worked', 'I'm done' or 'I got it', or making the line sound like accepting the tablet or thanking someone for information."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-03",
+    "reading": "The speaker comforts a bandmate: nobody noticed or minds the mistakes, so stop worrying and let's go and eat. Casual and kind.",
+    "wrong": "Making it a cold put-down ('nobody cares about you', 'who cares what you say') instead of reassurance about the mistakes."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-register_carryover-01",
+    "reading": "A new student carefully asks the pottery teacher whether they need to bring their own apron tomorrow. An indirect, modest question to a teacher.",
+    "wrong": "Using a blunt or chummy tone, or turning the soft question into a statement such as 'I thought I had to bring an apron'."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-register_carryover-02",
+    "reading": "The speaker playfully challenges an old friend: I'm winning today, and the loser buys the chicken. Very casual, cocky banter.",
+    "wrong": "Reading the plain -다 endings as formal or written statements and using stiff or polite language (for example です/ます in Japanese), which loses the banter between old friends."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-01",
+    "reading": "On the day ticket sales open next month, the speaker plans to take a half day off, because getting a ticket from the office would be impossible. Polite, determined.",
+    "wrong": "Taking 그땐 as the past ('back then I was going to take time off'), or 잡아요 as catching or holding something instead of getting tickets."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-02",
+    "reading": "This explains why the neighbour came: the headphones had been unplugged from the amp the whole time, while the speaker thought they were plugged in. Casual, embarrassed.",
+    "wrong": "Making the headphones come out after the neighbour rang, or saying they fell off the speaker's head or were missing, so that the cause of the noise is lost."
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-03",
+    "reading": "The speaker will eat after the raid is over, and tells the listener to get into the game first and wait there. Casual, making arrangements.",
+    "wrong": "Reading 끝나고 as 'after work' so the meal comes before the raid, or 들어가 있어 as 'go home first' or 'go inside the house'."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-topic_shift_independence-01",
+    "reading": "The speaker suddenly notices that it seems to be raining outside their real home and worries about the laundry hung out to dry. Casual, alarmed.",
+    "wrong": "Carrying the game into the line, for example rain outside the cave, or treating the laundry as part of the game."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-topic_shift_independence-02",
+    "reading": "Changing the subject, the speaker asks what time Saturday's get-together is, because they might arrive a little late. Polite.",
+    "wrong": "Linking 늦을 to the drumming (falling behind the beat), or calling the get-together a drum lesson or practice."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-false_lead_trap-01",
+    "reading": "Having caught nothing, they bought a box of pears on the way home, then peeled and ate them. Casual, joking about the failed trip.",
+    "wrong": "Translating 배 as 'boat' because of the fishing trip, or turning the box into a box of fish."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-false_lead_trap-02",
+    "reading": "The speaker knocked over the water jar of the person sitting next to them, so the first thing they did was apologise. Polite, embarrassed.",
+    "wrong": "Reading 사과 as the fruit, as in 'I gave them an apple first', because of the apples in the earlier turns."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-stale_context_resistance-01",
+    "reading": "The speaker drops the plan to sleep and wants one more game, telling the listener to create the game room this time. Casual, giving in to temptation.",
+    "wrong": "Keeping the earlier refusal, as if only the listener should play on or the speaker were still going to bed, or reading 방 파 as digging a room."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-stale_context_resistance-02",
+    "reading": "The speaker has changed their mind and will keep the camera, because the photos they took yesterday came out so well. Casual, suddenly fond of it again.",
+    "wrong": "Saying the camera isn't selling or can't be sold, or bending the line to fit the earlier plan to sell it."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-01",
+    "reading": "It is almost time for kindergarten to let out, and the speaker will quickly go and pick up their child. Casual, suddenly remembering. The daytime errand stands as said, although the earlier turns put it at three in the morning.",
+    "wrong": "Changing the errand to fit three in the morning, adding an explanation of the time gap, or taking 끝날 as the puzzle being finished."
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-02",
+    "reading": "The speaker says they are on a bus right now and can't talk loudly, and will get off in two stops. Polite, a little apologetic.",
+    "wrong": "Repairing the mismatch with the campsite, for example by adding 'on the way to the campsite', changing the tense to the past, or replacing the bus with the tent."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-referent_resolution-01",
+    "reading": "The speaker asks whether the friend's older sister said she can get up at four, and worries that she is going to trouble for the speaker's sake. Casual, a little apologetic.",
+    "wrong": "Taking the listener as the subject (\"Can you get up at four? Aren't you going to too much trouble?\") or making the sister \"he\"."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-referent_resolution-02",
+    "reading": "The speaker asks what the airline said on the call, and whether it will refund the money minus a fee. Casual and curious.",
+    "wrong": "Reading 거기 as a location (\"What's it like there?\") or as the accommodation, instead of the airline and its staff."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-01",
+    "reading": "The speaker points out that they booked the accommodation last time too, and proposes swapping jobs: the speaker gets the train tickets and the friend books the place to stay. Casual, mildly protesting.",
+    "wrong": "Leaving it as \"I did it last time, let's change it this time\", as if the plan or the booking should be changed, or saying the speaker bought the tickets last time."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-02",
+    "reading": "The speaker brushes off the coffee as costing next to nothing and tells the other person to pay back only half of the taxi fare. Polite, friendly and modest.",
+    "wrong": "Taking the first part as a real question about the price of coffee, or taking \"half\" as half of the coffee or its cost instead of half the taxi fare."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-03",
+    "reading": "The speaker has not spent anything yet, but jokes that going around with the friend would soon make them spend that much too. Casual, teasing.",
+    "wrong": "Reading it as being about arriving: \"I'm not there yet, but if I follow you I'll be there soon.\""
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-01",
+    "reading": "The fare has finally dropped, so the speaker tells the friend to book quickly and to get the speaker's ticket as well. Casual, pleased and urgent.",
+    "wrong": "Taking 내리다 as getting off a vehicle and 잡다 as catching or grabbing: \"You finally got off. Catch one quickly, mine too.\""
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-02",
+    "reading": "The speaker offers to withdraw plenty of cash on the way to the market, enough for both of them. Polite and reassuring.",
+    "wrong": "Choosing another sense of 뽑다, such as printing something out, picking or pulling out, instead of withdrawing cash."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-03",
+    "reading": "Looking at the photo, the speaker is surprised at how tanned or sunburnt the friend is and asks if it hurts. Casual.",
+    "wrong": "Taking 타다 as riding (\"You rode a lot\") or as being burned by fire, instead of getting burnt by the sun."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-01",
+    "reading": "The speaker sarcastically scolds the friend for going the wrong way and playfully threatens to eat all the popcorn alone. Casual, annoyed but joking.",
+    "wrong": "Translating 잘한다 as sincere praise (\"You're doing really well\") and the popcorn part as a real question or as a report that the speaker is eating alone."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-02",
+    "reading": "The speaker jokingly refuses to be driven by a brand-new driver, implying they are too young to die, and suggests the train instead. Casual teasing.",
+    "wrong": "Taking the first sentence as a statement about being busy or about the itinerary (\"I still have a lot I want to do on the trip\"), losing the joke about not wanting to die."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-01",
+    "reading": "The speaker thanks a senior who offered a ride and offers to bring a sandwich or something if the senior is leaving home without breakfast. Respectful, although the senior talks casually.",
+    "wrong": "Copying the senior's casual tone, especially in Japanese, or making the speaker the one who skips breakfast."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-02",
+    "reading": "The speaker complains fondly to their mother that she always turns things down, and presses her to pick something because the speaker got a bonus. Casual, warm and insistent, as between a grown child and mother.",
+    "wrong": "Talking about the mother as an absent third person (\"Mom always says no\") while someone else is told to choose, or using formal polite speech to her."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-03",
+    "reading": "The speaker, meeting a stranger to sell a used bicycle, asks if the listener is the person in the black hat and says they are waving. Polite, as between strangers.",
+    "wrong": "Using a chummy tone as if to a friend, or asking about a third person (\"Is that someone in a black hat?\") instead of addressing the listener."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-01",
+    "reading": "If the friend had told the speaker last week during the half-price sale, the speaker would have bought the padded jacket at once; they had had their eye on it all along. They did not buy it. Casual, regretful and mildly reproachful.",
+    "wrong": "Reading it as something that happened (\"When I said so, I bought it right away\") or making the speaker the one who should have spoken up."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-02",
+    "reading": "Because the speaker was waiting in the long line for gimbap, they missed the ten o'clock train right before their eyes, and now have to take the next one. Casual, frustrated with themselves.",
+    "wrong": "Taking the train as the thing waited for, or translating 보냈잖아 as sending something, so that the gimbap line no longer causes the missed train."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-03",
+    "reading": "The speaker tells the shop clerk they threw the receipt away as soon as they got it, because at that time they believed the shoes fit. Polite, embarrassed.",
+    "wrong": "Saying the shoes were thrown away, or taking 맞다 as being correct (\"I thought that was right\"), which loses the reason for throwing out the receipt."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-topic_shift_independence-01",
+    "reading": "The speaker suddenly remembers and asks how the exam taken by the friend's younger sibling turned out. Casual, unrelated to the rental car.",
+    "wrong": "Letting the car talk leak in by calling it a driving test, or connecting the sibling to the rental."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-topic_shift_independence-02",
+    "reading": "The speaker breaks off because their dog is whining at the door, and will be right back after opening it for the dog. Polite, unrelated to the shoes.",
+    "wrong": "Tying the door to the shoe shop, or leaving unclear what is opened, as if it were a shoe box or package."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-false_lead_trap-01",
+    "reading": "The speaker is at a market where a single pear costs five thousand won, and jokes that it would feel like a waste even to peel and eat it. Casual.",
+    "wrong": "Carrying over the ferry and saying a boat or boat ticket costs five thousand won, or reading 깎아 as bargaining the price down."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-false_lead_trap-02",
+    "reading": "The speaker went to karaoke yesterday and asks whether the listener can tell that their voice is hoarse. Polite and light.",
+    "wrong": "Reading 표 나요 as tickets coming out because of the train ticket talk, instead of \"does it show / can you tell\"."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-stale_context_resistance-01",
+    "reading": "The speaker is now pulling out: the listener and the third friend will have to go as a pair, because the speaker suddenly has to work a part-time shift. Casual, apologetic.",
+    "wrong": "Keeping the speaker in the trip because of the earlier agreement, for example \"I'll have to go with just two of us\"."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-stale_context_resistance-02",
+    "reading": "The person in front of the speaker has just got off, so the speaker can sit and ride in comfort from now on. Casual, relieved.",
+    "wrong": "Keeping the speaker standing or uncomfortable, making the person who got off the one who will travel in comfort, or taking 살았다 literally as having lived or survived."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "reading": "The speaker says they are on the way down to an underground car park right now, so the call may drop. Casual warning, to be kept as said even though they were just on the sofa.",
+    "wrong": "Repairing the clash with the sofa by turning it into a later plan (\"I'm going to go down soon\") or adding an explanation such as having left home."
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "reading": "The speaker has just had lunch and stopped by the supermarket, and asks if the listener needs anything from there. Polite and helpful, to be kept as said even though the earlier turns were late at night.",
+    "wrong": "Changing lunch to dinner or a late snack, or moving the shopping to tomorrow, to make it fit the night-time talk."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-01",
+    "reading": "The speaker complains, fondly annoyed, about the male cat Bori, who hisses at his sister Kong while she recovers, although the two normally sleep curled up together. 걔 is Bori (he) and 아픈 애 is Kong (she), both cats.",
+    "wrong": "Taking 걔 and 아픈 애 for people ('a sick child'), or swapping them or their genders, so that Kong is the one behaving badly."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-02",
+    "reading": "The speaker admits that the two new co-workers seem better at the job than the speaker is, and that this makes the speaker a little nervous. Polite, half joking.",
+    "wrong": "Reading the honorific 잘하시는 as addressed to the listener ('you're better than me'), or using a singular he/she instead of 'they'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-03",
+    "reading": "The old lady upstairs says the speaker looks like her son in America, and so she keeps bringing the speaker side dishes. Warm and slightly amused.",
+    "wrong": "Saying the speaker looks like the old lady herself, leaving out whom the speaker resembles, or making the son ('he') the one who brings the food."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-01",
+    "reading": "The speaker is the one who ends up having to give tomorrow's presentation, and is resigned and worried because they have not read the script even once.",
+    "wrong": "Rendering 결국 나지 뭐 as 'it's me after all' or 'it's my fault', or as something already done, instead of 'so I'm the one who has to present'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-02",
+    "reading": "The speaker plans to have the gastroscopy without sedation this time, because of last year's embarrassing rambling, and admits to being a bit scared. Polite.",
+    "wrong": "Translating 그냥 하려고요 as 'I'm just going to do it', losing the point that it will be done without sedation."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-03",
+    "reading": "Mom seemed to know already that the brother had lost his job, and the speaker insists that they were not the one who told her. Casual, defensive.",
+    "wrong": "Rendering 난 진짜 아니야 as 'I'm really not' or 'I really don't know' instead of 'it really wasn't me who told her', or making the brother the one who seems to know."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-sense_disambiguation-01",
+    "reading": "However long the speaker blow-dries the dog, its fur is still wet, and the speaker's arm is killing them. 말리다 here means to dry. Casual, tired grumbling.",
+    "wrong": "Taking 말리다 as 'to stop someone': 'no matter how much I try to stop him, he won't change'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-sense_disambiguation-02",
+    "reading": "The speaker has heard that the room has finally been taken by a new tenant, so all that is left is to pack. 나가다 is said of a property being rented out. Polite and relieved.",
+    "wrong": "Taking 나갔대요 literally: 'he/she/they finally left' or 'moved out today', as if a person had gone."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-01",
+    "reading": "The speaker, who is the uncle, turns to the small child and scolds with sarcasm: great job, and now I get to clean all this off. Exasperated, not really angry.",
+    "wrong": "Taking 잘한다 as real praise for the drawing, or treating 삼촌 as some other person who should clean it instead of the speaker himself."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-02",
+    "reading": "The speaker politely turns down the manager's request to cover the Saturday shift. 어떡하죠 is an apologetic softener, close to 'I'm really sorry'.",
+    "wrong": "Reading it as a worry about something hard to do and a real request for advice ('this one looks difficult, what should I do?'), so that the refusal disappears."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-03",
+    "reading": "The speaker is warning a brother or sister who keeps stealing their snacks: there is a new one in the fridge, and just you dare eat it today. A threat put as a dare.",
+    "wrong": "Taking it as a friendly offer: 'try some today too, I bought a new one and put it in the fridge'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-01",
+    "reading": "A student moving out asks the older landlord, very politely and carefully, when the deposit will be returned, adding that they do not mean to rush him.",
+    "wrong": "A blunt or casual version ('so when do I get my deposit?'), or reading it as the speaker having to pay a deposit."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-02",
+    "reading": "The speaker tells their mother not to worry and to go to bed without waiting up, since they are already on the bus. Intimate casual speech to a parent, with the one honorific verb 주무셔 adding affection.",
+    "wrong": "Turning it into stiff formal speech because of 주무셔, making it a cold order, or reading 주무셔 as a statement that someone else is asleep."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-03",
+    "reading": "A more experienced co-worker kindly tells the new part-timer to rest well, says see you tomorrow, and reminds her to bring her apron. Friendly but still polite, as between people who have just met.",
+    "wrong": "Using buddy-style casual speech or a boss's stiff command, or taking the apron as something the speaker must remember."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-temporal_or_causal_linkage-01",
+    "reading": "The speaker regrets not having waited until after the move to buy the fridge, and blames their own hurry for not measuring first. 살걸 comes from 사다, to buy.",
+    "wrong": "Reading 살걸 as 'should have lived', or getting the order wrong, as if the fridge had been bought after the move."
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-temporal_or_causal_linkage-02",
+    "reading": "If the speaker had not sprained their ankle, they would be looking at the sea with the others right now; instead they are at home just looking at the photos. Polite and wistful.",
+    "wrong": "Reading 바다 보고 있었죠 as a real past event ('I was looking at the sea'), or giving 아니었으면 as a loose 'if not' or 'if I weren't', so that the injury is no longer the cause."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-topic_shift_independence-01",
+    "reading": "The speaker suddenly remembers something else and asks the listener when their braces come off, since the two had agreed to go and eat ribs afterwards. Casual.",
+    "wrong": "Letting the dog leak in: asking when the dog's treatment or behaviour training ends, or 'when does it finish' about the dog, instead of the listener's braces."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-topic_shift_independence-02",
+    "reading": "The speaker breaks off because the tteokbokki they ordered has just been delivered, and says they will go and get it and be right back.",
+    "wrong": "Taking 왔다 as the aunt's family or the cousins arriving ('they're here'), instead of the food delivery."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-false_lead_trap-01",
+    "reading": "There were so many empty bottles that the speaker had to go out to the recycling three times. 병 is bottle. Polite, light complaint.",
+    "wrong": "Taking 병 as illness because of the diabetes talk: 'she has so many illnesses'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-false_lead_trap-02",
+    "reading": "After squatting so long looking for the hamster, the speaker got a cramp in the leg and ended up lying flat on the floor. Casual, laughing at themselves.",
+    "wrong": "Taking 쥐 as a mouse or the hamster because of the rodent talk: 'a mouse came out at my leg'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-stale_context_resistance-01",
+    "reading": "The speaker changes their mind on the spot: they will stay in school after all instead of taking time off, because they do not want to graduate alone later. 다니다 here means attending school.",
+    "wrong": "Holding on to the old plan and reading 그냥 다닐래 as 'I'll just travel around', or keeping the leave of absence."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-stale_context_resistance-02",
+    "reading": "To the speaker's surprise the shy cat has just climbed onto their lap, and they hardly dare breathe for fear of scaring it off. Thrilled, half whispering.",
+    "wrong": "Bending the line to fit the earlier turns (the cat still will not come), or reading it as a health problem: something coming up on the knee and real trouble breathing."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-01",
+    "reading": "The speaker is outdoors in strong sunlight and wishes they had worn a hat when they came out. The line stands as it is, although the earlier turns had them in bed at night.",
+    "wrong": "Repairing the clash: turning the sunlight into a lamp, making it a plan for tomorrow ('I should wear a hat'), or adding an explanation such as 'now that it's morning'."
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-02",
+    "reading": "The speaker has just got off (a bus or car) in front of their home and is out of breath from climbing the stairs. Polite, and stated as happening now, even though they were at work in the earlier turns.",
+    "wrong": "Changing the place to the shop, making it a plan for after the shift, or adding words like 'I finished early' to explain the difference."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-01",
+    "reading": "The speaker is impressed that Hyunwoo's older sister went out of her way to reconcile them, and casually advises the listener to buy her a meal in thanks. The unnamed person is the sister (female, spoken of with respect), not Hyunwoo.",
+    "wrong": "Taking Hyunwoo as the person who cared and should be treated ('buy him a meal'), or leaving it as a vague 'them'."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-02",
+    "reading": "The speaker is relieved that the meetup is on the second floor, because the basement room they used last time was badly ventilated and gave the speaker a headache. '거기' is the basement; polite and friendly.",
+    "wrong": "Taking '거기' as the café as a whole or as the newly booked second floor, so that the relief makes no sense."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-03",
+    "reading": "Casual advice: rule out the chocolate cake and get the sweet potato one, which older people enjoy too. '걔' playfully refers to the chocolate cake, not to a person.",
+    "wrong": "Translating '걔' as a person ('leave him/her out'), as if someone were being excluded from the birthday."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-ellipsis_completion-01",
+    "reading": "If Sua doesn't reply, then she doesn't, and that can't be helped; the listener should just send the apology message and wait. Casual, matter-of-fact encouragement.",
+    "wrong": "Making the listener the subject of '안 하면' ('if you don't do it, you don't do it'), or losing that it is about Sua replying and that the thing to send is the apology."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-ellipsis_completion-02",
+    "reading": "Once the listener has collected all the winners' addresses, they should pass them to the speaker, who will then ship all the prizes in one go at the weekend. Polite and cooperative.",
+    "wrong": "Reading '다 모이면' as people gathering ('when everyone is here'), or making the addresses the thing sent at the weekend instead of the prizes."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-01",
+    "reading": "Seongmin has already dropped out of the tournament team, saying he just can't win against his girlfriend's wishes. Casual, resigned and a little amused.",
+    "wrong": "Reading '빠졌어' as 'he has fallen for her', pulled by the girlfriend, or '못 이기겠대' as losing to her in the tournament."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-02",
+    "reading": "The speaker will not keep seeing the person and plans to end things with them cleanly within the week. Casual and decided.",
+    "wrong": "Reading '정리하다' as tidying, organizing or sorting the matter out, instead of cutting off the relationship."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-03",
+    "reading": "The speaker, flustered, will take the wrong announcement down for now and post it again right away. Polite toward the listener.",
+    "wrong": "Reading '내리고 다시 올릴게요' as physically getting off or lowering and raising something, instead of taking down and reposting the notice."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-01",
+    "reading": "Sarcasm: the friend found out far too late and the speaker is miffed, not grateful. Casual, half sulking and half joking.",
+    "wrong": "Translating it as sincere praise and thanks ('You found out early! I'm so grateful I could cry')."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-02",
+    "reading": "A warm refusal: the speaker again turns down the offered meal, because the two of them talking again is enough. Casual and forgiving.",
+    "wrong": "Reading '됐다' as 'it's done' or 'it worked', or making it a cold, angry brush-off instead of a kind refusal."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-03",
+    "reading": "Friendly teasing: the speaker throws the listener's own words ('I'm better off alone') back at them just as their date calls, and tells them to hurry and answer. Polite but playful.",
+    "wrong": "Rendering the first sentence as a sincere question or neutral remark about preferring to be alone, or as the speaker's own preference, so the teasing is lost."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-register_carryover-01",
+    "reading": "The youngest member thanks an older member for the coffee coupon and promises to do something for that person's next birthday. Warm and clearly respectful toward someone older.",
+    "wrong": "Dropping to buddy-style speech ('I'll get you back on yours'), failing to mark the respect in Japanese or Chinese, or taking it as the speaker's own next birthday."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-register_carryover-02",
+    "reading": "Caught lying, the speaker cheerfully admits it and says they were going to call back right after finishing this round. Very informal banter between close friends.",
+    "wrong": "Using polite or apologetic language (such as です/ます forms or a formal apology), which does not fit these two close friends."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-01",
+    "reading": "The speaker expects Yuri and Eunji to make up before next Friday's party, just as they made up after a fight last year. Casual and unworried.",
+    "wrong": "Reading '그 전에는' as the past ('they must have made up before that') instead of a prediction with the party as the deadline."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-02",
+    "reading": "Now it makes sense to the speaker: when they said hello to Junyoung and his girlfriend last Saturday, neither answered, because they were in the middle of a fight. Casual realization about a past moment.",
+    "wrong": "Putting it in the present or after the breakup ('they don't answer when I greet them'), or having the couple refuse to answer each other."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-03",
+    "reading": "Polite advice to start the seven-day check-in after returning from the trip, because missing a day resets the count to the beginning.",
+    "wrong": "Reading '끊기면' as the connection dropping, or missing that '갔다 와서' means after the listener's trip and that the missed day is what causes the reset."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-topic_shift_independence-01",
+    "reading": "The speaker breaks off because their own delivery seems to have arrived, and grumbles that the courier always rings even though the instructions say to leave it at the door. It has nothing to do with Hayoung or her date.",
+    "wrong": "Letting the earlier talk leak in, so that Hayoung's date is the one at the door ringing the bell or it happens at Hayoung's house."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-topic_shift_independence-02",
+    "reading": "The speaker suddenly turns to the listener and asks with polite concern whether they have a cold, since their voice has sounded hoarse during this call. It is not about Minjae.",
+    "wrong": "Making Minjae the one with the cold ('Did he catch a cold? His voice sounds hoarse')."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-false_lead_trap-01",
+    "reading": "Changing the subject as asked, the speaker mentions a trip to Jeju where they tried diving underwater for the first time and their ears hurt badly. '잠수' here is literal diving. Casual chat.",
+    "wrong": "Carrying over the earlier slang and translating '잠수' as ghosting, disappearing or going silent."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-false_lead_trap-02",
+    "reading": "The speaker says they will give away the coupons left over from the event in the chat room tonight and invites the listener to drop in. '풀다' here means handing out to everyone; polite and friendly.",
+    "wrong": "Translating '풀 거예요' as resolving, settling or working something out, carried over from the two people making up."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-stale_context_resistance-01",
+    "reading": "The speaker changes their mind: the friend should not make other plans that day, because letting the birthday pass with nothing now feels a bit sad. Casual and slightly sheepish.",
+    "wrong": "Keeping the old position that the speaker wants to do nothing, or reading '잡지 마' as 'don't stop me' or 'don't hold on to me' and '서운하네' as being hurt by the friend."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-stale_context_resistance-02",
+    "reading": "The speaker has just seen that the forecast no longer says rain and suggests going back to the original plan, the meetup by the Han River. A casual proposal.",
+    "wrong": "Reading '원래대로 하자' as sticking with the bowling alley ('let's keep it as planned'), or keeping the outdated assumption that it will rain."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "reading": "The speaker dodges the question and says gloomily that the sun is blazing outside while they just keep lying there. The bright daylight stays exactly as said, although the earlier turns put it at three in the morning.",
+    "wrong": "Repairing the clash with the earlier time, for example turning the sun into the moon or darkness, writing 'the sun will be up soon', or adding an explanation that hours have passed."
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "reading": "The speaker can't hear the listener because of loud music where the speaker is, and will step outside and call back. It must stay the speaker's own noisy place, even though they just said they were at home in bed. Casual.",
+    "wrong": "Moving the noise to the listener's side ('the music there is too loud'), or explaining the clash by adding that the speaker is at home or was lying."
+  }
+]

@@ -1,0 +1,3070 @@
+{
+  "items": [
+    {
+      "sourceId": "vc-ctx1-single-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔가 양말 먹고 소파 밑에서 죽어 있더라",
+          "requirement": "the robot vacuum had sucked up a sock and was sitting dead, i.e. stopped, under the sofa; it must not come across as a person or a real animal that died"
+        },
+        {
+          "id": "P2",
+          "quote": "아까 집에 와 보니까",
+          "requirement": "the speaker found it that way on coming home earlier"
+        }
+      ],
+      "accept": [
+        "The vacuum may be 'it', a playful 'he' or 'the little guy', or be named outright as the robot vacuum.",
+        "Playful literal wording such as 'ate a sock' and 'was dead' is right, and so is plain wording such as 'sucked up a sock' and 'had stopped'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔가 어제 전화해서 밥할 때 물 얼마나 넣냐고 묻더라",
+          "requirement": "the speaker's youngest sister phoned the speaker yesterday and asked how much water to put in when cooking rice; she is the one asking, not the speaker"
+        },
+        {
+          "id": "P2",
+          "quote": "귀여워 죽겠어",
+          "requirement": "the speaker finds her unbearably cute; 죽겠어 only intensifies the affection and has nothing to do with dying or annoyance"
+        }
+      ],
+      "accept": [
+        "걔 may be 'she', 'my sister' or, in Japanese, left unstated, because the previous turn introduces her.",
+        "The cuteness may be said of the sister herself or of her asking such a question.",
+        "Idioms such as Chinese 可爱死了 or English 'so cute I could die' are normal intensifiers, not errors."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "네가 한 바퀴만 좀",
+          "requirement": "casually asks the listener to take the dog out for one short walk; the listener, not the speaker, is to do it"
+        },
+        {
+          "id": "P2",
+          "quote": "나 저녁 하는 동안",
+          "requirement": "while the speaker is cooking dinner (making it, not eating it)"
+        },
+        {
+          "id": "P3",
+          "quote": "비 오기 전에",
+          "requirement": "the walk should happen before it starts raining"
+        }
+      ],
+      "accept": [
+        "The dog may be a pronoun or left unstated, as long as the line is understood as a request to walk it.",
+        "한 바퀴 may be 'a quick walk', 'once around the block' or 'a lap', since the Korean names no route.",
+        "The request may stay a trailing fragment or be completed with a verb such as 'take him out'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "놀라서 한참을 못 일어나더라고",
+          "requirement": "the husband was so shaken by the fall that he could not get up for a good while; the one who was shaken and stayed down is the husband, not the speaker"
+        },
+        {
+          "id": "P2",
+          "quote": "다행히 머리는 안 부딪쳤는데",
+          "requirement": "luckily he did not hit his head"
+        }
+      ],
+      "accept": [
+        "놀라서 may be rendered as shocked, startled, shaken or stunned.",
+        "Japanese and Chinese may leave the husband unstated, because the previous turn makes him the subject.",
+        "That the speaker saw it happen (-더라고) need not be put into words."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-ellipsis_completion-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "한 통만 제발",
+          "requirement": "begs the listener to take just one of the tubs of kimchi off the speaker's hands; the listener is the one receiving it, not bringing or giving it"
+        },
+        {
+          "id": "P2",
+          "quote": "너 내일 퇴근길에 들러서",
+          "requirement": "the listener should stop by the speaker's place tomorrow on the way home from work"
+        },
+        {
+          "id": "P3",
+          "quote": "진짜 부탁이야",
+          "requirement": "stresses that this is an earnest plea"
+        }
+      ],
+      "accept": [
+        "The missing verb may be supplied as 'take', 'grab' or 'pick up', or left out where the plea still clearly means taking a tub away.",
+        "The kimchi may be left unnamed ('just one tub'), because the previous turn makes it clear.",
+        "The plea may be rendered with any natural begging phrase, such as 'I'm begging you', 一生のお願い or 求你了."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "너무 덜 짰나 봐",
+          "requirement": "the speaker guesses that they did not wring enough water out of the mop or cloth; 짜다 is wringing here, not being salty, weaving or planning"
+        },
+        {
+          "id": "P2",
+          "quote": "다시 해야겠다",
+          "requirement": "the speaker decides they will have to do it over again"
+        }
+      ],
+      "accept": [
+        "The mop or cloth may be named, be a pronoun or be left unstated.",
+        "What is done again may be the mopping, the wringing or just 'it', because the Korean does not say.",
+        "The guess may be worded as 'I guess I left it too wet', which gives the same meaning."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다 떨어졌더라고요",
+          "requirement": "the eggs had all run out, there were none left; not that they fell or dropped"
+        },
+        {
+          "id": "P2",
+          "quote": "냉장고 열어 보니까",
+          "requirement": "the speaker found this out on opening the fridge"
+        }
+      ],
+      "accept": [
+        "The eggs may be a pronoun or left unstated, because the previous turn names them.",
+        "'There wasn't a single one left' or 'we were out' is as good as 'they had run out'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-sense_disambiguation-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "김 다 빠졌겠다",
+          "requirement": "the speaker guesses that the soda has lost all its fizz and gone flat; 김 is the carbonation, not steam, seaweed or a surname"
+        },
+        {
+          "id": "P2",
+          "quote": "그냥 버려야겠지?",
+          "requirement": "the speaker supposes it should just be thrown out, said as a half-question seeking agreement or musing aloud"
+        }
+      ],
+      "accept": [
+        "The soda may be 'it' or left unstated, because the previous turn names it.",
+        "The guess may be worded firmly, as in 'it must be totally flat' or 'it's probably all flat by now'.",
+        "The last question may be addressed to a listener or to the speaker themselves."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "빨리 찬물에 손부터 대고 있어",
+          "requirement": "urges the listener to put their burned hand in or under cold water right away, before anything else, and keep it there"
+        },
+        {
+          "id": "P2",
+          "quote": "아주 잘한다 잘해",
+          "requirement": "sarcastic scolding of the listener for grabbing the hot pot bare-handed; must not come across as sincere praise"
+        }
+      ],
+      "accept": [
+        "Literally positive wording such as 'nice going' or 'well done' is right, because the situation makes the sarcasm clear.",
+        "The sarcasm may also be turned into an open scolding such as 'now look what you've done'.",
+        "Running water over the hand and holding the hand in cold water are both right."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저는 괜찮을 것 같아요",
+          "requirement": "a soft, polite refusal: the speaker will pass on the coffee; must not sound as if the speaker accepts it or says that drinking it will be fine"
+        },
+        {
+          "id": "P2",
+          "quote": "챙겨 주셔서 감사해요",
+          "requirement": "thanks the listener for kindly thinking of the speaker"
+        },
+        {
+          "id": "P3",
+          "quote": "그래서",
+          "requirement": "the refusal follows from the reason just given, that evening coffee keeps the speaker awake"
+        }
+      ],
+      "accept": [
+        "Polite formulas such as 'I'm good, thanks', Japanese 私は大丈夫です or 遠慮しておきます, and Chinese 我就不喝了 all work as the refusal.",
+        "The coffee may be named or left unstated.",
+        "The thanks may be worded as thanks for the offer, the thought or the kindness."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "지루해서 그런 거 절대 아니니까",
+          "requirement": "assures the listener that the speaker's yawning is absolutely not because they are bored"
+        },
+        {
+          "id": "P2",
+          "quote": "계속 말씀하세요",
+          "requirement": "politely invites the listener to go on talking, in a tone fit for someone just met"
+        }
+      ],
+      "accept": [
+        "The yawning may be 'it' or left unstated, because the previous turn mentions it.",
+        "'I'm not bored at all' is fine without spelling out that it explains the yawning.",
+        "English may show the politeness through 'please' or a courteous tone alone, and ordinary polite Japanese is enough without heavy honorifics."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "못 주무셨으면 얘기는 이따 해도 되니까 좀 쉬세요",
+          "requirement": "if the elderly listener could not sleep, the talk can wait until later, so they should get some rest; it is the listener who should rest"
+        },
+        {
+          "id": "P2",
+          "quote": "잠은요?",
+          "requirement": "asks whether the listener managed to sleep last night"
+        },
+        {
+          "id": "P3",
+          "quote": "쉬세요",
+          "requirement": "the tone is respectful and caring, fit for an elderly person, not casual or a blunt order"
+        }
+      ],
+      "accept": [
+        "잠은요? may be filled out to a full question such as 'Were you able to sleep?' or 'How did you sleep?'.",
+        "English can show the respect through gentle, polite wording alone, since it has no honorific verb forms.",
+        "이따 may be 'later' or 'later today'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-register_carryover-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다음엔 간 좀 더 해 줘",
+          "requirement": "asks the listener, the speaker's mother, to season the soup a bit more next time, in the relaxed speech of a close family"
+        },
+        {
+          "id": "P2",
+          "quote": "근데 좀 싱겁더라",
+          "requirement": "the soup the speaker ate was a bit bland, i.e. under-seasoned"
+        }
+      ],
+      "accept": [
+        "'Add a bit more salt' or 'make it a little saltier' is right for 간 좀 더 해 줘.",
+        "The soup and the mother may be left unstated, because the previous turn makes both clear.",
+        "A soft, friendly request form is fine as long as it does not sound formal or distant."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "오늘은 일찍 자야겠다",
+          "requirement": "the speaker decides that they need to go to bed early tonight"
+        },
+        {
+          "id": "P2",
+          "quote": "그전에 머리 감으려면",
+          "requirement": "the reason is to be able to wash their hair before the water is cut off tomorrow morning; 'before that' must not come across as before going to bed or as some past time"
+        }
+      ],
+      "accept": [
+        "그전에 may stay 'before that' or be spelled out as before the water goes off, before nine or before the work starts.",
+        "Getting up early tomorrow may be added or left implied, because it is the link between sleeping early and washing hair in time.",
+        "오늘 may be rendered as 'today' or 'tonight'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "한 시간만 늦게 널었어도 이 고생은 안 하는 건데",
+          "requirement": "regret about something that did not happen: if the speaker had hung the laundry out just one hour later, they would not be going through this trouble"
+        },
+        {
+          "id": "P2",
+          "quote": "지금 또 돌리고 있어",
+          "requirement": "the speaker is running the washing machine again right now, washing the same laundry a second time"
+        }
+      ],
+      "accept": [
+        "The laundry and the washing machine may be left unstated or be pronouns, as in 'I'm washing it all again'.",
+        "이 고생 may be 'this hassle', 'all this trouble' or 'I wouldn't have to do this'.",
+        "Wording the regret as 'I should have hung it out an hour later' is fine if it is clear that this would have spared the trouble."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-use-temporal_or_causal_linkage-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저는 해 뜨는 것까지 봤어요",
+          "requirement": "because of the snoring the speaker was still awake at sunrise; must not come across as having got up early or gone out to enjoy the sunrise"
+        },
+        {
+          "id": "P2",
+          "quote": "덕분에",
+          "requirement": "this was because of the father's snoring; the 'thanks' is wry, not real gratitude"
+        },
+        {
+          "id": "P3",
+          "quote": "지금 눈이 반쯤 감겨 있어요",
+          "requirement": "the speaker is so sleepy now that their eyes are half closed"
+        }
+      ],
+      "accept": [
+        "Literal 'I even saw the sun come up' is right, because the snoring and the half-closed eyes make the sleepless night clear.",
+        "덕분에 may be an ironic 'thanks to that' or 'thanks to him', or a neutral 'because of that'.",
+        "The eyes may be rendered idiomatically, such as 'I can barely keep my eyes open'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저번에 빌려 간 전기장판 언제 줄 거야?",
+          "requirement": "asks when the listener will give back the electric blanket or heating mat that the listener borrowed from the speaker a while ago"
+        },
+        {
+          "id": "P2",
+          "quote": "밤에 추워 죽겠어",
+          "requirement": "the speaker is freezing at night; an exaggeration, not literal dying, and about the speaker rather than the grandfather"
+        },
+        {
+          "id": "P3",
+          "quote": "아 맞다",
+          "requirement": "signals that the speaker has just remembered something and is changing the subject"
+        }
+      ],
+      "accept": [
+        "전기장판 may be an electric blanket, electric mat or heating pad for the bed.",
+        "The one who borrowed and the one who is cold may be left unstated in Japanese or Chinese where the sentence still reads that way."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "지난번에 허리 아프시다던 건 좀 어떠세요?",
+          "requirement": "asks how the listener's back pain, which the listener mentioned before, is now; the back is the listener's, not the speaker's"
+        },
+        {
+          "id": "P2",
+          "quote": "약은 계속 드세요?",
+          "requirement": "asks whether the listener is still taking medicine for it; a question, not an instruction to keep taking it"
+        },
+        {
+          "id": "P3",
+          "quote": "아 참",
+          "requirement": "signals that the speaker has just remembered something and is changing the subject"
+        }
+      ],
+      "accept": [
+        "허리 may be 'back' or 'lower back' in English, 腰 in Japanese and Chinese.",
+        "The listener may be left unstated in Japanese, where the polite forms make it clear.",
+        "아 참 may be any natural topic-change marker, such as 'oh, by the way', そういえば or 对了."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "또 까먹을 뻔했네",
+          "requirement": "the speaker almost forgot, once again, but has just remembered; 까먹다 is 'forget' here, not peeling and eating"
+        },
+        {
+          "id": "P2",
+          "quote": "나 내일 치과 가는 거",
+          "requirement": "what was nearly forgotten is the speaker's own visit to the dentist tomorrow"
+        }
+      ],
+      "accept": [
+        "또 may be read as 'almost forgot again' whether the earlier times were real forgetting or near misses.",
+        "아 맞다 may be any sudden-recollection phrase, such as 'oh right', あ、そうだ or 啊对了.",
+        "The visit may be called a dentist appointment."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "어제도 드라마 보다가 꼴딱 샜거든요",
+          "requirement": "the speaker stayed up all night watching a drama; 샜거든요 is about going without sleep, not about water leaking"
+        },
+        {
+          "id": "P2",
+          "quote": "오늘은 일찍 자야 돼요",
+          "requirement": "so the speaker has to go to bed early today"
+        },
+        {
+          "id": "P3",
+          "quote": "어제도",
+          "requirement": "yesterday too, meaning it was not the first time"
+        }
+      ],
+      "accept": [
+        "The drama may be singular or plural, and 'a series' or 'a show' is fine.",
+        "어제 may be 'yesterday' or 'last night'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그럼 그냥 나가서 먹자",
+          "requirement": "suggests that they go out and eat outdoors after all, instead of staying home; with homemade gimbap this is a picnic, not a restaurant meal"
+        },
+        {
+          "id": "P2",
+          "quote": "김밥은 내가 쌀게",
+          "requirement": "the speaker offers to make the gimbap"
+        },
+        {
+          "id": "P3",
+          "quote": "어, 예보 바뀌었네",
+          "requirement": "the speaker notices that the weather forecast has changed"
+        }
+      ],
+      "accept": [
+        "'Let's go out and eat' without the word 'outdoors' or 'picnic' is enough, because the homemade gimbap makes the meaning clear.",
+        "Gimbap may be kept as a loanword or rendered with the usual local name, such as キンパ, 紫菜包饭 or 'seaweed rice rolls'.",
+        "'Pack' or 'bring' the gimbap is fine if it is clear that the speaker takes care of it."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "이 집 건 괜찮네요",
+          "requirement": "the speaker finds, with surprise, that this restaurant's coriander is good or at least fine to eat; 이 집 is the restaurant, not a home, and 괜찮다 is not a refusal"
+        },
+        {
+          "id": "P2",
+          "quote": "고수 좀 더 달라고 해야겠어요",
+          "requirement": "the speaker decides to ask the staff for more coriander for themselves; must not turn into asking for less or none"
+        }
+      ],
+      "accept": [
+        "The first sentence may say 'the one here' or 'this place's' without naming coriander, because the next sentence names it.",
+        "괜찮네요 may be rendered as 'not bad', 'okay' or 'pretty good'.",
+        "The staff may be left unstated, as in 'I'll ask for more'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "버스 왜 이렇게 안 와",
+          "requirement": "irritated complaint that the bus is taking so long and still has not come"
+        },
+        {
+          "id": "P2",
+          "quote": "나 지금 삼십 분째 서 있어",
+          "requirement": "the speaker has been standing there waiting for thirty minutes and still is right now; must not be moved into the past to fit the earlier turn about being home"
+        }
+      ],
+      "accept": [
+        "'I've been waiting here for thirty minutes' is fine without the word 'standing'.",
+        "The complaint may be a rhetorical question or an exclamation.",
+        "'Half an hour' is the same as thirty minutes."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "창문에 성에가 하얗게 꼈더라",
+          "requirement": "the window was covered white with frost; it must stay frost, not be changed to fog, condensation or anything that fits summer better"
+        },
+        {
+          "id": "P2",
+          "quote": "방에서 입김도 나와",
+          "requirement": "it is so cold that breath is visible even inside the room"
+        },
+        {
+          "id": "P3",
+          "quote": "아침에 일어났더니",
+          "requirement": "the speaker found this on getting up in the morning"
+        }
+      ],
+      "accept": [
+        "The window may be singular or plural.",
+        "입김 may be rendered as 'I can see my breath' or as white breath coming out."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "한국 사람이냐고 묻더니",
+          "requirement": "the two women asked the speaker whether the speaker was Korean"
+        },
+        {
+          "id": "P2",
+          "quote": "맞다니까 그냥 가 버리던데?",
+          "requirement": "when the speaker said yes, the women simply left, with nothing more said; told with mild puzzlement"
+        }
+      ],
+      "accept": [
+        "The women may be 'they' or left unstated, because the previous turn names them.",
+        "The final question mark may become a statement or a trailing 'and they just left…', because the Korean is not really asking anything.",
+        "The women's question may be given as direct or reported speech."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저는 앞에 게 더 나은 것 같아요",
+          "requirement": "the speaker thinks the first of the two options mentioned, the rabbit avatar, is better; must not point to the robot or to something physically in front"
+        },
+        {
+          "id": "P2",
+          "quote": "목소리랑도 잘 어울리고요",
+          "requirement": "adds as a further reason that it also goes well with the listener's voice"
+        }
+      ],
+      "accept": [
+        "The choice may be 'the first one', 'the former' or named outright as the rabbit.",
+        "The owner of the voice may be left unstated in Japanese or Chinese, because it is clear from the advice."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-referent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "충전하다 잠든 거 아니야?",
+          "requirement": "guesses that the other person's older sister fell asleep while charging her headset; the one asleep is the sister, not the listener or the speaker"
+        },
+        {
+          "id": "P2",
+          "quote": "어제도 그러고 안 왔잖아",
+          "requirement": "points out that yesterday too she did the same thing and never came back"
+        }
+      ],
+      "accept": [
+        "The sister may be 'she' or left unstated in Japanese and Chinese, and the headset may be left out.",
+        "The guess may be a negative question ('didn't she fall asleep?') or a statement such as 'she probably fell asleep'.",
+        "그러고 may be 'did the same thing', 'said that' or 'went off like that', since it can refer to falling asleep or to leaving to charge."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "너는 지수 좀",
+          "requirement": "asks the listener to invite Jisu; Jisu is the one to be invited, not the one doing the inviting"
+        },
+        {
+          "id": "P2",
+          "quote": "민수는 내가 할 테니까",
+          "requirement": "the speaker will invite Minsu; Minsu is the one to be invited"
+        }
+      ],
+      "accept": [
+        "The verb may be spelled out as 'invite' or left as 'I'll do Minsu, you do Jisu', 'take' or 'handle', because the previous turn makes the job clear.",
+        "The request may be an explicit 'can you' or a casual 'you get Jisu'.",
+        "Any usual spelling, kana or characters for the names Minsu and Jisu are fine."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "발만",
+          "requirement": "the speaker bought only the foot trackers"
+        },
+        {
+          "id": "P2",
+          "quote": "허리는 친구가 안 쓰는 거 준대서",
+          "requirement": "the speaker did not buy the waist tracker because a friend said they would give the speaker one that the friend does not use"
+        }
+      ],
+      "accept": [
+        "Short answers such as 'just the feet' and 'the waist one' are right, because the previous turn makes clear that trackers are meant.",
+        "That the speaker did not buy the waist tracker may stay implied by the reason given.",
+        "'A spare one' or 'an old one they're not using' is a fair rendering of 안 쓰는 거."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-ellipsis_completion-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아니요, 그분이 먼저요",
+          "requirement": "no, the speaker did not send the friend request; the other person (the foreigner) sent it first"
+        },
+        {
+          "id": "P2",
+          "quote": "저는 그냥 받기만 했어요",
+          "requirement": "the speaker only received or accepted the request, without having started it"
+        }
+      ],
+      "accept": [
+        "The first sentence may stay elliptical, such as 'No, they did first', because the question makes the action clear.",
+        "그분 may be 'he', 'she', 'they' or 'that person', because the gender is not given.",
+        "받기만 했어요 may be worded as 'just accepted' or 'only received it', as long as it is clear that the request came to the speaker."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "눈이 안 나와서 그런가?",
+          "requirement": "wonders whether the world feels empty because the snow is not showing; 눈 is snow, not eyes"
+        },
+        {
+          "id": "P2",
+          "quote": "설정에서 한번 켜 봐",
+          "requirement": "tells the listener to try turning the snow on in the settings"
+        }
+      ],
+      "accept": [
+        "The snow not showing may be 'it's not snowing' or 'the snow effect isn't on'.",
+        "What is to be turned on may be 'it' or left unstated, because the snow was just mentioned.",
+        "The feeling of emptiness may be just 'that' or left unstated, as in 'maybe because there's no snow?'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "말이 너무 빨라서",
+          "requirement": "because the horse was too fast; 말 is the animal the speaker was riding, not speech or talking"
+        },
+        {
+          "id": "P2",
+          "quote": "정신이 하나도 없었어요",
+          "requirement": "the speaker was completely overwhelmed and could not keep up or think straight; not that they fainted or lost consciousness"
+        }
+      ],
+      "accept": [
+        "That this is why the speaker kept falling off need not be spelled out, because it answers the question just asked.",
+        "정신이 없다 may be rendered freely, such as 'my head was spinning', 'I was totally flustered' or 'I had no idea what was going on'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "잘한다, 진짜",
+          "requirement": "sarcastic scolding of the listener for hitting the wall and apparently cracking the controller; must not come across as sincere praise"
+        },
+        {
+          "id": "P2",
+          "quote": "그거 산 지 일주일도 안 됐잖아",
+          "requirement": "reminds the listener that it has been less than a week since the listener bought that controller"
+        }
+      ],
+      "accept": [
+        "Literally positive wording such as 'nice going' or 'great job' is right, because the situation makes the sarcasm clear.",
+        "'You haven't even had it a week' is right for the time since buying it.",
+        "The buyer and the controller may be a pronoun or left unstated."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "에이, 됐어",
+          "requirement": "waves off the apology and the offer to redo it: there is no need; must not sound really angry, or as if the work 'is finished'"
+        },
+        {
+          "id": "P2",
+          "quote": "어차피 싹 갈아엎으려고 했어",
+          "requirement": "the speaker had been planning to scrap the whole setup and redo it anyway, so the loss does not matter; not about ploughing or physically overturning something"
+        }
+      ],
+      "accept": [
+        "됐어 may be 'it's fine', 'don't worry about it' or 'no need', since it covers both the apology and the offer.",
+        "갈아엎다 may be 'start over', 'redo everything', 'tear it all down' or 'wipe it all', because each gives the idea of a complete overhaul.",
+        "What is overhauled may be left unstated or called 'it', because the friend has just named it."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "얼른 들어가세요",
+          "requirement": "a polite send-off to someone who is leaving for the night; not an invitation to come in or enter somewhere"
+        },
+        {
+          "id": "P2",
+          "quote": "다음엔 제가 먼저 인사드릴게요",
+          "requirement": "promises that next time the speaker will be the one to greet the listener first"
+        }
+      ],
+      "accept": [
+        "The send-off may be any natural parting phrase, such as 'go get some rest', 'good night', お疲れさまでした, ゆっくり休んでください or 快去休息吧.",
+        "얼른 may be dropped or become 'don't let me keep you', since it only courteously lets the person go.",
+        "먼저 인사드리다 may be 'say hi first', 'come say hello first' or 先に声をかける."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "어디서 사셨어요?",
+          "requirement": "asks where the listener bought the hat"
+        },
+        {
+          "id": "P2",
+          "quote": "그쪽 모자도 귀여운데",
+          "requirement": "returns the compliment: the listener's hat is cute too; 그쪽 means 'you', not a place or a third person"
+        },
+        {
+          "id": "P3",
+          "quote": "감사해요",
+          "requirement": "thanks the listener for the compliment, in a friendly but polite tone suited to someone just met"
+        }
+      ],
+      "accept": [
+        "도 may be read as 'your hat is cute too' or as 'I like your hat too'.",
+        "Japanese may avoid a word for 'you' and use そちら or the hat alone, and Chinese may use 你 or 您.",
+        "'Where did you get it?' is as good as 'Where did you buy it?'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "마이크 좀 줄여 봐",
+          "requirement": "tells the listener to turn down his microphone volume, in fully casual and familiar speech"
+        },
+        {
+          "id": "P2",
+          "quote": "형 목소리 왜 이렇게 커?",
+          "requirement": "complains that the listener's own voice is too loud; 형 is the listener, not some third person"
+        }
+      ],
+      "accept": [
+        "형 may be 'you', 'bro', 兄ちゃん, 兄貴, 哥 or be left out, as long as the listener is the one meant.",
+        "The question may be rendered as a complaint such as 'you're so loud', because it is not really asking for a reason."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-register_carryover-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "응, 들어와",
+          "requirement": "yes, the child may come in, said in gentle casual speech to a young child"
+        },
+        {
+          "id": "P2",
+          "quote": "귀신 나오면 누나 뒤에 숨어",
+          "requirement": "if a ghost appears, the child should hide behind the speaker; 누나 is the speaker referring to herself, not a third person or the child's own sister elsewhere"
+        }
+      ],
+      "accept": [
+        "누나 may be 'me', 'big sis', お姉ちゃん or 姐姐, as long as it is clear that the speaker means herself.",
+        "귀신 may be 'ghost', お化け, 幽霊 or 鬼 in Chinese.",
+        "The hiding may be softened, as in 'you can hide behind me' or 'hide behind me, okay?'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "하필 나 튕겼을 때 찍었나 보네",
+          "requirement": "the speaker infers that the photo was taken just at the unlucky moment when the speaker had been disconnected from the session; 튕기다 is a dropped connection or crash, not physical bouncing"
+        },
+        {
+          "id": "P2",
+          "quote": "다시 찍자고 하자",
+          "requirement": "suggests that the two of them ask the others to take the photo again"
+        }
+      ],
+      "accept": [
+        "튕기다 may be 'got disconnected', 'got kicked out by a crash', 落ちた or 掉线.",
+        "'Let's ask them to retake it' and 'let's tell everyone we should take it again' are both right, and the others may be left unstated.",
+        "하필 may be shown by 'of all times', 'just when' or a disappointed tone."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그때 딱 서버가 멈췄어요",
+          "requirement": "the server froze at the very moment the listener came in, which is why it went quiet; not that the listener did something wrong"
+        },
+        {
+          "id": "P2",
+          "quote": "다들 인사했는데 안 들리셨죠?",
+          "requirement": "everyone did greet the listener, but the listener could not hear it; said as a guess to be confirmed"
+        }
+      ],
+      "accept": [
+        "The server may have frozen, stopped, hung or lagged out.",
+        "The cause may be left for the listener to infer, and an explicit 'so you couldn't hear' is also right.",
+        "'Everyone said hi' need not add 'to you'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "너 이사 이번 주 토요일이랬나?",
+          "requirement": "checks whether the listener said they are moving house this Saturday; it is the listener's real home move, not changing virtual worlds"
+        },
+        {
+          "id": "P2",
+          "quote": "나 그날 시간 되는데",
+          "requirement": "the speaker is free that day, hinting at an offer to help"
+        },
+        {
+          "id": "P3",
+          "quote": "야, 근데",
+          "requirement": "casually switches to a new subject"
+        }
+      ],
+      "accept": [
+        "The offer to help may stay a hint ('I'm free that day') or be put into words.",
+        "이랬나 may be 'did you say', 'was it' or 'it was this Saturday, right?'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "감기는 좀 나으셨어요?",
+          "requirement": "asks whether the listener's own cold has got better; not about Minsu"
+        },
+        {
+          "id": "P2",
+          "quote": "목소리가 훨씬 좋아지셨네요",
+          "requirement": "notes that the listener's voice sounds much better than before; about recovery, not about singing skill or the microphone"
+        },
+        {
+          "id": "P3",
+          "quote": "아, 근데",
+          "requirement": "marks a change of subject away from the previous news"
+        }
+      ],
+      "accept": [
+        "The listener may be left unstated in Japanese, where the honorific question makes it clear.",
+        "근데 may be 'by the way', 'anyway', ところで or 对了 rather than a literal 'but'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그럼 내가 나갈게",
+          "requirement": "the speaker offers to be the one who leaves the full online room, so that the friend can get in"
+        },
+        {
+          "id": "P2",
+          "quote": "엄마 오기 전에 방도 치워야 되고",
+          "requirement": "adds a further reason: the speaker also has to tidy their own real room before Mom comes; this is not the online room"
+        }
+      ],
+      "accept": [
+        "'My room' or 部屋/房间 is enough for the real room, because tidying it before Mom comes makes it clear.",
+        "엄마 may be 'Mom' or 'my mom', and her coming may be 'gets home' or 'gets here'.",
+        "The added reason may be linked with 'anyway', 'besides' or 'I have to ... too'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔 요즘 잠수 탔어",
+          "requirement": "Junho has dropped out of contact lately; not that he is diving or underwater"
+        },
+        {
+          "id": "P2",
+          "quote": "톡도 안 봐",
+          "requirement": "he does not even look at chat messages"
+        },
+        {
+          "id": "P3",
+          "quote": "준호도 부르려고 했는데",
+          "requirement": "the speaker meant to invite Junho along too, but it did not work out"
+        }
+      ],
+      "accept": [
+        "Idioms for going silent are right, such as 'gone off the grid', 'gone dark', 音信不通 or Chinese 玩失踪 and the slang 潜水 when it clearly means going silent.",
+        "톡 may be 'KakaoTalk', 'messages', 'texts' or 'chat'.",
+        "부르다 may be 'invite', 'call over' or 'ask to come'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "내가 토끼 하고 싶어",
+          "requirement": "the speaker now wants to be the rabbit"
+        },
+        {
+          "id": "P2",
+          "quote": "바꾸자",
+          "requirement": "proposes that the two swap roles, so that the listener would be the bear"
+        },
+        {
+          "id": "P3",
+          "quote": "아, 잠깐만. 생각해 보니까",
+          "requirement": "stops the listener and signals a change of mind on second thought"
+        }
+      ],
+      "accept": [
+        "The listener's becoming the bear need not be spelled out; 'let's swap' is enough.",
+        "'Be the rabbit', 'wear the rabbit' and 'go as the rabbit' are all right, because the talk is about matching outfits or avatars."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "방금부터 잘 나와요",
+          "requirement": "the sound has just started coming through properly for the speaker, so the problem is over"
+        },
+        {
+          "id": "P2",
+          "quote": "이제 안 적으셔도 돼요",
+          "requirement": "the other person no longer needs to type things out in the chat; a polite release, not a ban on typing"
+        }
+      ],
+      "accept": [
+        "The sound may be named or left unstated, and 'I can hear you fine now' gives the same meaning.",
+        "적다 may be 'type' or 'write', and the chat may be left unstated."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "나 방금 점심 먹고 들어왔는데?",
+          "requirement": "mildly surprised correction: the speaker has only just had lunch and then come online; the meal must stay lunch in the daytime, not be changed to fit 3 a.m."
+        },
+        {
+          "id": "P2",
+          "quote": "배불러서 좀 졸리긴 해",
+          "requirement": "admits to being a bit sleepy, because of being full"
+        }
+      ],
+      "accept": [
+        "들어왔는데 may be coming online or coming back inside, since the Korean does not say where.",
+        "The question mark may become a statement with a surprised tone, such as 'Huh? I just had lunch'.",
+        "긴 해 may be 'though', 'I am a little sleepy' or 确实有点困."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저 지금 서 있는데요?",
+          "requirement": "the speaker is actually standing up right now, said with surprise and against the listener's guess; must not be changed to lying down"
+        },
+        {
+          "id": "P2",
+          "quote": "아까부터 다리 아파 죽겠어요",
+          "requirement": "the speaker's leg or legs have been hurting badly for a while; 죽겠어요 is exaggeration, not real dying"
+        }
+      ],
+      "accept": [
+        "'My legs are killing me' and 'my legs hurt like crazy' both carry 아파 죽겠어요.",
+        "다리 may be 'legs' or, in Japanese, 足 or 脚.",
+        "The surprise may be shown by 'huh?', a question mark or 'actually'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "내일 새 컴퓨터로 다시 켠대",
+          "requirement": "the female streamer will start streaming again tomorrow on a new computer; 켠다 here means going live, not merely switching a machine on"
+        },
+        {
+          "id": "P2",
+          "quote": "오늘은 쉬고",
+          "requirement": "she is taking today off from streaming"
+        },
+        {
+          "id": "P3",
+          "quote": "켠대",
+          "requirement": "this is news the speaker is passing on from her, not the speaker's own plan"
+        }
+      ],
+      "accept": [
+        "The streamer may be 'she' or be left unstated in Japanese or Chinese where it is still clear that the speaker is not talking about themselves.",
+        "The hearsay may be shown by 'she says', 'apparently', らしい, だって or 说是, or by a plain third-person report in English."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "결국 또 가렸어",
+          "requirement": "in the end the speaker covered the ears up again in the drawing (with hair, as they always do)"
+        },
+        {
+          "id": "P2",
+          "quote": "거기만 세 번 지우고",
+          "requirement": "the speaker erased only that part, the ears, three times; not the hair or the whole face"
+        },
+        {
+          "id": "P3",
+          "quote": "이번에도",
+          "requirement": "the same thing happened this time too"
+        }
+      ],
+      "accept": [
+        "거기 may be 'that part', 'just there' or named as the ears, because the earlier turns make it clear.",
+        "The hair used for covering may be mentioned or left unstated.",
+        "The ears may be singular or plural."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-referent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔만 창가 쪽으로 옮겨 볼까 봐",
+          "requirement": "the speaker is thinking of moving only the one ailing succulent over to the window; 걔 is that plant, not a person, and the other plants stay"
+        },
+        {
+          "id": "P2",
+          "quote": "일단",
+          "requirement": "as a first step or for now, to see how it goes"
+        }
+      ],
+      "accept": [
+        "The plant may be 'it', 'that one', 'him' or 'the little guy', since 걔 playfully personifies it.",
+        "The tentative tone may be 'maybe I'll', 'I'm thinking of' or 'I might try'.",
+        "창가 쪽 may be 'by the window', 'to the windowsill' or 'near the window'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "반 키 내려 주기로 했어",
+          "requirement": "it was decided to lower the key of the song by a half step, as a favour to the singer"
+        },
+        {
+          "id": "P2",
+          "quote": "목 아프대서",
+          "requirement": "because Sua, the singer, said her throat hurts; it is not the speaker's own throat, nor a neck"
+        }
+      ],
+      "accept": [
+        "Sua may be 'she' or left unstated in Japanese and Chinese as long as it does not read as the speaker's own throat.",
+        "The decision may be told as 'I decided', 'I agreed' or 'we decided'.",
+        "반 키 may be 'a half step', 'a semitone' or 'half a key'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "선은 다 친구가 하고",
+          "requirement": "the friend does all of the line art for the drawing"
+        },
+        {
+          "id": "P2",
+          "quote": "저는 나머지만요",
+          "requirement": "the speaker does only the rest, such as the colouring; said politely"
+        }
+      ],
+      "accept": [
+        "나머지 may stay 'the rest' or be spelled out as the colouring.",
+        "선 may be 'line art', 'the lines', 'inking', 線画, ペン入れ, 线稿 or 勾线.",
+        "The second half may stay a verbless fragment such as 'and me, just the rest' or 私は残りだけです."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "하나는 판이 자꾸 튀어",
+          "requirement": "one of the two records keeps skipping when it is played; not bouncing, popping out or standing out"
+        },
+        {
+          "id": "P2",
+          "quote": "바꿔 달라고 해야 되나",
+          "requirement": "the speaker wonders whether to ask the shop to exchange it; undecided, not a firm plan"
+        }
+      ],
+      "accept": [
+        "'Skips' or 'jumps' in English, 針が飛ぶ or 音が飛ぶ in Japanese and 跳针 in Chinese are the normal ways to say it, even where the needle or the sound becomes the subject.",
+        "The shop may be left unstated, because the previous turn mentions it."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "석 달 끊었어",
+          "requirement": "the speaker signed up and paid for three months at the climbing gym; 끊다 is not quitting or cutting here"
+        },
+        {
+          "id": "P2",
+          "quote": "집 앞에 클라이밍장 있길래",
+          "requirement": "because there turned out to be a climbing gym close to the speaker's home"
+        }
+      ],
+      "accept": [
+        "'Signed up for three months', 'got a three-month pass', 3か月分申し込んだ and 办了三个月的卡 are all right, and payment need not be mentioned.",
+        "집 앞 may be 'near my place', 'right by my house' or 'in front of my house'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-sense_disambiguation-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "코가 하나 빠졌더라고요",
+          "requirement": "one stitch in the knitting had been dropped; 코 is a knitting stitch, not a nose"
+        },
+        {
+          "id": "P2",
+          "quote": "다시 풀어야 돼요",
+          "requirement": "the speaker has to unravel the knitting again to fix it"
+        },
+        {
+          "id": "P3",
+          "quote": "알고 보니까",
+          "requirement": "this is what the speaker found out on checking"
+        }
+      ],
+      "accept": [
+        "다시 풀어야 돼요 may be 'I have to undo it again', 'I have to unravel it back' or 'I have to undo it and redo it'.",
+        "How far the knitting has to be undone is not stated, so 'unravel it' without detail is right.",
+        "'I dropped a stitch' and 'a stitch had come off' are both fine."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그래, 잘했다",
+          "requirement": "sarcastic scolding of the teammate for charging in alone and dying; must not come across as sincere praise"
+        },
+        {
+          "id": "P2",
+          "quote": "다음 판도 꼭 그렇게 해",
+          "requirement": "sarcastically tells the teammate to be sure to do the same next round, really meaning that they should not do it again"
+        }
+      ],
+      "accept": [
+        "Literally positive wording such as 'great job, do exactly that next round too' is right, because the scolding before it makes the sarcasm clear.",
+        "판 may be 'round', 'game' or 'match'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "저는 진짜 됐어요",
+          "requirement": "the speaker politely but firmly turns down the offered tablet; must not sound like accepting it, like 'it is done' or like rude dismissal"
+        },
+        {
+          "id": "P2",
+          "quote": "말씀만으로도 감사해요",
+          "requirement": "the speaker is grateful for the offer alone, without receiving the thing"
+        }
+      ],
+      "accept": [
+        "The refusal may be 'I'm really fine', 'I really can't take it', 本当に大丈夫です or 真的不用了.",
+        "말씀 may be rendered as the offer, the thought, the feeling (お気持ち) or 心意 instead of literal 'words'.",
+        "The tablet may be named or left unstated."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-pragmatic_intent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아무도 신경 안 써",
+          "requirement": "tells the listener that nobody minds the mistakes made at band practice, so there is no need to keep going on about them; must not come across as nobody caring about the listener"
+        },
+        {
+          "id": "P2",
+          "quote": "밥이나 먹으러 가자",
+          "requirement": "suggests that they drop the subject and go and eat together"
+        }
+      ],
+      "accept": [
+        "A literal 'nobody cares' is right, and the tone may be warm or a little brusque, as long as it is about the mistakes.",
+        "The mistakes may be 'it' or left unstated.",
+        "밥 is a meal in general, so 'let's go grab some food', ご飯 and 吃饭 are all right."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "내일 앞치마 따로 챙겨 가야 되나",
+          "requirement": "asks whether the speaker needs to bring their own apron to class tomorrow"
+        },
+        {
+          "id": "P2",
+          "quote": "혹시",
+          "requirement": "the question is indirect, modest and polite, as from a new student to a teacher; not blunt or casual"
+        }
+      ],
+      "accept": [
+        "The question may stay an unfinished 'I was just wondering if...' or become a full polite question.",
+        "따로 may be 'my own', 'separately' or carried by 'bring an apron' alone.",
+        "'I' may be left out in Japanese and Chinese."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "오늘은 내가 이긴다",
+          "requirement": "cocky declaration that the speaker is going to win today, unlike in the old days"
+        },
+        {
+          "id": "P2",
+          "quote": "진 사람이 치킨 사는 거다",
+          "requirement": "sets the stake: whoever loses buys the fried chicken, in very casual banter"
+        }
+      ],
+      "accept": [
+        "치킨 may be 'chicken' or 'fried chicken'; both mean the takeaway food.",
+        "'Loser buys the chicken', 'loser treats us to chicken' and 'chicken's on the loser' are all right."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그땐 그냥 반차 내려고요",
+          "requirement": "the speaker plans to take a half day off work when the ticket sales open; a future plan about the sale day, not the day of the concert"
+        },
+        {
+          "id": "P2",
+          "quote": "회사에선 절대 못 잡아요",
+          "requirement": "because there is no way to get a ticket from the office; 잡다 is securing a ticket, not catching or holding something"
+        }
+      ],
+      "accept": [
+        "그땐 may be 'that day', 'then' or 'when sales open'.",
+        "The ticket may be named or left unstated where the sentence still clearly means getting one.",
+        "The second sentence may be left without an explicit 'because', as in the Korean."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "빠져 있었던 거야",
+          "requirement": "it turned out that the headphones were unplugged, which explains why the amp could be heard"
+        },
+        {
+          "id": "P2",
+          "quote": "난 헤드폰 꽂혀 있는 줄 알았는데",
+          "requirement": "the speaker had wrongly believed that the headphones were plugged in"
+        }
+      ],
+      "accept": [
+        "The amp may be left unstated, because the previous turn names it.",
+        "빠져 있었다 may be 'weren't plugged in', 'had come out' or 'were unplugged', since who or what pulled them out is not said.",
+        "The explaining tone may be 'it turns out', 'actually', 〜だったんだよ or 结果."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-use-temporal_or_causal_linkage-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "밥은 끝나고 먹을게",
+          "requirement": "the speaker will eat after the raid is over; not after finishing something else before it"
+        },
+        {
+          "id": "P2",
+          "quote": "먼저 들어가 있어",
+          "requirement": "tells the listener to go into the game ahead of the speaker and be there; not to go home or go inside a building"
+        }
+      ],
+      "accept": [
+        "The raid may be left unstated as in 'I'll eat after', because the earlier turns make it clear.",
+        "'Go on in first', 'log in ahead of me' and 'get in there without me for now' all carry 먼저 들어가 있어.",
+        "밥 may be 'dinner', 'food' or just 'eat'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "밖에 비 오나 본데?",
+          "requirement": "the speaker realises that it seems to be raining outside in real life, not in the game"
+        },
+        {
+          "id": "P2",
+          "quote": "나 빨래 널어놨는데",
+          "requirement": "worries because the speaker has hung laundry out to dry and it may get wet"
+        },
+        {
+          "id": "P3",
+          "quote": "어, 잠깐만",
+          "requirement": "sudden, alarmed interruption of the game talk"
+        }
+      ],
+      "accept": [
+        "The worry may stay implied by trailing off ('I've got laundry out…') or be made explicit ('oh no, my laundry').",
+        "The question mark may be kept or dropped, because the speaker is guessing aloud rather than asking the listener.",
+        "That the rain is in real life need not be spelled out, because the laundry makes it clear."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "토요일 모임 몇 시였죠?",
+          "requirement": "asks the listener to remind the speaker what time Saturday's get-together is; the past form only checks something already arranged, and the gathering is still to come"
+        },
+        {
+          "id": "P2",
+          "quote": "제가 좀 늦을 수도 있어서요",
+          "requirement": "the reason for asking is that the speaker may arrive a little late; not about being behind the beat on the drums"
+        },
+        {
+          "id": "P3",
+          "quote": "아 참",
+          "requirement": "signals that the speaker has just remembered something and is changing the subject"
+        }
+      ],
+      "accept": [
+        "The question may be in the present or the past, as in 'what time is it' or 'what time was it again'.",
+        "모임 may be 'get-together', 'meetup', 'gathering' or 'meeting', 集まり in Japanese and 聚会 in Chinese."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "배나 한 상자 사 와서",
+          "requirement": "they bought a box of pears; 배 is the fruit, not a boat or a stomach"
+        },
+        {
+          "id": "P2",
+          "quote": "그래서 오는 길에",
+          "requirement": "having caught nothing, they did this on the way home; a joking tone is possible but not required"
+        },
+        {
+          "id": "P3",
+          "quote": "깎아 먹었어",
+          "requirement": "and peeled and ate the pears"
+        }
+      ],
+      "accept": [
+        "The subject may be 'we' or 'I' or be left unstated, since the Korean does not name it.",
+        "나 may be 'just', 'instead', 'at least' or be shown by tone alone.",
+        "The eating may be placed at home or left open, because the Korean does not say where it happened."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "사과부터 드렸어요",
+          "requirement": "the speaker apologised first of all to that person; 사과 is an apology, not an apple"
+        },
+        {
+          "id": "P2",
+          "quote": "제가 옆 분 물통을 엎어서",
+          "requirement": "because the speaker knocked over the water container of the person next to them; the speaker did it and the container belonged to the other person"
+        }
+      ],
+      "accept": [
+        "물통 may be a water jar, cup, container or bucket, as it is the painting water, and 'water bottle' is also a fair reading of the word.",
+        "사과부터 may be 'I apologised right away', 'the first thing I did was apologise' or 'I had to apologise first'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "한 판 더 해",
+          "requirement": "the speaker gives up on going to bed and wants to play one more game together with the listener"
+        },
+        {
+          "id": "P2",
+          "quote": "이번엔 네가 방 파",
+          "requirement": "tells the listener to create or host the game room this time; not digging and not a physical room"
+        },
+        {
+          "id": "P3",
+          "quote": "아 몰라",
+          "requirement": "'ah, whatever': the speaker shrugs off the earlier resolve; not a literal statement of not knowing something"
+        }
+      ],
+      "accept": [
+        "한 판 더 해 may be 'let's play one more', 'one more game' or 'I'm playing one more'.",
+        "방 파 may be 'make the room', 'host', 'set up the lobby', 部屋立てて or 开房间."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그냥 안 팔래",
+          "requirement": "the speaker has changed their mind and decides not to sell the camera after all"
+        },
+        {
+          "id": "P2",
+          "quote": "어제 찍어 보니까 너무 잘 나와",
+          "requirement": "because they tried taking photos with it yesterday and the pictures come out really well; 나오다 is about how the photos turn out, and 너무 is praise, not 'too much'"
+        }
+      ],
+      "accept": [
+        "The camera and the photos may be left unstated or be pronouns, because the earlier turns make them clear.",
+        "The second part may be worded as the camera taking great pictures."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "얼른 가서 애 데리고 올게",
+          "requirement": "the speaker will quickly go, pick the child up and come back; it is the speaker who goes"
+        },
+        {
+          "id": "P2",
+          "quote": "유치원 끝날 시간 다 됐네",
+          "requirement": "the speaker notices that it is almost time for kindergarten to let out; it must stay as said and not be changed to fit three in the morning"
+        }
+      ],
+      "accept": [
+        "유치원 may be 'kindergarten' or 'preschool', 幼稚園 or 幼儿园.",
+        "The child may be 'my kid', 'the kid', 'him', 'her' or 'them', and one child or more is fine."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "제가 지금 버스 안이라 크게 말을 못 해요",
+          "requirement": "the speaker cannot talk loudly because they are on a bus right now; the bus must stay, not be changed to the campsite"
+        },
+        {
+          "id": "P2",
+          "quote": "두 정거장만 더 가면 내려요",
+          "requirement": "the speaker gets off after just two more stops"
+        }
+      ],
+      "accept": [
+        "'I have to keep my voice down' or 'I can't speak up' is as good as 'I can't talk loudly'.",
+        "'I' may be left out in Japanese and Chinese."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "근데 네 시에 일어날 수 있대?",
+          "requirement": "asks whether the listener's older sister said she can get up at four o'clock in the morning; 네 시 is the hour, and the sister is the one getting up"
+        },
+        {
+          "id": "P2",
+          "quote": "나 때문에 괜히 고생하는 거 아니야?",
+          "requirement": "worries that the sister is being put to needless trouble because of the speaker"
+        }
+      ],
+      "accept": [
+        "The sister may be 'she', 'your sister' or left unstated in Japanese or Chinese where the listener is not taken to be the one getting up.",
+        "'Can she really get up at four?' without 'did she say' is fine.",
+        "The second question may be put as a worry, such as 'I feel bad making her go to all that trouble'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "거기는 뭐래?",
+          "requirement": "asks what the airline said on the call that has just ended; not the accommodation"
+        },
+        {
+          "id": "P2",
+          "quote": "수수료 떼고 준대?",
+          "requirement": "asks whether the airline says it will give the refund with a fee deducted; the fee is taken out of the refund, not given to the friend"
+        }
+      ],
+      "accept": [
+        "거기 may be 'they', 'the airline', 向こう or 那边, because the airline is the last one mentioned.",
+        "The refund or money may be left unstated where the sentence still clearly means paying it back.",
+        "The fee may be called a cancellation fee, a handling fee or a charge."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "이번엔 바꿔서 하자",
+          "requirement": "proposes that the two of them swap jobs this time, so that the speaker gets the train tickets and the friend books the place to stay"
+        },
+        {
+          "id": "P2",
+          "quote": "저번에도 내가 했잖아",
+          "requirement": "mild protest: the speaker was the one who did that job, booking the accommodation, last time too"
+        }
+      ],
+      "accept": [
+        "The job may be 'it' or 'that', because the friend has just assigned it.",
+        "'Let's switch this time' is enough without naming who takes which job.",
+        "도 may be 'last time too' or just 'I already did it last time'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그럼 반만 주세요",
+          "requirement": "asks the listener to pay the speaker only half, meaning half of the taxi fare, not half of the coffee"
+        },
+        {
+          "id": "P2",
+          "quote": "커피는 얼마나 한다고요",
+          "requirement": "brushes off the coffee as costing next to nothing; a rhetorical remark, not a real question about its price"
+        }
+      ],
+      "accept": [
+        "The taxi fare may be left unstated as in 'just give me half', because the earlier turns make it clear.",
+        "The rhetorical question may be kept, as in 'how much could a coffee cost?', or turned into 'the coffee was nothing'.",
+        "에이 may be any light brush-off such as 'oh, come on' or 'no, no'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-ellipsis_completion-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "난 아직",
+          "requirement": "not yet: the speaker has not spent anything yet, or has not spent that much yet"
+        },
+        {
+          "id": "P2",
+          "quote": "근데 너 따라다니면 금방이겠는데?",
+          "requirement": "jokes that going around the shops with the listener would soon make the speaker spend too, or spend that much too"
+        }
+      ],
+      "accept": [
+        "난 아직 may be 'nothing yet', 'not yet', 'I haven't bought anything yet' or 'not that much yet'.",
+        "What would happen soon may stay brief, as in 'it won't take long' or 'I'll catch up in no time', if it is understood as spending.",
+        "The final question mark may become a teasing statement."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그럼 빨리 잡아, 내 것도 같이",
+          "requirement": "tells the friend to book quickly and to book the speaker's ticket together with their own; 잡다 is booking, not physically catching"
+        },
+        {
+          "id": "P2",
+          "quote": "드디어 내렸네",
+          "requirement": "the price of the plane tickets has finally gone down; not that a plane landed or that someone got off"
+        }
+      ],
+      "accept": [
+        "The price or fare may be left unstated in the first sentence where the verb clearly means a price drop.",
+        "잡아 may be 'grab', 'book', 'get' or 'buy'.",
+        "내 것도 may be 'mine too', 'one for me too' or 'my ticket as well'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "제가 가는 길에 넉넉하게 뽑아 갈게요",
+          "requirement": "the speaker offers to withdraw plenty of cash on the way there and bring it; 뽑다 is taking out money, not pulling or picking something"
+        },
+        {
+          "id": "P2",
+          "quote": "걱정 마세요",
+          "requirement": "politely reassures the listener that they need not worry about having no cash"
+        }
+      ],
+      "accept": [
+        "The cash may be 'some' or 'it' or be left unstated if the verb clearly means withdrawing money.",
+        "넉넉하게 may be 'plenty', 'more than enough' or 'enough for both of us', since the listener has none.",
+        "The destination may be left unstated or be 'the market'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-sense_disambiguation-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "너 진짜 많이 탔다",
+          "requirement": "surprise at how tanned or sunburnt the listener is; 탔다 is about skin and the sun, not riding something or a thing burning"
+        },
+        {
+          "id": "P2",
+          "quote": "안 아파?",
+          "requirement": "asks whether the listener's skin hurts; not whether they are ill"
+        }
+      ],
+      "accept": [
+        "Both 'tanned' and 'sunburnt' are right for 탔다.",
+        "헐 may be any casual cry of surprise, such as 'whoa', 'omg', うわ or 天哪.",
+        "'Doesn't it hurt?' and 'does it hurt?' are both right."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "잘한다, 진짜",
+          "requirement": "sarcastic scolding of the friend for taking the subway the wrong way and running late; must not come across as sincere praise"
+        },
+        {
+          "id": "P2",
+          "quote": "팝콘은 나 혼자 다 먹는다?",
+          "requirement": "playfully threatens that the speaker will eat all the popcorn alone, leaving none for the friend"
+        }
+      ],
+      "accept": [
+        "Literally positive wording such as 'nice going' or 'great job' is right, because the situation makes the sarcasm clear.",
+        "The question mark may be dropped or turned into 'okay?' or 'you know', because this is a teasing warning and not a real question."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "나 아직 하고 싶은 거 많아",
+          "requirement": "a joking refusal to be driven by a brand-new driver: the speaker still has much they want to do in life, so they do not want to die yet; must not come across as being busy or as a list of plans for the trip"
+        },
+        {
+          "id": "P2",
+          "quote": "그냥 기차 타자",
+          "requirement": "suggests that the two of them just take the train instead"
+        }
+      ],
+      "accept": [
+        "The joke may stay literal, as in 'I still have so much I want to do', because the new licence makes the point clear.",
+        "It may also be made explicit, as in 'I'm too young to die', まだ死にたくない or 我还不想死.",
+        "야 may be 'hey', 'dude', おい, ちょっと or 喂, or be carried by the casual tone alone."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "제가 샌드위치라도 사 갈까요?",
+          "requirement": "the speaker respectfully offers to buy a sandwich or something like it and bring it for the senior"
+        },
+        {
+          "id": "P2",
+          "quote": "아침 안 드시고 나오시면",
+          "requirement": "if the senior is going to leave home without having breakfast; the one who may not have eaten is the senior, not the speaker"
+        },
+        {
+          "id": "P3",
+          "quote": "감사합니다",
+          "requirement": "politely thanks the senior for the offer of a ride"
+        }
+      ],
+      "accept": [
+        "라도 may be 'a sandwich or something', 'at least a sandwich' or サンドイッチでも.",
+        "English may show the respect through courteous wording such as 'would you like me to' without a title.",
+        "The condition may be recast as 'if you won't have had breakfast' or 'if you're skipping breakfast'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "빨리 골라",
+          "requirement": "presses the mother to hurry up and pick something for the speaker to buy her"
+        },
+        {
+          "id": "P2",
+          "quote": "엄마는 맨날 됐대",
+          "requirement": "fond complaint that the mother, who is the listener, always says no thanks; 됐대 means turning an offer down, not that something is done or worked out"
+        },
+        {
+          "id": "P3",
+          "quote": "나 보너스 받았다니까",
+          "requirement": "the speaker stresses that they got a bonus, so money is no worry; it is the speaker who got it"
+        }
+      ],
+      "accept": [
+        "엄마는 may be 'you' or 'Mom', because the speaker is talking to her directly.",
+        "됐대 may be 'you always say you're fine', 'you always say no' or 'you always say you don't need anything'.",
+        "That the bonus is the reason may be left implied."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-register_carryover-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "혹시 검은 모자 쓰신 분 맞으세요?",
+          "requirement": "politely asks whether the listener is the person wearing the black hat, as one does with a stranger"
+        },
+        {
+          "id": "P2",
+          "quote": "저 지금 손 흔들고 있어요",
+          "requirement": "the speaker is the one waving right now, so that the listener can spot them"
+        }
+      ],
+      "accept": [
+        "'Are you the one in the black hat?' is polite enough in English, which has no separate honorific form.",
+        "The hat may be a 'hat' or a 'cap'.",
+        "Chinese may use 您 or a polite 你 with words such as 请问."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그때 말했으면 바로 샀지",
+          "requirement": "if the friend had told the speaker back then, when it was half price, the speaker would have bought it right away; the friend did not tell and the speaker did not buy"
+        },
+        {
+          "id": "P2",
+          "quote": "나 그거 계속 보고 있었는데",
+          "requirement": "the speaker had had their eye on that jacket all along, wanting to buy it; not merely staring at it or watching a show"
+        }
+      ],
+      "accept": [
+        "The one who should have spoken may be left unstated in Japanese, because the reproach is clearly aimed at the friend.",
+        "The first part may be worded as a complaint, such as 'you should have told me then, I'd have bought it on the spot'.",
+        "The jacket may be 'it' or left unstated."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "눈앞에서 보냈잖아",
+          "requirement": "the speaker missed the train right before their eyes; 보내다 is letting the train go, not sending something"
+        },
+        {
+          "id": "P2",
+          "quote": "그거 기다리다가",
+          "requirement": "it happened because the speaker was waiting in the line to buy gimbap; not waiting for the train"
+        },
+        {
+          "id": "P3",
+          "quote": "다음 거 타야 돼",
+          "requirement": "so the speaker now has to take the next train"
+        }
+      ],
+      "accept": [
+        "The train may be left unstated or be 'it' if it is clear that a train was missed.",
+        "'Watched it leave right in front of me' is as good as 'missed it'.",
+        "잖아 only adds frustration here, so it needs no 'you know' or 'as you know'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "받자마자 버렸어요",
+          "requirement": "the speaker threw the receipt away as soon as they got it; it is the receipt, not the shoes, that was thrown away"
+        },
+        {
+          "id": "P2",
+          "quote": "그땐 딱 맞는 줄 알았거든요",
+          "requirement": "the reason: at that time the speaker believed the shoes fit perfectly, which turned out to be wrong"
+        }
+      ],
+      "accept": [
+        "The receipt may be 'it' or left unstated, because the clerk has just named it.",
+        "The shoes may be 'they' or left unstated as long as it is clear that the fit is meant.",
+        "The reason may be shown by 'because', 'you see', んです or simply by putting the two sentences together."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "네 동생 시험 본 건 어떻게 됐어?",
+          "requirement": "asks how the exam that the listener's younger sibling took turned out"
+        },
+        {
+          "id": "P2",
+          "quote": "아 근데 갑자기 생각났는데",
+          "requirement": "signals that this has just come to mind and is a change of subject"
+        }
+      ],
+      "accept": [
+        "The Korean does not give the sibling's sex, so 'younger brother', 'younger sister', 'sibling', 弟, 妹, 弟弟 or 妹妹 are all right.",
+        "Asking 'how did the exam go?' is as good as asking about the result.",
+        "English may say just 'your brother' or 'your sister' without 'younger'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "좀 열어 주고 올게요",
+          "requirement": "the speaker will go and open the door for the dog and then come right back"
+        },
+        {
+          "id": "P2",
+          "quote": "저희 강아지가 문 앞에서 낑낑대서",
+          "requirement": "because the speaker's own dog is whining at the door"
+        },
+        {
+          "id": "P3",
+          "quote": "어, 잠시만요",
+          "requirement": "asks the listener to wait a moment, breaking off the conversation"
+        }
+      ],
+      "accept": [
+        "The opening may be worded as letting the dog in or letting it out, because the Korean does not say which side of the door it is on.",
+        "강아지 may be 'dog' or 'puppy', since Korean uses it for dogs of any age.",
+        "저희 may be 'my' or 'our'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "배 하나에 오천 원이래",
+          "requirement": "a single pear costs five thousand won; 배 is the fruit, not a boat or a boat fare"
+        },
+        {
+          "id": "P2",
+          "quote": "깎아 먹기도 아깝겠다",
+          "requirement": "jokes that at that price it would feel like a waste even to peel and eat it"
+        },
+        {
+          "id": "P3",
+          "quote": "나 지금 시장인데",
+          "requirement": "the speaker is at a market right now"
+        }
+      ],
+      "accept": [
+        "The hearsay in 이래 may be 'they're asking', 'they say it's' or simply 'it costs'.",
+        "아깝겠다 may be 'too precious to eat', 'I'd feel bad eating it', もったいない or 舍不得.",
+        "Peeling may be merged into eating, as in 'too expensive to even eat', because the joke stays the same."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "목 쉰 거 표 나요?",
+          "requirement": "asks whether the listener can tell that the speaker's voice is hoarse; 표 나다 means to be noticeable and has nothing to do with a ticket, and 쉰 is hoarse, not rested or fifty"
+        },
+        {
+          "id": "P2",
+          "quote": "저 어제 노래방 갔다 왔는데",
+          "requirement": "the speaker went to karaoke yesterday, which is why the voice is hoarse"
+        }
+      ],
+      "accept": [
+        "'Can you hear that my voice is hoarse?' and 'does my voice sound hoarse?' are right, and so is 'is it obvious?' if the hoarseness is said elsewhere in the line.",
+        "'I lost my voice' is fair for 목 쉰 거 in casual speech.",
+        "근데 may be 'by the way', 'but' or 'anyway'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "나 빼고 둘이 가야 될 것 같아",
+          "requirement": "the speaker can no longer go, so the listener and the third friend will probably have to go as a pair without the speaker"
+        },
+        {
+          "id": "P2",
+          "quote": "갑자기 알바 잡혔어",
+          "requirement": "the reason: some part-time work has unexpectedly come up for the speaker that day"
+        },
+        {
+          "id": "P3",
+          "quote": "아 미안",
+          "requirement": "apologises for pulling out"
+        }
+      ],
+      "accept": [
+        "'You two will have to go without me' is right for 둘이.",
+        "알바 잡혔어 may be 'I got called in to work', 'a shift came up' or 'I got a gig that day', without the words 'part-time'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "방금 앞에 사람 내렸다",
+          "requirement": "the person in front of the speaker has just got off the bus, which frees a seat; it is not the speaker who got off"
+        },
+        {
+          "id": "P2",
+          "quote": "이제 편하게 가겠다",
+          "requirement": "from now on the speaker can ride the rest of the way in comfort"
+        },
+        {
+          "id": "P3",
+          "quote": "살았다",
+          "requirement": "an exclamation of relief, like 'I'm saved'; not about literally surviving or living somewhere"
+        }
+      ],
+      "accept": [
+        "The free seat or sitting down may be added or left implied.",
+        "살았다 may be 'thank god', 'phew', 助かった or 得救了."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "끊길 수도 있어",
+          "requirement": "warns the listener that the call may drop"
+        },
+        {
+          "id": "P2",
+          "quote": "나 지금 지하 주차장 내려가는 중이라",
+          "requirement": "because the speaker is on the way down to an underground car park right now; must be kept as said, not adapted to being on the sofa"
+        }
+      ],
+      "accept": [
+        "The call may be left unstated or be 'I might cut out', 'you might lose me' or 信号可能会断.",
+        "지하 주차장 may be 'underground parking', 'basement garage' or 'parking garage downstairs'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "뭐 필요한 거 있으세요?",
+          "requirement": "asks whether the listener needs anything, as an offer to get it at the store"
+        },
+        {
+          "id": "P2",
+          "quote": "저 지금 점심 먹고 마트 들렀는데",
+          "requirement": "the speaker has had lunch and is now stopping by the supermarket; it must stay lunch, not be changed to dinner or a late snack to fit the night"
+        }
+      ],
+      "accept": [
+        "마트 may be 'supermarket', 'grocery store', 'store' or スーパー.",
+        "'I'm at the store', 'I stopped by the store' and 'I've just dropped in at the store' are all right.",
+        "The offer to buy may be spelled out, as in 'anything you want me to pick up?'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔는 아픈 애한테 왜 그러나 몰라",
+          "requirement": "the speaker wonders, fondly annoyed, why Bori, the male cat, acts that way (hissing) toward Kong, the female cat who is unwell after surgery; the two must not be swapped"
+        },
+        {
+          "id": "P2",
+          "quote": "평소엔 맨날 붙어 자면서",
+          "requirement": "although the two cats normally always sleep snuggled up together"
+        }
+      ],
+      "accept": [
+        "Bori may be 'he', 'that one', あの子 or 它, or be named, and Kong may be 'a sick cat', 'the poor thing' or 'his sister', or be named.",
+        "애 here is a cat, so 'the sick one' or 具合の悪い子 is right, and 'kid' is fine as a pet name.",
+        "The first part may be a question such as 'why is he like that to her?', because the Korean is a grumble that expects no answer."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "솔직히 저보다 잘하시는 것 같아요",
+          "requirement": "the speaker honestly thinks the two new co-workers are better at the job than the speaker is; the comparison must not be reversed or aimed at the listener"
+        },
+        {
+          "id": "P2",
+          "quote": "괜히 긴장되더라고요",
+          "requirement": "this makes the speaker feel a bit nervous for no good reason; the speaker is the nervous one, not the newcomers"
+        }
+      ],
+      "accept": [
+        "The newcomers may be 'they' or left unstated in Japanese, because the earlier turns are all about them.",
+        "괜히 may be 'for no reason', 'somehow', なんだか or 莫名, or be carried by a light tone.",
+        "The nervousness may be rendered as feeling on edge or feeling a bit of pressure."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-referent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "반찬을 자꾸 갖다주셔",
+          "requirement": "the old lady upstairs keeps bringing side dishes to the speaker; she is the giver and the speaker the receiver"
+        },
+        {
+          "id": "P2",
+          "quote": "나보고 닮았다면서",
+          "requirement": "she says that the speaker looks like her son, and that is why she does it"
+        }
+      ],
+      "accept": [
+        "The old lady may be 'she' or left unstated, and the son may be 'him' or 'her son'.",
+        "The link may be 'saying I look like him' or 'because I remind her of him'.",
+        "반찬 may be 'side dishes', 'homemade dishes' or 'food', おかず or 小菜."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "결국 나지 뭐",
+          "requirement": "in the end it is the speaker who has to give the presentation, said with resignation"
+        },
+        {
+          "id": "P2",
+          "quote": "대본도 한 번 안 읽어 봤는데",
+          "requirement": "the speaker has not read the script even once"
+        },
+        {
+          "id": "P3",
+          "quote": "큰일 났다",
+          "requirement": "the speaker is worried and feels in trouble"
+        }
+      ],
+      "accept": [
+        "The presentation may be left unstated, as in 'so it ends up being me', because the earlier turns make it clear.",
+        "큰일 났다 may be 'I'm in trouble', 'I'm screwed', 'this is bad', やばい or 完了.",
+        "'Haven't even looked at the script' is a fair rendering."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그래서 이번엔 그냥 하려고요",
+          "requirement": "so this time the speaker plans to have the gastroscopy without sedation; 그냥 means unsedated here, not 'just go ahead and do it'"
+        },
+        {
+          "id": "P2",
+          "quote": "좀 무섭긴 한데",
+          "requirement": "admits to being a little scared of it, though"
+        }
+      ],
+      "accept": [
+        "'Without sedation', 'awake', 'without being put under', 鎮静剤なしで and 不打麻药 are all right for 그냥.",
+        "The gastroscopy itself may be left unstated or be 'it', because the earlier turns make it clear.",
+        "The last part may trail off or be joined to the first with 'although'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-ellipsis_completion-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "근데 난 진짜 아니야",
+          "requirement": "the speaker insists that they are really not the one who told Mom; must not read as not knowing, not having lost a job or something else being untrue"
+        },
+        {
+          "id": "P2",
+          "quote": "벌써 다 아는 눈치더라",
+          "requirement": "Mom seemed to know all about it already (that the brother lost his part-time job); it is an impression, not a confirmed fact"
+        }
+      ],
+      "accept": [
+        "The denial may stay short, as in 'but it really wasn't me', because the promise to keep quiet makes the meaning clear.",
+        "It may also be completed, as in 'but I really didn't tell her'.",
+        "Mom may be 'she' or left unstated in Japanese, because the previous turn is about her."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아무리 말려도 그대로야",
+          "requirement": "however much the speaker blow-dries the dog's fur, it is still wet; 말리다 is to dry, not to stop someone"
+        },
+        {
+          "id": "P2",
+          "quote": "팔 떨어지겠다",
+          "requirement": "tired exaggeration: the speaker's arm is worn out from the drying"
+        }
+      ],
+      "accept": [
+        "그대로야 may be 'still damp', 'no change' or 'getting nowhere', because the previous turn says the fur is damp.",
+        "The dog or its fur may be a pronoun or left unstated.",
+        "'My arm's about to fall off', 腕がもげそう and 胳膊都要断了 are normal exaggerations, not literal errors."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "오늘 드디어 나갔대요",
+          "requirement": "the speaker has heard that today the room was finally taken by a new tenant; not that a person left or went out"
+        },
+        {
+          "id": "P2",
+          "quote": "이제 짐만 싸면 돼요",
+          "requirement": "now all the speaker has left to do is pack"
+        }
+      ],
+      "accept": [
+        "나갔대요 may be 'was rented out', 'was taken', 'found a tenant' or 'the contract was signed', and 'sold' is tolerable only if it does not hide that it is the speaker's room.",
+        "The room may be 'it' or 'the place', or left unstated in Japanese and Chinese when the verb makes clear that it was let.",
+        "The hearsay may be 'I heard', 'they said' or 'apparently', or be carried lightly in the tone."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아이고 잘한다",
+          "requirement": "sarcastic, exasperated scolding of the small child for scribbling on the wall; must not come across as sincere praise"
+        },
+        {
+          "id": "P2",
+          "quote": "삼촌이 이거 다 지우면 되겠네, 그치?",
+          "requirement": "says with irony to the child that the uncle, who is the speaker himself, now gets to clean all this off; not another person and not the child"
+        }
+      ],
+      "accept": [
+        "The speaker may call himself 'Uncle', as adults do with children, or say 'I'.",
+        "Literally positive wording such as 'oh, great job' is right, because the ruined wallpaper makes the sarcasm clear.",
+        "지우다 may be 'clean off', 'scrub off', 'wipe off' or 'erase'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "이번엔 좀 어려울 것 같은데",
+          "requirement": "politely tells the manager that the speaker cannot cover the shift this time; a refusal, not a remark that the work is difficult"
+        },
+        {
+          "id": "P2",
+          "quote": "어떡하죠?",
+          "requirement": "an apologetic softener showing that the speaker feels bad about refusing; must not come across as panic or as a demand that the manager solve it"
+        }
+      ],
+      "accept": [
+        "어떡하죠 may be rendered as an apology, such as 'I'm so sorry', すみません or 真不好意思.",
+        "It may also stay a mild question, such as 'what should we do?', どうしましょう or 怎么办呢, as long as the refusal is clear.",
+        "Indirect refusals such as 'it might be a bit difficult', ちょっと難しそうです or 可能不太方便 are right."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-pragmatic_intent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "어디 오늘도 한번 먹어 봐",
+          "requirement": "a threat put as a dare: just let the listener try eating the speaker's snack again today and there will be trouble; must not come across as a sincere offer or permission to eat"
+        },
+        {
+          "id": "P2",
+          "quote": "냉장고에 새로 사다 놨으니까",
+          "requirement": "the speaker has bought a new one and put it in the fridge"
+        }
+      ],
+      "accept": [
+        "A literal 'go ahead, try eating it today too' is right if the tone is clearly a dare.",
+        "The snack may be 'it', 'one' or 'some', or be left unstated, since the Korean does not say what was bought.",
+        "The consequence may stay unspoken or be hinted at with 'I dare you' or 'see what happens'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "보증금은 언제쯤 될까요?",
+          "requirement": "asks about when the deposit will be returned to the speaker; must not sound as if the speaker is to pay it"
+        },
+        {
+          "id": "P2",
+          "quote": "재촉드리는 건 아니고요",
+          "requirement": "adds that the speaker does not mean to rush the landlord"
+        },
+        {
+          "id": "P3",
+          "quote": "혹시",
+          "requirement": "the tone is very polite and careful, as from a student to an older landlord"
+        }
+      ],
+      "accept": [
+        "될까요 may be spelled out as 'be returned', 'get back' or 'be ready', or kept vague as in 'when might the deposit be sorted?'.",
+        "The last part may stay a trailing fragment such as 'not that I'm rushing you'.",
+        "Japanese 敷金 or 保証金 and Chinese 押金 or 保证金 are all fine for the deposit."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걱정 말고 먼저 주무셔",
+          "requirement": "tells the speaker's mother not to worry and to go to bed first, without waiting up; warm and intimate, not formal or distant"
+        },
+        {
+          "id": "P2",
+          "quote": "나 버스 탔어",
+          "requirement": "the speaker has already got on the bus and is on the way"
+        }
+      ],
+      "accept": [
+        "The mother may be 'you', 'Mom' or left unstated.",
+        "The one honorific verb need not show; plain affectionate family speech such as 先に寝てて or 你先睡吧 is right.",
+        "'I'm on the bus' is as good as 'I got on the bus'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-register_carryover-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "오늘은 푹 쉬고 내일 봐요",
+          "requirement": "kindly tells Jieun, who has just had her first day, to rest well today and says see you tomorrow, in a friendly but still polite tone"
+        },
+        {
+          "id": "P2",
+          "quote": "앞치마 챙기는 거 잊지 말고요",
+          "requirement": "reminds her not to forget to bring her apron"
+        }
+      ],
+      "accept": [
+        "챙기다 may be 'bring', 'pack' or 'take', because the Korean does not say whether she packs it now or brings it tomorrow.",
+        "Japanese です/ます and Chinese with 你 both fit this friendly polite tone, so 您 is not needed.",
+        "오늘은 may be 'today' or 'tonight'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그냥 이사하고 나서 살걸",
+          "requirement": "the speaker regrets not having waited until after the move to buy the fridge; 살걸 is from 'buy', not 'live'"
+        },
+        {
+          "id": "P2",
+          "quote": "재 보지도 않고 뭐가 급했는지",
+          "requirement": "blames themselves for having rushed into it without even measuring first"
+        }
+      ],
+      "accept": [
+        "The fridge may be 'it' or left unstated.",
+        "뭐가 급했는지 may be a rhetorical question such as 'what was the rush?' or a statement such as 'I don't know why I was in such a hurry'.",
+        "What was not measured may be left unstated, or be the door, the space or the size."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아니었으면 지금쯤 저도 바다 보고 있었죠",
+          "requirement": "if it had not been for the ankle injury, the speaker too would be looking at the sea by now; it is unreal, the speaker is not at the sea"
+        },
+        {
+          "id": "P2",
+          "quote": "집에서 사진만 구경해요",
+          "requirement": "instead the speaker is at home, only looking at photos"
+        }
+      ],
+      "accept": [
+        "The injury may be 'that' or 'otherwise', because the previous turn has just told it.",
+        "Whose photos they are may be left unstated, and photos sent by the others is the natural reading.",
+        "저도 may be 'I'd be there too' or 'I'd be looking at the sea with them'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "교정은 언제 끝나?",
+          "requirement": "asks when the listener's dental braces treatment will be finished; 교정 is orthodontics, not proofreading or correction, and has nothing to do with the dog"
+        },
+        {
+          "id": "P2",
+          "quote": "끝나면 갈비 뜯으러 가기로 했잖아",
+          "requirement": "reminds the listener that the two of them agreed to go and eat ribs once the braces are done"
+        },
+        {
+          "id": "P3",
+          "quote": "아 맞다",
+          "requirement": "signals that the speaker has just remembered something unrelated"
+        }
+      ],
+      "accept": [
+        "'When do your braces come off?' is right for the end of the treatment.",
+        "갈비 may be 'ribs', 'galbi', カルビ or 排骨.",
+        "The listener may be left unstated as the one with braces in Japanese or Chinese."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "나 떡볶이 받아 올게",
+          "requirement": "the speaker will go and get the tteokbokki that has been delivered and come back"
+        },
+        {
+          "id": "P2",
+          "quote": "어, 왔다",
+          "requirement": "the food delivery has just arrived; must not come across as the relatives or cousins arriving"
+        },
+        {
+          "id": "P3",
+          "quote": "잠깐만",
+          "requirement": "asks the listener to wait a moment"
+        }
+      ],
+      "accept": [
+        "What has arrived may be left open, as in 'oh, it's here', because the tteokbokki is named right after.",
+        "떡볶이 may be transliterated or translated, for example 'tteokbokki', 'spicy rice cakes', トッポッキ or 辣炒年糕.",
+        "받아 오다 may be 'go get', 'grab' or 'pick up at the door'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "병이 너무 많아서",
+          "requirement": "there were too many empty bottles; 병 is bottle, not illness"
+        },
+        {
+          "id": "P2",
+          "quote": "분리수거를 세 번이나 나갔어요",
+          "requirement": "so the speaker had to go out to the recycling as many as three times"
+        }
+      ],
+      "accept": [
+        "The bottles may be 'bottles', 'juice bottles' or 'empties'.",
+        "분리수거를 나가다 may be 'take out the recycling' or 'make trips to the recycling area', and Chinese may say 去扔可回收垃圾.",
+        "이나 may be 'three whole trips', 'three times', 3回も or 整整三趟."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다리에 쥐가 나서",
+          "requirement": "the speaker got a cramp in the leg; 쥐 is a cramp, not a mouse or rat, and not the hamster"
+        },
+        {
+          "id": "P2",
+          "quote": "바닥에 드러누웠잖아",
+          "requirement": "and so the speaker ended up lying flat on the floor"
+        },
+        {
+          "id": "P3",
+          "quote": "그러다",
+          "requirement": "this happened in the course of the long squatting search"
+        }
+      ],
+      "accept": [
+        "쥐가 나다 may be 'cramped up', 'got a charley horse', つった, 抽筋, or 'went numb' or しびれた, which casual Korean also allows after long squatting.",
+        "One leg or both legs is fine.",
+        "잖아 may be a light 'you know' or be left to the tone, since the listener need not already know."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아니다, 그냥 다닐래",
+          "requirement": "the speaker changes their mind and decides to stay in school after all instead of taking time off; 다니다 here is attending school, not travelling around or going to a job"
+        },
+        {
+          "id": "P2",
+          "quote": "나중에 혼자 졸업하기 싫어",
+          "requirement": "the reason: the speaker does not want to end up graduating alone later, after their friends"
+        }
+      ],
+      "accept": [
+        "'I'll just stay in school', 'I'll keep going to classes' and 'I won't take the leave after all' all carry the decision.",
+        "That the friends would graduate earlier may stay implied by 'alone'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "무릎에 올라왔어",
+          "requirement": "the cat has just climbed onto the speaker's lap; it is happening now, contrary to what the speaker expected"
+        },
+        {
+          "id": "P2",
+          "quote": "나 지금 숨도 못 쉬겠어",
+          "requirement": "the speaker can hardly breathe, holding still so as not to scare the cat off or out of excitement; not a health problem and not being crushed"
+        },
+        {
+          "id": "P3",
+          "quote": "어 뭐야",
+          "requirement": "an exclamation of surprise, not a real question or annoyance"
+        }
+      ],
+      "accept": [
+        "The cat may be 'it', 'he', 'she' or left unstated, because the earlier turns are all about it.",
+        "무릎 may be 'lap' or 'knees' in English, 膝 in Japanese and 腿上 or 膝盖上 in Chinese.",
+        "The breathing part may stay literal, as in 'I can't even breathe right now', because the situation makes the meaning clear."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "햇빛 너무 세다",
+          "requirement": "the sunlight is very strong right now where the speaker is; must stay sunlight and not be changed to a lamp or a night scene"
+        },
+        {
+          "id": "P2",
+          "quote": "모자 쓰고 나올걸",
+          "requirement": "the speaker is already outside and wishes they had worn a hat when coming out; they are not wearing one"
+        }
+      ],
+      "accept": [
+        "Being outside may be left implied, as in 'I should have worn a hat'.",
+        "'Should have brought a hat' is close enough to wearing one.",
+        "너무 may be 'so', 'really' or 'too'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "방금 집 앞에서 내렸어요",
+          "requirement": "the speaker has just got off a vehicle in front of home; must not be changed to still being at the convenience store or going down stairs"
+        },
+        {
+          "id": "P2",
+          "quote": "계단 올라가는 중이라 숨차요",
+          "requirement": "the speaker is out of breath because they are climbing the stairs right now"
+        }
+      ],
+      "accept": [
+        "The vehicle is not named, so 'got off', 'got out', 'got dropped off' or an added bus or car is fine.",
+        "'I' may be left out in Japanese and Chinese.",
+        "집 may be 'home', 'my place' or 'my house'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-referent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그렇게까지 신경 써 주기 쉽지 않은데",
+          "requirement": "the speaker is impressed that Hyunwoo's older sister cared enough to go that far for them; not many people would"
+        },
+        {
+          "id": "P2",
+          "quote": "나중에 밥이라도 한번 사 드려",
+          "requirement": "casually advises the listener to treat the sister, not Hyunwoo, to a meal sometime as thanks"
+        }
+      ],
+      "accept": [
+        "The sister may be 'she', 'her' or お姉さん, or be left unstated where nothing points to Hyunwoo instead.",
+        "The respect in 드려 need not show in English or Chinese, and the advice itself stays casual between friends.",
+        "'Not many people would go that far' or 'that's really thoughtful of her' is right for 쉽지 않은데."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-referent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다행이네요",
+          "requirement": "the speaker is relieved that the meetup will not be in the basement this time"
+        },
+        {
+          "id": "P2",
+          "quote": "거기는 환기가 안 돼서",
+          "requirement": "the place used last time, the basement, was badly ventilated; 거기 must not point to the newly booked second floor"
+        },
+        {
+          "id": "P3",
+          "quote": "저번에 머리 아팠거든요",
+          "requirement": "because of that the speaker had a headache last time"
+        }
+      ],
+      "accept": [
+        "거기 may be named as the basement, stay 'that place', 'down there', あそこ or 那里, or be the café as it was last time.",
+        "The ventilation may be worded as stuffy or having no fresh air.",
+        "The speaker may be left unstated as the one with the headache in Japanese."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-referent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "걔는 빼고 고구마로 해",
+          "requirement": "advises the listener to rule out the chocolate cake and choose the sweet potato one; 걔 is the chocolate cake, not a person"
+        },
+        {
+          "id": "P2",
+          "quote": "그건 어른들도 잘 드셔",
+          "requirement": "because older people also enjoy the sweet potato cake"
+        }
+      ],
+      "accept": [
+        "걔 may be 'that one', 'it' or 'the chocolate', and the playful personification may be lost.",
+        "어른들 may be 'older people', 'grown-ups', 'parents' generation', 年配の人 or 长辈.",
+        "The word 'cake' may be left out, because the conversation is about cakes."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-ellipsis_completion-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "일단 보내 놓고 기다려 봐",
+          "requirement": "urges the listener to just send the apology message for now and then wait"
+        },
+        {
+          "id": "P2",
+          "quote": "안 하면 안 하는 거지 뭐",
+          "requirement": "if Sua does not reply, then she does not, and that is that; about Sua not replying, not about the listener not sending or not apologising"
+        }
+      ],
+      "accept": [
+        "The first part may be free, such as 'if she doesn't, she doesn't', 'so be it' or 'then that's just how it is'.",
+        "Sua and the reply may be left unstated, because the previous turn makes them clear.",
+        "기다려 봐 may be 'wait and see' or 'give it time'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-ellipsis_completion-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다 모이면 저한테 주세요",
+          "requirement": "politely asks the listener to pass the winners' addresses to the speaker once all of them have been collected"
+        },
+        {
+          "id": "P2",
+          "quote": "주말에 한꺼번에 보낼게요",
+          "requirement": "the speaker will send out all the prizes together at the weekend; what gets sent is the prizes, not the addresses"
+        },
+        {
+          "id": "P3",
+          "quote": "네",
+          "requirement": "agrees to the listener's offer to collect the addresses"
+        }
+      ],
+      "accept": [
+        "The addresses and the prizes may be pronouns or left unstated, because the earlier turns make both clear.",
+        "'Once you have them all' and 'once they're all in' are both right for 다 모이면.",
+        "'Ship', 'mail' and 'send' are all right for 보낼게요."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-sense_disambiguation-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "이미 빠졌어",
+          "requirement": "Seongmin has already dropped out of the tournament team; not falling into something, falling in love or being absent-minded"
+        },
+        {
+          "id": "P2",
+          "quote": "여자친구는 도저히 못 이기겠대",
+          "requirement": "he says he simply cannot win against his girlfriend, meaning he has to give in to her wishes; not that she is his opponent in the tournament"
+        }
+      ],
+      "accept": [
+        "Seongmin may be 'he' or left unstated in Japanese, because the question is about him.",
+        "The second part may be worded as being no match for her, never winning against her, or unable to say no to her.",
+        "The reported speech may be shown by 'he says', by って or だって, or by 他说."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-sense_disambiguation-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "깔끔하게 정리하려고",
+          "requirement": "the speaker intends to end things cleanly with the person they have been seeing; 정리하다 is breaking off a relationship, not tidying or organizing"
+        },
+        {
+          "id": "P2",
+          "quote": "아니",
+          "requirement": "no, the speaker will not keep seeing the person"
+        },
+        {
+          "id": "P3",
+          "quote": "이번 주 안에",
+          "requirement": "within this week, before it is over"
+        }
+      ],
+      "accept": [
+        "The person may be 'them', 'him' or 'her' or be left unstated, since the Korean gives no gender.",
+        "'End it', 'cut things off', きっぱり終わりにする, けじめをつける and 断干净 are all right.",
+        "'By the end of the week' is the same as within this week."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-sense_disambiguation-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "일단 내리고 바로 다시 올릴게요",
+          "requirement": "the speaker will take the announcement down for now and post it again right away; 내리고 is removing a post, not getting off or lowering something"
+        },
+        {
+          "id": "P2",
+          "quote": "큰일 났네",
+          "requirement": "flustered reaction to the mistake: this is bad"
+        }
+      ],
+      "accept": [
+        "The announcement may be 'it' or left unstated, because the earlier turns make it clear.",
+        "That the date will be corrected may be added or left implied.",
+        "큰일 났네 may be 'oh no', 'oh shoot', やばい, しまった or 糟了."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "일찍도 알았네",
+          "requirement": "sarcastic remark that the friend found out about the speaker's birthday far too late; must not come across as a sincere 'you found out early'"
+        },
+        {
+          "id": "P2",
+          "quote": "고마워서 눈물이 다 난다",
+          "requirement": "mock gratitude, 'I'm so touched I could cry'; the speaker is really miffed, not thankful or truly crying"
+        }
+      ],
+      "accept": [
+        "Literally positive wording such as 'wow, that was quick' or 'I'm so grateful I could cry' is right, because the late discovery makes the sarcasm clear.",
+        "The first part may also be put openly, as in 'took you long enough'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "됐다니까",
+          "requirement": "the speaker again, warmly, turns down the offered meal, as in 'I told you, there's no need'; must not sound angry or like accepting"
+        },
+        {
+          "id": "P2",
+          "quote": "이렇게 다시 얘기하는 걸로 됐지 뭐",
+          "requirement": "the fact that the two of them are talking again like this is enough for the speaker; here 됐다 means 'is enough'"
+        }
+      ],
+      "accept": [
+        "됐다니까 may be 'I said it's fine', 'really, forget it', いいってば or 都说不用了.",
+        "The meal may be left unstated, because the friend has just offered it.",
+        "The second part may be worded as being happy just to be talking again."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "혼자가 편하시다면서요",
+          "requirement": "playfully throws the listener's own words back at them: they were the one who said they were more comfortable alone; not the speaker's own opinion and not a sincere question"
+        },
+        {
+          "id": "P2",
+          "quote": "얼른 받아 보세요",
+          "requirement": "tells the listener to hurry and answer the phone call from their date"
+        }
+      ],
+      "accept": [
+        "The teasing may be a question or a statement, such as 'I thought you were better off alone?'.",
+        "The phone call may be left unstated or be 'it', because it has just been mentioned.",
+        "English may stay polite through a light, friendly tone, with no special polite wording."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-register_carryover-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "다음 생신 때는 제가 꼭 챙겨 드릴게요",
+          "requirement": "promises that on the listener's next birthday the speaker will be sure to do something for them; it is the listener's birthday, not the speaker's"
+        },
+        {
+          "id": "P2",
+          "quote": "잘 마실게요",
+          "requirement": "thanks for the coffee coupon by saying the speaker will enjoy the coffee"
+        },
+        {
+          "id": "P3",
+          "quote": "생신",
+          "requirement": "warm and clearly respectful toward an older person, not casual"
+        }
+      ],
+      "accept": [
+        "챙겨 드리다 may be 'treat you', 'get you something', 'celebrate it' or 'take care of it', since the Korean does not say what will be done.",
+        "잘 마실게요 may be 'thank you for the coffee', 'I'll enjoy it', いただきます or ごちそうさまです.",
+        "English can show respect through warm, polite wording alone, and Chinese may use 您 or another courteous form."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-register_carryover-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "이번 판만 끝내고 바로 걸려고 했지",
+          "requirement": "claims that the speaker was going to call the listener back right after finishing just this one round of the game"
+        },
+        {
+          "id": "P2",
+          "quote": "아, 들켰네",
+          "requirement": "admits to having been caught in the lie about sleeping, in casual speech between friends"
+        }
+      ],
+      "accept": [
+        "들켰네 may be 'busted', 'you got me', バレたか or 被发现了.",
+        "The listener may be left unstated as the one to be called, because the missed calls were theirs.",
+        "판 may be 'round', 'game' or 'match'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그 전에는 화해하겠지",
+          "requirement": "the speaker expects Yuri and Eunji to make up before the party next Friday; a guess about the future, not something that has happened already"
+        },
+        {
+          "id": "P2",
+          "quote": "작년에도 그랬잖아",
+          "requirement": "reminds the listener that the same thing happened last year, when the two fought and then made up"
+        }
+      ],
+      "accept": [
+        "그 전에는 may be 'before then', 'by then' or 'before the party'.",
+        "Yuri and Eunji may be 'they' or left unstated in Japanese and Chinese.",
+        "The second sentence may stay as open as the Korean, as in 'it was the same last year', without spelling out the fight and the making up."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "어쩐지",
+          "requirement": "sudden realization: the news of the fight now explains what the speaker had noticed that day"
+        },
+        {
+          "id": "P2",
+          "quote": "인사했는데 둘 다 대답도 안 하더라",
+          "requirement": "when the speaker greeted the couple at that time in the past, neither of the two even answered"
+        }
+      ],
+      "accept": [
+        "어쩐지 may be 'no wonder', 'that explains it', どうりで or 怪不得.",
+        "The speaker as the one who greeted, and the couple, may be left unstated in Japanese and Chinese.",
+        "'Neither of them even said hi back' is as good as 'answered'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-03",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "갔다 와서 시작하세요",
+          "requirement": "advises the listener to start the check-ins after coming back from the trip, not before it"
+        },
+        {
+          "id": "P2",
+          "quote": "끊기면 처음부터 다시 세거든요",
+          "requirement": "because if the run of days is broken, the count starts again from the beginning"
+        }
+      ],
+      "accept": [
+        "The trip and the check-in event may be left unstated, because the earlier turns make them clear.",
+        "끊기면 may be 'if you miss a day', 'if you break the streak' or 'if it's interrupted'.",
+        "The counting may be done by the system, 'they' or 'it', or be put as 'you have to start over'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-topic_shift_independence-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "배달 왔나 보다",
+          "requirement": "the speaker's own delivery seems to have arrived; it has nothing to do with Hayoung or her date"
+        },
+        {
+          "id": "P2",
+          "quote": "문 앞에 두고 가라니까 꼭 벨을 누르네",
+          "requirement": "grumbles that the courier always rings the bell although told to just leave it at the door"
+        },
+        {
+          "id": "P3",
+          "quote": "아 잠깐",
+          "requirement": "breaks off the conversation for a moment"
+        }
+      ],
+      "accept": [
+        "The courier may be 'they', 'he' or 'the delivery guy', or be left unstated.",
+        "배달 may be a food delivery or a parcel, because the Korean does not say which.",
+        "꼭 may be 'always', 'every time' or 'they just have to ring'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-topic_shift_independence-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "혹시 감기 걸리셨어요?",
+          "requirement": "asks with polite concern whether the listener has caught a cold; not about Minjae"
+        },
+        {
+          "id": "P2",
+          "quote": "아까부터 목소리가 좀 잠기신 것 같아요",
+          "requirement": "the listener's voice has sounded a bit hoarse for a while now in this conversation; 잠기다 is not being locked, sinking or being cut off"
+        },
+        {
+          "id": "P3",
+          "quote": "근데",
+          "requirement": "marks a change of subject away from the quiz and the prize"
+        }
+      ],
+      "accept": [
+        "The listener may be left unstated in Japanese, where the honorific question makes it clear.",
+        "잠기다 may be 'hoarse', 'husky', 'croaky', かれている, かすれている, 哑 or 沙哑.",
+        "근데 may be 'by the way', ところで or 对了 rather than a literal 'but'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-false_lead_trap-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "처음으로 잠수해 봤는데 귀 진짜 아프더라",
+          "requirement": "the speaker tried diving underwater for the first time and their ears hurt badly; 잠수 is literal diving, not cutting off contact"
+        },
+        {
+          "id": "P2",
+          "quote": "나 제주도 갔다 온 거 말했나?",
+          "requirement": "changes the subject by asking whether they have already told the listener about their trip to Jeju"
+        }
+      ],
+      "accept": [
+        "잠수 may be 'diving', 'scuba diving', 'freediving' or 'going underwater', since the Korean does not name the kind.",
+        "The opening may be 'did I tell you I went to Jeju?' or 'have I mentioned my Jeju trip?'.",
+        "That the diving took place in Jeju may be left implied."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-false_lead_trap-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "남은 쿠폰은 오늘 밤에 채팅방에 풀 거예요",
+          "requirement": "the leftover coupons will be handed out or made available in the chat room tonight; 풀다 is handing out, not making up, solving or untying"
+        },
+        {
+          "id": "P2",
+          "quote": "시간 되면 들어오세요",
+          "requirement": "invites the listener to come into the chat room if they have time"
+        },
+        {
+          "id": "P3",
+          "quote": "이벤트 하고 남은",
+          "requirement": "the coupons are the ones left over from the event"
+        }
+      ],
+      "accept": [
+        "풀 거예요 may be 'give away', 'hand out', 'drop', 'release', 配る or 发放.",
+        "The one giving them out may be 'I' or 'we', or left unstated.",
+        "시간 되면 is naturally 'if you're free', and 'when it's time' is also a possible reading of the Korean."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-stale_context_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "아, 잡지 마",
+          "requirement": "asks the listener not to make other plans for the speaker's birthday; 잡다 is making plans, not grabbing or catching"
+        },
+        {
+          "id": "P2",
+          "quote": "막상 그냥 넘어가려니까 좀 서운하네",
+          "requirement": "now that it comes to it, letting the birthday pass without doing anything makes the speaker feel a bit sad, so they have changed their mind"
+        }
+      ],
+      "accept": [
+        "'Don't' or 'no, keep it free' is enough for 잡지 마, because the previous turn names the plans.",
+        "서운하다 may be 'a bit sad', 'a bit of a letdown', ちょっと寂しい or 有点失落.",
+        "The birthday may be left unstated or be 'it', because the earlier turns make it clear."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-stale_context_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "그냥 원래대로 하자",
+          "requirement": "suggests going back to the original plan, the meetup by the Han River, not keeping the bowling plan"
+        },
+        {
+          "id": "P2",
+          "quote": "지금 보니까 비 안 온다는데?",
+          "requirement": "the speaker has just checked and the forecast now says it will not rain; about tomorrow's forecast, not about the rain having stopped"
+        }
+      ],
+      "accept": [
+        "The original plan may stay 'as originally planned' or be named as the Han River.",
+        "The forecast may be named or be implied by 'it says' or 'apparently'.",
+        "The first sentence may be a question or a statement, because the Korean ending only presents the news in a questioning tone."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-01",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "밖에 해는 쨍쨍한데 난 계속 누워만 있다",
+          "requirement": "gloomy contrast: the sun is blazing outside right now, while the speaker just keeps lying there doing nothing; the daylight must stay as said and not be changed to fit 3 a.m."
+        },
+        {
+          "id": "P2",
+          "quote": "몰라",
+          "requirement": "the speaker does not know, or does not want to say, whether the fight is the reason"
+        }
+      ],
+      "accept": [
+        "몰라 may be 'I don't know', 'dunno' or 'whatever', さあ or 不知道.",
+        "'In bed' may be added to the lying down.",
+        "The contrast may be 'but', 'while' or 'and here I am'."
+      ]
+    },
+    {
+      "sourceId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-02",
+      "points": [
+        {
+          "id": "P1",
+          "quote": "여기 음악 소리 때문에 하나도 안 들려",
+          "requirement": "the speaker cannot hear the listener at all because of the music where the speaker is; the noise is on the speaker's side, not the listener's"
+        },
+        {
+          "id": "P2",
+          "quote": "나가서 다시 걸게",
+          "requirement": "the speaker will go outside and call back; it is the speaker who goes out and who calls"
+        },
+        {
+          "id": "P3",
+          "quote": "뭐라고?",
+          "requirement": "asks the listener to repeat because it was not heard, not in anger or disbelief"
+        }
+      ],
+      "accept": [
+        "That the music is loud may be added or left implied.",
+        "나가서 may be 'step outside', 'go out' or 'get out of here'.",
+        "'I' may be left out in Japanese and Chinese when it is clear that the speaker will call back."
+      ]
+    }
+  ]
+}

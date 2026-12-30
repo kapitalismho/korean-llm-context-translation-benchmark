@@ -1,20 +1,22 @@
-import type { Results, Study, StudySystem, SystemKind, SystemResult } from './publication.js';
+import type { JudgeChecks, Results, Study, StudySystem, SystemKind, SystemResult } from './publication.js';
+import type { PlannedComparison } from './score.js';
 
 export type Locale = 'en' | 'ko';
 
-const KIND_LABELS: Record<Locale, Record<SystemKind, string>> = {
+export const KIND_LABELS: Record<Locale, Record<SystemKind, string>> = {
   en: { cloud: 'Cloud model', local: 'Local model', service: 'Translation service', speech: 'Speech translation' },
   ko: { cloud: '클라우드 모델', local: '로컬 모델', service: '번역 서비스', speech: '음성 번역' },
 };
-const CONTEXT_LABELS: Record<StudySystem['context'], string> = { text: 'Text', speech: 'Speech', none: 'None' };
+export const CONTEXT_LABELS: Record<StudySystem['context'], string> = { text: 'Text', speech: 'Speech', none: 'None' };
 export const LANGUAGE_LABELS: Record<Locale, Record<string, string>> = {
   en: { en: 'EN', ja: 'JA', 'zh-Hans': 'ZH' },
   ko: { en: '영어', ja: '일본어', 'zh-Hans': '중국어' },
 };
 
 export const score = (value: number) => value.toFixed(2);
+export const signed = (value: number) => score(value).replace(/^-0\.00$/, '0.00');
 export const percent = (value: number | null, digits = 1) => value === null ? '–' : `${(100 * value).toFixed(digits)}%`;
-const range = (low: number, high: number) => low === high ? String(low) : `${low}–${high}`;
+export const range = (low: number, high: number) => low === high ? String(low) : `${low}–${high}`;
 
 /** Columns whose heading starts with ">" are right-aligned. */
 export function table(headings: readonly string[], rows: ReadonlyArray<readonly string[]>): string {
@@ -27,6 +29,29 @@ export function table(headings: readonly string[], rows: ReadonlyArray<readonly 
 
 /** † one draw; ‡ only messages that the system heard well. */
 const labelOf = ({ name, kind }: StudySystem, { draws }: SystemResult) => `${name}${draws === 1 ? ' †' : ''}${kind === 'speech' ? ' ‡' : ''}`;
+
+export const checksTable = (checks: JudgeChecks) => table(
+  ['Check', '>Cases', '>Result'],
+  [
+    ['Planted errors found', String(checks.planted.count), percent(checks.planted.caught)],
+    ['Points added by a confirmed critical error, as a share of 25', String(checks.scale.critical.count), percent(checks.scale.critical.addedShare)],
+    ['Points added by a confirmed major error, as a share of 5', String(checks.scale.major.count), percent(checks.scale.major.addedShare)],
+    ['Correct translations that lost points', String(checks.correct.count), percent(checks.correct.penalized)],
+    ['Translations of another message rejected', String(checks.swap.count), percent(checks.swap.rejected)],
+    ['Harmless spelling or punctuation changes that changed the verdict', String(checks.harmless.count), percent(checks.harmless.changed)],
+  ],
+);
+
+/** Tests of pairs of systems. */
+export const plannedTable = (planned: readonly PlannedComparison[], nameOf: (id: string) => string) => table(
+  ['Better', 'Worse', '>Difference', '95% interval', '>p (Holm)', 'Different'],
+  planned.map((pair) => [
+    nameOf(pair.better), nameOf(pair.worse), score(pair.difference), `${signed(pair.ciLow)} to ${signed(pair.ciHigh)}`,
+    pair.adjustedP < 0.001 ? '<0.001' : pair.adjustedP.toFixed(3), pair.different ? 'Yes' : 'Not shown',
+  ]),
+);
+
+export const promptLink = ({ prompt }: StudySystem) => prompt === null ? 'None' : prompt.endsWith('.md') ? `[${prompt.split('/').at(-1)}](${prompt})` : prompt;
 
 /** Markdown for each `<!-- name -->` block of the READMEs. */
 export function renderTables(study: Study, results: Results): Record<string, string> {
@@ -43,7 +68,6 @@ export function renderTables(study: Study, results: Results): Record<string, str
       range(result.rankLow, result.rankHigh), name(result), KIND_LABELS[locale][system(result.id).kind], `**${score(result.mean)}**`, ...languages(result),
     ]),
   );
-  const checks = results.judgeChecks;
   return {
     'ranking-en': ranking('en'),
     'ranking-ko': ranking('ko'),
@@ -61,35 +85,16 @@ export function renderTables(study: Study, results: Results): Record<string, str
         system(result.id).name, percent(result.withinLimit), String(result.items), score(result.mean), score(result.meanOfAll),
       ]),
     ),
-    planned: table(
-      ['Better', 'Worse', '>Difference', '95% interval', '>p (Holm)', 'Different'],
-      results.planned.map((pair) => [
-        system(pair.better).name, system(pair.worse).name, score(pair.difference), `${score(pair.ciLow)} to ${score(pair.ciHigh)}`,
-        pair.adjustedP < 0.001 ? '<0.001' : pair.adjustedP.toFixed(3), pair.different ? 'Yes' : 'Not shown',
-      ]),
-    ),
+    planned: plannedTable(results.planned, (id) => system(id).name),
     other: table(
       ['Better', 'Worse', '>Difference', '95% interval'],
       results.other.map((pair) => [system(pair.better).name, system(pair.worse).name, score(pair.difference), `${score(pair.ciLow)} to ${score(pair.ciHigh)}`]),
     ),
     systems: table(
       ['System', 'Model and deployment', 'Earlier turns', 'Prompt'],
-      study.systems.map((entry) => [
-        entry.name, entry.model, CONTEXT_LABELS[entry.context],
-        entry.prompt === null ? 'None' : entry.prompt.startsWith('inputs/') ? `[${entry.prompt.split('/').at(-1)}](${entry.prompt})` : entry.prompt,
-      ]),
+      study.systems.map((entry) => [entry.name, entry.model, CONTEXT_LABELS[entry.context], promptLink(entry)]),
     ),
-    checks: table(
-      ['Check', '>Cases', '>Result'],
-      [
-        ['Planted errors found', String(checks.planted.count), percent(checks.planted.caught)],
-        ['Points added by a confirmed critical error, as a share of 25', String(checks.scale.critical.count), percent(checks.scale.critical.addedShare)],
-        ['Points added by a confirmed major error, as a share of 5', String(checks.scale.major.count), percent(checks.scale.major.addedShare)],
-        ['Correct translations that lost points', String(checks.correct.count), percent(checks.correct.penalized)],
-        ['Translations of another message rejected', String(checks.swap.count), percent(checks.swap.rejected)],
-        ['Harmless spelling or punctuation changes that changed the verdict', String(checks.harmless.count), percent(checks.harmless.changed)],
-      ],
-    ),
+    checks: checksTable(results.judgeChecks),
   };
 }
 
@@ -106,16 +111,25 @@ const FIGURE_STYLE = '<style>text{font-family:system-ui,-apple-system,"Segoe UI"
   + `@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.ink{fill:#ffffff}.ink2{fill:#c3c2b7}.grid{stroke:#2c2c2a}.whisker{stroke:#ffffff}${kindRules('dark')}}</style>`;
 const escapeXml = (text: string) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
-export function renderRankingSvg(study: Study, results: Results): string {
+export interface FigureRow { label: string; kind: SystemKind; mean: number; ciLow: number; ciHigh: number }
+
+export const rankingRows = (study: Study, results: Results): FigureRow[] => {
   const systems = new Map(study.systems.map((system) => [system.id, system]));
+  return results.systems.map((result) => {
+    const system = systems.get(result.id) as StudySystem;
+    return { label: labelOf(system, result), kind: system.kind, mean: result.mean, ciLow: result.ciLow, ciHigh: result.ciHigh };
+  });
+};
+
+export function renderRankingSvg(results: readonly FigureRow[], note: string): string {
   const width = 860;
   const left = 236;
   const right = 780;
   const rowHeight = 26;
   const top = 126;
-  const max = Math.ceil(Math.max(...results.systems.map((result) => result.ciHigh)));
+  const max = Math.ceil(Math.max(...results.map((result) => result.ciHigh)));
   const x = (value: number) => (left + ((right - left) * value) / max).toFixed(1);
-  const bottom = top + results.systems.length * rowHeight;
+  const bottom = top + results.length * rowHeight;
   const height = bottom + 48;
   const title = 'Korean chat translation: mean penalty by system';
   const legend = (Object.keys(KIND_COLORS) as SystemKind[]).map((kind, index) => {
@@ -124,11 +138,10 @@ export function renderRankingSvg(study: Study, results: Results): string {
   });
   const ticks = Array.from({ length: max + 1 }, (_, tick) =>
     `<line x1="${x(tick)}" y1="${top}" x2="${x(tick)}" y2="${bottom}" class="grid"/><text x="${x(tick)}" y="${bottom + 16}" class="muted" font-size="11" text-anchor="middle">${tick}</text>`);
-  const rows = results.systems.map((result, index) => {
-    const system = systems.get(result.id) as StudySystem;
+  const rows = results.map((result, index) => {
     const middle = top + index * rowHeight + rowHeight / 2;
-    return `<text x="${left - 10}" y="${middle + 4}" class="ink" font-size="13" text-anchor="end">${escapeXml(labelOf(system, result))}</text>`
-      + `<rect x="${left}" y="${middle - 8}" width="${(Number(x(result.mean)) - left).toFixed(1)}" height="16" rx="3" class="${system.kind}"/>`
+    return `<text x="${left - 10}" y="${middle + 4}" class="ink" font-size="13" text-anchor="end">${escapeXml(result.label)}</text>`
+      + `<rect x="${left}" y="${middle - 8}" width="${(Number(x(result.mean)) - left).toFixed(1)}" height="16" rx="3" class="${result.kind}"/>`
       + `<line x1="${x(result.ciLow)}" y1="${middle}" x2="${x(result.ciHigh)}" y2="${middle}" class="whisker" stroke-width="1.5"/>`
       + `<text x="${(Number(x(result.ciHigh)) + 8).toFixed(1)}" y="${middle + 4}" class="ink" font-size="12" font-weight="600">${score(result.mean)}</text>`;
   });
@@ -136,7 +149,7 @@ export function renderRankingSvg(study: Study, results: Results): string {
     + `${FIGURE_STYLE}<rect width="100%" height="100%" class="bg"/>`
     + `<text x="24" y="34" class="ink" font-size="20" font-weight="700">${escapeXml(title)}</text>`
     + `<text x="24" y="56" class="ink2" font-size="13">Lower is better. Korean to English, Japanese and Simplified Chinese. Lines: 95% intervals.</text>`
-    + `<text x="24" y="74" class="ink2" font-size="13">† One translation per message. ‡ Only messages it heard with at most 5% character errors.</text>`
+    + `<text x="24" y="74" class="ink2" font-size="13">${escapeXml(note)}</text>`
     + `${legend.join('')}${ticks.join('')}${rows.join('')}`
     + `<text x="${(left + right) / 2}" y="${bottom + 36}" class="ink2" font-size="12" text-anchor="middle">Mean penalty per translation</text></svg>\n`;
 }

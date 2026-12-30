@@ -1,5 +1,7 @@
 # From speech to translation
 
+> This is the first round, with an older prompt. See the [current experiment](../2026-12-30-speech-to-translation/).
+
 Which is most accurate: a speech recognizer followed by an LLM, or one model that translates the speech directly? Collected and judged in December 2026 with the messages, answer key and judge of the [ranking](../2026-12-mqm-v3-21-system/).
 
 **Every message counts, however badly it was heard.** The ranking leaves out what a speech system misheard, so its scores for those systems are lower.

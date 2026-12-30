@@ -1,9 +1,8 @@
 import type { FollowUp, FollowUpSystemResult } from './follow-up.js';
-import { LANGUAGE_LABELS, percent, score, table, type Locale } from './render.js';
+import { LANGUAGE_LABELS, percent, score, signed, table, type Locale } from './render.js';
 import type { ContrastResult } from './score.js';
 
-const signed = (value: number) => value.toFixed(2).replace(/^-0\.00$/, '0.00');
-const interval = ({ ciLow, ciHigh }: { ciLow: number; ciHigh: number }) => `${signed(ciLow)} to ${signed(ciHigh)}`;
+export const interval = ({ ciLow, ciHigh }: { ciLow: number; ciHigh: number }) => `${signed(ciLow)} to ${signed(ciHigh)}`;
 
 const tests = (family: readonly ContrastResult[]) => table(
   ['Comparison', '>Difference', '95% interval', '>p (Holm)', 'Different'],
@@ -21,6 +20,15 @@ function resultLookup({ results }: FollowUp): (id: string) => FollowUpSystemResu
     return result;
   };
 }
+
+const exploratoryTable = ({ study, results }: FollowUp) => table(
+  ['Comparison', '>Difference', '95% interval'],
+  study.exploratory.map(({ name }) => {
+    const result = results.exploratory.find((entry) => entry.name === name);
+    if (!result) throw new Error(`No result for ${name}`);
+    return [name, signed(result.difference), interval(result)];
+  }),
+);
 
 const details = (followUp: FollowUp, results: readonly FollowUpSystemResult[], heading: string) => {
   const names = new Map(followUp.study.systems.map((system) => [system.id, system.name]));
@@ -43,14 +51,23 @@ export function renderSpeechTables(followUp: FollowUp): Record<string, string> {
     [locale === 'en' ? 'Speech recognizer' : '음성 인식', ...study.translators.map(({ name }) => `>${name}`)],
     [
       [locale === 'en' ? '*None: reads the exact text*' : '*없음: 정확한 글을 읽음*', ...study.translators.map(({ id }) => `*${score(resultOf(id).mean)}*`)],
-      ...recognizers.map(({ id, name }) => [name, ...study.translators.map((translator) => score(resultOf(`${id}/${translator.id}`).mean))]),
+      ...recognizers.filter(({ translated }) => translated !== false)
+        .map(({ id, name }) => [name, ...study.translators.map((translator) => score(resultOf(`${id}/${translator.id}`).mean))]),
     ],
   );
   const endToEnd = (locale: Locale) => table(
     locale === 'en' ? ['One model from speech to translation', '>Penalty'] : ['음성을 바로 번역하는 모델', '>벌점'],
     (study.endToEnd ?? []).map((id) => [`${names.get(id)}${resultOf(id).draws === 1 ? ' †' : ''}`, score(resultOf(id).mean)]),
   );
+  const { hearing } = results;
   return {
+    ...(hearing && {
+      hearing: table(
+        ['System', ...(['all', 'some', 'none'] as const).map((group) => `>${{ all: 'Easy', some: 'Medium', none: 'Hard' }[group]} (${hearing.messages[group]})`)],
+        hearing.systems.map(({ id, means }) => [names.get(id) as string, score(means.all), score(means.some), score(means.none)]),
+      ),
+    }),
+    'speech-exploratory': exploratoryTable(followUp),
     'pipelines-en': pipelines('en'),
     'pipelines-ko': pipelines('ko'),
     'end-to-end-en': endToEnd('en'),
@@ -89,13 +106,7 @@ export function renderContextTables(followUp: FollowUp): Record<string, string> 
     'turns-planned-first': tests(results.planned[0]),
     'turns-planned-second': tests(results.planned[1]),
     'app-planned': tests(results.planned[2]),
-    'context-exploratory': table(
-      ['Comparison', '>Difference', '95% interval'],
-      study.exploratory.map(({ name }) => {
-        const result = results.exploratory.find((entry) => entry.name === name) as FollowUp['results']['exploratory'][number];
-        return [name, signed(result.difference), interval(result)];
-      }),
-    ),
+    'context-exploratory': exploratoryTable(followUp),
     expectation: table(
       ['Model', '>Needed: message alone', '>Needed: earlier turns', '>Misleading: message alone', '>Misleading: earlier turns'],
       study.translators.map(({ id, name }) => [

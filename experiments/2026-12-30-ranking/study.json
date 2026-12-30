@@ -1,0 +1,215 @@
+{
+  "question": "Which system translates most accurately, and how natural does it sound, when the LLMs are used the way the PuriPuly app uses them?",
+  "publication": "../2026-12-mqm-v3-21-system",
+  "secondSet": "../../data/datasets/voice-chat-context-v1",
+  "judge": {
+    "model": "claude-opus-5-6",
+    "effort": "high"
+  },
+  "scoringRuns": [
+    "mqm-v3-ranking-app-20261230-001",
+    "mqm-v3-ranking-app-voice-20261230-002"
+  ],
+  "naturalnessRuns": [
+    "naturalness-ranking-app-20261230-001",
+    "naturalness-ranking-app-voice-20261230-001"
+  ],
+  "naturalnessJudges": [
+    "claude-opus-5-6",
+    "gpt-6.3-astra"
+  ],
+  "systems": [
+    {
+      "id": "gpt6-luna-openai",
+      "name": "GPT-6 Luna",
+      "kind": "cloud",
+      "model": "gpt-6-luna, OpenAI API, reasoning effort none, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "ranking-app-luna-r1-20261230",
+        "ranking-app-luna-r2-20261230",
+        "ranking-app-luna-r3-20261230"
+      ],
+      "secondSetRun": "ranking-app-voice-luna-r1-20261230"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-openrouter",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "kind": "cloud",
+      "model": "deepseek-v4.1-flash-1017, OpenRouter (DeepInfra fp8), thinking off, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "ranking-app-ds1017-r1-20261230",
+        "ranking-app-ds1017-r2-20261230",
+        "ranking-app-ds1017-r3-20261230"
+      ],
+      "secondSetRun": "ranking-app-voice-ds1017-r1-20261230"
+    },
+    {
+      "id": "muse-ember-1.1-openrouter-minimal",
+      "name": "Muse Ember 1.1",
+      "kind": "cloud",
+      "model": "muse-ember-1.1, OpenRouter, reasoning effort minimal, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "ranking-app-ember-r1-20261230",
+        "ranking-app-ember-r2-20261230",
+        "ranking-app-ember-r3-20261230"
+      ],
+      "secondSetRun": "ranking-app-voice-ember-r1-20261230"
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B",
+      "kind": "cloud",
+      "model": "gemma-4-26b-a4b-it, OpenRouter (DeepInfra fp8), temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "prompt-app-new-gemma26b-r1-20261230",
+        "prompt-app-new-gemma26b-r2-20261230",
+        "prompt-app-new-gemma26b-r3-20261230"
+      ],
+      "secondSetRun": "prompt-app-voice-new-gemma26b-r1-20261230"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "kind": "cloud",
+      "model": "deepseek-v4.1-flash-1214, OpenRouter (DeepInfra fp8), thinking off, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "prompt-app-new-ds1214-r1-20261230",
+        "prompt-app-new-ds1214-r2-20261230",
+        "prompt-app-new-ds1214-r3-20261230"
+      ],
+      "secondSetRun": "prompt-app-voice-new-ds1214-r1-20261230"
+    },
+    {
+      "id": "muse-glimmer-1.5-openrouter-low",
+      "name": "Muse Glimmer 1.5",
+      "kind": "cloud",
+      "model": "muse-glimmer-1.5, OpenRouter, reasoning effort low, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "ranking-app-glimmer-r1-20261230",
+        "ranking-app-glimmer-r2-20261230",
+        "ranking-app-glimmer-r3-20261230"
+      ],
+      "secondSetRun": "ranking-app-voice-glimmer-r1-20261230"
+    },
+    {
+      "id": "index-translate-9b-free-api",
+      "name": "Index-Translate 9B",
+      "kind": "cloud",
+      "model": "Index-Translate-9B, official free API, temperature 0",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "ranking-app-index9b-r1-20261230",
+        "ranking-app-index9b-r2-20261230",
+        "ranking-app-index9b-r3-20261230"
+      ],
+      "secondSetRun": "ranking-app-voice-index9b-r1-20261230"
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B",
+      "kind": "cloud",
+      "model": "Index-Translate-35B-A3B, official free API, temperature 0",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "prompt-app-new-index-r1-20261230",
+        "prompt-app-new-index-r2-20261230",
+        "prompt-app-new-index-r3-20261230"
+      ],
+      "secondSetRun": "prompt-app-voice-new-index-r1-20261230"
+    },
+    {
+      "id": "gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL",
+      "kind": "local",
+      "model": "gemma-4-E4B-it-qat-UD-Q4_K_XL, llama.cpp, temperature 0.6",
+      "context": "text",
+      "prompt": "inputs/prompts/puripuly.md",
+      "runs": [
+        "prompt-app-new-e4b-r1-20261230",
+        "prompt-app-new-e4b-r2-20261230",
+        "prompt-app-new-e4b-r3-20261230"
+      ],
+      "secondSetRun": "prompt-app-voice-new-e4b-r1-20261230"
+    },
+    {
+      "id": "qwen38-live-translate-two-voice",
+      "published": true
+    },
+    {
+      "id": "hymt3-7b-q8-default",
+      "published": true
+    },
+    {
+      "id": "plamo3-translate-2b-q4km",
+      "published": true
+    },
+    {
+      "id": "gemini4-live-translate-puripuly-both",
+      "published": true
+    },
+    {
+      "id": "papago-web",
+      "published": true
+    },
+    {
+      "id": "vrcls-server",
+      "published": true
+    },
+    {
+      "id": "gemini35-live-translate-two-voice",
+      "published": true
+    },
+    {
+      "id": "deepl-api",
+      "published": true
+    },
+    {
+      "id": "plamo3-translate-0.8b-q4km",
+      "published": true
+    },
+    {
+      "id": "hymt3-1.8b-q8-default",
+      "published": true
+    },
+    {
+      "id": "soniox-translate-two-voice",
+      "published": true
+    },
+    {
+      "id": "google-cloud-translate-basic",
+      "published": true
+    }
+  ],
+  "plannedComparisons": [
+    [
+      "gpt6-luna-openai",
+      "deepseek-v4.1-flash-1017-openrouter"
+    ],
+    [
+      "deepseek-v4.1-flash-1017-openrouter",
+      "deepseek-v4.1-flash-1214-openrouter"
+    ],
+    [
+      "muse-ember-1.1-openrouter-minimal",
+      "gemma-4-26b-openrouter"
+    ],
+    [
+      "index-translate-9b-free-api",
+      "index-translate-35b-a3b-free-api"
+    ]
+  ]
+}

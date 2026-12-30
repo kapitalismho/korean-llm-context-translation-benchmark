@@ -6,7 +6,7 @@ import { loadContextRuntimeDataset } from '../context-dataset.js';
 import { characterErrorRate } from './cer.js';
 import { checkProblems, loadAnswerKey, type AnswerKey, type Problem, type TargetLanguageCode } from './contract.js';
 import { loadProbes, pointsAtPlantedError, probeTranslation, type Probe } from './probes.js';
-import { compareSystems, scoreProblems, testPlanned, type CellScore, type Observation, type PlannedComparison, type SystemComparison } from './score.js';
+import { compareSystems, scoreProblems, sharedItems, testPlanned, type CellScore, type Observation, type PlannedComparison, type SystemComparison } from './score.js';
 
 export type SystemKind = 'cloud' | 'local' | 'service' | 'speech';
 
@@ -98,10 +98,21 @@ export interface Results {
 /** A speech system is ranked on the messages it heard this well, because the others read them without errors. */
 const MAX_RECOGNITION_ERROR = 0.05;
 
-const keyOf = (message: string, language: string, translation: string) => `${message}\n${language}\n${translation}`;
+export const keyOf = (message: string, language: string, translation: string) => `${message}\n${language}\n${translation}`;
 const drawKeyOf = (row: { system: string; draw: number; message: string; language: string }) => `${row.system}\n${row.draw}\n${row.message}\n${row.language}`;
 const mean = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
 const share = (values: readonly boolean[]) => mean(values.map(Number));
+
+export function groupBy<T>(rows: readonly T[], keyOfRow: (row: T) => string): Map<string, T[]> {
+  const groups = new Map<string, T[]>();
+  for (const row of rows) {
+    const key = keyOfRow(row);
+    const group = groups.get(key);
+    if (group) group.push(row);
+    else groups.set(key, [row]);
+  }
+  return groups;
+}
 
 export function readJsonl<T>(filePath: string): T[] {
   return fs.readFileSync(filePath, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line) as T);
@@ -144,7 +155,7 @@ export function loadPublication(dir: string): Publication {
 /** The user got nothing, so the main point is missing. */
 const EMPTY_TRANSLATION: CellScore = { penalty: 25, critical: 1, major: 0, minor: 0, problems: [] };
 
-function checkJudge({ probes, samples, scores }: Publication): JudgeChecks {
+export function checkJudge({ probes, samples, scores }: Pick<Publication, 'probes' | 'samples' | 'scores'>): JudgeChecks {
   const scoreOf = (probe: Probe, translation: string): CellScore => {
     const score = scores.get(keyOf(probe.sourceId, probe.targetLanguage, translation));
     if (!score) throw new Error(`Probe ${probe.id} was not judged`);
@@ -195,14 +206,7 @@ export function scoreDraws(translations: readonly TranslationRow[], scores: Read
 
 /** One value per system, message and language: the mean over its draws. */
 export function observe(draws: readonly ScoredDraw[]): Observation[] {
-  const groups = new Map<string, ScoredDraw[]>();
-  for (const draw of draws) {
-    const key = `${draw.row.system}\n${itemOf(draw)}`;
-    const group = groups.get(key);
-    if (group) group.push(draw);
-    else groups.set(key, [draw]);
-  }
-  return [...groups.values()].map((group) => ({
+  return [...groupBy(draws, (draw) => `${draw.row.system}\n${itemOf(draw)}`).values()].map((group) => ({
     participantId: group[0].row.system,
     sourceId: group[0].row.message,
     item: itemOf(group[0]),
@@ -211,13 +215,6 @@ export function observe(draws: readonly ScoredDraw[]): Observation[] {
 }
 
 const itemOf = ({ row }: ScoredDraw) => `${row.message}\n${row.language}`;
-
-/** The items for which every one of the systems has a score. */
-function sharedItems(observations: readonly Observation[], ids: readonly string[]): Set<string> {
-  const counts = new Map<string, number>();
-  for (const { participantId, item } of observations) if (ids.includes(participantId)) counts.set(item, (counts.get(item) ?? 0) + 1);
-  return new Set([...counts].filter(([, count]) => count === ids.length).map(([item]) => item));
-}
 
 export function computeResults(publication: Publication): Results {
   const { study, translations, scores, recognitionErrors } = publication;

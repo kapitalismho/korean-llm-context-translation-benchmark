@@ -1,0 +1,705 @@
+{
+  "systems": [
+    {
+      "id": "gpt6-luna-openai",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.19084362139917682,
+      "ciLow": 0.1291152263374486,
+      "ciHigh": 0.2597865226337448,
+      "languageMeans": {
+        "en": 0.2469135802469136,
+        "ja": 0.16049382716049382,
+        "zh-Hans": 0.16512345679012344
+      },
+      "expectationMeans": {
+        "use": 0.15972222222222218,
+        "ignore": 0.25308641975308643
+      },
+      "criticalShare": 0,
+      "cleanShare": 0.9295267489711934
+    },
+    {
+      "id": "gemini-transcribe-live-1/gpt6-luna-openai",
+      "items": 648,
+      "draws": 1,
+      "mean": 0.5416666666666666,
+      "ciLow": 0.3440972222222222,
+      "ciHigh": 0.7685185185185185,
+      "languageMeans": {
+        "en": 0.6203703703703703,
+        "ja": 0.4074074074074074,
+        "zh-Hans": 0.5972222222222222
+      },
+      "expectationMeans": {
+        "use": 0.6296296296296297,
+        "ignore": 0.36574074074074076
+      },
+      "criticalShare": 0.004629629629629629,
+      "cleanShare": 0.875
+    },
+    {
+      "id": "cohere-2b-gpu/gpt6-luna-openai",
+      "items": 648,
+      "draws": 1,
+      "mean": 0.6450617283950617,
+      "ciLow": 0.3888888888888889,
+      "ciHigh": 0.9691358024691358,
+      "languageMeans": {
+        "en": 0.7222222222222222,
+        "ja": 0.6944444444444444,
+        "zh-Hans": 0.5185185185185185
+      },
+      "expectationMeans": {
+        "use": 0.7615740740740741,
+        "ignore": 0.41203703703703703
+      },
+      "criticalShare": 0.009259259259259259,
+      "cleanShare": 0.8703703703703703
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.6517489711934155,
+      "ciLow": 0.46293724279835374,
+      "ciHigh": 0.890457818930041,
+      "languageMeans": {
+        "en": 0.5339506172839504,
+        "ja": 0.9537037037037036,
+        "zh-Hans": 0.46759259259259234
+      },
+      "expectationMeans": {
+        "use": 0.5401234567901236,
+        "ignore": 0.875
+      },
+      "criticalShare": 0.00977366255144033,
+      "cleanShare": 0.8106995884773662
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 3,
+      "mean": 0.7587448559670781,
+      "ciLow": 0.49638631687242785,
+      "ciHigh": 1.1100951646090538,
+      "languageMeans": {
+        "en": 0.7638888888888888,
+        "ja": 0.6836419753086419,
+        "zh-Hans": 0.8287037037037036
+      },
+      "expectationMeans": {
+        "use": 0.6342592592592594,
+        "ignore": 1.007716049382716
+      },
+      "criticalShare": 0.01440329218106996,
+      "cleanShare": 0.8420781893004116
+    },
+    {
+      "id": "tinyasr-ko-cpu/gpt6-luna-openai",
+      "items": 648,
+      "draws": 1,
+      "mean": 0.8996913580246914,
+      "ciLow": 0.5756172839506173,
+      "ciHigh": 1.2885802469135803,
+      "languageMeans": {
+        "en": 1.0185185185185186,
+        "ja": 0.9537037037037037,
+        "zh-Hans": 0.7268518518518519
+      },
+      "expectationMeans": {
+        "use": 0.7962962962962963,
+        "ignore": 1.1064814814814814
+      },
+      "criticalShare": 0.012345679012345678,
+      "cleanShare": 0.8379629629629629
+    },
+    {
+      "id": "soniox-stt-rt-v6/gpt6-luna-openai",
+      "items": 648,
+      "draws": 1,
+      "mean": 0.9753086419753086,
+      "ciLow": 0.6327160493827161,
+      "ciHigh": 1.3921296296296288,
+      "languageMeans": {
+        "en": 1.0972222222222223,
+        "ja": 0.7685185185185185,
+        "zh-Hans": 1.0601851851851851
+      },
+      "expectationMeans": {
+        "use": 1.087962962962963,
+        "ignore": 0.75
+      },
+      "criticalShare": 0.012345679012345678,
+      "cleanShare": 0.808641975308642
+    },
+    {
+      "id": "deepgram-nova-3/gpt6-luna-openai",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.2407407407407407,
+      "ciLow": 0.7792824074074074,
+      "ciHigh": 1.7207561728395058,
+      "languageMeans": {
+        "en": 1.2916666666666667,
+        "ja": 1.0231481481481481,
+        "zh-Hans": 1.4074074074074074
+      },
+      "expectationMeans": {
+        "use": 0.8611111111111112,
+        "ignore": 2
+      },
+      "criticalShare": 0.021604938271604937,
+      "cleanShare": 0.8055555555555556
+    },
+    {
+      "id": "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.248456790123457,
+      "ciLow": 0.8873456790123457,
+      "ciHigh": 1.6652006172839502,
+      "languageMeans": {
+        "en": 1.1296296296296295,
+        "ja": 1.5462962962962963,
+        "zh-Hans": 1.0694444444444444
+      },
+      "expectationMeans": {
+        "use": 1.2013888888888888,
+        "ignore": 1.3425925925925926
+      },
+      "criticalShare": 0.016975308641975308,
+      "cleanShare": 0.7129629629629629
+    },
+    {
+      "id": "soniox-stt-rt-v6/deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.3333333333333333,
+      "ciLow": 0.9845293209876543,
+      "ciHigh": 1.7130401234567898,
+      "languageMeans": {
+        "en": 1.3472222222222223,
+        "ja": 1.6296296296296295,
+        "zh-Hans": 1.0231481481481481
+      },
+      "expectationMeans": {
+        "use": 1.3935185185185186,
+        "ignore": 1.212962962962963
+      },
+      "criticalShare": 0.013888888888888888,
+      "cleanShare": 0.7145061728395061
+    },
+    {
+      "id": "gemini-transcribe-live-1/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.3549382716049383,
+      "ciLow": 0.916628086419753,
+      "ciHigh": 1.839699074074073,
+      "languageMeans": {
+        "en": 1.375,
+        "ja": 1.2592592592592593,
+        "zh-Hans": 1.4305555555555556
+      },
+      "expectationMeans": {
+        "use": 1.4884259259259258,
+        "ignore": 1.087962962962963
+      },
+      "criticalShare": 0.027777777777777776,
+      "cleanShare": 0.7716049382716049
+    },
+    {
+      "id": "gemini-transcribe-live-1/deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.382716049382716,
+      "ciLow": 0.9552083333333333,
+      "ciHigh": 1.8889274691358022,
+      "languageMeans": {
+        "en": 1.0324074074074074,
+        "ja": 1.7824074074074074,
+        "zh-Hans": 1.3333333333333333
+      },
+      "expectationMeans": {
+        "use": 1.6064814814814814,
+        "ignore": 0.9351851851851852
+      },
+      "criticalShare": 0.026234567901234566,
+      "cleanShare": 0.7391975308641975
+    },
+    {
+      "id": "soniox-stt-rt-v6/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.4305555555555556,
+      "ciLow": 0.9768132716049382,
+      "ciHigh": 1.9507716049382708,
+      "languageMeans": {
+        "en": 1.6157407407407407,
+        "ja": 1.3148148148148149,
+        "zh-Hans": 1.3611111111111112
+      },
+      "expectationMeans": {
+        "use": 1.4027777777777777,
+        "ignore": 1.4861111111111112
+      },
+      "criticalShare": 0.023148148148148147,
+      "cleanShare": 0.7685185185185185
+    },
+    {
+      "id": "tinyasr-ko-cpu/deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.4660493827160495,
+      "ciLow": 1.0709104938271605,
+      "ciHigh": 1.8890432098765424,
+      "languageMeans": {
+        "en": 1.6851851851851851,
+        "ja": 1.5046296296296295,
+        "zh-Hans": 1.2083333333333333
+      },
+      "expectationMeans": {
+        "use": 1.4976851851851851,
+        "ignore": 1.4027777777777777
+      },
+      "criticalShare": 0.020061728395061727,
+      "cleanShare": 0.7129629629629629
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 3,
+      "mean": 1.494341563786008,
+      "ciLow": 1.1090406378600821,
+      "ciHigh": 1.955799897119342,
+      "languageMeans": {
+        "en": 1.4861111111111116,
+        "ja": 1.699074074074073,
+        "zh-Hans": 1.2978395061728394
+      },
+      "expectationMeans": {
+        "use": 1.4537037037037044,
+        "ignore": 1.5756172839506173
+      },
+      "criticalShare": 0.02109053497942387,
+      "cleanShare": 0.6651234567901234
+    },
+    {
+      "id": "cohere-2b-gpu/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.5262345679012346,
+      "ciLow": 1.0030864197530864,
+      "ciHigh": 2.111111111111111,
+      "languageMeans": {
+        "en": 1.7361111111111112,
+        "ja": 1.3194444444444444,
+        "zh-Hans": 1.5231481481481481
+      },
+      "expectationMeans": {
+        "use": 1.5069444444444444,
+        "ignore": 1.5648148148148149
+      },
+      "criticalShare": 0.030864197530864196,
+      "cleanShare": 0.7546296296296297
+    },
+    {
+      "id": "deepgram-nova-3/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.6111111111111112,
+      "ciLow": 1.1650462962962962,
+      "ciHigh": 2.077314814814814,
+      "languageMeans": {
+        "en": 1.5,
+        "ja": 1.7638888888888888,
+        "zh-Hans": 1.5694444444444444
+      },
+      "expectationMeans": {
+        "use": 1.2291666666666667,
+        "ignore": 2.375
+      },
+      "criticalShare": 0.024691358024691357,
+      "cleanShare": 0.7098765432098766
+    },
+    {
+      "id": "tinyasr-ko-cpu/gemma-4-26b-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.6296296296296295,
+      "ciLow": 1.1110725308641975,
+      "ciHigh": 2.2100694444444433,
+      "languageMeans": {
+        "en": 1.3425925925925926,
+        "ja": 1.5787037037037037,
+        "zh-Hans": 1.9675925925925926
+      },
+      "expectationMeans": {
+        "use": 1.5162037037037037,
+        "ignore": 1.8564814814814814
+      },
+      "criticalShare": 0.032407407407407406,
+      "cleanShare": 0.7577160493827161
+    },
+    {
+      "id": "deepgram-nova-3/deepseek-v4.1-flash-1214-openrouter",
+      "items": 648,
+      "draws": 1,
+      "mean": 1.7067901234567902,
+      "ciLow": 1.2623456790123457,
+      "ciHigh": 2.1959876543209877,
+      "languageMeans": {
+        "en": 1.6898148148148149,
+        "ja": 2.050925925925926,
+        "zh-Hans": 1.3796296296296295
+      },
+      "expectationMeans": {
+        "use": 1.4444444444444444,
+        "ignore": 2.2314814814814814
+      },
+      "criticalShare": 0.024691358024691357,
+      "cleanShare": 0.6651234567901234
+    },
+    {
+      "id": "cohere-2b-gpu/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 1,
+      "mean": 2.126543209876543,
+      "ciLow": 1.5956404320987654,
+      "ciHigh": 2.7592978395061722,
+      "languageMeans": {
+        "en": 2.240740740740741,
+        "ja": 2.1944444444444446,
+        "zh-Hans": 1.9444444444444444
+      },
+      "expectationMeans": {
+        "use": 2.178240740740741,
+        "ignore": 2.0231481481481484
+      },
+      "criticalShare": 0.033950617283950615,
+      "cleanShare": 0.6064814814814815
+    },
+    {
+      "id": "gemini-transcribe-live-1/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 1,
+      "mean": 2.140432098765432,
+      "ciLow": 1.557060185185185,
+      "ciHigh": 2.781018518518518,
+      "languageMeans": {
+        "en": 2.212962962962963,
+        "ja": 2.439814814814815,
+        "zh-Hans": 1.7685185185185186
+      },
+      "expectationMeans": {
+        "use": 2.3958333333333335,
+        "ignore": 1.6296296296296295
+      },
+      "criticalShare": 0.043209876543209874,
+      "cleanShare": 0.6388888888888888
+    },
+    {
+      "id": "soniox-stt-rt-v6/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 1,
+      "mean": 2.251543209876543,
+      "ciLow": 1.717554012345679,
+      "ciHigh": 2.853395061728395,
+      "languageMeans": {
+        "en": 2.064814814814815,
+        "ja": 2.3472222222222223,
+        "zh-Hans": 2.3425925925925926
+      },
+      "expectationMeans": {
+        "use": 2.201388888888889,
+        "ignore": 2.3518518518518516
+      },
+      "criticalShare": 0.035493827160493825,
+      "cleanShare": 0.6095679012345679
+    },
+    {
+      "id": "qwen38-live-translate-two-voice",
+      "items": 636,
+      "draws": 1,
+      "mean": 2.580188679245283,
+      "ciLow": 2.041831167885868,
+      "ciHigh": 3.176145228592162,
+      "languageMeans": {
+        "en": 2.542452830188679,
+        "ja": 2.731132075471698,
+        "zh-Hans": 2.4669811320754715
+      },
+      "expectationMeans": {
+        "use": 2.183333333333333,
+        "ignore": 3.3518518518518516
+      },
+      "criticalShare": 0.03459119496855346,
+      "cleanShare": 0.5157232704402516
+    },
+    {
+      "id": "tinyasr-ko-cpu/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 1,
+      "mean": 2.7021604938271606,
+      "ciLow": 2.057098765432099,
+      "ciHigh": 3.375038580246913,
+      "languageMeans": {
+        "en": 3.0694444444444446,
+        "ja": 2.513888888888889,
+        "zh-Hans": 2.5231481481481484
+      },
+      "expectationMeans": {
+        "use": 2.502314814814815,
+        "ignore": 3.1018518518518516
+      },
+      "criticalShare": 0.05246913580246913,
+      "cleanShare": 0.5987654320987654
+    },
+    {
+      "id": "deepgram-nova-3/index-translate-35b-a3b-free-api",
+      "items": 648,
+      "draws": 1,
+      "mean": 2.837962962962963,
+      "ciLow": 2.1944444444444446,
+      "ciHigh": 3.520100308641975,
+      "languageMeans": {
+        "en": 3.175925925925926,
+        "ja": 2.865740740740741,
+        "zh-Hans": 2.4722222222222223
+      },
+      "expectationMeans": {
+        "use": 2.5810185185185186,
+        "ignore": 3.3518518518518516
+      },
+      "criticalShare": 0.047839506172839504,
+      "cleanShare": 0.5354938271604939
+    },
+    {
+      "id": "gemini4-live-translate-puripuly-both",
+      "items": 648,
+      "draws": 3,
+      "mean": 3.6615226337448585,
+      "ciLow": 3.2067515432098763,
+      "ciHigh": 4.2176697530864224,
+      "languageMeans": {
+        "en": 5.3641975308642,
+        "ja": 2.62962962962963,
+        "zh-Hans": 2.9907407407407396
+      },
+      "expectationMeans": {
+        "use": 4.1180555555555545,
+        "ignore": 2.748456790123456
+      },
+      "criticalShare": 0.07407407407407407,
+      "cleanShare": 0.42489711934156377
+    },
+    {
+      "id": "gemini35-live-translate-two-voice",
+      "items": 648,
+      "draws": 3,
+      "mean": 4.782921810699588,
+      "ciLow": 4.186702674897118,
+      "ciHigh": 5.432638888888888,
+      "languageMeans": {
+        "en": 6.979938271604938,
+        "ja": 3.0787037037037046,
+        "zh-Hans": 4.290123456790123
+      },
+      "expectationMeans": {
+        "use": 4.658950617283947,
+        "ignore": 5.030864197530865
+      },
+      "criticalShare": 0.09310699588477367,
+      "cleanShare": 0.3230452674897119
+    },
+    {
+      "id": "soniox-translate-two-voice",
+      "items": 643,
+      "draws": 1,
+      "mean": 6.984447900466563,
+      "ciLow": 5.944185883896107,
+      "ciHigh": 8.041899224806201,
+      "languageMeans": {
+        "en": 7.5813953488372094,
+        "ja": 5.406542056074766,
+        "zh-Hans": 7.962616822429907
+      },
+      "expectationMeans": {
+        "use": 6.969555035128805,
+        "ignore": 7.013888888888889
+      },
+      "criticalShare": 0.14930015552099535,
+      "cleanShare": 0.25194401244167963
+    }
+  ],
+  "planned": [
+    [
+      {
+        "name": "Gemini Transcribe Live 1 + GPT-6 Luna, minus Qwen 3.8 Live",
+        "difference": -2.029874213836478,
+        "ciLow": -2.58812893081761,
+        "ciHigh": -1.528223270440252,
+        "adjustedP": 7.831568112033169e-13,
+        "different": true
+      },
+      {
+        "name": "Gemini Transcribe Live 1 + Index-Translate 35B A3B, minus Gemini 4 Live",
+        "difference": -1.5210905349794246,
+        "ciLow": -2.1806970164609067,
+        "ciHigh": -0.7993184156378608,
+        "adjustedP": 0.00005954753619386872,
+        "different": true
+      },
+      {
+        "name": "TinyASR minus Cohere 2B, mean of the four LLMs",
+        "difference": 0.28780864197530864,
+        "ciLow": -0.1381269290123457,
+        "ciHigh": 0.685599922839506,
+        "adjustedP": 0.33888551008341794,
+        "different": false
+      },
+      {
+        "name": "Gemini Transcribe Live 1 minus Cohere 2B, mean of the four LLMs",
+        "difference": -0.031635802469135804,
+        "ciLow": -0.39197530864197533,
+        "ciHigh": 0.3221547067901234,
+        "adjustedP": 0.8659059291932402,
+        "different": false
+      }
+    ]
+  ],
+  "exploratory": [
+    {
+      "name": "Deepgram Nova 3 minus exact text",
+      "difference": 1.075231481481482,
+      "ciLow": 0.7027970679012344,
+      "ciHigh": 1.4627057613168726
+    },
+    {
+      "name": "TinyASR Korean minus exact text",
+      "difference": 0.9004629629629634,
+      "ciLow": 0.5563046553497946,
+      "ciHigh": 1.2803722993827167
+    },
+    {
+      "name": "Soniox v6 minus exact text",
+      "difference": 0.7237654320987655,
+      "ciLow": 0.4244630915637859,
+      "ciHigh": 1.076675025720164
+    },
+    {
+      "name": "Gemini Transcribe Live 1 minus exact text",
+      "difference": 0.5810185185185184,
+      "ciLow": 0.3219907407407408,
+      "ciHigh": 0.873591820987654
+    },
+    {
+      "name": "Cohere Transcribe 2 2B Q6_K minus exact text",
+      "difference": 0.6126543209876543,
+      "ciLow": 0.3099022633744854,
+      "ciHigh": 0.9716274434156379
+    },
+    {
+      "name": "Deepgram Nova 3 minus Gemini Transcribe Live 1",
+      "difference": 0.49421296296296297,
+      "ciLow": 0.08091242283950617,
+      "ciHigh": 0.9237268518518512
+    },
+    {
+      "name": "Deepgram Nova 3 minus Cohere 2B",
+      "difference": 0.46257716049382713,
+      "ciLow": -0.0035397376543209835,
+      "ciHigh": 0.9271604938271601
+    }
+  ],
+  "recognizers": [
+    {
+      "id": "gemini-transcribe-live-1",
+      "turns": 648,
+      "errorRate": 0.022994833573303973
+    },
+    {
+      "id": "cohere-2b-gpu",
+      "turns": 648,
+      "errorRate": 0.024604048445837214
+    },
+    {
+      "id": "soniox-stt-rt-v6",
+      "turns": 648,
+      "errorRate": 0.025069873803675785
+    },
+    {
+      "id": "tinyasr-ko-cpu",
+      "turns": 648,
+      "errorRate": 0.028584737867366816
+    },
+    {
+      "id": "deepgram-nova-3",
+      "turns": 648,
+      "errorRate": 0.041034979249597696
+    },
+    {
+      "id": "cohere-nano-cpu",
+      "turns": 648,
+      "errorRate": 0.035529770475141866
+    }
+  ],
+  "hearing": {
+    "messages": {
+      "all": 68,
+      "some": 103,
+      "none": 45
+    },
+    "systems": [
+      {
+        "id": "gemini-transcribe-live-1/gpt6-luna-openai",
+        "means": {
+          "all": 0.22058823529411764,
+          "some": 0.5857605177993528,
+          "none": 0.9259259259259259
+        }
+      },
+      {
+        "id": "gemini-transcribe-live-1/index-translate-35b-a3b-free-api",
+        "means": {
+          "all": 1.088235294117647,
+          "some": 2.0550161812297736,
+          "none": 3.925925925925926
+        }
+      },
+      {
+        "id": "qwen38-live-translate-two-voice",
+        "means": {
+          "all": 1.0454545454545454,
+          "some": 2.84640522875817,
+          "none": 4.265151515151516
+        }
+      },
+      {
+        "id": "gemini4-live-translate-puripuly-both",
+        "means": {
+          "all": 3.1960784313725474,
+          "some": 3.664509169363538,
+          "none": 4.358024691358024
+        }
+      },
+      {
+        "id": "gemini35-live-translate-two-voice",
+        "means": {
+          "all": 4.184640522875818,
+          "some": 4.80690399137001,
+          "none": 5.632098765432101
+        }
+      },
+      {
+        "id": "soniox-translate-two-voice",
+        "means": {
+          "all": 4.216748768472907,
+          "some": 7.39672131147541,
+          "none": 10.214814814814815
+        }
+      }
+    ]
+  }
+}

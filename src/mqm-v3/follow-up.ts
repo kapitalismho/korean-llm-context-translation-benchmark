@@ -3,8 +3,14 @@ import * as path from 'node:path';
 
 import type { ContextExpectation } from '../context-benchmark-types.js';
 import { characterErrorRate } from './cer.js';
-import { observe, readJsonl, scoreDraws, scoreJudgments, type JudgmentRow, type Publication, type ScoredDraw, type TranslationRow } from './publication.js';
-import { compareSystems, testContrasts, type Contrast, type ContrastResult } from './score.js';
+import type { TargetLanguageCode } from './contract.js';
+import { groupBy, observe, readJsonl, scoreDraws, scoreJudgments, type JudgmentRow, type Publication, type ScoredDraw, type TranslationRow } from './publication.js';
+import { compareSystems, testContrasts, type Contrast, type ContrastResult, type Observation } from './score.js';
+
+/** The ranking whose messages, answer key and translations a follow-up experiment reuses. */
+export interface RankingBase extends Pick<Publication, 'samples' | 'answerKey' | 'translations' | 'scores'> {
+  study: { languages: readonly TargetLanguageCode[] };
+}
 
 /** A translation setup. Its data is either in this experiment (`judged`) or in the ranking (`published`). */
 export interface FollowUpSystem {
@@ -27,9 +33,12 @@ export interface FollowUpStudy {
   planned: Contrast[][];
   /** Not fixed in advance; not tested. */
   exploratory: Contrast[];
-  recognizers?: Array<{ id: string; name: string; deployment: string }>;
+  /** translated: false for a recognizer of which only the character errors were counted. */
+  recognizers?: Array<{ id: string; name: string; deployment: string; translated?: boolean }>;
   /** Systems that translate speech directly. */
   endToEnd?: string[];
+  /** Systems whose scores are also given by how hard the message was to hear. */
+  splitByHearing?: string[];
 }
 
 interface RecognizedTurn { recognizer: string; message: string; turn: number | 'message'; heard: string }
@@ -47,12 +56,17 @@ export interface FollowUpSystemResult {
   cleanShare: number;
 }
 
+/** Messages of which every recognizer, some or none got each letter right. */
+const HEARD_BY = ['all', 'some', 'none'] as const;
+export type HeardBy = (typeof HEARD_BY)[number];
+
 export interface FollowUpResults {
   systems: FollowUpSystemResult[];
   planned: ContrastResult[][];
   exploratory: Array<Pick<ContrastResult, 'name' | 'difference' | 'ciLow' | 'ciHigh'>>;
   /** Character errors over all turns, without spaces and punctuation. */
   recognizers: Array<{ id: string; turns: number; errorRate: number }>;
+  hearing?: { messages: Record<HeardBy, number>; systems: Array<{ id: string; means: Record<HeardBy, number> }> };
 }
 
 export interface FollowUp { study: FollowUpStudy; results: FollowUpResults; judgments: number }
@@ -60,7 +74,7 @@ export interface FollowUp { study: FollowUpStudy; results: FollowUpResults; judg
 const mean = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0) / values.length;
 const lettersOf = (text: string) => text.replace(/[\s\p{P}]/gu, '');
 
-export function computeFollowUp(dir: string, ranking: Publication): FollowUp {
+export function computeFollowUp(dir: string, ranking: RankingBase): FollowUp {
   const study = JSON.parse(fs.readFileSync(path.join(dir, 'study.json'), 'utf8')) as FollowUpStudy;
   const judgments = readJsonl<JudgmentRow & { run: string }>(path.join(dir, 'evidence/judgments.jsonl'));
   const scoresByRun = new Map(Object.keys(study.scoringRuns).map((run) => [run, scoreJudgments(judgments.filter((row) => row.run === run), ranking)]));
@@ -103,6 +117,22 @@ export function computeFollowUp(dir: string, ranking: Publication): FollowUp {
     if (!source) throw new Error(`Recognized an unknown turn: ${message} ${turn}`);
     return lettersOf(source.sourceText);
   };
+  const splitByHearing = (ids: readonly string[]): FollowUpResults['hearing'] => {
+    const translated = new Set((study.recognizers ?? []).filter((recognizer) => recognizer.translated !== false).map(({ id }) => id));
+    const heardBy = new Map<string, HeardBy>();
+    for (const [message, turns] of groupBy(recognized.filter(({ recognizer, turn }) => turn === 'message' && translated.has(recognizer)), (turn) => turn.message)) {
+      const right = turns.filter((turn) => lettersOf(turn.heard) === spoken(turn)).length;
+      heardBy.set(message, right === translated.size ? 'all' : right === 0 ? 'none' : 'some');
+    }
+    const byGroup = (valueOf: (group: HeardBy) => number) => Object.fromEntries(HEARD_BY.map((group) => [group, valueOf(group)])) as Record<HeardBy, number>;
+    return {
+      messages: byGroup((group) => [...heardBy.values()].filter((entry) => entry === group).length),
+      systems: ids.map((id) => ({
+        id,
+        means: byGroup((group) => mean(observations.filter((row) => row.participantId === id && heardBy.get(row.sourceId) === group).map((row) => row.penalty))),
+      })),
+    };
+  };
   return {
     study,
     judgments: judgments.length,
@@ -118,6 +148,7 @@ export function computeFollowUp(dir: string, ranking: Publication): FollowUp {
         const total = (values: readonly number[]) => values.reduce((sum, value) => sum + value, 0);
         return { id, turns: turns.length, errorRate: total(edits) / total(lengths) };
       }),
+      ...(study.splitByHearing && { hearing: splitByHearing(study.splitByHearing) }),
     },
   };
 }

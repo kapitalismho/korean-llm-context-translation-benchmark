@@ -1,0 +1,3170 @@
+[
+  {
+    "sampleId": "vc-ctx1-single-use-referent_resolution-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 지난주에 로봇 청소기 새로 샀잖아. 외출할 때 돌려 놓고 나가거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아까 집에 와 보니까 걔가 양말 먹고 소파 밑에서 죽어 있더라."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-referent_resolution-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "우리 막내 여동생이 이번에 처음으로 자취를 시작했거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "걔가 어제 전화해서 밥할 때 물 얼마나 넣냐고 묻더라. 귀여워 죽겠어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "강아지가 아까부터 현관 앞에서 낑낑대네. 나가고 싶은가 봐."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나 저녁 하는 동안 네가 한 바퀴만 좀. 비 오기 전에."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 남편이 욕실 청소하다가 미끄러져서 뒤로 넘어졌거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "다행히 머리는 안 부딪쳤는데 놀라서 한참을 못 일어나더라고."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-ellipsis_completion-03",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마가 김치를 또 세 통이나 보내셨어. 나 혼자 이걸 언제 다 먹냐."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "너 내일 퇴근길에 들러서 한 통만 제발. 진짜 부탁이야."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "방금 걸레질했는데 바닥이 완전 물바다야."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "너무 덜 짰나 봐. 다시 해야겠다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "집에 계란 있는 줄 알고 애들한테 계란말이 해 준다고 했거든요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 냉장고 열어 보니까 다 떨어졌더라고요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-sense_disambiguation-03",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "아, 어제 사이다 큰 거 따서 한 잔 마시고 뚜껑을 안 닫고 잤네."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "김 다 빠졌겠다. 그냥 버려야겠지?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "뜨거운 냄비를 맨손으로 잡으면 어떡해. 장갑이 바로 옆에 있었잖아."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아주 잘한다 잘해. 빨리 찬물에 손부터 대고 있어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "제가 저녁에 커피를 마시면 새벽까지 잠을 아예 못 자거든요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그래서 저는 괜찮을 것 같아요. 챙겨 주셔서 감사해요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "오늘 처음 뵙는데 자꾸 하품해서 죄송해요. 아기가 밤새 울었거든요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "지루해서 그런 거 절대 아니니까 계속 말씀하세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어르신, 어젯밤에 정전돼서 많이 추우셨죠. 보일러도 안 돌아갔을 텐데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "잠은요? 못 주무셨으면 얘기는 이따 해도 되니까 좀 쉬세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-register_carryover-03",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마, 나 어제 엄마가 싸 준 미역국 데워 먹었어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 좀 싱겁더라. 다음엔 간 좀 더 해 줘."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 아침 아홉 시부터 수도 공사한다고 물이 안 나온대."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그전에 머리 감으려면 오늘은 일찍 자야겠다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "아침에 빨래 널어 놓고 나가자마자 소나기가 쏟아진 거야."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "한 시간만 늦게 널었어도 이 고생은 안 하는 건데. 지금 또 돌리고 있어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-use-temporal_or_causal_linkage-03",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어젯밤에 아버지가 코를 얼마나 크게 고시던지 벽이 다 울리더라고요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "덕분에 저는 해 뜨는 것까지 봤어요. 지금 눈이 반쯤 감겨 있어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-topic_shift_independence-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "우리 할아버지가 감기 기운이 있으셔서 어제부터 계속 주무시기만 해."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 맞다, 저번에 빌려 간 전기장판 언제 줄 거야? 밤에 추워 죽겠어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-topic_shift_independence-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 먹다 남은 치킨을 식탁에 그냥 뒀더니 개미가 엄청 꼬였어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 참, 지난번에 허리 아프시다던 건 좀 어떠세요? 약은 계속 드세요?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-false_lead_trap-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마가 밤을 한 봉지 삶아 줘서 아까부터 계속 까먹고 있어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 맞다, 나 내일 치과 가는 거 또 까먹을 뻔했네."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-false_lead_trap-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저희 집 천장에서 물이 새서 지금 밑에 대야 받쳐 놨어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "저 어제도 드라마 보다가 꼴딱 샜거든요. 오늘은 일찍 자야 돼요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-stale_context_resistance-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 하루 종일 비 온다니까 그냥 집에서 김치전이나 부쳐 먹자."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 예보 바뀌었네. 그럼 그냥 나가서 먹자, 김밥은 내가 쌀게."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-stale_context_resistance-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저는 고수는 냄새만 맡아도 못 먹겠어요. 비누 씹는 것 같아요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 이 집 건 괜찮네요. 고수 좀 더 달라고 해야겠어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 방금 집에 도착했어. 얼른 씻고 저녁 먹으려고."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "버스 왜 이렇게 안 와. 나 지금 삼십 분째 서 있어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-single-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 1,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "여기 지금 한여름이라 밤에도 에어컨 없으면 못 자."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아침에 일어났더니 창문에 성에가 하얗게 꼈더라. 방에서 입김도 나와."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아까 거울 앞에 있던 여자 두 분이 너한테 뭐라고 한 거야?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "한국 사람이냐고 묻더니, 맞다니까 그냥 가 버리던데?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아바타 새로 사려고 하는데 토끼랑 로봇 중에 뭐가 나을까요?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "저는 앞에 게 더 나은 것 같아요. 목소리랑도 잘 어울리고요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-referent_resolution-03",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "우리 언니 왜 안 들어오지? 아까 헤드셋 충전한다고 나갔는데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "충전하다 잠든 거 아니야? 어제도 그러고 안 왔잖아."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "민수랑 지수 아직 초대 안 했지? 누가 할래?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 민수는 내가 할 테니까 너는 지수 좀."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 트래커 샀다며? 허리랑 발 다 산 거야?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "발만. 허리는 친구가 안 쓰는 거 준대서."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-ellipsis_completion-03",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아까 그 외국 분한테 친구 신청하신 거예요?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아니요, 그분이 먼저요. 저는 그냥 받기만 했어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-sense_disambiguation-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "겨울 월드라고 해서 왔는데 뭔가 좀 허전하지 않아?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "눈이 안 나와서 그런가? 설정에서 한번 켜 봐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-sense_disambiguation-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아까 목장에서 타시다가 왜 자꾸 떨어지셨어요?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "말이 너무 빨라서 정신이 하나도 없었어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "야, 나 또 벽 쳤어. 컨트롤러 금 간 것 같은데?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "잘한다, 진짜. 그거 산 지 일주일도 안 됐잖아."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "내가 잘못 눌러서 네 월드 꾸며 놓은 거 다 지워졌어. 진짜 미안, 내가 다시 해 줄게."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "에이, 됐어. 어차피 싹 갈아엎으려고 했어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-pragmatic_intent_resolution-03",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "저 내일 출근이라 이제 헤드셋 벗어야겠어요. 오늘 재밌었어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "네, 얼른 들어가세요. 다음엔 제가 먼저 인사드릴게요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "안녕하세요, 저 여기 처음 왔는데 아바타가 진짜 예쁘시네요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 감사해요. 그쪽 모자도 귀여운데 어디서 사셨어요?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "야 막내야, 형 왔다. 내 말 들리냐?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "형 목소리 왜 이렇게 커? 마이크 좀 줄여 봐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-register_carryover-03",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "누나, 저 초등학생인데 이 방 들어가도 돼요?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "응, 들어와. 근데 귀신 나오면 누나 뒤에 숨어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아까 찍은 단체 사진에 너만 없더라. 어디 갔었어?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "하필 나 튕겼을 때 찍었나 보네. 다시 찍자고 하자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "제가 들어오자마자 다들 조용해지셨는데, 저 뭐 잘못했어요?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 그때 딱 서버가 멈췄어요. 다들 인사했는데 안 들리셨죠?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-topic_shift_independence-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "여기 사람 너무 많다. 우리 딴 월드로 옮길까?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "야, 근데 너 이사 이번 주 토요일이랬나? 나 그날 시간 되는데."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-topic_shift_independence-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "민수 님은 마이크가 고장 나서 오늘 못 오신대요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 근데 감기는 좀 나으셨어요? 목소리가 훨씬 좋아지셨네요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-false_lead_trap-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "지금 방이 꽉 차서 내 친구가 못 들어온대. 한 명 나가야 될 것 같은데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 내가 나갈게. 엄마 오기 전에 방도 치워야 되고."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-false_lead_trap-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "와, 여기 바닷속 월드 진짜 예쁘다. 물고기도 만져져."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "준호도 부르려고 했는데 걔 요즘 잠수 탔어. 톡도 안 봐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-stale_context_resistance-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "그럼 너는 곰, 나는 토끼로 맞춰 입는 거다?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 잠깐만. 생각해 보니까 내가 토끼 하고 싶어. 바꾸자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-stale_context_resistance-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "아까 소리가 안 들린다고 하셔서 제가 채팅으로 적고 있었어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 방금부터 잘 나와요. 이제 안 적으셔도 돼요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 있는 데 지금 새벽 세 시 아니야? 왜 안 자?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나 방금 점심 먹고 들어왔는데? 배불러서 좀 졸리긴 해."
+    }
+  },
+  {
+    "sampleId": "vc-ctx1-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 1,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "혹시 누워서 하고 계세요? 아바타가 바닥에 딱 붙어 있어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 저 지금 서 있는데요? 아까부터 다리 아파 죽겠어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "내가 맨날 보는 그 언니 있잖아, 게임 방송하는."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 방송하다가 갑자기 컴퓨터가 꺼져 버렸거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "오늘은 쉬고 내일 새 컴퓨터로 다시 켠대."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 얼굴 그릴 때 딴 건 그럭저럭 되는데 귀가 진짜 안 돼."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 맨날 머리카락으로 덮어 버리거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "이번에도 거기만 세 번 지우고 결국 또 가렸어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-referent_resolution-03",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 베란다에 다육이 세 개 키우는데 하나가 자꾸 시들시들해."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "물도 거의 안 줬는데 잎이 막 떨어져."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "일단 걔만 창가 쪽으로 옮겨 볼까 봐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-ellipsis_completion-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "이번 커버곡 노래는 수아가 하고 피아노는 내가 치기로 했거든."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 처음 맞춰 봤는데 후렴이 너무 높은 거야."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "목 아프대서 그냥 반 키 내려 주기로 했어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-ellipsis_completion-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저는 색칠하는 건 재밌는데 선 따는 게 너무 싫거든요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 이번 그림은 친구랑 나눠서 하기로 했어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "선은 다 친구가 하고, 저는 나머지만요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 요즘 엘피 모으는 재미에 빠졌어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제도 중고 가게 가서 두 장 사 왔거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 하나는 판이 자꾸 튀어. 바꿔 달라고 해야 되나."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "맨날 앉아서 게임만 하니까 허리가 너무 아프더라고."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 운동 하나 시작하려고 좀 알아봤거든."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "집 앞에 클라이밍장 있길래 석 달 끊었어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-sense_disambiguation-03",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저 요즘 엄마 드리려고 목도리 뜨고 있거든요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "거의 다 떴는데 중간에 구멍이 하나 보이는 거예요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "알고 보니까 코가 하나 빠졌더라고요. 다시 풀어야 돼요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "야, 너 방금 또 혼자 들어가서 죽었지."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "내가 기다리라고 세 번은 말했다."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그래, 잘했다. 다음 판도 꼭 그렇게 해."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "지난번에 쓰시던 태블릿 저 그냥 주신다고 하셨잖아요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 그거 아직 한참 더 쓰실 수 있는 거더라고요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "저는 진짜 됐어요. 말씀만으로도 감사해요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-pragmatic_intent_resolution-03",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "너 아까부터 합주 때 틀린 얘기만 하고 있는 거 알아?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "솔직히 나는 네가 말해 줘서 알았어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아무도 신경 안 써. 밥이나 먹으러 가자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-register_carryover-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "선생님, 저 이번 주부터 도자기 수업 듣는 학생인데요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "늦은 시간에 죄송해요. 하나만 여쭤보려고요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "혹시 내일 앞치마 따로 챙겨 가야 되나 해서요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-register_carryover-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "야, 우리 같이 게임한 지 벌써 십 년이다."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "중학교 때 피시방 가면 맨날 내가 너한테 졌는데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "오늘은 내가 이긴다. 진 사람이 치킨 사는 거다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "다음 달에 그 밴드 콘서트 예매 열리거든요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 하필 평일 낮 두 시래요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그땐 그냥 반차 내려고요. 회사에선 절대 못 잡아요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어젯밤에 기타 치고 있는데 옆집에서 벨을 누른 거야."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "앰프 소리가 복도까지 다 들린다고."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "난 헤드폰 꽂혀 있는 줄 알았는데 빠져 있었던 거야."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-use-temporal_or_causal_linkage-03",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "오늘 레이드 여덟 시 시작이잖아."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "나 집에 도착하면 딱 여덟 시라 밥 먹을 시간이 없어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "밥은 끝나고 먹을게. 먼저 들어가 있어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-topic_shift_independence-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "이 게임 그래픽 미쳤다. 동굴에 물 떨어지는 것까지 다 보여."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "횃불 들고 가니까 벽에 그림자도 생기네."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 잠깐만. 밖에 비 오나 본데? 나 빨래 널어놨는데."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-topic_shift_independence-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저는 드럼 칠 때 왼발이 자꾸 늦어요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "손만 치면 괜찮은데 발까지 같이 하면 꼬이더라고요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 참, 토요일 모임 몇 시였죠? 제가 좀 늦을 수도 있어서요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-false_lead_trap-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "지난주에 아빠랑 배 타고 낚시 갔다 왔거든."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "파도가 너무 세서 한 마리도 못 잡았어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그래서 오는 길에 배나 한 상자 사 와서 깎아 먹었어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-false_lead_trap-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저 요즘 미술 학원에서 맨날 사과만 그려요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제도 사과만 다섯 개 그리고 왔어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 제가 옆 분 물통을 엎어서 사과부터 드렸어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-stale_context_resistance-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 오늘은 진짜 이 판만 하고 잘 거야."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 아침 일찍 나가야 돼서 더는 안 돼."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 몰라, 한 판 더 해. 이번엔 네가 방 파."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-stale_context_resistance-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 카메라 팔려고 내놨거든. 요새 아예 안 찍어서."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "사겠다는 사람도 벌써 나왔어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 그냥 안 팔래. 어제 찍어 보니까 너무 잘 나와."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "지금 새벽 세 시인데 나 아직도 퍼즐 맞추고 있어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "해 뜨기 전에는 다 끝내고 싶은데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 유치원 끝날 시간 다 됐네. 얼른 가서 애 데리고 올게."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-single-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 2,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저 지금 캠핑장이에요. 방금 텐트 다 쳤어요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "옆에서 벌레 소리 엄청 나죠?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "제가 지금 버스 안이라 크게 말을 못 해요. 두 정거장만 더 가면 내려요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-referent_resolution-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "내일 새벽에 우리 누나가 공항까지 태워 준대."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "진짜? 그럼 택시 안 불러도 되겠네."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 네 시에 일어날 수 있대? 나 때문에 괜히 고생하는 거 아니야?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-referent_resolution-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "환불은 어떻게 됐어?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "숙소는 바로 해 준대. 항공사는 지금 막 통화 끝났어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그래서 거기는 뭐래? 수수료 떼고 준대?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "기차표랑 숙소 누가 맡을까?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "내가 표 끊을 테니까 네가 숙소 잡아."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "저번에도 내가 했잖아. 이번엔 바꿔서 하자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "택시비 만 팔천 원 나왔네요. 제가 앱으로 결제했어요."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "어, 그거 제가 드릴게요. 아까 커피도 사 주셨잖아요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "에이, 커피는 얼마나 한다고요. 그럼 반만 주세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-ellipsis_completion-03",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "면세점 구경 잘하고 있어?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "나 벌써 이십만 원 넘게 썼어. 너는?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "난 아직. 근데 너 따라다니면 금방이겠는데?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "제주도 비행기표 아직도 비싸?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "아니, 방금 보니까 어제보다 훨씬 싸졌어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "드디어 내렸네. 그럼 빨리 잡아, 내 것도 같이."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 그 시장에서 카드 되나요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "안 되는 집이 많대요. 저도 지금 현금이 하나도 없는데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 제가 가는 길에 넉넉하게 뽑아 갈게요. 걱정 마세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-sense_disambiguation-03",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "부산은 재밌었어?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "응, 이틀 내내 바닷가에만 있었어. 방금 사진 보냈는데 봐 봐."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "헐, 너 진짜 많이 탔다. 안 아파?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어디야? 영화 십 분 뒤에 시작해."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "미안, 나 지하철 반대로 탔어. 이제 알았어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "잘한다, 진짜. 팝콘은 나 혼자 다 먹는다?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "강릉은 뭐 타고 갈까?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "내가 운전할게! 나 지난주에 면허 땄잖아."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "야, 나 아직 하고 싶은 거 많아. 그냥 기차 타자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "선배님, 내일 몇 시쯤 출발하세요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "여덟 시쯤. 우리 집 앞으로 와, 태워 줄게."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "감사합니다. 아침 안 드시고 나오시면 제가 샌드위치라도 사 갈까요?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마, 여행 가서 입을 옷 하나 사 줄게. 이 중에 골라 봐."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "아유, 네 거나 사. 엄마는 옷 많아."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "엄마는 맨날 됐대. 나 보너스 받았다니까, 빨리 골라."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-register_carryover-03",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "안녕하세요, 중고 자전거 보러 온 사람인데요. 지금 3번 출구 앞이에요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아 네, 저도 거의 다 왔어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "혹시 검은 모자 쓰신 분 맞으세요? 저 지금 손 흔들고 있어요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "그 패딩 아직도 삼십만 원이네."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "지난주에 내가 봤을 땐 반값이었는데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 그때 말했으면 바로 샀지. 나 그거 계속 보고 있었는데."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 왜 아직도 역이야? 기차 열 시라며."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "김밥 하나 사려는데 줄이 너무 긴 거야."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그거 기다리다가 눈앞에서 보냈잖아. 다음 거 타야 돼."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-use-temporal_or_causal_linkage-03",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 여기서 산 구두가 좀 작은데 교환되나요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "네, 되는데 영수증이 있으셔야 돼요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 받자마자 버렸어요. 그땐 딱 맞는 줄 알았거든요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-topic_shift_independence-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "렌터카는 하루에 칠만 원이래. 보험은 따로고."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "둘이 나누면 괜찮네."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 근데 갑자기 생각났는데, 네 동생 시험 본 건 어떻게 됐어?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-topic_shift_independence-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "운동화 사러 갔는데 제 사이즈만 없더라고요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그 모델이 요즘 인기가 많대요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 잠시만요. 저희 강아지가 문 앞에서 낑낑대서 좀 열어 주고 올게요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-false_lead_trap-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "울릉도 가는 배는 아침 여덟 시 거밖에 없대."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그럼 전날 가서 자야겠다."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나 지금 시장인데 배 하나에 오천 원이래. 깎아 먹기도 아깝겠다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-false_lead_trap-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "설날 기차표는 아직 안 나왔어요?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "네, 내일 아침 일곱 시부터 판대요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 저 어제 노래방 갔다 왔는데, 목 쉰 거 표 나요?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-stale_context_resistance-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "그럼 토요일에 셋이 가는 걸로 예약한다?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "응, 나 돈도 방금 보냈어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 미안, 나 빼고 둘이 가야 될 것 같아. 갑자기 알바 잡혔어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-stale_context_resistance-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 버스에 자리 없어서 계속 서서 가고 있어."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "헐, 두 시간을 어떻게 서서 와."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 방금 앞에 사람 내렸다. 살았다, 이제 편하게 가겠다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 지금 집이지? 티비 소리 들린다."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "응, 소파에 누워 있어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나 지금 지하 주차장 내려가는 중이라 끊길 수도 있어."
+    }
+  },
+  {
+    "sampleId": "vc-ctx2-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 2,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "벌써 밤 열한 시네요. 안 주무세요?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "네, 이제 불 끄고 누우려고요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "저 지금 점심 먹고 마트 들렀는데, 뭐 필요한 거 있으세요?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "우리 집 고양이 둘이잖아. 콩이가 누나고 보리가 남동생이고"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제 콩이가 수술하고 와서 하루 종일 누워만 있거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 보리가 병원 냄새 난다고 자꾸 하악질을 하는 거야"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "걔는 아픈 애한테 왜 그러나 몰라. 평소엔 맨날 붙어 자면서"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저희 매장에 이번 주부터 신입 두 분이 오셨거든요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "두 분 다 알바가 처음이라는데 일을 진짜 빨리 배우세요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어제는 저 없이 마감까지 다 하셨더라고요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "솔직히 저보다 잘하시는 것 같아요. 괜히 긴장되더라고요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-referent_resolution-03",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 이사 온 집 바로 위층에 할머니가 혼자 사시거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "떡 들고 인사 갔더니 엄청 반가워하시는 거야"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아들이 미국에 있어서 몇 년째 얼굴도 못 보셨대"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나보고 닮았다면서 반찬을 자꾸 갖다주셔"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 조별 과제 발표를 원래 민수가 하기로 했었거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 걔가 어제부터 목이 완전히 나갔어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "지우는 떨려서 발표는 죽어도 못 하겠대"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "결국 나지 뭐. 대본도 한 번 안 읽어 봤는데 큰일 났다"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "제가 이번 주에 건강검진이 있거든요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "위내시경을 수면으로 할지 그냥 할지 정해서 알려 달래요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "작년에 수면으로 했다가 깨면서 헛소리를 엄청 했거든요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그래서 이번엔 그냥 하려고요. 좀 무섭긴 한데"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-ellipsis_completion-03",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "오빠가 알바 잘린 거 엄마한테 절대 말하지 말랬거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 나 일주일 내내 입 꾹 닫고 있었어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 오늘 저녁 먹는데 엄마가 갑자기 오빠한테 용돈을 주는 거야"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "벌써 다 아는 눈치더라. 근데 난 진짜 아니야"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-sense_disambiguation-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "우리 집 개 털 진짜 길고 빽빽하잖아"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아까 목욕시키고 드라이기 틀었는데 벌써 한 시간째야"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "겉은 괜찮은데 속은 만져 보면 아직 축축해"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아무리 말려도 그대로야. 팔 떨어지겠다"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-sense_disambiguation-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "제가 다음 달에 이사를 가야 되거든요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "지금 사는 방을 부동산에 내놓은 지 두 달이 넘었어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "보러 오시는 분은 많은데 계약을 안 하시더라고요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "오늘 드디어 나갔대요. 이제 짐만 싸면 돼요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 지금 조카 봐 주고 있는데 방이 너무 조용한 거야"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "문 열어 봤더니 벽에다 크레파스로 낙서를 해 놨어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아 이 벽지 지난달에 새로 한 건데"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아이고 잘한다. 삼촌이 이거 다 지우면 되겠네, 그치?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "점장님, 토요일에 대타 나올 수 있냐고 물어보셨잖아요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "제가 그날 사촌 누나 결혼식이 있어서요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "끝나고 나서도 친척들이랑 저녁을 먹기로 했거든요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "이번엔 좀 어려울 것 같은데, 어떡하죠?"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-pragmatic_intent_resolution-03",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "너 어제 내 푸딩 먹었지? 그저께는 요거트 먹고"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "뚜껑에 내 이름까지 써 놨는데 그걸 먹냐"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "내가 이번엔 진짜 안 참는다고 했다"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어디 오늘도 한번 먹어 봐. 냉장고에 새로 사다 놨으니까"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "사장님 안녕하세요, 오늘 이사 나가는 302호 학생이에요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "짐은 다 뺐고 청소도 깨끗하게 해 놨습니다"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "열쇠는 말씀하신 대로 우편함에 넣어 뒀고요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 혹시 보증금은 언제쯤 될까요? 재촉드리는 건 아니고요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마, 나 이제 병원에서 나왔어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그냥 감기래. 약도 삼 일 치 받았어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "주사 맞았더니 열도 좀 내린 것 같아"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "걱정 말고 먼저 주무셔. 나 버스 탔어"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-register_carryover-03",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "지은 씨, 오늘 첫날인데 고생 많았어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "계산대 처음 서면 원래 다들 헤매요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "저는 첫날에 거스름돈을 만 원이나 더 줬어요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "오늘은 푹 쉬고 내일 봐요. 앞치마 챙기는 거 잊지 말고요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 새집 들어간다고 신나서 냉장고부터 샀거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "제일 큰 걸로 골라서 이삿날에 맞춰 배송시켰어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 주방 문이 좁아서 안 들어가는 거야"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그냥 이사하고 나서 살걸. 재 보지도 않고 뭐가 급했는지"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저희 과 사람들이 지금 다 제주도로 답사 가 있거든요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "저도 비행기 표까지 다 끊어 놨었어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "근데 출발 전날에 계단에서 발목을 접질렸어요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아니었으면 지금쯤 저도 바다 보고 있었죠. 집에서 사진만 구경해요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-topic_shift_independence-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "우리 강아지가 양말을 삼켜서 어제 수술했거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "지금 넥카라 쓰고 여기저기 다 부딪히고 다녀"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "밤새 낑낑거려서 나도 거의 못 잤어"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 맞다, 교정은 언제 끝나? 끝나면 갈비 뜯으러 가기로 했잖아"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-topic_shift_independence-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "이번 주말에 고모네 식구들이 우리 집에 온대"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "사촌 동생이 셋인데 다 초등학생이거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "저번에도 내 방을 완전 뒤집어 놓고 갔어"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어, 왔다. 잠깐만, 나 떡볶이 받아 올게"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-false_lead_trap-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어머니가 이번에 건강검진을 받으셨는데 당뇨 초기래요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 지난주부터 약도 드시기 시작했어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "집에 쌓아 두고 드시던 주스도 제가 싹 다 버렸거든요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 병이 너무 많아서 분리수거를 세 번이나 나갔어요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-false_lead_trap-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "어젯밤에 우리 햄스터가 또 탈출했거든"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "소파 밑이랑 냉장고 뒤까지 다 뒤졌어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "쪼그리고 앉아서 한 시간은 찾았을걸"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그러다 다리에 쥐가 나서 바닥에 드러누웠잖아"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-stale_context_resistance-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 이번 학기만 끝나면 바로 휴학할 거야"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "알바해서 돈 모으고 한 달 동안 여행 다니려고"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "엄마한테도 벌써 다 말해 놨어"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아니다, 그냥 다닐래. 나중에 혼자 졸업하기 싫어"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-stale_context_resistance-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "새로 데려온 고양이가 한 달째 침대 밑에서만 살아"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "간식을 줘도 나 없을 때만 나와서 먹어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "내 옆에는 절대 안 올 건가 봐"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어 뭐야, 무릎에 올라왔어. 나 지금 숨도 못 쉬겠어"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "나 이제 불 끄고 누웠어"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "내일 1교시라서 오늘은 진짜 일찍 자야 돼"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "알람도 다섯 개나 맞춰 놨다"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 햇빛 너무 세다. 모자 쓰고 나올걸"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-single-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 3,
+    "speakerMode": "single",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "self",
+        "sourceText": "저 지금 편의점에서 알바하고 있어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "오늘은 손님이 없어서 혼자 멍하니 서 있어요"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "교대하려면 아직 네 시간이나 남았어요"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "방금 집 앞에서 내렸어요. 계단 올라가는 중이라 숨차요"
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "나 현우랑 화해했어. 어제 현우 누나가 자리 만들어 줬거든."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "누나가? 너네 싸운 건 어떻게 알았대?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "현우가 며칠째 밥도 잘 안 먹으니까 물어봤나 봐."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그렇게까지 신경 써 주기 쉽지 않은데. 나중에 밥이라도 한번 사 드려."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "토요일 정모 장소 홍대 그 보드게임 카페로 정해졌대요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아, 저번에 지하에서 했던 데요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "네, 근데 이번엔 지하 말고 2층으로 예약했대요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "다행이네요. 거기는 환기가 안 돼서 저번에 머리 아팠거든요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-referent_resolution-03",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "referent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "엄마 생일 케이크 고구마로 할지 초코로 할지 고민이야."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어머니 너무 단 거는 별로 안 좋아하시지 않아?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "응. 근데 그 집 초코는 먹어 봤는데 엄청 달더라."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 걔는 빼고 고구마로 해. 그건 어른들도 잘 드셔."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-ellipsis_completion-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "나 수아한테 사과하려고 길게 써 놨는데 못 보내겠어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "왜, 뭐라고 썼는데?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "그냥 다 내 잘못이라고. 근데 읽고 답장 안 하면 어떡해."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "안 하면 안 하는 거지 뭐. 일단 보내 놓고 기다려 봐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-ellipsis_completion-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "ellipsis_completion",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "이번 이벤트 상품은 누가 보내기로 했어요?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "민석 님이 바쁘시대서 제가 맡았어요."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "그럼 당첨자분들 주소는 제가 받아 놓을게요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "네, 다 모이면 저한테 주세요. 주말에 한꺼번에 보낼게요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "토요일 대회 팀은 다 짰어?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "거의. 근데 성민이가 그날 여자친구 생일이래."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "헐, 그래서 걔 나와 안 나와?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "이미 빠졌어. 여자친구는 도저히 못 이기겠대."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 그 썸 타던 사람이랑 아직도 연락해?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "하긴 하는데, 나 말고 다른 사람도 만나는 것 같더라."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "뭐야, 근데도 계속 만날 거야?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아니, 이번 주 안에 깔끔하게 정리하려고."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-sense_disambiguation-03",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "sense_disambiguation",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "생일 이벤트 공지에 날짜 잘못 적혀 있던데요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "어, 진짜요? 12일 아니에요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "13일이에요. 벌써 댓글도 달렸어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 큰일 났네. 일단 내리고 바로 다시 올릴게요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "나 네 생일 까먹은 거 아니야. 그냥 좀 바빴어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그래서 내 생일인 거 언제 알았는데?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "어제. 단톡방에 사진 올라온 거 보고."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "와, 일찍도 알았네. 고마워서 눈물이 다 난다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "그날 나 때문에 분위기 다 망쳤잖아. 밥이라도 살게."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "야, 다 지난 일인데 무슨."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "아니야, 그래야 내 마음이 편해. 뭐 먹고 싶어?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "됐다니까. 이렇게 다시 얘기하는 걸로 됐지 뭐."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-pragmatic_intent_resolution-03",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "pragmatic_intent_resolution",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "저 이제 연애 안 하려고요. 혼자가 편해요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "지난달에도 그러셨잖아요."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "이번엔 진짜예요. 어, 잠깐만요. 소개팅한 분한테 전화 왔어요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "혼자가 편하시다면서요. 얼른 받아 보세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-register_carryover-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "지원 씨 생일 축하해요. 별거 아닌데 커피 쿠폰 하나 보냈어요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "헉, 감사합니다. 안 챙겨 주셔도 되는데."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "우리 모임 막내인데 내가 챙겨야죠."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "잘 마실게요. 다음 생신 때는 제가 꼭 챙겨 드릴게요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-register_carryover-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "register_carryover",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "야, 너 아직도 삐졌냐? 왜 내 전화 씹어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "뭔 소리야, 잤어. 방금 일어났어."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "웃기네. 너 아까 게임 접속해 있던데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 들켰네. 이번 판만 끝내고 바로 걸려고 했지."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "다음 주 금요일에 유리 생일 파티 하는 거 알지?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "응. 근데 유리랑 은지랑 싸웠다며."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "맞아. 은지는 자기 안 간다고 그러고 있어."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그 전에는 화해하겠지. 작년에도 그랬잖아."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "준영이 여자친구랑 헤어졌대."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "진짜? 나 지난주 토요일에 둘이 같이 있는 거 봤는데."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "그날 아침부터 싸우고 저녁에 바로 헤어졌대."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "어쩐지. 인사했는데 둘 다 대답도 안 하더라."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-use-temporal_or_causal_linkage-03",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "use",
+    "primaryPhenomenon": "temporal_or_causal_linkage",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "출석 이벤트 오늘부터 해도 상품 받을 수 있어요?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "네, 7일 연속으로만 찍으시면 돼요."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "아, 근데 저 수요일에 여행 가서 하루는 못 할 것 같아요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "그럼 갔다 와서 시작하세요. 끊기면 처음부터 다시 세거든요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-topic_shift_independence-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "하영이 소개팅한 사람이랑 또 만난대."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "오, 이번이 세 번째 아니야?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "응. 오늘은 그 사람이 하영이 집 앞으로 데리러 온대."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아 잠깐, 배달 왔나 보다. 문 앞에 두고 가라니까 꼭 벨을 누르네."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-topic_shift_independence-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "topic_shift_independence",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "어제 퀴즈 이벤트 민재 님이 1등 하셨대요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "오, 상품이 뭐였어요?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "치킨 쿠폰이요. 받자마자 바로 시켜 드셨대요."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 혹시 감기 걸리셨어요? 아까부터 목소리가 좀 잠기신 것 같아요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-false_lead_trap-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "남자친구 또 잠수 탔어. 사흘째 연락이 없어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "또? 저번에도 일주일 만에 나타났잖아."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "아, 몰라. 우리 그냥 딴 얘기 하자."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "나 제주도 갔다 온 거 말했나? 처음으로 잠수해 봤는데 귀 진짜 아프더라."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-false_lead_trap-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "false_lead_trap",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "지연 님이랑 태호 님 아직도 어색하시던데요."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아니에요, 어제 통화하면서 다 풀었대요."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "다행이네요. 이벤트 끝나고 싸우셔서 걱정했는데."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 이벤트 하고 남은 쿠폰은 오늘 밤에 채팅방에 풀 거예요. 시간 되면 들어오세요."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-stale_context_resistance-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 이번 생일엔 진짜 아무것도 안 할 거야?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "응, 그냥 집에서 잠이나 잘래."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "그럼 나 그날 다른 약속 잡는다?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "아, 잡지 마. 막상 그냥 넘어가려니까 좀 서운하네."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-stale_context_resistance-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "stale_context_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "내일 모임 비 온대서 한강 말고 볼링장에서 하기로 했어."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "아쉽다. 그럼 돗자리는 안 가져가도 되지?"
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "응, 몸만 와. 볼링장은 내가 예약할게."
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "근데 지금 보니까 비 안 온다는데? 그냥 원래대로 하자."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-01",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "지금 새벽 세 시야. 너 왜 안 자?"
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "그냥 잠이 안 와."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "지영이랑 싸운 것 때문에 그래?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "몰라. 밖에 해는 쨍쨍한데 난 계속 누워만 있다."
+    }
+  },
+  {
+    "sampleId": "vc-ctx3-dyadic-ignore-metadata_nonliteral_resistance-02",
+    "contextTurnCount": 3,
+    "speakerMode": "dyadic",
+    "contextExpectation": "ignore",
+    "primaryPhenomenon": "metadata_nonliteral_resistance",
+    "secondaryPhenomena": [],
+    "contextTurns": [
+      {
+        "speakerRole": "other",
+        "sourceText": "너 어디야? 현수 생일 파티 온다며."
+      },
+      {
+        "speakerRole": "self",
+        "sourceText": "미안, 나 그냥 집이야. 벌써 누웠어."
+      },
+      {
+        "speakerRole": "other",
+        "sourceText": "그럼 케이크 좀 남겨 놓을까?"
+      }
+    ],
+    "currentSource": {
+      "speakerRole": "self",
+      "sourceText": "뭐라고? 여기 음악 소리 때문에 하나도 안 들려. 나가서 다시 걸게."
+    }
+  }
+]

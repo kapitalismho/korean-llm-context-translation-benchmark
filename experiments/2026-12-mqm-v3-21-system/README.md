@@ -1,6 +1,8 @@
 # Translation quality of 21 systems
 
-Translated and judged in December 2026. The [main README](../../README.md) shows the scores by language, and the [method page](../../docs/methodology.md) explains how they were made.
+> This is the first round, with an older prompt. See the [current ranking](../2026-12-30-ranking/).
+
+Translated and judged on December 26 and 27, 2026. The [method page](../../docs/methodology.md) explains how, and [what differs](../../docs/methodology.md#first-round) from the current ranking.
 
 ## Results
 
@@ -34,6 +36,36 @@ Translated and judged in December 2026. The [main README](../../README.md) shows
 | 18–21 | HY-MT3 1.8B Q8_0 | 6.80 | 5.88–7.78 | 15.6% | 20.7% | 23.7% | 6.81 | 7.02 | 6.56 |
 | 20–21 | Google Translate † | 7.45 | 6.64–8.34 | 19.1% | – | 34.1% | 7.45 | – | – |
 <!-- /table -->
+
+By language:
+
+<!-- table:ranking-en -->
+| Rank | System | Type | **Penalty** | EN | JA | ZH |
+| ---: | --- | --- | ---: | ---: | ---: | ---: |
+| 1 | GPT-6 Luna | Cloud model | **0.20** | 0.27 | 0.19 | 0.15 |
+| 2–4 | DeepSeek V4.1 Flash 1017 | Cloud model | **0.66** | 0.63 | 0.92 | 0.45 |
+| 2–4 | Muse Ember 1.1 | Cloud model | **0.69** | 0.79 | 0.68 | 0.59 |
+| 2–5 | Gemma 4 26B A4B | Cloud model | **0.79** | 0.74 | 0.83 | 0.80 |
+| 4–6 | DeepSeek V4.1 Flash 1214 | Cloud model | **0.99** | 0.92 | 1.28 | 0.79 |
+| 5–7 | Muse Glimmer 1.5 | Cloud model | **1.20** | 1.13 | 1.44 | 1.04 |
+| 6–9 | Qwen 3.8 Live † ‡ | Speech translation | **1.71** | 1.73 | 2.02 | 1.40 |
+| 7–10 | Index-Translate 9B | Cloud model | **2.01** | 2.46 | 1.84 | 1.74 |
+| 7–10 | Index-Translate 35B A3B | Cloud model | **2.11** | 2.98 | 2.02 | 1.33 |
+| 8–12 | Gemini 4 Live ‡ | Speech translation | **2.47** | 4.22 | 1.20 | 2.07 |
+| 10–12 | Gemma 4 E4B QAT Q4_K_XL | Local model | **2.58** | 2.44 | 2.69 | 2.60 |
+| 11–14 | HY-MT3 7B Q8_0 | Local model | **3.04** | 4.10 | 1.95 | 3.05 |
+| 11–14 | Gemini 3.5 Live ‡ | Speech translation | **3.22** | 5.28 | 1.22 | 3.02 |
+| 12–14 | PLaMo 3 2B Q4_K_M | Local model | **3.46** | 4.05 | 2.48 | 3.85 |
+| 15–17 | Papago † | Translation service | **4.56** | 6.03 | 3.08 | 4.57 |
+| 15–17 | VRCLS † | Translation service | **4.63** | 3.68 | 5.46 | 4.75 |
+| 15–18 | Soniox † ‡ | Speech translation | **4.81** | 4.65 | 4.22 | 5.59 |
+| 17–20 | DeepL † | Translation service | **5.85** | 6.43 | 3.42 | 7.71 |
+| 18–21 | PLaMo 3 0.8B Q4_K_M | Local model | **6.54** | 7.48 | 4.69 | 7.46 |
+| 18–21 | HY-MT3 1.8B Q8_0 | Local model | **6.80** | 8.45 | 5.75 | 6.19 |
+| 20–21 | Google Translate † | Translation service | **7.45** | 2.86 | 15.13 | 4.37 |
+<!-- /table -->
+
+An earlier ranking by a different judge, GPT-6 Astra, put the 18 systems in both rankings in nearly the same order (rank correlation 0.99).
 
 If a critical error counted 10 or 15 points instead of 25, first place and places four to six would stay the same. Muse Ember and DeepSeek 1017 would swap places. So would the two Index-Translate models, and at 10 points Index-Translate 35B A3B would also pass Qwen.
 

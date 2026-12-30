@@ -1,16 +1,24 @@
 # Experiments
 
-**Current**, all from December 2026 with the same messages, answer key and judge:
+All three use the same 216 messages, answer key and judge.
 
 | Experiment | Question |
 | --- | --- |
-| [Translation quality of 21 systems](2026-12-mqm-v3-21-system/) | Which system translates most accurately? |
-| [From speech to translation](2026-12-speech-to-translation/) | A speech recognizer with an LLM, or one model that does both? |
-| [Earlier turns and prompt](2026-12-context-and-prompt/) | How much do the earlier turns and a detailed prompt help? |
+| [Translation quality of 21 systems](2026-12-30-ranking/) | Which system translates most accurately, and how natural does it sound? |
+| [From speech to translation](2026-12-30-speech-to-translation/) | A speech recognizer with a language model, or one model that does both? |
+| [A detailed prompt against a few lines](2026-12-30-prompt-comparison/) | Is a detailed prompt better than a short instruction? |
 
-## Previous experiments
+## Older experiments
 
-These are kept, with their data, code and documentation, under the tag [`archive-2026-12`](https://github.com/kapitalismho/korean-llm-context-translation-benchmark/tree/archive-2026-12). They use other judges, prompts and scoring rules, so their scores cannot be compared with the current ones.
+The first round used the same messages, answer key and judge, but an older prompt. Its scores differ from the current ones for [several reasons](../docs/methodology.md#first-round), so do not mix them.
+
+| Date | Experiment |
+| --- | --- |
+| December 27, 2026 | [21 systems](2026-12-mqm-v3-21-system/) |
+| December 27, 2026 | [From speech to translation](2026-12-speech-to-translation/) |
+| December 27, 2026 | [Earlier turns and prompt](2026-12-context-and-prompt/): the only experiment that measures how much the earlier turns help |
+
+The ones before that use other judges, prompts and scoring rules, so their scores cannot be compared with the current ones. They are kept, with their data, code and documentation, under the tag [`archive-2026-12`](https://github.com/kapitalismho/korean-llm-context-translation-benchmark/tree/archive-2026-12).
 
 | Date | Experiment | Judge |
 | --- | --- | --- |

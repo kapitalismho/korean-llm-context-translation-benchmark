@@ -1,0 +1,724 @@
+{
+  "controls": [
+    {
+      "id": "en-stiff-01",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Yeah, don't bother making a list. Just check the reviews, pick the best one out of those, and go ahead and pay for it.",
+      "other": "Yes, a table is bothersome so do not make it, and among those things, directly make payment at the place that is most decent upon your viewing the reviews."
+    },
+    {
+      "id": "en-stiff-02",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-002",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Definitely A for me.",
+      "other": "As for me, it is unconditionally Option A."
+    },
+    {
+      "id": "en-stiff-03",
+      "sourceId": "ctx3-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Aw, just hearing you say that makes me feel like my deposit's already covered.",
+      "other": "With only your heart that speaks in that way, I already have the feeling of having abundantly filled the whole deposit."
+    },
+    {
+      "id": "en-stiff-04",
+      "sourceId": "ctx1-single-use-ellipsis_completion-004",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "We just said a quick, awkward hi. These days we've totally lost...",
+      "other": "We merely exchanged a rough greeting awkwardly, and nowadays our contact has completely..."
+    },
+    {
+      "id": "en-stiff-05",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "That's why I took the afternoon off.",
+      "other": "Therefore, I used an afternoon half-day leave, did I not?"
+    },
+    {
+      "id": "en-stiff-06",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Maybe it's 'cause I haven't been getting enough sleep lately, but I think I'm gonna have some hot tea before bed.",
+      "other": "Perhaps owing to my recent insufficiency of sleep, I ought to drink a cup of warm tea prior to sleeping."
+    },
+    {
+      "id": "en-stiff-07",
+      "sourceId": "ctx1-dyadic-ignore-stale_context_resistance-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "I'm going on an overnight trip with my study group this weekend.",
+      "other": "This weekend, it has been decided that I will go on a trip of one night and two days with the study members."
+    },
+    {
+      "id": "en-stiff-08",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Oh well, I'll just chalk it up to getting my bad luck out of the way. What else can I do?",
+      "other": "Yes, I must simply regard it as having stepped in poop on the road and warded off misfortune. What else can be done?"
+    },
+    {
+      "id": "en-stiff-09",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-004",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Huh? I saw the youngest happily scarfing it down earlier.",
+      "other": "Oh? A while ago, the youngest one was eating it in a very delicious manner."
+    },
+    {
+      "id": "en-stiff-10",
+      "sourceId": "ctx1-single-use-register_carryover-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "You'd better bring them back tomorrow!",
+      "other": "Will you not bring them to me tomorrow without delay?!"
+    },
+    {
+      "id": "en-stiff-11",
+      "sourceId": "ctx1-single-use-sense_disambiguation-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "It was so annoying, I just put some fake number in his phone and bolted to the bathroom.",
+      "other": "Because it was too bothersome, I roughly entered one fake number into the phone and immediately fled to the restroom."
+    },
+    {
+      "id": "en-stiff-12",
+      "sourceId": "ctx2-single-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Ugh, my mouth won't stop watering, and I'm so hungry I seriously can't take it any...",
+      "other": "Ah, I do nothing but keep gulping down my saliva, and as for this hunger, I really cannot by any means endure it any..."
+    },
+    {
+      "id": "en-stiff-13",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Just ran 10K through the pouring rain with no umbrella, got totally soaked, and man, what an adrenaline rush.",
+      "other": "Having run 10 kilometers through the heavy rain without even an umbrella while getting drenched outside, my adrenaline is truly bursting."
+    },
+    {
+      "id": "en-stiff-14",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "But seriously, just one little spritz, okay?",
+      "other": "In exchange, it is truly only one single time, and lightly, all right?"
+    },
+    {
+      "id": "en-stiff-15",
+      "sourceId": "ctx2-single-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "It's Friday night, and all I want is to down a freezing cold somaek with ice in it and just pass out on the floor.",
+      "other": "As it is now burning Friday, I want to mix and refreshingly drink a glass of very cold somaek with ice floating in it, and then just collapse onto the floor."
+    },
+    {
+      "id": "en-stiff-16",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Man, I'm hungry. Maybe I'll order some malatang for lunch later?",
+      "other": "Ah, I am hungry. Shall I order and eat something like malatang as my lunch later?"
+    },
+    {
+      "id": "en-stiff-17",
+      "sourceId": "ctx3-single-use-referent_resolution-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "So in the end, I'm doing a little orientation with the two who made the cut, tomorrow at 6 p.m. at a cafe by Gangnam Station.",
+      "other": "In conclusion, with those kids who finally survived, it was decided to modestly hold the first orientation gathering at a Gangnam Station cafe at 6 o'clock tomorrow evening."
+    },
+    {
+      "id": "en-stiff-18",
+      "sourceId": "ctx3-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Nah, we're finally getting out for some fresh air, so let's just do Namyangju, traffic or not.",
+      "other": "No, since we already decided to go out and put some wind in our noses after a long while, even if the road is blocked, unconditionally to Namyangju."
+    },
+    {
+      "id": "en-stiff-19",
+      "sourceId": "ctx2-dyadic-use-register_carryover-003",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "Oh, come on, Grandma, it'll just go to waste if you save it. Make sure you take it on time starting tonight, okay?",
+      "other": "Oh, Grandmother, if you save a thing too long it becomes poop, so from this evening you must be sure to take it at the proper times."
+    },
+    {
+      "id": "en-stiff-20",
+      "sourceId": "ctx2-single-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "kind": "stiff",
+      "text": "My front tire got a massive hole in it on the way to work.",
+      "other": "In the front wheel tire of my car, which I was riding on my way to work, a very large hole has been pierced."
+    },
+    {
+      "id": "en-equal-01",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Anyway, I've already decided I'm having mala rosé tteokbokki for dinner tomorrow, no matter what.",
+      "other": "Anyway, I've already made up my mind that I'm having mala rosé tteokbokki for dinner tomorrow, no matter what."
+    },
+    {
+      "id": "en-equal-02",
+      "sourceId": "ctx3-single-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "I can't be bothered today, so for lunch I'm just gonna go to the Gimbap Cheonguk by my place and slurp down a steaming hot bowl of janchi-guksu.",
+      "other": "I can't be bothered today, so I'm just gonna go to the Gimbap Cheonguk near my place for lunch and slurp down a steaming hot bowl of janchi-guksu."
+    },
+    {
+      "id": "en-equal-03",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-001",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "I spent a lot on these, so I'm gonna have to tighten my belt for a while.",
+      "other": "I spent a lot on these, so I'll have to tighten my belt for a while."
+    },
+    {
+      "id": "en-equal-04",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Now even getting in the shower feels like way too much work.",
+      "other": "These days even getting in the shower feels like way too much work."
+    },
+    {
+      "id": "en-equal-05",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Then I guess we're all packing our bags.",
+      "other": "Then we're all packing our bags, I guess."
+    },
+    {
+      "id": "en-equal-06",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-003",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "If you see a bungeoppang truck on your walk home, can you grab me 3,000 won worth of the custard ones, nice and warm?",
+      "other": "If you spot a bungeoppang truck on your walk home, can you get me 3,000 won worth of the custard ones, nice and warm?"
+    },
+    {
+      "id": "en-equal-07",
+      "sourceId": "ctx3-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "By the way, isn't the splash art for that new Legendary skin that dropped in League yesterday insanely gorgeous?",
+      "other": "By the way, isn't the splash art for that new Legendary skin that came out in League yesterday insanely pretty?"
+    },
+    {
+      "id": "en-equal-08",
+      "sourceId": "ctx2-single-use-register_carryover-003",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Next time I'll splurge and get Auntie a matching one too, and have it delivered to her as a surprise.",
+      "other": "Next time I'll splurge and buy Auntie a matching one too, and have it sent to her as a surprise."
+    },
+    {
+      "id": "en-equal-09",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Of course. Well, isn't that just a wonderful way for this to turn out.",
+      "other": "Of course. Well, isn't that just a lovely way for this to turn out."
+    },
+    {
+      "id": "en-equal-10",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-004",
+      "targetLanguage": "en",
+      "kind": "equal",
+      "text": "Okay, fine. I'll be right here watching to see exactly how many days you last.",
+      "other": "All right, fine. I'll be right here watching to see exactly how many days you last."
+    },
+    {
+      "id": "ja-stiff-01",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "お前のネカフェの支払い履歴、父さんが確認もしないで言ってると思ってんのか?",
+      "other": "お前のネットカフェの決済内訳を、私が確認せずにしている話のように聞こえるか?"
+    },
+    {
+      "id": "ja-stiff-02",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "ごめん…てか朝っぱらからなんでまた怒ってんの。",
+      "other": "ごめん…朝からなぜまた腹を立てて、そのようにするの。"
+    },
+    {
+      "id": "ja-stiff-03",
+      "sourceId": "ctx1-dyadic-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "はーい。そういえばおじいちゃんのiPadの充電器、どこに置いたの?",
+      "other": "うん、ところでおじいちゃんが使用しているiPadの充電器を、どこに置いておいたの?"
+    },
+    {
+      "id": "ja-stiff-04",
+      "sourceId": "ctx2-dyadic-ignore-stale_context_resistance-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "めっちゃ晴れてるし風も涼しくて気持ちいいし、家にこもってないで今すぐ漢江公園行かなきゃ。",
+      "other": "空は完全に晴れていて風も涼しいのに、家の隅を抜け出して直ちに漢江公園へ行かなくては。"
+    },
+    {
+      "id": "ja-stiff-05",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "やっば、今すぐ光の速さで消さなきゃ。",
+      "other": "ああもう、今この場で光の速度で削除しなければならないな。"
+    },
+    {
+      "id": "ja-stiff-06",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "さっき駅の階段のとこで見たちっちゃいポメラニアン、お尻が焼きたての食パンみたいにぷりっぷりでめっちゃ可愛かったんだよね、へへ。",
+      "other": "先ほど地下鉄の駅の階段の前で見た小さなポメラニアンのお尻が、焼きたての食パンのような形をしており、とてもふっくらしていて可愛かったのだけれど、へへ。"
+    },
+    {
+      "id": "ja-stiff-07",
+      "sourceId": "ctx2-dyadic-ignore-topic_shift_independence-001",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "あーもうお腹すいた。お昼はマーラータンでも頼もっかな。",
+      "other": "ああ、とてもお腹が空いた。昼食にマーラータンでも注文して食べなければ。"
+    },
+    {
+      "id": "ja-stiff-08",
+      "sourceId": "ctx2-dyadic-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "今コンビニ行くとこなんだけど、みんなに冷たい飲み物1本ずつ買ってこうか?",
+      "other": "私は今コンビニへ行く途中なのだけれど、皆が飲む冷たいものを何か一つずつ配ろうか?"
+    },
+    {
+      "id": "ja-stiff-09",
+      "sourceId": "ctx1-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "さっきフロスまでちゃんとやったよ。",
+      "other": "デンタルフロスまで先ほど全て済ませたよ。"
+    },
+    {
+      "id": "ja-stiff-10",
+      "sourceId": "ctx3-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "部屋の空気こもってたから換気しようと思って窓ちょっと開けといたら、どっからかめっちゃ冷たい風がビュービュー入ってくるんだけど。",
+      "other": "部屋の中の空気があまりにも濁っていたため、換気をしようと窓を少し開けておいたところ、どこからか本当に冷たい風がびゅうびゅうと吹き込んでくるね。"
+    },
+    {
+      "id": "ja-stiff-11",
+      "sourceId": "ctx1-single-ignore-false_lead_trap-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "やっぱ人間、何事も理想が高くないと大成しないんだろうな。",
+      "other": "やはり人は、あらゆる事において理想が高くあってこそ、大きく成功するものであるようだ。"
+    },
+    {
+      "id": "ja-stiff-12",
+      "sourceId": "ctx1-dyadic-use-referent_resolution-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "いや、PDFにしてそのままミーティングルームに送っといてください。",
+      "other": "いいえ、PDFとして作成したうえで、そのままミーティングルームへ送信してください。"
+    },
+    {
+      "id": "ja-stiff-13",
+      "sourceId": "ctx3-dyadic-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "はぁ…しょうがない。ネカフェはもう無理だし、このまま道端でスマホの回線使って履修登録ポチってみよ。",
+      "other": "はあ…仕方がない。ネットカフェはもう水の向こうへ行ってしまったから、このまま路上で携帯のデータで履修登録のクリックでもしてみよう。"
+    },
+    {
+      "id": "ja-stiff-14",
+      "sourceId": "ctx1-single-use-pragmatic_intent_resolution-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "費用は全部私が出しますから、お二人は手ぶらで大丈夫ですよ。",
+      "other": "費用は私が全て支払いますので、お二人は体だけお越しになればよろしいです。"
+    },
+    {
+      "id": "ja-stiff-15",
+      "sourceId": "ctx2-single-use-ellipsis_completion-004",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "まだ手足ガクガク震えてるし、ほんと恥ずかしすぎてしばらく顔上げられな…",
+      "other": "未だに手足がぶるぶると震え、本当にあまりにも恥ずかしくて、当分の間は顔を上げることができな…"
+    },
+    {
+      "id": "ja-stiff-16",
+      "sourceId": "ctx1-dyadic-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "俺も同じのでいいや。",
+      "other": "俺もただ全く同じものにするよ。"
+    },
+    {
+      "id": "ja-stiff-17",
+      "sourceId": "ctx1-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "私も電車取ろうかなって思ったけど、やっぱ家でネトフリに。",
+      "other": "私も汽車を予約しようかと思っていたが、そのまま家でネットフリックスにて。"
+    },
+    {
+      "id": "ja-stiff-18",
+      "sourceId": "ctx3-dyadic-use-register_carryover-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "落ち着けよこのバカ、同じやつ新品で買って弁償するから、頼むから怒鳴んないでちょっと黙れって。",
+      "other": "落ち着け、この狂った奴め。全く同じ新品を決済して弁償するから、どうか叫ばずに口を少し閉じていろ。"
+    },
+    {
+      "id": "ja-stiff-19",
+      "sourceId": "ctx1-single-use-referent_resolution-002",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "今日も挨拶したのに、完全に無視してそのまま行っちゃったんだよ。",
+      "other": "今日も挨拶をしたのに、彼は完全に無視をして、そのまますっと通り過ぎて行かれたんだってば。"
+    },
+    {
+      "id": "ja-stiff-20",
+      "sourceId": "ctx2-dyadic-use-ellipsis_completion-003",
+      "targetLanguage": "ja",
+      "kind": "stiff",
+      "text": "私も前に肩もげそうになって、結局軽いgramに。",
+      "other": "私も以前、肩が抜けそうになった末に、結局は軽量であるgramへと。"
+    },
+    {
+      "id": "ja-equal-01",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-002",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "ていうか私の前髪、短すぎるし変な切られ方してない?",
+      "other": "てか私の前髪、短すぎるし変な感じに切られてない?"
+    },
+    {
+      "id": "ja-equal-02",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "うん、冬の寒い中、頭スースーさせて歩くくらいなら、もう一生それ毎日かぶってなよ。",
+      "other": "そうだね、寒い冬に頭スースーさせて歩くくらいなら、もう一生毎日それかぶってなよ。"
+    },
+    {
+      "id": "ja-equal-03",
+      "sourceId": "ctx3-dyadic-use-register_carryover-003",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "大切な日に大変ご迷惑をおかけし、深くお詫び申し上げます。お支払いいただいた金額は、無条件で全額すぐに返金いたします。",
+      "other": "大切な日に大変ご迷惑をおかけし、深くお詫びいたします。お支払いいただいた代金は、無条件で全額すぐにご返金いたします。"
+    },
+    {
+      "id": "ja-equal-04",
+      "sourceId": "ctx3-single-use-ellipsis_completion-001",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "今ちょうどトゥクソム駅で地下鉄乗ったとこなんだけど、水族館めっちゃ楽しみ。早く2号線の三成駅で乗り換えて、すぐCOEXのメガボックスのほうに…",
+      "other": "今ちょうどトゥクソム駅から地下鉄乗ったとこなんだけど、水族館すっごい楽しみ。早く2号線の三成駅で乗り換えて、すぐCOEXのメガボックスのほうへ…"
+    },
+    {
+      "id": "ja-equal-05",
+      "sourceId": "ctx3-dyadic-ignore-metadata_nonliteral_resistance-001",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "今スマホにUpbitの通知出たんだけど、底値で拾ったコインがマジで1日で爆上がりして、利益率1000%いったわ!イェーイ!",
+      "other": "今スマホにUpbitの通知来たんだけど、底値で拾ったコインがマジで1日で爆上がりして、利益率1000%いったよ!イェーイ!"
+    },
+    {
+      "id": "ja-equal-06",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-001",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "だから頭はぼーっとしてるのに、心臓は今めちゃくちゃバクバクしてる。",
+      "other": "だから頭はぼーっとしてるけど、心臓は今めっちゃバクバクしてる。"
+    },
+    {
+      "id": "ja-equal-07",
+      "sourceId": "ctx2-dyadic-ignore-metadata_nonliteral_resistance-002",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "今じゃシャワーで風呂場濡らすのすら死ぬほどめんどくさいわ。",
+      "other": "今はシャワーで風呂場濡らすのすら死ぬほどめんどいわ。"
+    },
+    {
+      "id": "ja-equal-08",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-004",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "鼻詰まってるからって、力任せにフン!ってかんでばっかいないで、あったかい麦茶でもタンブラーに入れて飲んで落ち着きなよ。",
+      "other": "鼻詰まってるからって、力いっぱいフン!ってかんでばっかいないで、タンブラーにあったかい麦茶でも入れて飲んで落ち着きなよ。"
+    },
+    {
+      "id": "ja-equal-09",
+      "sourceId": "ctx2-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "これじゃ昼間いくら頑張って断食しても、穴の空いたバケツに水入れてるようなもんで意味ないよね。",
+      "other": "これじゃいくら昼間頑張って断食しても、穴の空いたバケツに水入れてるようなもんで意味ないじゃん。"
+    },
+    {
+      "id": "ja-equal-10",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "ja",
+      "kind": "equal",
+      "text": "この前ネットで服買いまくってたときから、こうなると思ってたよ。",
+      "other": "こないだネットで服買いまくってたときから、こうなるってわかってたよ。"
+    },
+    {
+      "id": "zh-Hans-stiff-01",
+      "sourceId": "ctx3-single-use-pragmatic_intent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "真是多亏了我们伟大的打野大哥,一个人就把整局给送没了,这把玩得可真是太开心、太快乐了呢。",
+      "other": "托独自一人把我们队的游戏完美地全部搞砸了的伟大打野大人的福,这真是非常幸福且愉快的一局。"
+    },
+    {
+      "id": "zh-Hans-stiff-02",
+      "sourceId": "ctx2-single-use-ellipsis_completion-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "最后只能忍痛求稳,定了家门口常去的那家烤五花肉。",
+      "other": "我们含着眼泪,为安全起见,最终就去小区前面那家常光顾的五花肉店一事达成了协议。"
+    },
+    {
+      "id": "zh-Hans-stiff-03",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "炒完最后撒上葱花和海苔碎,再拌个饭,这是标配,懂吧?",
+      "other": "全部炒完之后,在最后放入切碎的葱和海苔粉并搅拌米饭,这是国民规则,你知道的吧?"
+    },
+    {
+      "id": "zh-Hans-stiff-04",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-004",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "今晚能不能去你家点个炸鸡吃啊?吃完收拾、垃圾分类我全包了。",
+      "other": "今天晚上,或许我可以去你的家里点炸鸡吃吗?事后的整理和垃圾分类,我会全部都做的。"
+    },
+    {
+      "id": "zh-Hans-stiff-05",
+      "sourceId": "ctx2-dyadic-use-register_carryover-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "早就发系群里了,给大家永久珍藏,嘿嘿。",
+      "other": "它已经作为永久收藏之用,全部被上传到系里的群聊中了哦。"
+    },
+    {
+      "id": "zh-Hans-stiff-06",
+      "sourceId": "ctx2-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "哎呀,赶紧盖上,放冰箱最上面那层,别弄得到处都是味儿。",
+      "other": "啊,快点把盖子关上,为了不产生气味,把它们放进最上面的格子里。"
+    },
+    {
+      "id": "zh-Hans-stiff-07",
+      "sourceId": "ctx3-single-ignore-topic_shift_independence-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "不过明晚8点IU演唱会VIP座放退票,我说什么都得抢到,哪怕开抢票脚本也得抢。",
+      "other": "但是,对于明天晚上8点开放的IU演唱会VIP席位的取消票,即使是运行预订宏程序,我也无条件必须抓住。"
+    },
+    {
+      "id": "zh-Hans-stiff-08",
+      "sourceId": "ctx1-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "今天有集,要不我出去给您买点好吃的豆沙包?",
+      "other": "今天是集市开放的日子,需要我外出为您购买一些美味的豆沙包吗?"
+    },
+    {
+      "id": "zh-Hans-stiff-09",
+      "sourceId": "ctx1-single-ignore-metadata_nonliteral_resistance-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "我得赶紧给我爸打个电话,跟他显摆显摆成绩。",
+      "other": "我要立刻给爸爸拨打电话,向他炫耀这个结果。"
+    },
+    {
+      "id": "zh-Hans-stiff-10",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "金代理会用公司卡订的。",
+      "other": "由金代理使用公司信用卡来进行预约。"
+    },
+    {
+      "id": "zh-Hans-stiff-11",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "你去帮我买包红万,再带个打火机呗?戒断反应闹得我烦死了。",
+      "other": "你可以去为我重新购买一盒红色万宝路和一个打火机吗?由于戒断现象,我烦躁得要死了。"
+    },
+    {
+      "id": "zh-Hans-stiff-12",
+      "sourceId": "ctx1-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "没事,我把这帽子压低点戴着出去就行。",
+      "other": "没关系,我打算至少把这顶帽子深深地戴上之后再出门。"
+    },
+    {
+      "id": "zh-Hans-stiff-13",
+      "sourceId": "ctx3-dyadic-use-register_carryover-004",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "那必须哒,今天我给宝宝买好多好多全世界最好吃最辣的炒年糕!么么哒!",
+      "other": "当然啦,我的亲爱的,今天我会大量地购买世界上最美味且最辣的炒年糕给你哟。亲亲!"
+    },
+    {
+      "id": "zh-Hans-stiff-14",
+      "sourceId": "ctx2-dyadic-ignore-false_lead_trap-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "哎,你看河中间那儿,漂着条天鹅船!",
+      "other": "哦,看一下那边江的正中央以天鹅的形状漂浮着的船吧。"
+    },
+    {
+      "id": "zh-Hans-stiff-15",
+      "sourceId": "ctx1-single-use-register_carryover-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "您别不好意思,有什么就直接跟我说。",
+      "other": "请您不必察言观色,只管以轻松的心情告诉我。"
+    },
+    {
+      "id": "zh-Hans-stiff-16",
+      "sourceId": "ctx3-dyadic-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "我刚也这么想呢,打算明天就把那柜子挂二手平台上卖了。",
+      "other": "我刚才也是那样想的,因此正在考虑明天立即将它上传到二手市场并卖掉。"
+    },
+    {
+      "id": "zh-Hans-stiff-17",
+      "sourceId": "ctx2-single-use-referent_resolution-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "她想让我给她当导游,顺便教她韩语口语,可我英语烂得要命,这下完了。",
+      "other": "她拜托我担任导游兼韩国语会话老师,但是由于我的英语真的很不好,所以出大事了。"
+    },
+    {
+      "id": "zh-Hans-stiff-18",
+      "sourceId": "ctx2-dyadic-use-temporal_or_causal_linkage-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "你看吧,我昨天下班前不是千叮咛万嘱咐,让你一定再检查一遍嘛。",
+      "other": "看吧,所以我在昨天下班之前,不是恳切地嘱托过你务必要再进行一次审核吗。"
+    },
+    {
+      "id": "zh-Hans-stiff-19",
+      "sourceId": "ctx3-dyadic-use-sense_disambiguation-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "我本来就怕那么小个东西给弄丢了,正好说到这儿了,赶紧戴手上,扣紧点。",
+      "other": "即使你不说,因为它很小,我也正提心吊胆怕会丢失,既然话已经说出来了,就快点把它紧紧地佩戴在手腕上。"
+    },
+    {
+      "id": "zh-Hans-stiff-20",
+      "sourceId": "ctx2-single-ignore-topic_shift_independence-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "stiff",
+      "text": "最近网飞新出的那部惊悚剧真绝了,节奏超快,看得人紧张得不行。",
+      "other": "最近网飞的新作惊悚电视剧,故事的展开真的非常迅速,并且紧张感十分了得。"
+    },
+    {
+      "id": "zh-Hans-equal-01",
+      "sourceId": "ctx1-dyadic-use-ellipsis_completion-004",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "不是,部长改到四点半了。",
+      "other": "不是,部长给改到四点半了。"
+    },
+    {
+      "id": "zh-Hans-equal-02",
+      "sourceId": "ctx1-single-use-ellipsis_completion-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "最后想着是给爷爷上供用的,就挑了最大最好看的梨。",
+      "other": "最后想着是给爷爷上供用的,就选了最大最漂亮的梨。"
+    },
+    {
+      "id": "zh-Hans-equal-03",
+      "sourceId": "ctx1-dyadic-ignore-false_lead_trap-003",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "哎,那边人行横道绿灯了,快过马路!",
+      "other": "哎,那边斑马线绿灯了,赶紧过马路!"
+    },
+    {
+      "id": "zh-Hans-equal-04",
+      "sourceId": "ctx1-single-use-temporal_or_causal_linkage-004",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "不然我肯定又疯狂买买买,没几天就花光了。",
+      "other": "要不然我肯定又疯狂买买买,没几天就全花完了。"
+    },
+    {
+      "id": "zh-Hans-equal-05",
+      "sourceId": "ctx2-single-use-pragmatic_intent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "要说长胖,我这套晚间流程简直完美。",
+      "other": "要说长肉,我这套晚间流程真是完美。"
+    },
+    {
+      "id": "zh-Hans-equal-06",
+      "sourceId": "ctx2-dyadic-use-sense_disambiguation-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "没有,听说他一开口就满嘴脏话,说话特别low,人家当场就下头了。",
+      "other": "没有,听说他一张嘴就满口脏话,说话特别low,人家立马就下头了。"
+    },
+    {
+      "id": "zh-Hans-equal-07",
+      "sourceId": "ctx2-single-ignore-stale_context_resistance-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "我订到江南的omakase了,晚餐套餐一个人25万韩元,刚刚痛痛快快刷了卡,嘿嘿。",
+      "other": "我订到江南的omakase了,晚餐套餐一位25万韩元,刚才痛痛快快刷了卡,嘿嘿。"
+    },
+    {
+      "id": "zh-Hans-equal-08",
+      "sourceId": "ctx2-single-use-register_carryover-002",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "我会把日程重新协调到下周三,然后更新到日历上。",
+      "other": "我会把时间重新协调到下周三,并更新到日历上。"
+    },
+    {
+      "id": "zh-Hans-equal-09",
+      "sourceId": "ctx3-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "店里说暂时没有我穿的码,我就让他们明天直接快递到我家。",
+      "other": "店里说我穿的码暂时没货,我就让他们明天直接寄到我家。"
+    },
+    {
+      "id": "zh-Hans-equal-10",
+      "sourceId": "ctx1-single-use-referent_resolution-001",
+      "targetLanguage": "zh-Hans",
+      "kind": "equal",
+      "text": "不过店里说没货,最后就让他们全给我寄到家里了。",
+      "other": "但是店里说没货,最后就让他们都给我寄到家里了。"
+    }
+  ]
+}

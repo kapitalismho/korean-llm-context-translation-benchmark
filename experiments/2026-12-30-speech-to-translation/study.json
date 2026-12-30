@@ -1,0 +1,451 @@
+{
+  "question": "Which is most accurate from speech to translation when the LLMs are used the way the PuriPuly app uses them?",
+  "inputs": "../2026-12-30-ranking",
+  "scoringRuns": {
+    "speech": "mqm-v3-speech-app-20261230-002"
+  },
+  "recordedAgain": [
+    {
+      "message": "ctx1-dyadic-use-referent_resolution-004",
+      "turn": 0
+    },
+    {
+      "message": "ctx1-dyadic-use-pragmatic_intent_resolution-003",
+      "turn": "message"
+    },
+    {
+      "message": "ctx3-dyadic-use-ellipsis_completion-002",
+      "turn": 2
+    },
+    {
+      "message": "ctx3-single-use-pragmatic_intent_resolution-003",
+      "turn": 2
+    }
+  ],
+  "recognizers": [
+    {
+      "id": "gemini-transcribe-live-1",
+      "name": "Gemini Transcribe Live 1",
+      "deployment": "Cloud API",
+      "run": "asr-gemini-transcribe-live-1-complete-20261230"
+    },
+    {
+      "id": "cohere-2b-gpu",
+      "name": "Cohere Transcribe 2 2B Q6_K",
+      "deployment": "Local GPU",
+      "run": "asr-cohere-2b-gpu-complete-20261230"
+    },
+    {
+      "id": "soniox-stt-rt-v6",
+      "name": "Soniox v6",
+      "deployment": "Cloud API, stt-rt-v6",
+      "run": "asr-soniox-stt-rt-v6-complete-20261230"
+    },
+    {
+      "id": "tinyasr-ko-cpu",
+      "name": "TinyASR Korean",
+      "deployment": "Local CPU",
+      "run": "asr-tinyasr-ko-cpu-complete-20261230"
+    },
+    {
+      "id": "deepgram-nova-3",
+      "name": "Deepgram Nova 3",
+      "deployment": "Cloud API",
+      "run": "asr-deepgram-nova-3-complete-20261230"
+    },
+    {
+      "id": "cohere-nano-cpu",
+      "name": "Cohere Transcribe 2 Nano Q8_0",
+      "deployment": "Local CPU",
+      "run": "asr-cohere-nano-cpu-20261227",
+      "translated": false
+    }
+  ],
+  "translators": [
+    {
+      "id": "gpt6-luna-openai",
+      "name": "GPT-6 Luna"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B"
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B"
+    }
+  ],
+  "endToEnd": [
+    "qwen38-live-translate-two-voice",
+    "gemini4-live-translate-puripuly-both",
+    "gemini35-live-translate-two-voice",
+    "soniox-translate-two-voice"
+  ],
+  "splitByHearing": [
+    "gemini-transcribe-live-1/gpt6-luna-openai",
+    "gemini-transcribe-live-1/index-translate-35b-a3b-free-api",
+    "qwen38-live-translate-two-voice",
+    "gemini4-live-translate-puripuly-both",
+    "gemini35-live-translate-two-voice",
+    "soniox-translate-two-voice"
+  ],
+  "systems": [
+    {
+      "id": "gpt6-luna-openai",
+      "name": "GPT-6 Luna",
+      "published": "gpt6-luna-openai"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "published": "deepseek-v4.1-flash-1214-openrouter"
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B",
+      "published": "gemma-4-26b-openrouter"
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B",
+      "published": "index-translate-35b-a3b-free-api"
+    },
+    {
+      "id": "qwen38-live-translate-two-voice",
+      "name": "Qwen 3.8 Live",
+      "judged": "speech",
+      "runs": [
+        "speech-app-live-qwen38-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini4-live-translate-puripuly-both",
+      "name": "Gemini 4 Live",
+      "judged": "speech",
+      "runs": [
+        "speech-app-live-gemini4-r1-complete-20261230",
+        "speech-app-live-gemini4-r2-complete-20261230",
+        "speech-app-live-gemini4-r3-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini35-live-translate-two-voice",
+      "name": "Gemini 3.5 Live",
+      "judged": "speech",
+      "runs": [
+        "speech-app-live-gemini35-r1-complete-20261230",
+        "speech-app-live-gemini35-r2-complete-20261230",
+        "speech-app-live-gemini35-r3-complete-20261230"
+      ]
+    },
+    {
+      "id": "soniox-translate-two-voice",
+      "name": "Soniox",
+      "judged": "speech",
+      "runs": [
+        "speech-app-live-soniox-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini-transcribe-live-1/gpt6-luna-openai",
+      "name": "Gemini Transcribe Live 1 + GPT-6 Luna",
+      "judged": "speech",
+      "runs": [
+        "speech-app-gemini-transcribe-live-1-luna-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini-transcribe-live-1/deepseek-v4.1-flash-1214-openrouter",
+      "name": "Gemini Transcribe Live 1 + DeepSeek V4.1 Flash 1214",
+      "judged": "speech",
+      "runs": [
+        "speech-app-gemini-transcribe-live-1-ds1214-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini-transcribe-live-1/gemma-4-26b-openrouter",
+      "name": "Gemini Transcribe Live 1 + Gemma 4 26B A4B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-gemini-transcribe-live-1-gemma26b-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "gemini-transcribe-live-1/index-translate-35b-a3b-free-api",
+      "name": "Gemini Transcribe Live 1 + Index-Translate 35B A3B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-gemini-transcribe-live-1-index-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "cohere-2b-gpu/gpt6-luna-openai",
+      "name": "Cohere Transcribe 2 2B Q6_K + GPT-6 Luna",
+      "judged": "speech",
+      "runs": [
+        "speech-app-cohere-2b-gpu-luna-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter",
+      "name": "Cohere Transcribe 2 2B Q6_K + DeepSeek V4.1 Flash 1214",
+      "judged": "speech",
+      "runs": [
+        "speech-app-cohere-2b-gpu-ds1214-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "cohere-2b-gpu/gemma-4-26b-openrouter",
+      "name": "Cohere Transcribe 2 2B Q6_K + Gemma 4 26B A4B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-cohere-2b-gpu-gemma26b-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "cohere-2b-gpu/index-translate-35b-a3b-free-api",
+      "name": "Cohere Transcribe 2 2B Q6_K + Index-Translate 35B A3B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-cohere-2b-gpu-index-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "soniox-stt-rt-v6/gpt6-luna-openai",
+      "name": "Soniox v6 + GPT-6 Luna",
+      "judged": "speech",
+      "runs": [
+        "speech-app-soniox-stt-rt-v6-luna-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "soniox-stt-rt-v6/deepseek-v4.1-flash-1214-openrouter",
+      "name": "Soniox v6 + DeepSeek V4.1 Flash 1214",
+      "judged": "speech",
+      "runs": [
+        "speech-app-soniox-stt-rt-v6-ds1214-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "soniox-stt-rt-v6/gemma-4-26b-openrouter",
+      "name": "Soniox v6 + Gemma 4 26B A4B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-soniox-stt-rt-v6-gemma26b-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "soniox-stt-rt-v6/index-translate-35b-a3b-free-api",
+      "name": "Soniox v6 + Index-Translate 35B A3B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-soniox-stt-rt-v6-index-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "tinyasr-ko-cpu/gpt6-luna-openai",
+      "name": "TinyASR Korean + GPT-6 Luna",
+      "judged": "speech",
+      "runs": [
+        "speech-app-tinyasr-ko-cpu-luna-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "tinyasr-ko-cpu/deepseek-v4.1-flash-1214-openrouter",
+      "name": "TinyASR Korean + DeepSeek V4.1 Flash 1214",
+      "judged": "speech",
+      "runs": [
+        "speech-app-tinyasr-ko-cpu-ds1214-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "tinyasr-ko-cpu/gemma-4-26b-openrouter",
+      "name": "TinyASR Korean + Gemma 4 26B A4B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-tinyasr-ko-cpu-gemma26b-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "tinyasr-ko-cpu/index-translate-35b-a3b-free-api",
+      "name": "TinyASR Korean + Index-Translate 35B A3B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-tinyasr-ko-cpu-index-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "deepgram-nova-3/gpt6-luna-openai",
+      "name": "Deepgram Nova 3 + GPT-6 Luna",
+      "judged": "speech",
+      "runs": [
+        "speech-app-deepgram-nova-3-luna-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "deepgram-nova-3/deepseek-v4.1-flash-1214-openrouter",
+      "name": "Deepgram Nova 3 + DeepSeek V4.1 Flash 1214",
+      "judged": "speech",
+      "runs": [
+        "speech-app-deepgram-nova-3-ds1214-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "deepgram-nova-3/gemma-4-26b-openrouter",
+      "name": "Deepgram Nova 3 + Gemma 4 26B A4B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-deepgram-nova-3-gemma26b-r1-complete-20261230"
+      ]
+    },
+    {
+      "id": "deepgram-nova-3/index-translate-35b-a3b-free-api",
+      "name": "Deepgram Nova 3 + Index-Translate 35B A3B",
+      "judged": "speech",
+      "runs": [
+        "speech-app-deepgram-nova-3-index-r1-complete-20261230"
+      ]
+    }
+  ],
+  "planned": [
+    [
+      {
+        "name": "TinyASR minus Cohere 2B, mean of the four LLMs",
+        "weights": {
+          "tinyasr-ko-cpu/gpt6-luna-openai": 0.25,
+          "tinyasr-ko-cpu/deepseek-v4.1-flash-1214-openrouter": 0.25,
+          "tinyasr-ko-cpu/gemma-4-26b-openrouter": 0.25,
+          "tinyasr-ko-cpu/index-translate-35b-a3b-free-api": 0.25,
+          "cohere-2b-gpu/gpt6-luna-openai": -0.25,
+          "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter": -0.25,
+          "cohere-2b-gpu/gemma-4-26b-openrouter": -0.25,
+          "cohere-2b-gpu/index-translate-35b-a3b-free-api": -0.25
+        }
+      },
+      {
+        "name": "Gemini Transcribe Live 1 minus Cohere 2B, mean of the four LLMs",
+        "weights": {
+          "gemini-transcribe-live-1/gpt6-luna-openai": 0.25,
+          "gemini-transcribe-live-1/deepseek-v4.1-flash-1214-openrouter": 0.25,
+          "gemini-transcribe-live-1/gemma-4-26b-openrouter": 0.25,
+          "gemini-transcribe-live-1/index-translate-35b-a3b-free-api": 0.25,
+          "cohere-2b-gpu/gpt6-luna-openai": -0.25,
+          "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter": -0.25,
+          "cohere-2b-gpu/gemma-4-26b-openrouter": -0.25,
+          "cohere-2b-gpu/index-translate-35b-a3b-free-api": -0.25
+        }
+      },
+      {
+        "name": "Gemini Transcribe Live 1 + GPT-6 Luna, minus Qwen 3.8 Live",
+        "weights": {
+          "gemini-transcribe-live-1/gpt6-luna-openai": 1,
+          "qwen38-live-translate-two-voice": -1
+        }
+      },
+      {
+        "name": "Gemini Transcribe Live 1 + Index-Translate 35B A3B, minus Gemini 4 Live",
+        "weights": {
+          "gemini-transcribe-live-1/index-translate-35b-a3b-free-api": 1,
+          "gemini4-live-translate-puripuly-both": -1
+        }
+      }
+    ]
+  ],
+  "exploratory": [
+    {
+      "name": "Gemini Transcribe Live 1 minus exact text",
+      "weights": {
+        "gemini-transcribe-live-1/gpt6-luna-openai": 0.25,
+        "gemini-transcribe-live-1/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "gemini-transcribe-live-1/gemma-4-26b-openrouter": 0.25,
+        "gemini-transcribe-live-1/index-translate-35b-a3b-free-api": 0.25,
+        "gpt6-luna-openai": -0.25,
+        "deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemma-4-26b-openrouter": -0.25,
+        "index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "Cohere Transcribe 2 2B Q6_K minus exact text",
+      "weights": {
+        "cohere-2b-gpu/gpt6-luna-openai": 0.25,
+        "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "cohere-2b-gpu/gemma-4-26b-openrouter": 0.25,
+        "cohere-2b-gpu/index-translate-35b-a3b-free-api": 0.25,
+        "gpt6-luna-openai": -0.25,
+        "deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemma-4-26b-openrouter": -0.25,
+        "index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "Soniox v6 minus exact text",
+      "weights": {
+        "soniox-stt-rt-v6/gpt6-luna-openai": 0.25,
+        "soniox-stt-rt-v6/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "soniox-stt-rt-v6/gemma-4-26b-openrouter": 0.25,
+        "soniox-stt-rt-v6/index-translate-35b-a3b-free-api": 0.25,
+        "gpt6-luna-openai": -0.25,
+        "deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemma-4-26b-openrouter": -0.25,
+        "index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "TinyASR Korean minus exact text",
+      "weights": {
+        "tinyasr-ko-cpu/gpt6-luna-openai": 0.25,
+        "tinyasr-ko-cpu/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "tinyasr-ko-cpu/gemma-4-26b-openrouter": 0.25,
+        "tinyasr-ko-cpu/index-translate-35b-a3b-free-api": 0.25,
+        "gpt6-luna-openai": -0.25,
+        "deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemma-4-26b-openrouter": -0.25,
+        "index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "Deepgram Nova 3 minus exact text",
+      "weights": {
+        "deepgram-nova-3/gpt6-luna-openai": 0.25,
+        "deepgram-nova-3/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "deepgram-nova-3/gemma-4-26b-openrouter": 0.25,
+        "deepgram-nova-3/index-translate-35b-a3b-free-api": 0.25,
+        "gpt6-luna-openai": -0.25,
+        "deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemma-4-26b-openrouter": -0.25,
+        "index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "Deepgram Nova 3 minus Gemini Transcribe Live 1",
+      "weights": {
+        "deepgram-nova-3/gpt6-luna-openai": 0.25,
+        "deepgram-nova-3/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "deepgram-nova-3/gemma-4-26b-openrouter": 0.25,
+        "deepgram-nova-3/index-translate-35b-a3b-free-api": 0.25,
+        "gemini-transcribe-live-1/gpt6-luna-openai": -0.25,
+        "gemini-transcribe-live-1/deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "gemini-transcribe-live-1/gemma-4-26b-openrouter": -0.25,
+        "gemini-transcribe-live-1/index-translate-35b-a3b-free-api": -0.25
+      }
+    },
+    {
+      "name": "Deepgram Nova 3 minus Cohere 2B",
+      "weights": {
+        "deepgram-nova-3/gpt6-luna-openai": 0.25,
+        "deepgram-nova-3/deepseek-v4.1-flash-1214-openrouter": 0.25,
+        "deepgram-nova-3/gemma-4-26b-openrouter": 0.25,
+        "deepgram-nova-3/index-translate-35b-a3b-free-api": 0.25,
+        "cohere-2b-gpu/gpt6-luna-openai": -0.25,
+        "cohere-2b-gpu/deepseek-v4.1-flash-1214-openrouter": -0.25,
+        "cohere-2b-gpu/gemma-4-26b-openrouter": -0.25,
+        "cohere-2b-gpu/index-translate-35b-a3b-free-api": -0.25
+      }
+    }
+  ]
+}

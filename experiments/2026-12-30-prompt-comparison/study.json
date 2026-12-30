@@ -1,0 +1,48 @@
+{
+  "question": "Does the detailed prompt of PuriPuly translate more naturally than a few lines of instructions, without being less accurate?",
+  "ranking": "../2026-12-30-ranking",
+  "scoringRun": "mqm-v3-prompt-app-20261230-001",
+  "naturalnessRun": "naturalness-prompt-app-20261230-001",
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "runs": [
+        "prompt-app-short-ds1214-r1-20261230",
+        "prompt-app-short-ds1214-r2-20261230",
+        "prompt-app-short-ds1214-r3-20261230"
+      ],
+      "secondSetRun": "prompt-app-voice-short-ds1214-r1-20261230"
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B",
+      "runs": [
+        "puripuly-app-short-gemma26b-r1-20261227",
+        "puripuly-app-short-gemma26b-r2-20261227",
+        "puripuly-app-short-gemma26b-r3-20261227"
+      ],
+      "secondSetRun": "prompt-app-voice-short-gemma26b-r1-20261230"
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B",
+      "runs": [
+        "puripuly-app-short-index-r1-20261227",
+        "puripuly-app-short-index-r2-20261227",
+        "puripuly-app-short-index-r3-20261227"
+      ],
+      "secondSetRun": "prompt-app-voice-short-index-r1-20261230"
+    },
+    {
+      "id": "gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL",
+      "runs": [
+        "puripuly-app-short-e4b-r1-20261227",
+        "puripuly-app-short-e4b-r2-20261227",
+        "puripuly-app-short-e4b-r3-20261227"
+      ],
+      "secondSetRun": "prompt-app-voice-short-e4b-r1-20261230"
+    }
+  ]
+}
