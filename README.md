@@ -2,9 +2,9 @@
 
 [한국어](README.ko.md)
 
-How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems, counts the errors and rates how natural the result sounds. Three more experiments test speech input, the effect of the prompt and the effect of the earlier messages.
+How well do translation systems handle Korean chat when the meaning depends on the messages before it? This benchmark translates 216 Korean messages into English, Japanese and Simplified Chinese with 21 systems, counts the errors and rates how natural the result sounds. Three more experiments test speech input, the effect of the prompt and the effect of the context.
 
-## Ranking
+## Experiment 1: Ranking
 
 ![Mean penalty of 21 systems with 95% intervals; lower is better](experiments/2026-12-30-ranking/assets/ranking.svg)
 
@@ -42,7 +42,7 @@ How well do translation systems handle Korean chat when the meaning depends on t
 
 Compare systems within a language, not languages with each other. **[Full results](experiments/2026-12-30-ranking/)**
 
-## From speech to translation
+## Experiment 2: From speech to translation
 
 What if the user speaks instead of typing? Five speech recognizers were combined with four language models and compared with models that translate speech directly. Mean penalty; lower is better.
 
@@ -68,7 +68,7 @@ What if the user speaks instead of typing? Five speech recognizers were combined
 
 **[Full results](experiments/2026-12-30-speech-to-translation/)**
 
-## A detailed prompt against a few lines
+## Experiment 3: A detailed prompt against a few lines
 
 The nine models at the top of the ranking use a detailed prompt from the chat translation app PuriPuly. Is it better than a few lines that only ask for a translation? Four models translated a second set of 144 messages with both.
 
@@ -83,12 +83,12 @@ The nine models at the top of the ranking use a detailed prompt from the chat tr
 
 **[Full results](experiments/2026-12-30-prompt-comparison/)**
 
-## With and without the earlier turns
+## Experiment 4: With and without context
 
-How much better do translations get when the model also sees the earlier turns? The same four models translated the same 144 messages with the detailed prompt, once from the message alone and once with the earlier turns. Naturalness was rated anew with both translations side by side, so it differs slightly from the table above.
+How much better do translations get when the model also sees the context? The same four models translated the same 144 messages with the detailed prompt, once from the message alone and once with the context. Naturalness was rated anew with both translations side by side, so it differs slightly from the table above.
 
 <!-- table:earlier-turns-en -->
-| Model | Penalty: message alone | Penalty: with earlier turns | Natural: message alone | Natural: with earlier turns |
+| Model | Penalty: message alone | Penalty: with context | Natural: message alone | Natural: with context |
 | --- | ---: | ---: | ---: | ---: |
 | DeepSeek V4.1 Flash 1214 | 4.99 | 0.99 | 3.78 | 4.23 |
 | Gemma 4 26B A4B | 3.65 | 1.19 | 4.19 | 4.48 |
@@ -100,8 +100,8 @@ How much better do translations get when the model also sees the earlier turns? 
 
 ## How it works
 
-1. **Messages.** Each of the 216 messages follows one to three earlier turns. In 144 of them, the earlier turns are needed to understand the message; in 72, they mislead. [Dataset](docs/dataset.md)
-2. **Translation.** Systems that accept earlier turns receive them. The nine models with a prompt were called by PuriPuly's own code. They also see their own translations of what the user said before.
+1. **Messages.** Each of the 216 messages follows one to three earlier turns, its context. In 144 of them, the context is needed to understand the message; in 72, it misleads. [Dataset](docs/dataset.md)
+2. **Translation.** Systems that accept context receive it. The nine models with a prompt were called by PuriPuly's own code. These models also see their own translations of what the user said before.
 3. **Accuracy.** Claude Opus 5.6 compares each translation with an answer key, without knowing which system wrote it. A slip costs 1 point, a wrong detail 5, and a wrong main point 25. The score is the mean over 648 pairs of message and language.
 4. **Naturalness.** In separate sessions, the same model rates only the wording, without knowing the system.
 
@@ -118,10 +118,10 @@ How much better do translations get when the model also sees the earlier turns? 
 
 | Page | Content |
 | --- | --- |
-| [Ranking](experiments/2026-12-30-ranking/) | Error rates, intervals, the second set of messages, tested comparisons, setups and all data |
-| [From speech to translation](experiments/2026-12-30-speech-to-translation/) | All 28 setups, recognition errors, tested comparisons and all data |
-| [Prompt](experiments/2026-12-30-prompt-comparison/) | Accuracy and naturalness by language and model, and all data |
-| [Earlier turns](experiments/2026-12-31-earlier-turns/) | Accuracy and naturalness by language, model and kind of message, and all data |
+| [Experiment 1: Ranking](experiments/2026-12-30-ranking/) | Error rates, intervals, the second set of messages, tested comparisons, setups and all data |
+| [Experiment 2: From speech to translation](experiments/2026-12-30-speech-to-translation/) | All 28 setups, recognition errors, tested comparisons and all data |
+| [Experiment 3: Prompt](experiments/2026-12-30-prompt-comparison/) | Accuracy and naturalness by language and model, and all data |
+| [Experiment 4: Context](experiments/2026-12-31-earlier-turns/) | Accuracy and naturalness by language, model and kind of message, and all data |
 | [Method](docs/methodology.md) | Prompts, settings, speech, judging, checks of the judge, statistics and limits |
 | [Dataset](docs/dataset.md) | How the messages are built, and where they are |
 | [All experiments](experiments/README.md) | Also the older ones |

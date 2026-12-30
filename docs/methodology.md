@@ -1,6 +1,6 @@
 # Method
 
-How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other three experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/), [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/) and [with and without the earlier turns](../experiments/2026-12-31-earlier-turns/), build on it. [What differs](#the-other-experiments) is described below.
+How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other three experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/), [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/) and [with and without context](../experiments/2026-12-31-earlier-turns/), build on it. [What differs](#the-other-experiments) is described below.
 
 - [Messages](#messages)
 - [Translation](#translation)
@@ -197,7 +197,7 @@ All three use the prompt, the requests and the judge of the ranking. Where they 
 - **Naturalness, ratings:** as in the ranking, but added later and only for the second set. Both judges rated all of them. Ratings of the two experiments cannot be compared, because the translations beside them differ.
 - **Intervals:** the models and languages of one message are averaged first, and the messages are resampled 10,000 times.
 
-### With and without the earlier turns
+### With and without context
 
 - **Requests:** without the earlier turns, the `<context>` block is left out, as in the app when a conversation begins. The prompt and all settings stay the same. The translations with the earlier turns are those of the ranking.
 - **Accuracy:** as in the ranking. The new translations were judged one day later, so the judge took its [test](#checking-the-judge) again.

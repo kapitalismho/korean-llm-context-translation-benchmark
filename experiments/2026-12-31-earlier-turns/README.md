@@ -1,9 +1,9 @@
-# With and without the earlier turns
+# With and without context
 
 How much more accurate and natural do translations become when the model also sees the earlier turns of the conversation? Four models translated the same messages with and without them. Judged on December 31, 2026.
 
 - **Message alone:** the request holds only the message, as in the chat translation app PuriPuly when a conversation begins.
-- **With earlier turns:** the request also holds the one to three earlier turns, and the model's own translations of the user's turns. These are the translations of the [ranking](../2026-12-30-ranking/).
+- **With context:** the request also holds the one to three earlier turns, and the model's own translations of the user's turns. These are the translations of the [ranking](../2026-12-30-ranking/).
 
 Everything else is the same: the app's code built every request, with the [detailed prompt](../2026-12-30-ranking/inputs/prompts/puripuly.md) of the ranking.
 
@@ -12,7 +12,7 @@ Everything else is the same: the app's code built every request, with the [detai
 The main result comes from the [second set of 144 messages](../../docs/dataset.md#second-set), which was never used for writing a prompt. Lower penalties and higher naturalness ratings (1 to 5) are better.
 
 <!-- table:earlier-turns-en -->
-| Model | Penalty: message alone | Penalty: with earlier turns | Natural: message alone | Natural: with earlier turns |
+| Model | Penalty: message alone | Penalty: with context | Natural: message alone | Natural: with context |
 | --- | ---: | ---: | ---: | ---: |
 | DeepSeek V4.1 Flash 1214 | 4.99 | 0.99 | 3.78 | 4.23 |
 | Gemma 4 26B A4B | 3.65 | 1.19 | 4.19 | 4.48 |
@@ -26,7 +26,7 @@ The main result comes from the [second set of 144 messages](../../docs/dataset.m
 
 Two examples in English by Gemma 4 26B:
 
-| Earlier turns | Message | Message alone | With earlier turns |
+| Earlier turns | Message | Message alone | With context |
 | --- | --- | --- | --- |
 | The speaker is knitting a scarf and sees a hole in it | 알고 보니까 코가 하나 빠졌더라고요. 다시 풀어야 돼요. | Turns out one of the noses was missing. I have to redo it. | Turns out I dropped a stitch. I have to unravel it and start over. |
 | The speaker only ever draws apples in art class | 근데 제가 옆 분 물통을 엎어서 사과부터 드렸어요. | But I accidentally knocked over the person next to me's water bottle, so I apologized first. | But I spilled the person next to me's water cup, so I gave them an apple first. |
@@ -38,7 +38,7 @@ In the first one, the earlier turns are needed: "코" is a stitch here, not a no
 The difference is the penalty with the earlier turns minus the penalty without them, so a negative one speaks for the earlier turns. In brackets: 95% intervals.
 
 <!-- table:penalty -->
-|  | Message alone | With earlier turns | Difference |
+|  | Message alone | With context | Difference |
 | --- | ---: | ---: | ---: |
 | **All** | 5.55 | 2.14 | -3.40 (-4.58 to -2.25) |
 | English | 5.62 | 1.63 | -3.99 (-5.34 to -2.69) |
@@ -53,7 +53,7 @@ The difference is the penalty with the earlier turns minus the penalty without t
 <!-- /table -->
 
 <!-- table:errors -->
-| Per 100 translations | Message alone | With earlier turns |
+| Per 100 translations | Message alone | With context |
 | --- | ---: | ---: |
 | Critical errors | 17.1 | 5.6 |
 | Errors of 5 points | 21.5 | 12.5 |
@@ -67,7 +67,7 @@ The difference is the penalty with the earlier turns minus the penalty without t
 A positive difference speaks for the earlier turns.
 
 <!-- table:natural -->
-|  | Message alone | With earlier turns | Difference |
+|  | Message alone | With context | Difference |
 | --- | ---: | ---: | ---: |
 | **All** | 3.74 | 4.12 | +0.38 (0.30 to 0.46) |
 | English | 3.89 | 4.24 | +0.35 (0.24 to 0.46) |
@@ -84,7 +84,7 @@ A positive difference speaks for the earlier turns.
 The judge was told to ignore wrong meanings. To see whether they still play a part, this table keeps only the pairs in which neither translation has any error. The gain is smaller there, but it remains. This was looked at after the results were known.
 
 <!-- table:both-right -->
-| Messages | Pairs without any error | Message alone | With earlier turns | Difference |
+| Messages | Pairs without any error | Message alone | With context | Difference |
 | --- | ---: | ---: | ---: | ---: |
 | 144 | 784 | 4.21 | 4.38 | +0.17 (0.10 to 0.25) |
 | 216 | 1408 | 3.93 | 4.07 | +0.14 (0.09 to 0.19) |
@@ -97,7 +97,7 @@ These ratings cannot be compared with those of the ranking or of the [prompt com
 For reference, because the detailed prompt was chosen with English translations of these messages, made with the earlier turns. Three translations each for accuracy, the first one for naturalness.
 
 <!-- table:penalty-benchmark -->
-|  | Message alone | With earlier turns | Difference |
+|  | Message alone | With context | Difference |
 | --- | ---: | ---: | ---: |
 | **All** | 2.25 | 1.29 | -0.97 (-1.36 to -0.60) |
 | English | 2.64 | 1.20 | -1.45 (-2.10 to -0.84) |
@@ -112,7 +112,7 @@ For reference, because the detailed prompt was chosen with English translations 
 <!-- /table -->
 
 <!-- table:errors-benchmark -->
-| Per 100 translations | Message alone | With earlier turns |
+| Per 100 translations | Message alone | With context |
 | --- | ---: | ---: |
 | Critical errors | 4.9 | 2.0 |
 | Errors of 5 points | 16.1 | 11.9 |
@@ -122,7 +122,7 @@ For reference, because the detailed prompt was chosen with English translations 
 <!-- /table -->
 
 <!-- table:natural-benchmark -->
-|  | Message alone | With earlier turns | Difference |
+|  | Message alone | With context | Difference |
 | --- | ---: | ---: | ---: |
 | **All** | 3.58 | 3.82 | +0.24 (0.19 to 0.29) |
 | English | 3.65 | 3.92 | +0.28 (0.21 to 0.35) |

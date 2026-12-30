@@ -9,21 +9,21 @@ export function renderEarlierTurnsTables({ study, results }: EarlierTurns): Reco
   const names = new Map(study.models.map(({ id, name }) => [id, name]));
   const overview = (locale: Locale) => table(
     locale === 'en'
-      ? ['Model', '>Penalty: message alone', '>Penalty: with earlier turns', '>Natural: message alone', '>Natural: with earlier turns']
-      : ['모델', '>벌점: 메시지만', '>벌점: 앞선 대화 포함', '>자연스러움: 메시지만', '>자연스러움: 앞선 대화 포함'],
+      ? ['Model', '>Penalty: message alone', '>Penalty: with context', '>Natural: message alone', '>Natural: with context']
+      : ['모델', '>벌점: 메시지만', '>벌점: 맥락 포함', '>자연스러움: 메시지만', '>자연스러움: 맥락 포함'],
     results.groups.secondSet.filter(({ group }) => names.has(group)).map(({ group, penalty, natural }) => [
       names.get(group) as string, score(penalty.alone), score(penalty.withTurns), score(natural.alone), score(natural.withTurns),
     ]),
   );
   const groups = (set: MessageSet, measure: 'penalty' | 'natural') => table(
-    ['', '>Message alone', '>With earlier turns', '>Difference'],
+    ['', '>Message alone', '>With context', '>Difference'],
     results.groups[set].map((row) => {
       const { alone, withTurns, difference } = row[measure];
       return [LABELS[row.group] ?? names.get(row.group) ?? row.group, score(alone), score(withTurns), withInterval(difference)];
     }),
   );
   const errors = (set: MessageSet) => table(
-    ['Per 100 translations', '>Message alone', '>With earlier turns'],
+    ['Per 100 translations', '>Message alone', '>With context'],
     errorRows(results.errors[set].alone, results.errors[set].withTurns),
   );
   const { hidden, secondJudge } = results.naturalnessChecks;
@@ -37,7 +37,7 @@ export function renderEarlierTurnsTables({ study, results }: EarlierTurns): Reco
     errors: errors('secondSet'),
     'errors-benchmark': errors('benchmark'),
     'both-right': table(
-      ['Messages', '>Pairs without any error', '>Message alone', '>With earlier turns', '>Difference'],
+      ['Messages', '>Pairs without any error', '>Message alone', '>With context', '>Difference'],
       ([['144', 'secondSet'], ['216', 'benchmark']] as const).map(([messages, set]) => {
         const { items, natural } = results.bothRight[set];
         return [messages, String(items), score(natural.alone), score(natural.withTurns), withInterval(natural.difference)];

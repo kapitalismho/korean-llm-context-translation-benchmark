@@ -7,7 +7,7 @@ All four use the same 216 messages, answer key and judge.
 | [Translation quality of 21 systems](2026-12-30-ranking/) | Which system translates most accurately, and how natural does it sound? |
 | [From speech to translation](2026-12-30-speech-to-translation/) | A speech recognizer with a language model, or one model that does both? |
 | [A detailed prompt against a few lines](2026-12-30-prompt-comparison/) | Is a detailed prompt better than a short instruction? |
-| [With and without the earlier turns](2026-12-31-earlier-turns/) | How much do the earlier turns help? |
+| [With and without context](2026-12-31-earlier-turns/) | How much do the earlier turns help? |
 
 ## Older experiments
 
