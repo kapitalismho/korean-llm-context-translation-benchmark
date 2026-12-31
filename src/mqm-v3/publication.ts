@@ -118,8 +118,13 @@ export function readJsonl<T>(filePath: string): T[] {
   return fs.readFileSync(filePath, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line) as T);
 }
 
+interface JudgedMessages {
+  samples: ReadonlyMap<string, { currentSource: { sourceText: string } }>;
+  answerKey: AnswerKey;
+}
+
 /** By message, language and translation text. */
-export function scoreJudgments(rows: readonly JudgmentRow[], { samples, answerKey }: Pick<Publication, 'samples' | 'answerKey'>): Map<string, CellScore> {
+export function scoreJudgments(rows: readonly JudgmentRow[], { samples, answerKey }: JudgedMessages): Map<string, CellScore> {
   const scores = new Map<string, CellScore>();
   for (const { message, language, translation, problems } of rows) {
     const sample = samples.get(message);
@@ -196,7 +201,7 @@ export function checkJudge({ probes, samples, scores }: Pick<Publication, 'probe
 export interface ScoredDraw { row: TranslationRow; score: CellScore }
 
 /** Every translation with its score; an empty one counts as critical. */
-export function scoreDraws(translations: readonly TranslationRow[], scores: ReadonlyMap<string, CellScore>): ScoredDraw[] {
+export function scoreDraws<T extends TranslationRow>(translations: readonly T[], scores: ReadonlyMap<string, CellScore>): Array<{ row: T; score: CellScore }> {
   return translations.map((row) => {
     const score = row.translation.trim() ? scores.get(keyOf(row.message, row.language, row.translation)) : EMPTY_TRANSLATION;
     if (!score) throw new Error(`Translation was not judged: ${row.system} ${row.message} ${row.language}`);

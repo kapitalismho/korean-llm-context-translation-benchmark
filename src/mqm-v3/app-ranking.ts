@@ -8,11 +8,11 @@ import {
   checkJudge, keyOf, observe, readJsonl, scoreDraws, scoreJudgments,
   type JudgeChecks, type JudgmentRow, type Publication, type ScoredDraw, type StudySystem, type TranslationRow,
 } from './publication.js';
-import { compareSystems, testPlanned, type PlannedComparison } from './score.js';
+import { compareSystems, testContrasts, testPlanned, type ContrastResult, type PlannedComparison } from './score.js';
 
 /** A system whose translations and judgments are in the publication that this ranking builds on. */
 interface PublishedSystem { id: string; published: true }
-type AppSystem = StudySystem & { secondSetRun: string };
+type AppSystem = StudySystem & { secondSetRun?: string };
 
 interface AppRankingStudy {
   /** Directories, from the one of this experiment. */
@@ -21,6 +21,8 @@ interface AppRankingStudy {
   /** The first one rates everything, the second one a sample. */
   naturalnessJudges: [string, string];
   systems: Array<PublishedSystem | AppSystem>;
+  /** The same models without the earlier turns; they are not ranked. */
+  withoutContext: Array<StudySystem & { comparedWith: string }>;
   /** Fixed before the translations were judged; only these are tested. */
   plannedComparisons: Array<[string, string]>;
 }
@@ -69,6 +71,8 @@ interface SecondJudge {
 export interface AppRankingResults {
   systems: AppSystemResult[];
   planned: PlannedComparison[];
+  /** Mean penalties of ranked systems and of the same models without the earlier turns. */
+  contextEffect: Array<{ id: string; withContext: number; withoutContext: number } & Omit<ContrastResult, 'name'>>;
   /** Messages that were never used for writing a prompt; one translation each. */
   secondSet: AppSystemResult[];
   judgeChecks: JudgeChecks;
@@ -164,12 +168,20 @@ export function computeAppRanking(dir: string, publication: Publication): AppRan
     return { ...known, prompt: known.prompt?.endsWith('.md') ? path.posix.join(study.publication, known.prompt) : known.prompt };
   });
   const published = new Set(study.systems.filter((system) => 'published' in system).map((system) => system.id));
-  const translated = study.systems.filter((system) => !published.has(system.id)).map((system) => system.id);
+  const onBothSets = study.systems.filter((system) => 'secondSetRun' in system).map((system) => system.id);
   const all = [
     ...draws.filter(({ row }) => !inSecondSet(row.message)),
     ...scoreDraws(publication.translations.filter((row) => published.has(row.system)), publication.scores),
   ];
   const onSecondSet = draws.filter(({ row }) => inSecondSet(row.message));
+
+  const observations = observe(all);
+  const meanOf = (id: string) => mean(observations.filter((row) => row.participantId === id).map((row) => row.penalty));
+  const contrasts = testContrasts(observations, study.withoutContext.map(({ id, comparedWith }) => ({ name: comparedWith, weights: { [comparedWith]: 1, [id]: -1 } })));
+  const contextEffect = study.withoutContext.map(({ id, comparedWith }) => {
+    const { name, ...contrast } = contrasts.find((entry) => entry.name === comparedWith) as ContrastResult;
+    return { id: name, withContext: meanOf(name), withoutContext: meanOf(id), ...contrast };
+  });
 
   const ratings = readJsonl<NaturalnessRating>(path.join(dir, 'evidence/naturalness.jsonl'));
   const [first, second] = study.naturalnessJudges.map((judge) => ratingsByText(ratings, judge));
@@ -183,12 +195,13 @@ export function computeAppRanking(dir: string, publication: Publication): AppRan
     base: { study: { languages }, samples, answerKey, scores, translations: translations.filter((row) => !inSecondSet(row.message)) },
     results: {
       systems: describe(all, ids, first, languages),
-      planned: testPlanned(compareSystems(observe(all), ids), study.plannedComparisons),
-      secondSet: describe(onSecondSet, translated, first, languages),
+      planned: testPlanned(compareSystems(observations, ids), study.plannedComparisons),
+      contextEffect,
+      secondSet: describe(onSecondSet, onBothSets, first, languages),
       judgeChecks: checkJudge({ probes: publication.probes, samples, scores }),
       naturalnessChecks: {
         hidden: { natural: hidden('natural'), stiff: hidden('stiff') },
-        secondJudge: { benchmark: compareJudges(all, ids, first, second), secondSet: compareJudges(onSecondSet, translated, first, second) },
+        secondJudge: { benchmark: compareJudges(all, ids, first, second), secondSet: compareJudges(onSecondSet, onBothSets, first, second) },
       },
     },
   };

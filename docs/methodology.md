@@ -1,6 +1,6 @@
 # Method
 
-How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other three experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/), [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/) and [with and without context](../experiments/2026-12-31-earlier-turns/), build on it. [What differs](#the-other-experiments) is described below.
+How the [ranking](../experiments/2026-12-30-ranking/) was made: what was translated, how each system was run, how the translations were judged, and how the ranking was computed. The other three experiments, [from speech to translation](../experiments/2026-12-30-speech-to-translation/), [a detailed prompt against a few lines](../experiments/2026-12-30-prompt-comparison/) and [with and without context](../experiments/2026-12-31-context-in-real-chat/), build on it. [What differs](#the-other-experiments) is described below.
 
 - [Messages](#messages)
 - [Translation](#translation)
@@ -35,7 +35,8 @@ Fifteen systems translated all 648 pairs three times. All three translations cou
 | System | Translations | Collected |
 | --- | ---: | --- |
 | The nine models with the detailed prompt | 3 | December 30, 2026 |
-| HY-MT3, PLaMo 3, Gemini 4 Live, Gemini 3.5 Live | 3 | December 26 and 27, 2026 |
+| HY-MT3 | 3 | December 31, 2026 |
+| PLaMo 3, Gemini 4 Live, Gemini 3.5 Live | 3 | December 26 and 27, 2026 |
 | VRCLS † | 1 | November 9, 2026 |
 | Google Translate, DeepL, Papago † | 1 | Before October 8, 2026 |
 | Qwen 3.8 Live, Soniox † | 1 | September 27, 2026 |
@@ -62,17 +63,19 @@ Every model receives its own translations. The other person's turns carry none, 
 
 Three things differ from the app. It uses a separate prompt for GPT-6 Luna, while here all nine models share one. It does not offer the Muse models. And it stops a translation at 100 tokens and reports an error, while the limit here was 400, so that long messages could be judged.
 
-The other systems were used the way they are meant to be:
+The other systems received this:
 
 | System | What it receives |
 | --- | --- |
 | PLaMo 3 | The message and the text of the earlier turns, in the model's own format |
-| HY-MT3 | The message alone, with the [prompt from its model card](../experiments/2026-12-mqm-v3-21-system/inputs/prompts/hy-mt3.md) |
+| HY-MT3 | The message and the text of the earlier turns, in the [prompt with background information](../experiments/2026-12-30-ranking/inputs/prompts/hy-mt3-background.md) from its model card |
 | DeepL | The message, with the earlier turns in the API's context field |
 | Papago, VRCLS, Google Translate | The message alone |
 | Gemini Live, Qwen Live, Soniox | The conversation as speech; see [below](#speech) |
 
-So the ranking compares systems as they can be used, not models under identical conditions. A system that takes no earlier turns can only guess what they would have made clear.
+So the ranking compares systems as they can be used, not models under identical conditions. A system that gets no earlier turns can only guess what they would have made clear.
+
+HY-MT3 follows its [model card](https://huggingface.co/tencent/Hy-MT3-7B): nothing was added to the prompt, and the earlier turns carry no speaker names. The ranking page also shows it [without the earlier turns](../experiments/2026-12-30-ranking/#hy-mt3-with-and-without-context).
 
 ### Settings
 
@@ -143,7 +146,7 @@ The message in the box above has two meaning points: the speaker ended up asking
 - **Hidden test items:** every deck has six translations with a known verdict. Three contain a planted error, one belongs to another message, and two are correct. If the judge gets any of them wrong, the whole deck is thrown away and judged again.
 - **Unusable answers:** a judgment that quotes words that are not in the translation is rejected and requested again.
 
-Each translation was judged by one model in December 2026, without a second opinion. The ranking combines two rounds: the nine models with the detailed prompt were judged on December 30, the other twelve systems on December 27. Of the 2,009 translations that occur in both rounds, 39 have a different penalty. If both rounds shared one judgment, the penalties of four systems would change by less than 0.002 points, and the order would stay the same.
+Each translation was judged by one model in December 2026, without a second opinion. The ranking combines three rounds: ten systems were judged on December 27, the nine models with the detailed prompt on December 30, and HY-MT3 on December 31. Of the 2,520 translations that were judged in the first round and again later, 78 have a different penalty. If only one of the two judgments were used everywhere, no penalty would change by more than 0.02 points. Index-Translate 9B and HY-MT3 7B, which are 0.001 points apart, could change places; the rest of the order would stay the same.
 
 ## Judging naturalness
 
@@ -152,9 +155,24 @@ Accuracy says little about whether a sentence sounds like something a person wou
 - **Rating:** 5 means that nobody would notice it is a translation, 3 that it is understandable but stiff or odd, 1 that it is broken. The [instructions](../experiments/2026-12-30-ranking/inputs/rating-prompt.md) tell the judge to ignore wrong meanings.
 - **Procedure:** the translations of one message by all systems stand side by side, without names and in random order. Only the first translation of each system is rated.
 - **Hidden pair:** every deck contains a natural translation and a stiff version of it. If the two ratings are less than two points apart, the deck goes to a new session.
-- **Second judge:** GPT-6 Astra rated a sample of the decks too.
+- **Second judge:** GPT-6.3 Astra rated a sample of the decks too.
+- **HY-MT3** was translated again after the first ratings. So all decks with the 216 messages were rated a second time with its new translations in place of the old ones. Only the ratings of HY-MT3 come from this second time. The other systems show how stable the ratings are: of 11,899 texts rated twice, 81% got the same rating both times, 99.9% differed by at most one point, and no system's mean moved by more than 0.04.
 
 Naturalness never changes the rank. A fluent sentence with a wrong meaning can get a high rating.
+
+### Comparison with a person
+
+The rules for naturalness come from the work on PuriPuly's prompt, where they were compared with the judgment of the maintainer, a native speaker of Korean. The maintainer first chose the more natural translation in 12 pairs without seeing which prompt wrote which, and the rules were adjusted to those answers. Both instructions used here keep two of these rules: added words do not make a translation more natural, and one everyday word in place of another makes no difference.
+
+After that, the answers of the maintainer and of Claude Opus 5.6, the judge used here too, were compared:
+
+| Answers | Count of 29 |
+| --- | ---: |
+| The same | 20 |
+| One of the two saw a tie | 6 |
+| Opposite translations chosen | 3 |
+
+These were translations from English into Korean, so they check the rules and the judge, not the ratings in this benchmark. The record does not say whether the first 12 pairs are among the 29. [Record](https://github.com/kapitalismho/PuriPuly-heart/issues/773#issuecomment-8207784735)
 
 ## Checking the judge
 
@@ -199,14 +217,16 @@ All three use the prompt, the requests and the judge of the ranking. Where they 
 
 ### With and without context
 
-- **Requests:** without the earlier turns, the `<context>` block is left out, as in the app when a conversation begins. The prompt and all settings stay the same. The translations with the earlier turns are those of the ranking.
-- **Accuracy:** as in the ranking. The new translations were judged one day later, so the judge took its [test](#checking-the-judge) again.
-- **Naturalness:** as in the ranking, for both sets of messages. The translations of one message by the four models, with and without the earlier turns, stand side by side. So those of the ranking were rated again, and these ratings cannot be compared with those of the other experiments.
+- **Requests:** without the earlier turns, the `<context>` block is left out, as in the app when a conversation begins. The prompt and all settings stay the same.
+- **Messages:** [real chat](dataset.md#real-chat) with an answer key of its own. GPT-6.3 Astra wrote the key and Claude Opus 5.6 reviewed it, before anything was translated.
+- **Translations:** three per message, model, language and condition. The runs of the two conditions took turns, and every run translated the earlier turns anew.
+- **Accuracy:** as in the ranking. The translations of both conditions lie in mixed decks, and the judge sees the same conversation and answer key for both. So it cannot tell the conditions apart, and the same text gets the same score. The judge took its [test](#checking-the-judge) again on that day.
+- **Complete changes:** message, model and language combinations that go from three wrong translations to three right ones, or the other way round. A wrong translation has an error of 5 points or more. If context had no effect, any three of the six translations of a combination with three wrong ones could be those with context, so each of the two changes would have a chance of 1 in 20.
 - **Intervals:** as in the prompt comparison.
 
 ## Limits
 
-- **No human checked the scores.** Whether people would rank the systems the same way is unknown. Language models also wrote the answer key and the test translations, and no native speaker has reviewed what they accept in Japanese and Chinese, or how natural those translations are.
+- **A person has checked only a small part:** the [rules for naturalness](#comparison-with-a-person), on other translations, and [ten cases in experiment 4](../experiments/2026-12-31-context-in-real-chat/#human-check). Whether people would rank the systems the same way is unknown. Language models also wrote the answer key and the test translations, and no native speaker has reviewed what they accept in Japanese and Chinese, or how natural those translations are.
 - **The judge also wrote the second set of messages.** Claude Opus 5.6 did both, in separate sessions.
 - **Small differences are unreliable.** The judge sometimes gives the same slip 1 point in one translation and none in another.
 - **A wrong digit can slip through.** The judge missed "100%" in place of "1000%" several times.
@@ -218,7 +238,7 @@ All three use the prompt, the requests and the judge of the ranking. Where they 
 
 ## First round
 
-A [first ranking](../experiments/2026-12-mqm-v3-21-system/) and two follow-ups were made on December 27, 2026, with the same messages, audio, answer key and judge. The current ranking takes the translations and judgments of twelve systems from it. For the nine models, these things were different:
+A [first ranking](../experiments/2026-12-mqm-v3-21-system/) and two follow-ups were made on December 27, 2026, with the same messages, audio, answer key and judge. The current ranking takes the translations and judgments of ten systems from it. HY-MT3 ran in Q8_0 there and saw the message without the earlier turns. For the nine models, these things were different:
 
 - **Prompt:** an [older version](../experiments/2026-12-mqm-v3-21-system/inputs/prompts/shared.md), with a few [rules for each target language](../experiments/2026-12-mqm-v3-21-system/inputs/prompts/rules/).
 - **Earlier turns:** their original text only, without the model's own translations.

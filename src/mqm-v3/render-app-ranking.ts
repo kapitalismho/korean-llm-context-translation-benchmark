@@ -1,7 +1,7 @@
 import type { AppRanking, AppSystemResult } from './app-ranking.js';
 import type { StudySystem } from './publication.js';
 import {
-  checksTable, CONTEXT_LABELS, KIND_LABELS, LANGUAGE_LABELS, percent, plannedTable, promptLink, range, score, table,
+  checksTable, CONTEXT_LABELS, KIND_LABELS, LANGUAGE_LABELS, percent, plannedTable, promptLink, range, score, signed, table,
   type FigureRow, type Locale,
 } from './render.js';
 
@@ -56,6 +56,13 @@ export function renderAppRankingTables(ranking: AppRanking): Record<string, stri
       results.systems.map((result) => [labelOf(systemOf(result.id), result.draws), ...perLanguage(result.languageMeans), ...perLanguage(result.languageNatural)]),
     ),
     planned: plannedTable(results.planned, (id) => systemOf(id).name),
+    'context-effect': table(
+      ['System', '>Penalty without', '>Penalty with', '>Difference', '95% interval', 'Different'],
+      results.contextEffect.map((entry) => [
+        systemOf(entry.id).name, score(entry.withoutContext), score(entry.withContext), signed(entry.difference),
+        `${signed(entry.ciLow)} to ${signed(entry.ciHigh)}`, entry.different ? 'Yes' : 'Not shown',
+      ]),
+    ),
     systems: table(
       ['System', 'Model and deployment', 'Earlier turns', 'Prompt'],
       ranking.systems.map((system) => [system.name, system.model, CONTEXT_LABELS[system.context], promptLink(system)]),
@@ -64,7 +71,7 @@ export function renderAppRankingTables(ranking: AppRanking): Record<string, stri
     'naturalness-checks': table(
       ['Check', '>216 messages', '>144 messages'],
       [
-        ['Texts also rated by GPT-6 Astra', String(secondJudge.benchmark.texts), String(secondJudge.secondSet.texts)],
+        ['Texts also rated by GPT-6.3 Astra', String(secondJudge.benchmark.texts), String(secondJudge.secondSet.texts)],
         ['Same rating', percent(secondJudge.benchmark.same, 0), percent(secondJudge.secondSet.same, 0)],
         ['At most one point apart', percent(secondJudge.benchmark.withinOne, 0), percent(secondJudge.secondSet.withinOne, 0)],
         ['Rank correlation of the systems', score(secondJudge.benchmark.rankCorrelation), score(secondJudge.secondSet.rankCorrelation)],

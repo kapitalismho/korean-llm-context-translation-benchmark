@@ -1,0 +1,195 @@
+{
+  "checkedBy": "maintainer, native speaker of Korean",
+  "cases": [
+    {
+      "message": "real-310",
+      "language": "en",
+      "system": "index-translate-35b-a3b-free-api",
+      "judge": "became wrong",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "Aren't you saying they're young? Heh.",
+          "inKorean": "그 사람들이 어리다는 말 아니야?"
+        },
+        {
+          "context": "alone",
+          "translation": "Aren't you a bit young? Haha.",
+          "inKorean": "(네가) 좀 어린 거 아니야?"
+        }
+      ],
+      "answer": "both wrong"
+    },
+    {
+      "message": "real-012",
+      "language": "en",
+      "system": "gemma4-e4b-qat-q4",
+      "judge": "became right",
+      "shown": [
+        {
+          "context": "alone",
+          "translation": "You go to cram school, right? haha",
+          "inKorean": "너 학원 다니지?"
+        },
+        {
+          "context": "withContext",
+          "translation": "I'm at an academy, haha.",
+          "inKorean": "나 학원에 있어."
+        }
+      ],
+      "answer": "both wrong"
+    },
+    {
+      "message": "real-215",
+      "language": "en",
+      "system": "index-translate-35b-a3b-free-api",
+      "judge": "became wrong",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "I've powered it up.",
+          "inKorean": "전원을 켰어요."
+        },
+        {
+          "context": "alone",
+          "translation": "I've swapped in the power unit.",
+          "inKorean": "파워 장치를 갈아 끼웠어요."
+        }
+      ],
+      "answer": "only alone right"
+    },
+    {
+      "message": "real-308",
+      "language": "en",
+      "system": "gemma-4-26b-openrouter",
+      "judge": "became right",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "They actually bought me a laptop to use.",
+          "inKorean": "그쪽에서 나 쓰라고 노트북을 사 줬어."
+        },
+        {
+          "context": "alone",
+          "translation": "I actually bought them a laptop to use.",
+          "inKorean": "내가 그 사람들한테 쓰라고 노트북을 사 줬어."
+        }
+      ],
+      "answer": "only withContext right"
+    },
+    {
+      "message": "real-196",
+      "language": "en",
+      "system": "index-translate-35b-a3b-free-api",
+      "judge": "became right",
+      "shown": [
+        {
+          "context": "alone",
+          "translation": "I fell over.",
+          "inKorean": "나 넘어졌어."
+        },
+        {
+          "context": "withContext",
+          "translation": "It's already past that time~",
+          "inKorean": "벌써 그 시간 지났어."
+        }
+      ],
+      "answer": "only withContext right"
+    },
+    {
+      "message": "real-353",
+      "language": "en",
+      "system": "gemma-4-26b-openrouter",
+      "judge": "became wrong",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "It's 11:23 PM on Saturday here in Hawaii, so it's not quite bedtime yet... probably.",
+          "inKorean": "여기 하와이는 지금 토요일 밤 11시 23분이야."
+        },
+        {
+          "context": "alone",
+          "translation": "It's 11:23 PM on Saturday in Hawaii right now. It's not really bedtime yet... I guess.",
+          "inKorean": "하와이는 지금 토요일 밤 11시 23분이야."
+        }
+      ],
+      "answer": "only withContext right"
+    },
+    {
+      "message": "real-145",
+      "language": "en",
+      "system": "gemma4-e4b-qat-q4",
+      "judge": "became wrong",
+      "shown": [
+        {
+          "context": "alone",
+          "translation": "Um... but isn't that the case in most Asian countries around there?",
+          "inKorean": "근데 그 주변 아시아 국가 대부분이 그렇지 않아요?"
+        },
+        {
+          "context": "withContext",
+          "translation": "Um... but aren't most Asian countries like that in general?",
+          "inKorean": "근데 아시아 국가 대부분이 원래 그렇지 않아요?"
+        }
+      ],
+      "answer": "only withContext right"
+    },
+    {
+      "message": "real-256",
+      "language": "en",
+      "system": "index-translate-35b-a3b-free-api",
+      "judge": "became right",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "If you're thinking about running it yourself, you'd pretty much have to quit your current job to do it.",
+          "inKorean": "직접 돌릴 생각이면, 지금 다니는 직장을 그만둬야 할 정도예요."
+        },
+        {
+          "context": "alone",
+          "translation": "If you're really thinking about doing it yourself, you'd pretty much have to stop what you're doing right now.",
+          "inKorean": "직접 할 생각이면, 지금 하고 있는 걸 멈춰야 할 거예요."
+        }
+      ],
+      "answer": "only withContext right"
+    },
+    {
+      "message": "real-115",
+      "language": "en",
+      "system": "gemma-4-26b-openrouter",
+      "judge": "became wrong",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "I have no doubt they'll end up being as tough as a Gundam lol",
+          "inKorean": "그 사람들은 분명 건담처럼 튼튼해질 거예요."
+        },
+        {
+          "context": "alone",
+          "translation": "I have no doubt you'll become as tough as a Gundam lol",
+          "inKorean": "당신은 분명 건담처럼 튼튼해질 거예요."
+        }
+      ],
+      "answer": "not sure"
+    },
+    {
+      "message": "real-215",
+      "language": "en",
+      "system": "gemma4-e4b-qat-q4",
+      "judge": "became right",
+      "shown": [
+        {
+          "context": "withContext",
+          "translation": "I replaced the power source.",
+          "inKorean": "전원 장치를 교체했어요."
+        },
+        {
+          "context": "alone",
+          "translation": "I replaced the power cord.",
+          "inKorean": "전원 코드를 교체했어요."
+        }
+      ],
+      "answer": "only withContext right"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "question": "How much better do translations of real chat get when the model also sees the lines before the message, and how often do they get worse?",
+  "judge": {
+    "model": "claude-opus-5-6",
+    "effort": "high"
+  },
+  "scoringRun": "mqm-v3-context-rerun-20261231-001",
+  "answerKey": {
+    "writer": "gpt-6.3-astra",
+    "reviewer": "claude-opus-5-6"
+  },
+  "languages": [
+    "en",
+    "ja",
+    "zh-Hans"
+  ],
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1214-openrouter",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "runs": {
+        "alone": [
+          "rerun-alone-ds1214-r1",
+          "rerun-alone-ds1214-r2",
+          "rerun-alone-ds1214-r3"
+        ],
+        "withContext": [
+          "rerun-context-ds1214-r1",
+          "rerun-context-ds1214-r2",
+          "rerun-context-ds1214-r3"
+        ]
+      }
+    },
+    {
+      "id": "gemma-4-26b-openrouter",
+      "name": "Gemma 4 26B A4B",
+      "runs": {
+        "alone": [
+          "rerun-alone-gemma26b-r1",
+          "rerun-alone-gemma26b-r2",
+          "rerun-alone-gemma26b-r3"
+        ],
+        "withContext": [
+          "rerun-context-gemma26b-r1",
+          "rerun-context-gemma26b-r2",
+          "rerun-context-gemma26b-r3"
+        ]
+      }
+    },
+    {
+      "id": "index-translate-35b-a3b-free-api",
+      "name": "Index-Translate 35B A3B",
+      "runs": {
+        "alone": [
+          "rerun-alone-index-r1",
+          "rerun-alone-index-r2",
+          "rerun-alone-index-r3"
+        ],
+        "withContext": [
+          "rerun-context-index-r1",
+          "rerun-context-index-r2",
+          "rerun-context-index-r3"
+        ]
+      }
+    },
+    {
+      "id": "gemma4-e4b-qat-q4",
+      "name": "Gemma 4 E4B QAT Q4_K_XL",
+      "runs": {
+        "alone": [
+          "rerun-alone-e4b-r1",
+          "rerun-alone-e4b-r2",
+          "rerun-alone-e4b-r3"
+        ],
+        "withContext": [
+          "rerun-context-e4b-r1",
+          "rerun-context-e4b-r2",
+          "rerun-context-e4b-r3"
+        ]
+      }
+    }
+  ]
+}

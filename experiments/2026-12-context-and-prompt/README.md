@@ -1,6 +1,6 @@
 # Earlier turns and prompt
 
-> The detailed prompt here is an older version. See the current experiments on the [prompt](../2026-12-30-prompt-comparison/) and on the [earlier turns](../2026-12-31-earlier-turns/).
+> The detailed prompt here is an older version. See the current experiments on the [prompt](../2026-12-30-prompt-comparison/) and on the [earlier turns](../2026-12-31-context-in-real-chat/).
 
 How much do the earlier turns help, and how much does a detailed prompt? Four models translated the 216 messages under different conditions, three times each. Collected and judged in December 2026 with the messages, answer key and judge of the [ranking](../2026-12-mqm-v3-21-system/).
 

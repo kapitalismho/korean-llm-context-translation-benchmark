@@ -8,11 +8,14 @@
   },
   "scoringRuns": [
     "mqm-v3-ranking-app-20261230-001",
-    "mqm-v3-ranking-app-voice-20261230-002"
+    "mqm-v3-ranking-app-voice-20261230-002",
+    "mqm-v3-ranking-hymt3-context-20261231-001",
+    "mqm-v3-hymt3-context-or-not-20261231-001"
   ],
   "naturalnessRuns": [
     "naturalness-ranking-app-20261230-001",
-    "naturalness-ranking-app-voice-20261230-001"
+    "naturalness-ranking-app-voice-20261230-001",
+    "naturalness-ranking-hymt3-context-20261231-001"
   ],
   "naturalnessJudges": [
     "claude-opus-5-6",
@@ -150,8 +153,17 @@
       "published": true
     },
     {
-      "id": "hymt3-7b-q8-default",
-      "published": true
+      "id": "hymt3-7b-q4km-context",
+      "name": "HY-MT3 7B Q4_K_M",
+      "kind": "local",
+      "model": "Hy-MT3-7B-Q4_K_M, llama.cpp, model-card sampling",
+      "context": "text",
+      "prompt": "inputs/prompts/hy-mt3-background.md",
+      "runs": [
+        "hymt3-context-7b-r1-20261231",
+        "hymt3-context-7b-r2-20261231",
+        "hymt3-context-7b-r3-20261231"
+      ]
     },
     {
       "id": "plamo3-translate-2b-q4km",
@@ -182,8 +194,17 @@
       "published": true
     },
     {
-      "id": "hymt3-1.8b-q8-default",
-      "published": true
+      "id": "hymt3-1.8b-q4km-context",
+      "name": "HY-MT3 1.8B Q4_K_M",
+      "kind": "local",
+      "model": "Hy-MT3-1.8B-Q4_K_M, llama.cpp, model-card sampling",
+      "context": "text",
+      "prompt": "inputs/prompts/hy-mt3-background.md",
+      "runs": [
+        "hymt3-context-1.8b-r1-20261231",
+        "hymt3-context-1.8b-r2-20261231",
+        "hymt3-context-1.8b-r3-20261231"
+      ]
     },
     {
       "id": "soniox-translate-two-voice",
@@ -192,6 +213,36 @@
     {
       "id": "google-cloud-translate-basic",
       "published": true
+    }
+  ],
+  "withoutContext": [
+    {
+      "id": "hymt3-7b-q4km-default",
+      "name": "HY-MT3 7B Q4_K_M",
+      "kind": "local",
+      "model": "Hy-MT3-7B-Q4_K_M, llama.cpp, model-card sampling",
+      "context": "none",
+      "prompt": "../2026-12-mqm-v3-21-system/inputs/prompts/hy-mt3.md",
+      "runs": [
+        "hymt3-alone-7b-r1-20261231",
+        "hymt3-alone-7b-r2-20261231",
+        "hymt3-alone-7b-r3-20261231"
+      ],
+      "comparedWith": "hymt3-7b-q4km-context"
+    },
+    {
+      "id": "hymt3-1.8b-q4km-default",
+      "name": "HY-MT3 1.8B Q4_K_M",
+      "kind": "local",
+      "model": "Hy-MT3-1.8B-Q4_K_M, llama.cpp, model-card sampling",
+      "context": "none",
+      "prompt": "../2026-12-mqm-v3-21-system/inputs/prompts/hy-mt3.md",
+      "runs": [
+        "hymt3-alone-1.8b-r1-20261231",
+        "hymt3-alone-1.8b-r2-20261231",
+        "hymt3-alone-1.8b-r3-20261231"
+      ],
+      "comparedWith": "hymt3-1.8b-q4km-context"
     }
   ],
   "plannedComparisons": [

@@ -86,7 +86,7 @@ No such rise was found in English and Chinese.
 After the main result was known, every translation was also rated on its own, from 1 to 5, by two judges from different vendors:
 
 <!-- table:ratings -->
-|  | Claude Opus 5.6: short | detailed | difference | GPT-6 Astra: short | detailed | difference |
+|  | Claude Opus 5.6: short | detailed | difference | GPT-6.3 Astra: short | detailed | difference |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **All** | 3.75 | 4.08 | +0.33 (0.28 to 0.38) | 4.17 | 4.40 | +0.23 (0.19 to 0.28) |
 | English | 3.87 | 4.23 | +0.36 (0.28 to 0.44) | 4.20 | 4.47 | +0.27 (0.20 to 0.34) |
@@ -99,7 +99,7 @@ After the main result was known, every translation was also rated on its own, fr
 <!-- /table -->
 
 <!-- table:rating-shares -->
-| Share of the translations | Claude Opus 5.6: short | detailed | GPT-6 Astra: short | detailed |
+| Share of the translations | Claude Opus 5.6: short | detailed | GPT-6.3 Astra: short | detailed |
 | --- | ---: | ---: | ---: | ---: |
 | 3 or lower: stiff or odd | 35.8% | 23.4% | 23.8% | 16.0% |
 | 5: nobody would notice it is a translation | 20.9% | 38.1% | 45.8% | 60.6% |
@@ -156,8 +156,8 @@ The judge of naturalness first had to pass a test with known answers, and every 
 | Stiff version of a translation recognized as less natural | 60 | 100.0% |
 | Two equally natural translations called equal | 30 | 90.0% |
 | Pairs judged twice in opposite order with opposite verdicts | 404 | 5.0% |
-| GPT-6 Astra on the same side, where both judges chose one | 300 | 93.0% |
-| Mean preference for the detailed prompt by Claude Opus 5.6 and by GPT-6 Astra | 300 | +0.20 and +0.19 |
+| GPT-6.3 Astra on the same side, where both judges chose one | 300 | 93.0% |
+| Mean preference for the detailed prompt by Claude Opus 5.6 and by GPT-6.3 Astra | 300 | +0.20 and +0.19 |
 <!-- /table -->
 
 The checks of the accuracy judge are on the [ranking page](../2026-12-30-ranking/#judge-checks).
@@ -165,6 +165,7 @@ The checks of the accuracy judge are on the [ranking page](../2026-12-30-ranking
 ## Limits
 
 - One model wrote the second set of messages and judged everything. No native speaker has checked how natural the Japanese and Chinese translations are.
+- The rules for naturalness were compared with the maintainer's own judgment, on translations from English into Korean: of 29 answers, 20 were the same, in 6 one side saw a tie, and only 3 were opposite. [Details](../../docs/methodology.md#comparison-with-a-person)
 - The results by language and model look at many numbers at once, so a single one may be chance.
 - Each conversation ends with one judged message. Whether tone and names stay consistent over a long chat was not tested.
 - No pass mark was set for the prompt. The plan first had one, and it was dropped before any score was seen.

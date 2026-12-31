@@ -182,7 +182,7 @@
       "ciLow": 1.8251028806584366,
       "ciHigh": 2.708371913580245,
       "rankLow": 8,
-      "rankHigh": 10,
+      "rankHigh": 11,
       "draws": 3,
       "languageMeans": {
         "en": 1.9969135802469131,
@@ -207,7 +207,7 @@
       "ciLow": 1.787988683127572,
       "ciHigh": 2.871514917695473,
       "rankLow": 8,
-      "rankHigh": 10,
+      "rankHigh": 11,
       "draws": 3,
       "languageMeans": {
         "en": 2.8410493827160486,
@@ -224,6 +224,31 @@
         "zh-Hans": 3.935185185185185
       },
       "awkwardShare": 0.279320987654321
+    },
+    {
+      "id": "hymt3-7b-q4km-context",
+      "items": 648,
+      "mean": 2.294753086419752,
+      "ciLow": 1.7582047325102887,
+      "ciHigh": 2.879642489711933,
+      "rankLow": 8,
+      "rankHigh": 11,
+      "draws": 3,
+      "languageMeans": {
+        "en": 2.6929012345679,
+        "ja": 1.864197530864197,
+        "zh-Hans": 2.3271604938271606
+      },
+      "criticalShare": 0.044753086419753084,
+      "seriousShare": 0.19804526748971193,
+      "cleanShare": 0.5761316872427984,
+      "natural": 3.2623456790123457,
+      "languageNatural": {
+        "en": 3.1805555555555554,
+        "ja": 3.4166666666666665,
+        "zh-Hans": 3.189814814814815
+      },
+      "awkwardShare": 0.6419753086419753
     },
     {
       "id": "qwen38-live-translate-two-voice",
@@ -249,31 +274,6 @@
         "zh-Hans": 3.5694444444444446
       },
       "awkwardShare": 0.5725308641975309
-    },
-    {
-      "id": "hymt3-7b-q8-default",
-      "items": 648,
-      "mean": 3.0360082304526745,
-      "ciLow": 2.4238554526748977,
-      "ciHigh": 3.6903420781893006,
-      "rankLow": 10,
-      "rankHigh": 12,
-      "draws": 3,
-      "languageMeans": {
-        "en": 4.101851851851854,
-        "ja": 1.9521604938271608,
-        "zh-Hans": 3.054012345679012
-      },
-      "criticalShare": 0.06430041152263374,
-      "seriousShare": 0.25,
-      "cleanShare": 0.4732510288065844,
-      "natural": 3.003086419753086,
-      "languageNatural": {
-        "en": 2.763888888888889,
-        "ja": 3.212962962962963,
-        "zh-Hans": 3.0324074074074074
-      },
-      "awkwardShare": 0.7361111111111112
     },
     {
       "id": "plamo3-translate-2b-q4km",
@@ -451,27 +451,27 @@
       "awkwardShare": 0.75
     },
     {
-      "id": "hymt3-1.8b-q8-default",
+      "id": "hymt3-1.8b-q4km-context",
       "items": 648,
-      "mean": 6.796296296296297,
-      "ciLow": 5.884747942386827,
-      "ciHigh": 7.783976337448558,
+      "mean": 6.650205761316873,
+      "ciLow": 5.759760802469137,
+      "ciHigh": 7.541165123456788,
       "rankLow": 17,
-      "rankHigh": 21,
+      "rankHigh": 20,
       "draws": 3,
       "languageMeans": {
-        "en": 8.44598765432099,
-        "ja": 5.754629629629626,
-        "zh-Hans": 6.188271604938271
+        "en": 7.3132716049382696,
+        "ja": 6.782407407407409,
+        "zh-Hans": 5.854938271604938
       },
-      "criticalShare": 0.1558641975308642,
-      "seriousShare": 0.49897119341563784,
-      "cleanShare": 0.2366255144032922,
-      "natural": 2.4722222222222223,
+      "criticalShare": 0.15020576131687244,
+      "seriousShare": 0.4763374485596708,
+      "cleanShare": 0.25462962962962965,
+      "natural": 2.5617283950617282,
       "languageNatural": {
-        "en": 2.2546296296296298,
-        "ja": 2.6296296296296298,
-        "zh-Hans": 2.5324074074074074
+        "en": 2.449074074074074,
+        "ja": 2.5787037037037037,
+        "zh-Hans": 2.6574074074074074
       },
       "awkwardShare": 0.8564814814814815
     },
@@ -561,6 +561,28 @@
       "ciLow": -0.04529320987654328,
       "ciHigh": 0.2896347736625509,
       "adjustedP": 0.20360319324716614,
+      "different": false
+    }
+  ],
+  "contextEffect": [
+    {
+      "id": "hymt3-7b-q4km-context",
+      "withContext": 2.2947530864197523,
+      "withoutContext": 3.1183127572016454,
+      "difference": -0.8235596707818923,
+      "ciLow": -1.3390560699588476,
+      "ciHigh": -0.3440457818930047,
+      "adjustedP": 0.003187710078136958,
+      "different": true
+    },
+    {
+      "id": "hymt3-1.8b-q4km-context",
+      "withContext": 6.650205761316873,
+      "withoutContext": 7.150205761316878,
+      "difference": -0.5000000000000004,
+      "ciLow": -1.2234182098765436,
+      "ciHigh": 0.18420781893004085,
+      "adjustedP": 0.16922164294411188,
       "different": false
     }
   ],
@@ -826,10 +848,10 @@
     },
     "secondJudge": {
       "benchmark": {
-        "texts": 1567,
-        "same": 0.629865985960434,
-        "withinOne": 0.97319719208679,
-        "rankCorrelation": 0.9883116883116884
+        "texts": 1583,
+        "same": 0.6291850915982312,
+        "withinOne": 0.9747315224257739,
+        "rankCorrelation": 0.9844155844155844
       },
       "secondSet": {
         "texts": 1155,

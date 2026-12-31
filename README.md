@@ -20,10 +20,10 @@ How well do translation systems handle Korean chat when the meaning depends on t
 | 3–5 | Gemma 4 26B A4B | Cloud model | **0.76** | 0.76 | 0.68 | 0.83 | 4.51 |
 | 6–7 | Muse Glimmer 1.5 | Cloud model | **1.27** | 1.04 | 1.44 | 1.33 | 3.85 |
 | 6–7 | Index-Translate 35B A3B | Cloud model | **1.49** | 1.49 | 1.70 | 1.30 | 4.16 |
-| 8–10 | Gemma 4 E4B QAT Q4_K_XL | Local model | **2.24** | 2.00 | 2.07 | 2.65 | 3.77 |
-| 8–10 | Index-Translate 9B | Cloud model | **2.29** | 2.84 | 1.96 | 2.08 | 3.89 |
+| 8–11 | Gemma 4 E4B QAT Q4_K_XL | Local model | **2.24** | 2.00 | 2.07 | 2.65 | 3.77 |
+| 8–11 | Index-Translate 9B | Cloud model | **2.29** | 2.84 | 1.96 | 2.08 | 3.89 |
+| 8–11 | HY-MT3 7B Q4_K_M | Local model | **2.29** | 2.69 | 1.86 | 2.33 | 3.26 |
 | 8–12 | Qwen 3.8 Live † ‡ | Speech translation | **2.69** | 2.67 | 2.84 | 2.56 | 3.35 |
-| 10–12 | HY-MT3 7B Q8_0 | Local model | **3.04** | 4.10 | 1.95 | 3.05 | 3.00 |
 | 11–13 | PLaMo 3 2B Q4_K_M | Local model | **3.46** | 4.05 | 2.48 | 3.85 | 3.27 |
 | 12–14 | Gemini 4 Live ‡ | Speech translation | **3.72** | 5.47 | 2.68 | 3.02 | 2.98 |
 | 14–16 | Papago † | Translation service | **4.56** | 6.03 | 3.08 | 4.57 | 2.69 |
@@ -31,7 +31,7 @@ How well do translation systems handle Korean chat when the meaning depends on t
 | 14–16 | Gemini 3.5 Live ‡ | Speech translation | **4.85** | 7.02 | 3.13 | 4.40 | 2.89 |
 | 16–19 | DeepL † | Translation service | **5.85** | 6.43 | 3.42 | 7.71 | 3.20 |
 | 17–20 | PLaMo 3 0.8B Q4_K_M | Local model | **6.54** | 7.48 | 4.69 | 7.46 | 2.78 |
-| 17–21 | HY-MT3 1.8B Q8_0 | Local model | **6.80** | 8.45 | 5.75 | 6.19 | 2.47 |
+| 17–20 | HY-MT3 1.8B Q4_K_M | Local model | **6.65** | 7.31 | 6.78 | 5.85 | 2.56 |
 | 18–21 | Soniox † ‡ | Speech translation | **7.09** | 7.67 | 5.53 | 8.07 | 2.35 |
 | 19–21 | Google Translate † | Translation service | **7.45** | 2.86 | 15.13 | 4.37 | 2.53 |
 <!-- /table -->
@@ -85,31 +85,41 @@ The nine models at the top of the ranking use a detailed prompt from the chat tr
 
 ## Experiment 4: With and without context
 
-How much better do translations get when the model also sees the context? The same four models translated the same 144 messages with the detailed prompt, once from the message alone and once with the context. Naturalness was rated anew with both translations side by side, so it differs slightly from the table above.
+Does context make translations better? The same four models translated 406 real messages, drawn at random from the Korean Ubuntu chat channel, from the message alone and with the three lines before it as context. Mean penalty; lower is better.
 
-<!-- table:earlier-turns-en -->
-| Model | Penalty: message alone | Penalty: with context | Natural: message alone | Natural: with context |
-| --- | ---: | ---: | ---: | ---: |
-| DeepSeek V4.1 Flash 1214 | 4.99 | 0.99 | 3.78 | 4.23 |
-| Gemma 4 26B A4B | 3.65 | 1.19 | 4.19 | 4.48 |
-| Index-Translate 35B A3B | 6.77 | 2.51 | 3.74 | 4.14 |
-| Gemma 4 E4B QAT Q4_K_XL | 6.77 | 3.89 | 3.28 | 3.63 |
+<!-- table:context-en -->
+| Model | Message alone | With context |
+| --- | ---: | ---: |
+| DeepSeek V4.1 Flash 1214 | 2.25 | 1.08 |
+| Gemma 4 26B A4B | 1.86 | 1.09 |
+| Index-Translate 35B A3B | 3.10 | 2.33 |
+| Gemma 4 E4B QAT Q4_K_XL | 3.41 | 2.66 |
+| **Average** | 2.65 | 1.79 |
 <!-- /table -->
 
-**[Full results](experiments/2026-12-31-earlier-turns/)**
+Context can also get in the way. To rule out most of the luck, everything was translated three times, and we counted where all three results flipped. The shares are of 4,872 combinations: 406 messages, four models and three languages. A translation is wrong if it has an error of 5 points or more.
+
+<!-- table:context-changes-en -->
+- **5.2%** were wrong all three times without context, and right all three times with it.
+- **1.3%** were right all three times without context, and wrong all three times with it.
+<!-- /table -->
+
+The share that got worse may be too high. A native speaker of Korean checked five cases of each kind, and agreed with four that were judged better but only one that was judged worse. Answers of fewer than five characters and voice chat were not tested.
+
+**[Full results](experiments/2026-12-31-context-in-real-chat/)**
 
 ## How it works
 
 1. **Messages.** Each of the 216 messages follows one to three earlier turns, its context. In 144 of them, the context is needed to understand the message; in 72, it misleads. [Dataset](docs/dataset.md)
-2. **Translation.** Systems that accept context receive it. The nine models with a prompt were called by PuriPuly's own code. These models also see their own translations of what the user said before.
+2. **Translation.** Systems that accept context receive it. The nine models at the top of the table were called by PuriPuly's own code. These models also see their own translations of what the user said before.
 3. **Accuracy.** Claude Opus 5.6 compares each translation with an answer key, without knowing which system wrote it. A slip costs 1 point, a wrong detail 5, and a wrong main point 25. The score is the mean over 648 pairs of message and language.
-4. **Naturalness.** In separate sessions, the same model rates only the wording, without knowing the system.
+4. **Naturalness.** In separate sessions, the same model rates only the wording, without knowing the system. The rules were adjusted to the judgment of the maintainer, a native speaker of Korean. Of 29 answers compared after that, 20 were the same, in 6 one side saw a tie, and in only 3 the two chose opposite translations. This was done with translations from English into Korean. [Details](docs/methodology.md#comparison-with-a-person)
 
 **[The method in detail](docs/methodology.md)**
 
 ## Limits
 
-- **No human has checked the scores.** One model judges everything, and no native speaker has reviewed the Japanese and Chinese translations or what the answer key accepts. GPT-6 Astra, a judge from another vendor, put the systems in nearly the same order of naturalness.
+- **A person has checked only a small part:** the naturalness comparison above and ten cases in experiment 4. One model gives all the scores, and no native speaker has reviewed the Japanese and Chinese translations or what the answer key accepts. GPT-6.3 Astra, a judge from another vendor, put the systems in nearly the same order of naturalness.
 - **Small gaps mean little.** Changing only spelling or punctuation changed the verdict in 7.5% of test cases, by one point each.
 - **The prompt was chosen with some of these messages.** On the second set of 144 messages, the nine models came out in nearly the same order.
 - **The systems were collected on different dates**, some of them in September 2026.
@@ -121,7 +131,7 @@ How much better do translations get when the model also sees the context? The sa
 | [Experiment 1: Ranking](experiments/2026-12-30-ranking/) | Error rates, intervals, the second set of messages, tested comparisons, setups and all data |
 | [Experiment 2: From speech to translation](experiments/2026-12-30-speech-to-translation/) | All 28 setups, recognition errors, tested comparisons and all data |
 | [Experiment 3: Prompt](experiments/2026-12-30-prompt-comparison/) | Accuracy and naturalness by language and model, and all data |
-| [Experiment 4: Context](experiments/2026-12-31-earlier-turns/) | Accuracy and naturalness by language, model and kind of message, and all data |
+| [Experiment 4: Context](experiments/2026-12-31-context-in-real-chat/) | Results by language and model, translations that got better or worse, examples and all data |
 | [Method](docs/methodology.md) | Prompts, settings, speech, judging, checks of the judge, statistics and limits |
 | [Dataset](docs/dataset.md) | How the messages are built, and where they are |
 | [All experiments](experiments/README.md) | Also the older ones |

@@ -23,10 +23,10 @@ The rank depends on accuracy alone. Naturalness was measured separately and is n
 | 3–5 | Gemma 4 26B A4B | 0.76 | 0.50–1.11 | 1.4% | 7.3% | 84.2% | 4.51 | 7% |
 | 6–7 | Muse Glimmer 1.5 | 1.27 | 1.00–1.61 | 1.7% | 12.6% | 67.2% | 3.85 | 34% |
 | 6–7 | Index-Translate 35B A3B | 1.49 | 1.11–1.96 | 2.1% | 16.7% | 66.5% | 4.16 | 17% |
-| 8–10 | Gemma 4 E4B QAT Q4_K_XL | 2.24 | 1.83–2.71 | 3.4% | 22.7% | 54.8% | 3.77 | 36% |
-| 8–10 | Index-Translate 9B | 2.29 | 1.79–2.87 | 4.6% | 21.1% | 63.0% | 3.89 | 28% |
+| 8–11 | Gemma 4 E4B QAT Q4_K_XL | 2.24 | 1.83–2.71 | 3.4% | 22.7% | 54.8% | 3.77 | 36% |
+| 8–11 | Index-Translate 9B | 2.29 | 1.79–2.87 | 4.6% | 21.1% | 63.0% | 3.89 | 28% |
+| 8–11 | HY-MT3 7B Q4_K_M | 2.29 | 1.76–2.88 | 4.5% | 19.8% | 57.6% | 3.26 | 64% |
 | 8–12 | Qwen 3.8 Live † ‡ | 2.69 | 2.12–3.31 | 3.9% | 26.2% | 51.1% | 3.35 | 57% |
-| 10–12 | HY-MT3 7B Q8_0 | 3.04 | 2.42–3.69 | 6.4% | 25.0% | 47.3% | 3.00 | 74% |
 | 11–13 | PLaMo 3 2B Q4_K_M | 3.46 | 2.78–4.18 | 7.3% | 29.5% | 50.9% | 3.27 | 58% |
 | 12–14 | Gemini 4 Live ‡ | 3.72 | 3.24–4.30 | 7.7% | 32.2% | 42.1% | 2.98 | 69% |
 | 14–16 | Papago † | 4.56 | 3.90–5.31 | 10.0% | 36.0% | 34.4% | 2.69 | 83% |
@@ -34,7 +34,7 @@ The rank depends on accuracy alone. Naturalness was measured separately and is n
 | 14–16 | Gemini 3.5 Live ‡ | 4.85 | 4.22–5.54 | 9.5% | 42.5% | 31.9% | 2.89 | 73% |
 | 16–19 | DeepL † | 5.85 | 4.96–6.74 | 10.9% | 49.5% | 32.8% | 3.20 | 61% |
 | 17–20 | PLaMo 3 0.8B Q4_K_M | 6.54 | 5.61–7.50 | 15.2% | 48.0% | 27.7% | 2.78 | 75% |
-| 17–21 | HY-MT3 1.8B Q8_0 | 6.80 | 5.88–7.78 | 15.6% | 49.9% | 23.7% | 2.47 | 86% |
+| 17–20 | HY-MT3 1.8B Q4_K_M | 6.65 | 5.76–7.54 | 15.0% | 47.6% | 25.5% | 2.56 | 86% |
 | 18–21 | Soniox † ‡ | 7.09 | 6.05–8.19 | 15.4% | 52.9% | 24.7% | 2.35 | 85% |
 | 19–21 | Google Translate † | 7.45 | 6.64–8.34 | 19.1% | 45.4% | 34.1% | 2.53 | 80% |
 <!-- /table -->
@@ -42,7 +42,8 @@ The rank depends on accuracy alone. Naturalness was measured separately and is n
 - **GPT-6 Luna is the most accurate.** None of its 1,944 translations gets the main point wrong.
 - **Places 2 to 5 are not clearly separated.** Muse Ember, both DeepSeek models and Gemma 4 26B have overlapping ranges.
 - **Among those four, Gemma 4 26B sounds the most natural**, almost as natural as GPT-6 Luna.
-- **The nine models with the detailed prompt take the first nine places.** The last two of them overlap with Qwen 3.8 Live.
+- **The nine models with the detailed prompt fill the first nine rows.** The last two of them, Gemma 4 E4B and Index-Translate 9B, are not clearly separated from HY-MT3 7B and Qwen 3.8 Live.
+- **HY-MT3 7B is about as accurate as Gemma 4 E4B, but sounds less natural:** 3.26 against 3.77. Both run on the user's own computer.
 
 If a critical error counted 10 or 15 points instead of 25, places one to seven would stay the same.
 
@@ -62,8 +63,8 @@ Compare systems within a language, not languages with each other.
 | Index-Translate 35B A3B | 1.49 | 1.70 | 1.30 | 4.17 | 3.92 | 4.40 |
 | Gemma 4 E4B QAT Q4_K_XL | 2.00 | 2.07 | 2.65 | 3.94 | 3.77 | 3.62 |
 | Index-Translate 9B | 2.84 | 1.96 | 2.08 | 4.07 | 3.68 | 3.94 |
+| HY-MT3 7B Q4_K_M | 2.69 | 1.86 | 2.33 | 3.18 | 3.42 | 3.19 |
 | Qwen 3.8 Live † ‡ | 2.67 | 2.84 | 2.56 | 3.43 | 3.04 | 3.57 |
-| HY-MT3 7B Q8_0 | 4.10 | 1.95 | 3.05 | 2.76 | 3.21 | 3.03 |
 | PLaMo 3 2B Q4_K_M | 4.05 | 2.48 | 3.85 | 3.41 | 3.53 | 2.89 |
 | Gemini 4 Live ‡ | 5.47 | 2.68 | 3.02 | 2.94 | 3.04 | 2.96 |
 | Papago † | 6.03 | 3.08 | 4.57 | 2.65 | 2.74 | 2.69 |
@@ -71,7 +72,7 @@ Compare systems within a language, not languages with each other.
 | Gemini 3.5 Live ‡ | 7.02 | 3.13 | 4.40 | 2.88 | 2.99 | 2.80 |
 | DeepL † | 6.43 | 3.42 | 7.71 | 3.56 | 2.95 | 3.10 |
 | PLaMo 3 0.8B Q4_K_M | 7.48 | 4.69 | 7.46 | 2.86 | 3.13 | 2.37 |
-| HY-MT3 1.8B Q8_0 | 8.45 | 5.75 | 6.19 | 2.25 | 2.63 | 2.53 |
+| HY-MT3 1.8B Q4_K_M | 7.31 | 6.78 | 5.85 | 2.45 | 2.58 | 2.66 |
 | Soniox † ‡ | 7.67 | 5.53 | 8.07 | 2.33 | 2.45 | 2.26 |
 | Google Translate † | 2.86 | 15.13 | 4.37 | 3.29 | 1.33 | 2.97 |
 <!-- /table -->
@@ -95,6 +96,22 @@ The detailed prompt was chosen by looking at English translations of the 216 mes
 <!-- /table -->
 
 The order is nearly the same; only the two DeepSeek models change places. With fewer messages and one translation each, the ranges are wider. Do not compare these scores with the table above, because the messages differ in difficulty.
+
+## HY-MT3 with and without context
+
+HY-MT3 is made for translation and has its own prompts instead of the detailed one. One of them has a field for background information, which holds the earlier turns here. The same models also translated all messages three times with the default prompt, which has no such field.
+
+<!-- table:context-effect -->
+| System | Penalty without | Penalty with | Difference | 95% interval | Different |
+| --- | ---: | ---: | ---: | --- | --- |
+| HY-MT3 7B Q4_K_M | 3.12 | 2.29 | -0.82 | -1.34 to -0.34 | Yes |
+| HY-MT3 1.8B Q4_K_M | 7.15 | 6.65 | -0.50 | -1.22 to 0.18 | Not shown |
+<!-- /table -->
+
+- **The 7B model gains clearly.** When someone offers to carry boxes and the user answers "아, 됐어요.", it wrote "Ah, okay." without context and "Ah, no need." with it, three times out of three.
+- **For the 1.8B model, a gain is not shown.** In 49 of its 1,944 translations with context, it translated the earlier turns instead of the message or mixed them into it. The 7B model lost no 25 points that way.
+
+HY-MT3 was first ranked without context, in the larger Q8_0 format: 3.04 for 7B and 6.80 for 1.8B. It was decided before the new translations that the version with context would replace them, better or worse.
 
 ## Comparisons
 
@@ -124,7 +141,7 @@ These pairs were chosen before the ranking was judged. Some scores were already 
 | Index-Translate 35B A3B | Index-Translate-35B-A3B, official free API, temperature 0 | Text | [puripuly.md](inputs/prompts/puripuly.md) |
 | Gemma 4 E4B QAT Q4_K_XL | gemma-4-E4B-it-qat-UD-Q4_K_XL, llama.cpp, temperature 0.6 | Text | [puripuly.md](inputs/prompts/puripuly.md) |
 | Qwen 3.8 Live | qwen3.8-livetranslate-flash-realtime | Speech | Target language only |
-| HY-MT3 7B Q8_0 | Hy-MT3-7B-Q8_0, llama.cpp, model-card sampling | None | [hy-mt3.md](../2026-12-mqm-v3-21-system/inputs/prompts/hy-mt3.md) |
+| HY-MT3 7B Q4_K_M | Hy-MT3-7B-Q4_K_M, llama.cpp, model-card sampling | Text | [hy-mt3-background.md](inputs/prompts/hy-mt3-background.md) |
 | PLaMo 3 2B Q4_K_M | plamo-3-translate-2b-Q4_K_M, llama.cpp, temperature 0 | Text | The model's own format |
 | Gemini 4 Live | gemini-4-live-translate | Speech | One line naming the two languages |
 | Papago | Papago web | None | None |
@@ -132,7 +149,7 @@ These pairs were chosen before the ranking was judged. Some scores were already 
 | Gemini 3.5 Live | gemini-3.5-live-translate-preview | Speech | Target language only |
 | DeepL | DeepL API | Text | None |
 | PLaMo 3 0.8B Q4_K_M | plamo-3-translate-0.8b-Q4_K_M, llama.cpp, temperature 0 | Text | The model's own format |
-| HY-MT3 1.8B Q8_0 | Hy-MT3-1.8B-Q8_0, llama.cpp, model-card sampling | None | [hy-mt3.md](../2026-12-mqm-v3-21-system/inputs/prompts/hy-mt3.md) |
+| HY-MT3 1.8B Q4_K_M | Hy-MT3-1.8B-Q4_K_M, llama.cpp, model-card sampling | Text | [hy-mt3-background.md](inputs/prompts/hy-mt3-background.md) |
 | Soniox | stt-rt-v5 one-way translation | Speech | Language settings only |
 | Google Translate | Google Cloud Translation Basic | None | None |
 <!-- /table -->
@@ -172,15 +189,16 @@ A model from another vendor rated a sample again:
 <!-- table:naturalness-checks -->
 | Check | 216 messages | 144 messages |
 | --- | ---: | ---: |
-| Texts also rated by GPT-6 Astra | 1567 | 1155 |
+| Texts also rated by GPT-6.3 Astra | 1583 | 1155 |
 | Same rating | 63% | 57% |
 | At most one point apart | 97% | 97% |
-| Rank correlation of the systems | 0.99 | 0.97 |
+| Rank correlation of the systems | 0.98 | 0.97 |
 <!-- /table -->
 
 ## Limits
 
 - One model judges everything. It also wrote the second set of messages. No native speaker has checked the scores in Japanese and Chinese.
+- The rules for naturalness were compared with the maintainer's own judgment, on translations from English into Korean: of 29 answers, 20 were the same, in 6 one side saw a tie, and only 3 were opposite. [Details](../../docs/methodology.md#comparison-with-a-person)
 - The messages are invented and hard on purpose. Do not read the shares as error rates of everyday chat.
 - The systems were collected on different [dates](../../docs/methodology.md#draws).
 - Speed and price are not compared.
@@ -189,13 +207,13 @@ A model from another vendor rated a sample again:
 
 | File | Content |
 | --- | --- |
-| [`evidence/translations.jsonl`](evidence/translations.jsonl) | The translations of the nine models with the detailed prompt. Messages whose name starts with `vc-` belong to the second set |
-| [`evidence/earlier-turns.jsonl`](evidence/earlier-turns.jsonl) | Their translations of the user's earlier turns. `turn` counts from 0 |
+| [`evidence/translations.jsonl`](evidence/translations.jsonl) | The translations of the nine models with the detailed prompt, and of HY-MT3 with context (`context`) and without (`default`). Messages whose name starts with `vc-` belong to the second set |
+| [`evidence/earlier-turns.jsonl`](evidence/earlier-turns.jsonl) | How the nine models translated the user's earlier turns. `turn` counts from 0 |
 | [`evidence/judgments.jsonl`](evidence/judgments.jsonl) | The problems found in each distinct translation, and in the test translations |
 | [`evidence/naturalness.jsonl`](evidence/naturalness.jsonl) | The naturalness ratings of all 21 systems by both judges |
-| [`inputs/`](inputs/) | The detailed prompt and the instructions for rating naturalness |
+| [`inputs/`](inputs/) | The detailed prompt, the prompt of HY-MT3 and the instructions for rating naturalness |
 | [`reports/results.json`](reports/results.json) | All computed numbers |
 | [`study.json`](study.json) | Systems, collection runs and comparisons |
-| [`2026-12-mqm-v3-21-system/`](../2026-12-mqm-v3-21-system/) | The translations and judgments of the other twelve systems, the messages, the answer key and the judge instructions |
+| [`2026-12-mqm-v3-21-system/`](../2026-12-mqm-v3-21-system/) | The translations and judgments of the other ten systems, the messages, the answer key and the judge instructions |
 
 `npm run results:check` recomputes every number, table and figure.

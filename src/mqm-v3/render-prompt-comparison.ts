@@ -8,8 +8,9 @@ const points = ({ mean, ciLow, ciHigh }: Estimate) => {
   const [middle, low, high] = [mean, ciLow, ciHigh].map((value) => `${value > 0 ? '+' : ''}${(100 * value).toFixed(1)}`);
   return `${middle} (${low} to ${high})`;
 };
+export const withShareInterval = ({ mean, ciLow, ciHigh }: Estimate) => `${percent(mean)} (${percent(ciLow)} to ${percent(ciHigh)})`;
 export const GROUP_LABELS: Record<string, string> = { all: '**All**', en: 'English', ja: 'Japanese', 'zh-Hans': 'Chinese' };
-const JUDGE_NAMES: Record<string, string> = { 'claude-opus-5-6': 'Claude Opus 5.6', 'gpt-6.3-astra': 'GPT-6 Astra' };
+const JUDGE_NAMES: Record<string, string> = { 'claude-opus-5-6': 'Claude Opus 5.6', 'gpt-6.3-astra': 'GPT-6.3 Astra' };
 
 export const errorRows = (first: ErrorProfile, second: ErrorProfile): string[][] => [
   ...([['Critical errors', 'critical'], ['Errors of 5 points', 'major'], ['Errors of 1 point', 'minor']] as const)
@@ -79,8 +80,8 @@ export function renderPromptTables({ study, results }: PromptComparison): Record
         ['Stiff version of a translation recognized as less natural', '60', percent(checks.stiffFound)],
         ['Two equally natural translations called equal', '30', percent(checks.equalAccepted)],
         ['Pairs judged twice in opposite order with opposite verdicts', String(checks.reversed.pairs), percent(checks.reversed.opposite)],
-        ['GPT-6 Astra on the same side, where both judges chose one', String(checks.secondJudge.pairs), percent(checks.secondJudge.sameSide)],
-        ['Mean preference for the detailed prompt by Claude Opus 5.6 and by GPT-6 Astra', String(checks.secondJudge.pairs), checks.secondJudge.means.map(plus).join(' and ')],
+        ['GPT-6.3 Astra on the same side, where both judges chose one', String(checks.secondJudge.pairs), percent(checks.secondJudge.sameSide)],
+        ['Mean preference for the detailed prompt by Claude Opus 5.6 and by GPT-6.3 Astra', String(checks.secondJudge.pairs), checks.secondJudge.means.map(plus).join(' and ')],
       ],
     ),
   };
