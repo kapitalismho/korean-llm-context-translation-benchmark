@@ -157,7 +157,7 @@
       "ciLow": 1.1090406378600821,
       "ciHigh": 1.955799897119342,
       "rankLow": 6,
-      "rankHigh": 7,
+      "rankHigh": 8,
       "draws": 3,
       "languageMeans": {
         "en": 1.4861111111111116,
@@ -176,13 +176,38 @@
       "awkwardShare": 0.1712962962962963
     },
     {
+      "id": "qwen38-live-translate-two-voice",
+      "items": 286,
+      "mean": 1.7097902097902098,
+      "ciLow": 1.2080036263889533,
+      "ciHigh": 2.2374506275563397,
+      "rankLow": 6,
+      "rankHigh": 10,
+      "draws": 1,
+      "languageMeans": {
+        "en": 1.7263157894736842,
+        "ja": 2.021505376344086,
+        "zh-Hans": 1.3979591836734695
+      },
+      "criticalShare": 0.017482517482517484,
+      "seriousShare": 0.19230769230769232,
+      "cleanShare": 0.6328671328671329,
+      "natural": 3.5314685314685317,
+      "languageNatural": {
+        "en": 3.610526315789474,
+        "ja": 3.161290322580645,
+        "zh-Hans": 3.806122448979592
+      },
+      "awkwardShare": 0.4825174825174825
+    },
+    {
       "id": "gemma4-e4b-qat-q4",
       "items": 648,
       "mean": 2.2386831275720165,
       "ciLow": 1.8251028806584366,
       "ciHigh": 2.708371913580245,
       "rankLow": 8,
-      "rankHigh": 11,
+      "rankHigh": 12,
       "draws": 3,
       "languageMeans": {
         "en": 1.9969135802469131,
@@ -207,7 +232,7 @@
       "ciLow": 1.787988683127572,
       "ciHigh": 2.871514917695473,
       "rankLow": 8,
-      "rankHigh": 11,
+      "rankHigh": 12,
       "draws": 3,
       "languageMeans": {
         "en": 2.8410493827160486,
@@ -232,7 +257,7 @@
       "ciLow": 1.7582047325102887,
       "ciHigh": 2.879642489711933,
       "rankLow": 8,
-      "rankHigh": 11,
+      "rankHigh": 12,
       "draws": 3,
       "languageMeans": {
         "en": 2.6929012345679,
@@ -251,29 +276,54 @@
       "awkwardShare": 0.6419753086419753
     },
     {
-      "id": "qwen38-live-translate-two-voice",
-      "items": 648,
-      "mean": 2.689814814814815,
-      "ciLow": 2.124922839506173,
-      "ciHigh": 3.305632716049382,
-      "rankLow": 8,
-      "rankHigh": 12,
-      "draws": 1,
+      "id": "gemini4-live-translate-puripuly-both",
+      "items": 440,
+      "mean": 2.4651515151515158,
+      "ciLow": 1.9475266424149216,
+      "ciHigh": 3.0049742395334373,
+      "rankLow": 9,
+      "rankHigh": 13,
+      "draws": 3,
       "languageMeans": {
-        "en": 2.6666666666666665,
-        "ja": 2.8425925925925926,
-        "zh-Hans": 2.560185185185185
+        "en": 4.216312056737588,
+        "ja": 1.197072072072072,
+        "zh-Hans": 2.072847682119206
       },
-      "criticalShare": 0.038580246913580245,
-      "seriousShare": 0.2623456790123457,
-      "cleanShare": 0.5108024691358025,
-      "natural": 3.3472222222222223,
+      "criticalShare": 0.0471441523118767,
+      "seriousShare": 0.22846781504986402,
+      "cleanShare": 0.514959202175884,
+      "natural": 3.125668449197861,
       "languageNatural": {
-        "en": 3.4305555555555554,
-        "ja": 3.0416666666666665,
-        "zh-Hans": 3.5694444444444446
+        "en": 2.952,
+        "ja": 3.30327868852459,
+        "zh-Hans": 3.125984251968504
       },
-      "awkwardShare": 0.5725308641975309
+      "awkwardShare": 0.6417112299465241
+    },
+    {
+      "id": "gemini35-live-translate-two-voice",
+      "items": 318,
+      "mean": 3.2180293501048225,
+      "ciLow": 2.623688520633345,
+      "ciHigh": 3.8134113601890856,
+      "rankLow": 12,
+      "rankHigh": 14,
+      "draws": 3,
+      "languageMeans": {
+        "en": 5.2787878787878775,
+        "ja": 1.216828478964401,
+        "zh-Hans": 3.0222222222222226
+      },
+      "criticalShare": 0.06551297898640297,
+      "seriousShare": 0.27935723114956734,
+      "cleanShare": 0.43016069221260816,
+      "natural": 3.0902255639097747,
+      "languageNatural": {
+        "en": 2.9368421052631577,
+        "ja": 3.2650602409638556,
+        "zh-Hans": 3.090909090909091
+      },
+      "awkwardShare": 0.6691729323308271
     },
     {
       "id": "plamo3-translate-2b-q4km",
@@ -281,8 +331,8 @@
       "mean": 3.4598765432098757,
       "ciLow": 2.7827803497942387,
       "ciHigh": 4.1790380658436215,
-      "rankLow": 11,
-      "rankHigh": 13,
+      "rankLow": 13,
+      "rankHigh": 14,
       "draws": 3,
       "languageMeans": {
         "en": 4.047839506172839,
@@ -301,38 +351,13 @@
       "awkwardShare": 0.5833333333333334
     },
     {
-      "id": "gemini4-live-translate-puripuly-both",
-      "items": 648,
-      "mean": 3.7222222222222245,
-      "ciLow": 3.2385416666666678,
-      "ciHigh": 4.295331790123453,
-      "rankLow": 12,
-      "rankHigh": 14,
-      "draws": 3,
-      "languageMeans": {
-        "en": 5.466049382716053,
-        "ja": 2.6805555555555562,
-        "zh-Hans": 3.020061728395061
-      },
-      "criticalShare": 0.07716049382716049,
-      "seriousShare": 0.3220164609053498,
-      "cleanShare": 0.4207818930041152,
-      "natural": 2.978395061728395,
-      "languageNatural": {
-        "en": 2.939814814814815,
-        "ja": 3.037037037037037,
-        "zh-Hans": 2.9583333333333335
-      },
-      "awkwardShare": 0.6882716049382716
-    },
-    {
       "id": "papago-web",
       "items": 648,
       "mean": 4.558641975308642,
       "ciLow": 3.8965277777777776,
       "ciHigh": 5.308796296296295,
-      "rankLow": 14,
-      "rankHigh": 16,
+      "rankLow": 15,
+      "rankHigh": 17,
       "draws": 1,
       "languageMeans": {
         "en": 6.027777777777778,
@@ -356,8 +381,8 @@
       "mean": 4.631172839506172,
       "ciLow": 3.9381944444444446,
       "ciHigh": 5.4244212962962965,
-      "rankLow": 14,
-      "rankHigh": 16,
+      "rankLow": 15,
+      "rankHigh": 17,
       "draws": 1,
       "languageMeans": {
         "en": 3.6805555555555554,
@@ -376,29 +401,29 @@
       "awkwardShare": 0.7098765432098766
     },
     {
-      "id": "gemini35-live-translate-two-voice",
-      "items": 648,
-      "mean": 4.847222222222222,
-      "ciLow": 4.220653292181071,
-      "ciHigh": 5.538580246913579,
-      "rankLow": 14,
-      "rankHigh": 16,
-      "draws": 3,
+      "id": "soniox-translate-two-voice",
+      "items": 357,
+      "mean": 4.812324929971989,
+      "ciLow": 3.742170433715593,
+      "ciHigh": 5.952960376577693,
+      "rankLow": 15,
+      "rankHigh": 18,
+      "draws": 1,
       "languageMeans": {
-        "en": 7.015432098765434,
-        "ja": 3.1280864197530867,
-        "zh-Hans": 4.398148148148149
+        "en": 4.646551724137931,
+        "ja": 4.219512195121951,
+        "zh-Hans": 5.593220338983051
       },
-      "criticalShare": 0.09516460905349794,
-      "seriousShare": 0.42489711934156377,
-      "cleanShare": 0.31893004115226337,
-      "natural": 2.8873456790123457,
+      "criticalShare": 0.08403361344537816,
+      "seriousShare": 0.4341736694677871,
+      "cleanShare": 0.3165266106442577,
+      "natural": 2.5826330532212887,
       "languageNatural": {
-        "en": 2.8796296296296298,
-        "ja": 2.986111111111111,
-        "zh-Hans": 2.7962962962962963
+        "en": 2.603448275862069,
+        "ja": 2.682926829268293,
+        "zh-Hans": 2.457627118644068
       },
-      "awkwardShare": 0.7299382716049383
+      "awkwardShare": 0.8011204481792717
     },
     {
       "id": "deepl-api",
@@ -406,7 +431,7 @@
       "mean": 5.846273291925466,
       "ciLow": 4.961222910216718,
       "ciHigh": 6.741698916408668,
-      "rankLow": 16,
+      "rankLow": 17,
       "rankHigh": 19,
       "draws": 1,
       "languageMeans": {
@@ -431,8 +456,8 @@
       "mean": 6.544238683127572,
       "ciLow": 5.613091563786009,
       "ciHigh": 7.498533950617285,
-      "rankLow": 17,
-      "rankHigh": 20,
+      "rankLow": 18,
+      "rankHigh": 21,
       "draws": 3,
       "languageMeans": {
         "en": 7.479938271604936,
@@ -456,8 +481,8 @@
       "mean": 6.650205761316873,
       "ciLow": 5.759760802469137,
       "ciHigh": 7.541165123456788,
-      "rankLow": 17,
-      "rankHigh": 20,
+      "rankLow": 18,
+      "rankHigh": 21,
       "draws": 3,
       "languageMeans": {
         "en": 7.3132716049382696,
@@ -476,37 +501,12 @@
       "awkwardShare": 0.8564814814814815
     },
     {
-      "id": "soniox-translate-two-voice",
-      "items": 643,
-      "mean": 7.093312597200622,
-      "ciLow": 6.046728971962617,
-      "ciHigh": 8.188992061104262,
-      "rankLow": 18,
-      "rankHigh": 21,
-      "draws": 1,
-      "languageMeans": {
-        "en": 7.669767441860465,
-        "ja": 5.5327102803738315,
-        "zh-Hans": 8.074766355140186
-      },
-      "criticalShare": 0.15396578538102643,
-      "seriousShare": 0.5287713841368584,
-      "cleanShare": 0.24727838258164853,
-      "natural": 2.348367029548989,
-      "languageNatural": {
-        "en": 2.3348837209302324,
-        "ja": 2.453271028037383,
-        "zh-Hans": 2.2570093457943927
-      },
-      "awkwardShare": 0.8506998444790047
-    },
-    {
       "id": "google-cloud-translate-basic",
       "items": 648,
       "mean": 7.449074074074074,
       "ciLow": 6.638888888888889,
       "ciHigh": 8.33954475308642,
-      "rankLow": 19,
+      "rankLow": 20,
       "rankHigh": 21,
       "draws": 1,
       "languageMeans": {

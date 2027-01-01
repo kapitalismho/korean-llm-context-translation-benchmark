@@ -89,9 +89,9 @@ The [setup table](../experiments/2026-12-30-ranking/#setup) lists the model and 
 
 A failed call was repeated. A translation that arrived was kept, even if it was bad or still in Korean.
 
-DeepL lacks 4 of its 648 translations and Soniox 5. These are missing, not wrong. Each score is the mean over the translations that exist, so DeepL's covers 644 pairs and Soniox's 643.
+DeepL lacks 4 of its 648 translations and Soniox 5. These are missing, not wrong. Each score is the mean over the translations that exist, so DeepL's covers 644 pairs.
 
-An empty translation counts 25 points, because the user gets nothing. There is one, from Gemini 4 Live. Sessions of Gemini 3.5 Live that gave no translation were repeated instead.
+An empty translation counts 25 points, because the user gets nothing. There is one, from Gemini 4 Live, but the system did not hear that message well enough for it to [count](#speech) in the ranking. Sessions of Gemini 3.5 Live that gave no translation were repeated instead.
 
 ## Speech
 
@@ -100,11 +100,13 @@ Gemini Live, Qwen Live and Soniox listen to the conversation instead of reading 
 - **Audio:** all 648 turns were spoken once by a speech synthesis model, Qwen3-TTS 0.6B, with one voice for the user and another for the other person. That gives 1.7 hours of 16 kHz mono audio. Every system heard the same files.
 - **Sessions:** each message and language had its own session. The earlier turns of both speakers and then the message were streamed at the speed of speech. Only the translation of the last message was judged.
 - **Instructions:** all systems were told the target language. Gemini 4 Live and Soniox were also told that the speech is Korean.
-- **Scoring:** the judge compares the translation with the original text. A misheard word therefore costs as much as a mistranslated one. Every message counts, however badly it was heard.
+- **Scoring:** the judge compares the translation with the original text.
+- **Limit on mishearing:** a translation counts for the ranking only if the system heard that message with a character error rate of at most 5%. That rate is the number of character edits between what the system heard and the original message, divided by the length of the original, with spaces and punctuation. Smaller mishearings can still cost points.
+- **Effect of the limit:** each speech system keeps its own selection of messages: 286 of the 648 pairs for Qwen 3.8 Live, 318 for Gemini 3.5 Live, 357 for Soniox and 440 for Gemini 4 Live. The other systems are scored on all messages, so the comparison with them is less strict. [Scores on all messages](../experiments/2026-12-mqm-v3-21-system/#speech-systems-on-all-messages)
 
 The translated text was judged, not the translated speech.
 
-Four of the 648 audio files were badly generated. Three hold earlier turns, and one holds a message that is scored. The ranking still uses them. The speech experiment replaced them; its page explains [how](../experiments/2026-12-30-speech-to-translation/#recordings).
+Four of the 648 audio files were badly generated. Three hold earlier turns, and the ranking still uses them. One holds a scored message, which no system heard well enough for it to count. The speech experiment replaced them; its page explains [how](../experiments/2026-12-30-speech-to-translation/#recordings).
 
 ## Judging
 
@@ -189,7 +191,7 @@ The judge had to pass all but the last check before it judged the systems. It to
 ## Scores and ranks
 
 1. **Pair:** the penalties of a system's translations for one message and language are averaged over its draws.
-2. **System:** its score is the mean over all of its pairs: 648, or 644 for DeepL and 643 for Soniox.
+2. **System:** its score is the mean over all of its pairs: 648, or 644 for DeepL. Speech systems have [fewer](#speech).
 3. **Language:** the score for one language is the same mean over the pairs in that language.
 4. **95% intervals and rank ranges:** the 216 messages are resampled 2,000 times, and scores and ranks are computed each time. The table shows the range that holds 95% of the results. Whole messages are resampled because the three translations of one message are not independent.
 5. **Planned comparisons:** some pairs of systems were chosen for testing in advance. Their p values are corrected for testing several pairs (Holm). All other comparisons are descriptive.
@@ -244,7 +246,7 @@ A [first ranking](../experiments/2026-12-mqm-v3-21-system/) and two follow-ups w
 - **Earlier turns:** their original text only, without the model's own translations.
 - **Sampling:** the provider's defaults for the cloud LLMs, temperature 1 for Gemma 4 E4B, and 0 for Index-Translate.
 
-Naturalness was not measured, and speech systems were scored differently: a translation counted only if the system heard that message with a character error rate of at most 5%. That rate is the number of character edits between what the system heard and the original message, divided by the length of the original, with spaces and punctuation. Each speech system then keeps its own selection of messages, 44% to 68% of the pairs. That limit was added after the scores were known. In the current ranking every message counts, and this was fixed in advance.
+Naturalness was not measured. Speech systems had the same [limit on mishearing](#speech), which was added after the scores of that round were known.
 
 ### Speech recognizer and LLM
 

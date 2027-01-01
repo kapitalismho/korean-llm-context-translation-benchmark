@@ -74,7 +74,7 @@ const files = new Map([
     rankingRows(first.study, firstResults), '† One translation per message. ‡ Only messages it heard with at most 5% character errors.',
   )],
   [path.join(rankingDir, 'assets/ranking.svg'), renderRankingSvg(
-    appRankingRows(ranking), '† One translation per message. ‡ Hears the conversation instead of reading it, so mishearing counts too.',
+    appRankingRows(ranking), '† One translation per message. ‡ Only messages it heard with at most 5% character errors.',
   )],
 ]);
 

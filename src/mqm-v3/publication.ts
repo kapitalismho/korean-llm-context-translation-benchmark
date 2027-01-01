@@ -221,16 +221,23 @@ export function observe(draws: readonly ScoredDraw[]): Observation[] {
 
 const itemOf = ({ row }: ScoredDraw) => `${row.message}\n${row.language}`;
 
-export function computeResults(publication: Publication): Results {
-  const { study, translations, scores, recognitionErrors } = publication;
-  const all = scoreDraws(translations, scores);
+/** Whether a translation counts for the ranking: always if the system reads, within the limit if it listens. */
+export function hearingLimit({ study, recognitionErrors }: Pick<Publication, 'study' | 'recognitionErrors'>): (draw: ScoredDraw) => boolean {
   const listens = new Set(study.systems.filter((system) => system.kind === 'speech').map((system) => system.id));
-  const heardWell = ({ row }: ScoredDraw) => {
+  return ({ row }) => {
+    if (!listens.has(row.system)) return true;
     const error = recognitionErrors.get(drawKeyOf(row));
     if (error === undefined) throw new Error(`Missing what ${row.system} heard: ${row.message} ${row.language}`);
     return error <= MAX_RECOGNITION_ERROR;
   };
-  const counted = all.filter((draw) => !listens.has(draw.row.system) || heardWell(draw));
+}
+
+export function computeResults(publication: Publication): Results {
+  const { study, translations, scores } = publication;
+  const all = scoreDraws(translations, scores);
+  const listens = new Set(study.systems.filter((system) => system.kind === 'speech').map((system) => system.id));
+  const heardWell = hearingLimit(publication);
+  const counted = all.filter(heardWell);
 
   const ids = study.systems.map((system) => system.id);
   const observations = observe(counted);

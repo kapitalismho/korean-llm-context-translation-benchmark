@@ -19,32 +19,32 @@ How well do translation systems handle Korean chat when the meaning depends on t
 | 3–5 | DeepSeek V4.1 Flash 1214 | Cloud model | **0.65** | 0.53 | 0.95 | 0.47 | 3.98 |
 | 3–5 | Gemma 4 26B A4B | Cloud model | **0.76** | 0.76 | 0.68 | 0.83 | 4.51 |
 | 6–7 | Muse Glimmer 1.5 | Cloud model | **1.27** | 1.04 | 1.44 | 1.33 | 3.85 |
-| 6–7 | Index-Translate 35B A3B | Cloud model | **1.49** | 1.49 | 1.70 | 1.30 | 4.16 |
-| 8–11 | Gemma 4 E4B QAT Q4_K_XL | Local model | **2.24** | 2.00 | 2.07 | 2.65 | 3.77 |
-| 8–11 | Index-Translate 9B | Cloud model | **2.29** | 2.84 | 1.96 | 2.08 | 3.89 |
-| 8–11 | HY-MT3 7B Q4_K_M | Local model | **2.29** | 2.69 | 1.86 | 2.33 | 3.26 |
-| 8–12 | Qwen 3.8 Live † ‡ | Speech translation | **2.69** | 2.67 | 2.84 | 2.56 | 3.35 |
-| 11–13 | PLaMo 3 2B Q4_K_M | Local model | **3.46** | 4.05 | 2.48 | 3.85 | 3.27 |
-| 12–14 | Gemini 4 Live ‡ | Speech translation | **3.72** | 5.47 | 2.68 | 3.02 | 2.98 |
-| 14–16 | Papago † | Translation service | **4.56** | 6.03 | 3.08 | 4.57 | 2.69 |
-| 14–16 | VRCLS † | Translation service | **4.63** | 3.68 | 5.46 | 4.75 | 3.05 |
-| 14–16 | Gemini 3.5 Live ‡ | Speech translation | **4.85** | 7.02 | 3.13 | 4.40 | 2.89 |
-| 16–19 | DeepL † | Translation service | **5.85** | 6.43 | 3.42 | 7.71 | 3.20 |
-| 17–20 | PLaMo 3 0.8B Q4_K_M | Local model | **6.54** | 7.48 | 4.69 | 7.46 | 2.78 |
-| 17–20 | HY-MT3 1.8B Q4_K_M | Local model | **6.65** | 7.31 | 6.78 | 5.85 | 2.56 |
-| 18–21 | Soniox † ‡ | Speech translation | **7.09** | 7.67 | 5.53 | 8.07 | 2.35 |
-| 19–21 | Google Translate † | Translation service | **7.45** | 2.86 | 15.13 | 4.37 | 2.53 |
+| 6–8 | Index-Translate 35B A3B | Cloud model | **1.49** | 1.49 | 1.70 | 1.30 | 4.16 |
+| 6–10 | Qwen 3.8 Live † ‡ | Speech translation | **1.71** | 1.73 | 2.02 | 1.40 | 3.53 |
+| 8–12 | Gemma 4 E4B QAT Q4_K_XL | Local model | **2.24** | 2.00 | 2.07 | 2.65 | 3.77 |
+| 8–12 | Index-Translate 9B | Cloud model | **2.29** | 2.84 | 1.96 | 2.08 | 3.89 |
+| 8–12 | HY-MT3 7B Q4_K_M | Local model | **2.29** | 2.69 | 1.86 | 2.33 | 3.26 |
+| 9–13 | Gemini 4 Live ‡ | Speech translation | **2.47** | 4.22 | 1.20 | 2.07 | 3.13 |
+| 12–14 | Gemini 3.5 Live ‡ | Speech translation | **3.22** | 5.28 | 1.22 | 3.02 | 3.09 |
+| 13–14 | PLaMo 3 2B Q4_K_M | Local model | **3.46** | 4.05 | 2.48 | 3.85 | 3.27 |
+| 15–17 | Papago † | Translation service | **4.56** | 6.03 | 3.08 | 4.57 | 2.69 |
+| 15–17 | VRCLS † | Translation service | **4.63** | 3.68 | 5.46 | 4.75 | 3.05 |
+| 15–18 | Soniox † ‡ | Speech translation | **4.81** | 4.65 | 4.22 | 5.59 | 2.58 |
+| 17–19 | DeepL † | Translation service | **5.85** | 6.43 | 3.42 | 7.71 | 3.20 |
+| 18–21 | PLaMo 3 0.8B Q4_K_M | Local model | **6.54** | 7.48 | 4.69 | 7.46 | 2.78 |
+| 18–21 | HY-MT3 1.8B Q4_K_M | Local model | **6.65** | 7.31 | 6.78 | 5.85 | 2.56 |
+| 20–21 | Google Translate † | Translation service | **7.45** | 2.86 | 15.13 | 4.37 | 2.53 |
 <!-- /table -->
 
 † One translation per message. All other systems translated every message three times, and the penalties are averaged.
 
-‡ Hears the conversation instead of reading it, so mishearing costs points too.
+‡ Speech input. Only messages heard with at most 5% character errors count.
 
 Compare systems within a language, not languages with each other. **[Full results](experiments/2026-12-30-ranking/)**
 
 ## Experiment 2: From speech to translation
 
-What if the user speaks instead of typing? Five speech recognizers were combined with four language models and compared with models that translate speech directly. Mean penalty; lower is better.
+What if the user speaks instead of typing? Five speech recognizers were combined with four language models and compared with models that translate speech directly. Here, misheard messages count too. Mean penalty; lower is better.
 
 <!-- table:pipelines-en -->
 | Speech recognizer | GPT-6 Luna | DeepSeek V4.1 Flash 1214 | Gemma 4 26B A4B | Index-Translate 35B A3B |
@@ -70,7 +70,7 @@ What if the user speaks instead of typing? Five speech recognizers were combined
 
 ## Experiment 3: A detailed prompt against a few lines
 
-The nine models at the top of the ranking use a detailed prompt from the chat translation app PuriPuly. Is it better than a few lines that only ask for a translation? Four models translated a second set of 144 messages with both.
+Nine models in the ranking, from GPT-6 Luna to Index-Translate 9B without Qwen 3.8 Live, use a detailed prompt from the chat translation app PuriPuly. Is it better than a few lines that only ask for a translation? Four models translated a second set of 144 messages with both.
 
 <!-- table:prompt-en -->
 | Model | Penalty: short prompt | Penalty: detailed prompt | Natural: short prompt | Natural: detailed prompt |
@@ -111,7 +111,7 @@ The share that got worse may be too high. A native speaker of Korean checked fiv
 ## How it works
 
 1. **Messages.** Each of the 216 messages follows one to three earlier turns, its context. In 144 of them, the context is needed to understand the message; in 72, it misleads. [Dataset](docs/dataset.md)
-2. **Translation.** Systems that accept context receive it. The nine models at the top of the table were called by PuriPuly's own code. These models also see their own translations of what the user said before.
+2. **Translation.** Systems that accept context receive it. Nine models, from GPT-6 Luna to Index-Translate 9B without Qwen 3.8 Live, were called by PuriPuly's own code. These models also see their own translations of what the user said before.
 3. **Accuracy.** Claude Opus 5.6 compares each translation with an answer key, without knowing which system wrote it. A slip costs 1 point, a wrong detail 5, and a wrong main point 25. The score is the mean over 648 pairs of message and language.
 4. **Naturalness.** In separate sessions, the same model rates only the wording, without knowing the system. The rules were adjusted to the judgment of the maintainer, a native speaker of Korean. Of 29 answers compared after that, 20 were the same, in 6 one side saw a tie, and in only 3 the two chose opposite translations. This was done with translations from English into Korean. [Details](docs/methodology.md#comparison-with-a-person)
 

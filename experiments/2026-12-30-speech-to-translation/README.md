@@ -2,7 +2,7 @@
 
 Which is most accurate: a speech recognizer followed by a language model, or one model that translates the speech directly? Judged in December 2026, with the messages, prompt and settings of the [ranking](../2026-12-30-ranking/).
 
-**Every message counts, however badly it was heard.**
+**Every message counts, however badly it was heard.** The ranking leaves out what a speech system misheard, so its scores for those systems are lower.
 
 ## Results
 

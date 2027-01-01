@@ -5,7 +5,7 @@ import {
   type FigureRow, type Locale,
 } from './render.js';
 
-/** † one translation per message; ‡ hears the conversation instead of reading it. */
+/** † one translation per message; ‡ only messages that the system heard well. */
 const labelOf = ({ name, kind }: StudySystem, draws: number) => `${name}${draws === 1 ? ' †' : ''}${kind === 'speech' ? ' ‡' : ''}`;
 
 function systemLookup({ systems }: AppRanking): (id: string) => StudySystem {

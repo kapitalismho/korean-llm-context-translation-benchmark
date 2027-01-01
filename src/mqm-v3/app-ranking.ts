@@ -5,7 +5,7 @@ import { loadContextRuntimeDataset } from '../context-dataset.js';
 import { loadAnswerKey, type TargetLanguageCode } from './contract.js';
 import type { RankingBase } from './follow-up.js';
 import {
-  checkJudge, keyOf, observe, readJsonl, scoreDraws, scoreJudgments,
+  checkJudge, hearingLimit, keyOf, observe, readJsonl, scoreDraws, scoreJudgments,
   type JudgeChecks, type JudgmentRow, type Publication, type ScoredDraw, type StudySystem, type TranslationRow,
 } from './publication.js';
 import { compareSystems, testContrasts, testPlanned, type ContrastResult, type PlannedComparison } from './score.js';
@@ -175,7 +175,8 @@ export function computeAppRanking(dir: string, publication: Publication): AppRan
   ];
   const onSecondSet = draws.filter(({ row }) => inSecondSet(row.message));
 
-  const observations = observe(all);
+  const counted = all.filter(hearingLimit(publication));
+  const observations = observe(counted);
   const meanOf = (id: string) => mean(observations.filter((row) => row.participantId === id).map((row) => row.penalty));
   const contrasts = testContrasts(observations, study.withoutContext.map(({ id, comparedWith }) => ({ name: comparedWith, weights: { [comparedWith]: 1, [id]: -1 } })));
   const contextEffect = study.withoutContext.map(({ id, comparedWith }) => {
@@ -194,7 +195,7 @@ export function computeAppRanking(dir: string, publication: Publication): AppRan
     judgments: judgments.length,
     base: { study: { languages }, samples, answerKey, scores, translations: translations.filter((row) => !inSecondSet(row.message)) },
     results: {
-      systems: describe(all, ids, first, languages),
+      systems: describe(counted, ids, first, languages),
       planned: testPlanned(compareSystems(observations, ids), study.plannedComparisons),
       contextEffect,
       secondSet: describe(onSecondSet, onBothSets, first, languages),

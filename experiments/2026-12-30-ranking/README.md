@@ -11,7 +11,7 @@ The rank depends on accuracy alone. Naturalness was measured separately and is n
 - **Natural:** mean rating of the wording from 1 to 5; higher is better. At 5, nobody would notice that it is a translation.
 - **Stiff or odd:** share of translations rated 3 or lower.
 - **†:** one translation per message instead of three.
-- **‡:** hears the conversation instead of reading it. Mishearing costs points too.
+- **‡:** hears the conversation instead of reading it. Only translations of messages that it heard with at most 5% character errors count.
 
 <!-- table:details -->
 | Rank | System | Penalty | 95% interval | Critical error | Error of 5 or more | No error | Natural | Stiff or odd |
@@ -22,30 +22,30 @@ The rank depends on accuracy alone. Naturalness was measured separately and is n
 | 3–5 | DeepSeek V4.1 Flash 1214 | 0.65 | 0.46–0.89 | 1.0% | 5.9% | 81.1% | 3.98 | 25% |
 | 3–5 | Gemma 4 26B A4B | 0.76 | 0.50–1.11 | 1.4% | 7.3% | 84.2% | 4.51 | 7% |
 | 6–7 | Muse Glimmer 1.5 | 1.27 | 1.00–1.61 | 1.7% | 12.6% | 67.2% | 3.85 | 34% |
-| 6–7 | Index-Translate 35B A3B | 1.49 | 1.11–1.96 | 2.1% | 16.7% | 66.5% | 4.16 | 17% |
-| 8–11 | Gemma 4 E4B QAT Q4_K_XL | 2.24 | 1.83–2.71 | 3.4% | 22.7% | 54.8% | 3.77 | 36% |
-| 8–11 | Index-Translate 9B | 2.29 | 1.79–2.87 | 4.6% | 21.1% | 63.0% | 3.89 | 28% |
-| 8–11 | HY-MT3 7B Q4_K_M | 2.29 | 1.76–2.88 | 4.5% | 19.8% | 57.6% | 3.26 | 64% |
-| 8–12 | Qwen 3.8 Live † ‡ | 2.69 | 2.12–3.31 | 3.9% | 26.2% | 51.1% | 3.35 | 57% |
-| 11–13 | PLaMo 3 2B Q4_K_M | 3.46 | 2.78–4.18 | 7.3% | 29.5% | 50.9% | 3.27 | 58% |
-| 12–14 | Gemini 4 Live ‡ | 3.72 | 3.24–4.30 | 7.7% | 32.2% | 42.1% | 2.98 | 69% |
-| 14–16 | Papago † | 4.56 | 3.90–5.31 | 10.0% | 36.0% | 34.4% | 2.69 | 83% |
-| 14–16 | VRCLS † | 4.63 | 3.94–5.42 | 8.6% | 41.8% | 38.1% | 3.05 | 71% |
-| 14–16 | Gemini 3.5 Live ‡ | 4.85 | 4.22–5.54 | 9.5% | 42.5% | 31.9% | 2.89 | 73% |
-| 16–19 | DeepL † | 5.85 | 4.96–6.74 | 10.9% | 49.5% | 32.8% | 3.20 | 61% |
-| 17–20 | PLaMo 3 0.8B Q4_K_M | 6.54 | 5.61–7.50 | 15.2% | 48.0% | 27.7% | 2.78 | 75% |
-| 17–20 | HY-MT3 1.8B Q4_K_M | 6.65 | 5.76–7.54 | 15.0% | 47.6% | 25.5% | 2.56 | 86% |
-| 18–21 | Soniox † ‡ | 7.09 | 6.05–8.19 | 15.4% | 52.9% | 24.7% | 2.35 | 85% |
-| 19–21 | Google Translate † | 7.45 | 6.64–8.34 | 19.1% | 45.4% | 34.1% | 2.53 | 80% |
+| 6–8 | Index-Translate 35B A3B | 1.49 | 1.11–1.96 | 2.1% | 16.7% | 66.5% | 4.16 | 17% |
+| 6–10 | Qwen 3.8 Live † ‡ | 1.71 | 1.21–2.24 | 1.7% | 19.2% | 63.3% | 3.53 | 48% |
+| 8–12 | Gemma 4 E4B QAT Q4_K_XL | 2.24 | 1.83–2.71 | 3.4% | 22.7% | 54.8% | 3.77 | 36% |
+| 8–12 | Index-Translate 9B | 2.29 | 1.79–2.87 | 4.6% | 21.1% | 63.0% | 3.89 | 28% |
+| 8–12 | HY-MT3 7B Q4_K_M | 2.29 | 1.76–2.88 | 4.5% | 19.8% | 57.6% | 3.26 | 64% |
+| 9–13 | Gemini 4 Live ‡ | 2.47 | 1.95–3.00 | 4.7% | 22.8% | 51.5% | 3.13 | 64% |
+| 12–14 | Gemini 3.5 Live ‡ | 3.22 | 2.62–3.81 | 6.6% | 27.9% | 43.0% | 3.09 | 67% |
+| 13–14 | PLaMo 3 2B Q4_K_M | 3.46 | 2.78–4.18 | 7.3% | 29.5% | 50.9% | 3.27 | 58% |
+| 15–17 | Papago † | 4.56 | 3.90–5.31 | 10.0% | 36.0% | 34.4% | 2.69 | 83% |
+| 15–17 | VRCLS † | 4.63 | 3.94–5.42 | 8.6% | 41.8% | 38.1% | 3.05 | 71% |
+| 15–18 | Soniox † ‡ | 4.81 | 3.74–5.95 | 8.4% | 43.4% | 31.7% | 2.58 | 80% |
+| 17–19 | DeepL † | 5.85 | 4.96–6.74 | 10.9% | 49.5% | 32.8% | 3.20 | 61% |
+| 18–21 | PLaMo 3 0.8B Q4_K_M | 6.54 | 5.61–7.50 | 15.2% | 48.0% | 27.7% | 2.78 | 75% |
+| 18–21 | HY-MT3 1.8B Q4_K_M | 6.65 | 5.76–7.54 | 15.0% | 47.6% | 25.5% | 2.56 | 86% |
+| 20–21 | Google Translate † | 7.45 | 6.64–8.34 | 19.1% | 45.4% | 34.1% | 2.53 | 80% |
 <!-- /table -->
 
 - **GPT-6 Luna is the most accurate.** None of its 1,944 translations gets the main point wrong.
 - **Places 2 to 5 are not clearly separated.** Muse Ember, both DeepSeek models and Gemma 4 26B have overlapping ranges.
 - **Among those four, Gemma 4 26B sounds the most natural**, almost as natural as GPT-6 Luna.
-- **The nine models with the detailed prompt fill the first nine rows.** The last two of them, Gemma 4 E4B and Index-Translate 9B, are not clearly separated from HY-MT3 7B and Qwen 3.8 Live.
+- **The nine models with the detailed prompt are all in the first ten rows.** The only other system there is Qwen 3.8 Live, scored on the messages that it heard well. The last two of the nine, Gemma 4 E4B and Index-Translate 9B, are not clearly separated from it or from HY-MT3 7B.
 - **HY-MT3 7B is about as accurate as Gemma 4 E4B, but sounds less natural:** 3.26 against 3.77. Both run on the user's own computer.
 
-If a critical error counted 10 or 15 points instead of 25, places one to seven would stay the same.
+If a critical error counted 10 or 15 points instead of 25, places one to eight would stay the same.
 
 ## By language
 
@@ -61,19 +61,19 @@ Compare systems within a language, not languages with each other.
 | Gemma 4 26B A4B | 0.76 | 0.68 | 0.83 | 4.65 | 4.46 | 4.41 |
 | Muse Glimmer 1.5 | 1.04 | 1.44 | 1.33 | 4.17 | 3.46 | 3.94 |
 | Index-Translate 35B A3B | 1.49 | 1.70 | 1.30 | 4.17 | 3.92 | 4.40 |
+| Qwen 3.8 Live † ‡ | 1.73 | 2.02 | 1.40 | 3.61 | 3.16 | 3.81 |
 | Gemma 4 E4B QAT Q4_K_XL | 2.00 | 2.07 | 2.65 | 3.94 | 3.77 | 3.62 |
 | Index-Translate 9B | 2.84 | 1.96 | 2.08 | 4.07 | 3.68 | 3.94 |
 | HY-MT3 7B Q4_K_M | 2.69 | 1.86 | 2.33 | 3.18 | 3.42 | 3.19 |
-| Qwen 3.8 Live † ‡ | 2.67 | 2.84 | 2.56 | 3.43 | 3.04 | 3.57 |
+| Gemini 4 Live ‡ | 4.22 | 1.20 | 2.07 | 2.95 | 3.30 | 3.13 |
+| Gemini 3.5 Live ‡ | 5.28 | 1.22 | 3.02 | 2.94 | 3.27 | 3.09 |
 | PLaMo 3 2B Q4_K_M | 4.05 | 2.48 | 3.85 | 3.41 | 3.53 | 2.89 |
-| Gemini 4 Live ‡ | 5.47 | 2.68 | 3.02 | 2.94 | 3.04 | 2.96 |
 | Papago † | 6.03 | 3.08 | 4.57 | 2.65 | 2.74 | 2.69 |
 | VRCLS † | 3.68 | 5.46 | 4.75 | 3.45 | 2.74 | 2.97 |
-| Gemini 3.5 Live ‡ | 7.02 | 3.13 | 4.40 | 2.88 | 2.99 | 2.80 |
+| Soniox † ‡ | 4.65 | 4.22 | 5.59 | 2.60 | 2.68 | 2.46 |
 | DeepL † | 6.43 | 3.42 | 7.71 | 3.56 | 2.95 | 3.10 |
 | PLaMo 3 0.8B Q4_K_M | 7.48 | 4.69 | 7.46 | 2.86 | 3.13 | 2.37 |
 | HY-MT3 1.8B Q4_K_M | 7.31 | 6.78 | 5.85 | 2.45 | 2.58 | 2.66 |
-| Soniox † ‡ | 7.67 | 5.53 | 8.07 | 2.33 | 2.45 | 2.26 |
 | Google Translate † | 2.86 | 15.13 | 4.37 | 3.29 | 1.33 | 2.97 |
 <!-- /table -->
 
@@ -156,7 +156,7 @@ These pairs were chosen before the ranking was judged. Some scores were already 
 
 The [method page](../../docs/methodology.md#translation) describes the requests, settings and dates, and where they differ from the app.
 
-**Speech systems:** every message counts, however badly it was heard. On the messages that it heard well, Qwen 3.8 Live has a penalty of [1.71](../2026-12-mqm-v3-21-system/#speech-systems-on-all-messages) instead of 2.69. Four of the 648 speech recordings are broken and still included here. The [speech experiment](../2026-12-30-speech-to-translation/) replaced them, so its scores for these systems are slightly lower.
+**Speech systems:** only messages heard with at most 5% character errors count, for accuracy and naturalness. That leaves 44% to 68% of the message and language pairs, a different selection for each system, while the other systems are scored on all of them. With every message counted, the penalties are [higher](../2026-12-mqm-v3-21-system/#speech-systems-on-all-messages): 2.69 instead of 1.71 for Qwen 3.8 Live. [How the limit works](../../docs/methodology.md#speech). Four of the 648 speech recordings are broken. No system heard the one scored message among them well enough, so it does not count; the other three hold earlier turns. The [speech experiment](../2026-12-30-speech-to-translation/) replaced all four and counts every message, so its scores for these systems are higher.
 
 ## Judge checks
 
